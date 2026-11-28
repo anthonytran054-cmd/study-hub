@@ -23,7 +23,7 @@ if (!["plan", "check", "review", "finish"].includes(step) || !MODULES.includes(m
   console.error("usage: node tools/daily.mjs <plan|check|review|finish> <step3|rad> [YYYY-MM-DD]");
   process.exit(64);
 }
-const tz = process.env.STUDY_TZ || readJSON(path.join(ROOT, "config.json"), {}).timeZone || "America/New_York";
+const tz = process.env.STUDY_TZ || readJSON(path.join(ROOT, "config.json"), {}).timeZone || "America/Chicago";
 const date = dateArg || new Intl.DateTimeFormat("en-CA", { timeZone: tz, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { console.error("bad date " + date); process.exit(64); }
 
