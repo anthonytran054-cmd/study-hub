@@ -2212,7 +2212,6 @@ function viewProgress() {
     <div class="form-row"><label for="examDate">Exam date</label><input type="date" id="examDate" value="${esc(ex)}" min="${S.today}"></div>
     <div class="form-row"><label for="defMode">Default question mode</label><select id="defMode"><option value="tutor" ${S.profile.qMode !== "timed" ? "selected" : ""}>Tutor</option><option value="timed" ${S.profile.qMode === "timed" ? "selected" : ""}>Timed</option></select></div>
     <div class="form-row"><label for="themeSel">Appearance</label><select id="themeSel"><option value="auto" ${S.profile.theme === "auto" ? "selected" : ""}>Match Claude</option><option value="light" ${S.profile.theme === "light" ? "selected" : ""}>Light</option><option value="dark" ${S.profile.theme === "dark" ? "selected" : ""}>Dark</option></select></div>
-    <p class="muted small">Storage: ${Store.mode === "cloud" ? "saved to your Claude account (private to you)." : Store.mode === "local" ? "this browser only." : "not saved."} Asking Claude: ${AI.usable() ? "available." : "not available in this view."}</p>
   </section>`;
 }
 function ccsChart(rows) {
