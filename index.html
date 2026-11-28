@@ -77,13 +77,15 @@ a.card svg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
       const parts=card.dataset.parts.split(','),p=read(card.dataset.mod+':prog-'+today());
       const n=p?parts.filter(k=>p[k]).length:0,all=n===parts.length,el=card.querySelector('.status');
       let t;
-      if(all){let when='';try{when=new Date(p.updatedAt).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}catch(e){}t=when?`Completed today at ${when}`:'Completed today'}
+      if(all){let when='';try{if(p.source!=='imported')when=new Date(p.updatedAt).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}catch(e){}t=when?`Completed today at ${when}`:'Completed today'}
       else t=n?`${n} of ${parts.length} parts done today`:'Not started today';
       el.className='status'+(all?' done':'');
       el.innerHTML='<i>'+(all?'✓':'')+'</i><span></span>';el.querySelector('span').textContent=t;
     }
   }
   update();
+  /* One-time carry-over of history from the earlier Claude versions; never overwrites a saved day. */
+  (async()=>{for(const[dir,pre]of[['step3','s3daily'],['rad','ridaily']]){try{const r=await fetch(dir+'/days/history.json',{cache:'no-cache'});if(!r.ok)continue;for(const p of await r.json()){const k=pre+':prog-'+p.date;if(p&&p.date&&localStorage.getItem(k)===null)localStorage.setItem(k,JSON.stringify(p))}}catch(e){}}update()})();
   addEventListener('pageshow',update);addEventListener('focus',update);
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
 }</script>

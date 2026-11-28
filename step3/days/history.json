@@ -1,0 +1,719 @@
+[
+ {
+  "kind": "prog",
+  "date": "2026-11-27",
+  "themeId": "hemeonc",
+  "themeName": "Hematology & oncology + Biostatistics",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Hematology/Oncology",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Hematology/Oncology",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Hematology/Oncology",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Hematology/Oncology",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Hematology/Oncology",
+    "discipline": "Internal medicine"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Hematology/Oncology",
+    "discipline": "Internal medicine"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Hematology/Oncology",
+    "discipline": "Internal medicine"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Hematology/Oncology",
+    "discipline": "Internal medicine"
+   },
+   "q9": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Hematology/Oncology",
+    "discipline": "Internal medicine"
+   },
+   "q10": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795831200000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Hematology/Oncology",
+    "discipline": "Internal medicine"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1795831200000,
+  "ccs": null,
+  "ccsDone": true,
+  "ccsScore": 66
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-25",
+  "themeId": "id",
+  "themeName": "Infectious disease + Epidemiology",
+  "source": "imported",
+  "objectives": [],
+  "answers": {},
+  "qMode": "tutor",
+  "qStarted": false,
+  "timed": null,
+  "qDone": false,
+  "articleDone": false,
+  "reveal": [],
+  "updatedAt": 1795658400000,
+  "ccs": null,
+  "ccsDone": false,
+  "ccsScore": null
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-24",
+  "themeId": "gi",
+  "themeName": "GI & hepatology + Epidemiology",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Gastrointestinal",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Gastrointestinal",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Gastrointestinal",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Gastrointestinal",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Gastrointestinal",
+    "discipline": "Internal medicine"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Gastrointestinal",
+    "discipline": "Internal medicine"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Gastrointestinal",
+    "discipline": "Internal medicine"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Gastrointestinal",
+    "discipline": "Internal medicine"
+   },
+   "q9": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Gastrointestinal",
+    "discipline": "Internal medicine"
+   },
+   "q10": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795572000000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Gastrointestinal",
+    "discipline": "Internal medicine"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1795572000000,
+  "ccs": null,
+  "ccsDone": true,
+  "ccsScore": 52
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-23",
+  "themeId": "em",
+  "themeName": "Emergency medicine & toxicology + Biostatistics",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Multisystem",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Multisystem",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Multisystem",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Multisystem",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Multisystem",
+    "discipline": "Emergency medicine"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Multisystem",
+    "discipline": "Emergency medicine"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Multisystem",
+    "discipline": "Emergency medicine"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Multisystem",
+    "discipline": "Emergency medicine"
+   },
+   "q9": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Multisystem",
+    "discipline": "Emergency medicine"
+   },
+   "q10": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795485600000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Multisystem",
+    "discipline": "Emergency medicine"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1795485600000,
+  "ccs": null,
+  "ccsDone": true,
+  "ccsScore": 65
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-21",
+  "themeId": "obgyn",
+  "themeName": "OB/GYN + Ethics",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "OB/GYN"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "OB/GYN"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "OB/GYN"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "OB/GYN"
+   },
+   "q9": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "OB/GYN"
+   },
+   "q10": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795312800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Reproductive/Pregnancy",
+    "discipline": "OB/GYN"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1795312800000,
+  "ccs": null,
+  "ccsDone": true,
+  "ccsScore": 55
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-20",
+  "themeId": "peds",
+  "themeName": "Pediatrics + Epidemiology",
+  "source": "imported",
+  "objectives": [],
+  "answers": {},
+  "qMode": "tutor",
+  "qStarted": false,
+  "timed": null,
+  "qDone": false,
+  "articleDone": false,
+  "reveal": [],
+  "updatedAt": 1795226400000,
+  "ccs": null,
+  "ccsDone": false,
+  "ccsScore": null
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-17",
+  "themeId": "endo",
+  "themeName": "Endocrinology + Patient safety",
+  "source": "imported",
+  "objectives": [],
+  "answers": {},
+  "qMode": "tutor",
+  "qStarted": false,
+  "timed": null,
+  "qDone": false,
+  "articleDone": false,
+  "reveal": [],
+  "updatedAt": 1794967200000,
+  "ccs": null,
+  "ccsDone": false,
+  "ccsScore": null
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-16",
+  "themeId": "pulm",
+  "themeName": "Pulmonary & critical care + Ethics",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Respiratory",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Respiratory",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Respiratory",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Respiratory",
+    "discipline": "Ethics/Patient safety"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Respiratory",
+    "discipline": "Internal medicine"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Respiratory",
+    "discipline": "Internal medicine"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Respiratory",
+    "discipline": "Internal medicine"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Respiratory",
+    "discipline": "Internal medicine"
+   },
+   "q9": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Respiratory",
+    "discipline": "Internal medicine"
+   },
+   "q10": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794880800000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Respiratory",
+    "discipline": "Internal medicine"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1794880800000,
+  "ccs": null,
+  "ccsDone": true,
+  "ccsScore": 65
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-15",
+  "themeId": "cardio",
+  "themeName": "Cardiology + Biostatistics",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Cardiovascular",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Cardiovascular",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Cardiovascular",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "FIP",
+    "system": "Cardiovascular",
+    "discipline": "Biostatistics/Epidemiology"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Cardiovascular",
+    "discipline": "Internal medicine"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Cardiovascular",
+    "discipline": "Internal medicine"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Cardiovascular",
+    "discipline": "Internal medicine"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Cardiovascular",
+    "discipline": "Internal medicine"
+   },
+   "q9": {
+    "submitted": true,
+    "correct": true,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Cardiovascular",
+    "discipline": "Internal medicine"
+   },
+   "q10": {
+    "submitted": true,
+    "correct": false,
+    "at": 1794794400000,
+    "imported": true,
+    "exam": "ACM",
+    "system": "Cardiovascular",
+    "discipline": "Internal medicine"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1794794400000,
+  "ccs": null,
+  "ccsDone": true,
+  "ccsScore": 38
+ }
+]

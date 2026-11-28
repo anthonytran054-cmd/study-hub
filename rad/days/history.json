@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "prog",
+  "date": "2026-11-27",
+  "themeId": "workflow",
+  "themeName": "Imaging workflow and enterprise systems",
+  "source": "imported",
+  "objectives": [],
+  "answers": {},
+  "qMode": "tutor",
+  "qStarted": false,
+  "timed": null,
+  "qDone": false,
+  "articleDone": false,
+  "reveal": [],
+  "updatedAt": 1795831200000,
+  "level": "ms4",
+  "lab": null,
+  "labDone": false,
+  "labScore": null
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-24",
+  "themeId": "interop",
+  "themeName": "Interoperability: HL7 v2, FHIR, DICOMweb and IHE",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795572000000,
+    "imported": true,
+    "domain": "Interoperability",
+    "skill": "Concept"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795572000000,
+    "imported": true,
+    "domain": "Interoperability",
+    "skill": "Concept"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795572000000,
+    "imported": true,
+    "domain": "Interoperability",
+    "skill": "Concept"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": false,
+  "articleDone": false,
+  "reveal": [],
+  "updatedAt": 1795572000000,
+  "level": "ms4",
+  "lab": null,
+  "labDone": false,
+  "labScore": null
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-23",
+  "themeId": "dicom",
+  "themeName": "DICOM and pixel data: tags, Hounsfield units and windowing",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795485600000,
+    "imported": true,
+    "domain": "DICOM & pixels",
+    "skill": "Concept"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1795485600000,
+  "level": "ms4",
+  "lab": null,
+  "labDone": true,
+  "labScore": 75
+ },
+ {
+  "kind": "prog",
+  "date": "2026-11-21",
+  "themeId": "metrics",
+  "themeName": "Diagnostic performance: ROC, PR and operating points",
+  "source": "imported",
+  "objectives": [],
+  "answers": {
+   "q1": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q2": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q3": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q4": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q5": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q6": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q7": {
+    "submitted": true,
+    "correct": true,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   },
+   "q8": {
+    "submitted": true,
+    "correct": false,
+    "at": 1795312800000,
+    "imported": true,
+    "domain": "Performance metrics",
+    "skill": "Concept"
+   }
+  },
+  "qMode": "tutor",
+  "qStarted": true,
+  "timed": null,
+  "qDone": true,
+  "articleDone": true,
+  "reveal": [],
+  "updatedAt": 1795312800000,
+  "level": "ms4",
+  "lab": null,
+  "labDone": true,
+  "labScore": 67
+ }
+]

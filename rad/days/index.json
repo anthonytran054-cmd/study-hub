@@ -1,1 +1,34 @@
-[]
+[
+ {
+  "date": "2026-11-21",
+  "themeId": "metrics",
+  "themeName": "Diagnostic performance: ROC, PR and operating points",
+  "level": "ms4",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-23",
+  "themeId": "dicom",
+  "themeName": "DICOM and pixel data: tags, Hounsfield units and windowing",
+  "level": "ms4",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-24",
+  "themeId": "interop",
+  "themeName": "Interoperability: HL7 v2, FHIR, DICOMweb and IHE",
+  "level": "ms4",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-27",
+  "themeId": "workflow",
+  "themeName": "Imaging workflow and enterprise systems",
+  "level": "ms4",
+  "objectives": [],
+  "imported": true
+ }
+]

@@ -2946,12 +2946,21 @@ async function openDay(date) {
   }
   render();
 }
+async function importHistory() {
+  /* One-time carry-over of days finished in the earlier Claude version of this page. Never overwrites a day already saved here. */
+  try {
+    const r = await fetch("days/history.json", { cache: "no-cache" }); if (!r.ok) return;
+    const list = await r.json(); if (!Array.isArray(list)) return;
+    for (const p of list) { if (!p || !p.date || S.progs.has(p.date)) continue; S.progs.set(p.date, p); Store.put("prog-" + p.date, p); }
+  } catch {}
+}
 async function init() {
   render();
   await Promise.all([Store.init(), AI.init()]);
   const [profile, progs] = await Promise.all([Store.get("profile"), Store.list("prog")]);
   if (profile) { S.profile = { ...S.profile, ...profile }; if (!profile.pathwayV) { S.profile.level = "auto"; S.profile.stage = "ms4"; S.profile.pathwayV = 1; saveProfile(); } }
   progs.forEach(p => p && p.date && S.progs.set(p.date, p));
+  await importHistory();
   maybeAdvance();
   S.loading = false;
   await route();

@@ -1,1 +1,65 @@
-[]
+[
+ {
+  "date": "2026-11-15",
+  "themeId": "cardio",
+  "themeName": "Cardiology + Biostatistics",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-16",
+  "themeId": "pulm",
+  "themeName": "Pulmonary & critical care + Ethics",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-17",
+  "themeId": "endo",
+  "themeName": "Endocrinology + Patient safety",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-20",
+  "themeId": "peds",
+  "themeName": "Pediatrics + Epidemiology",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-21",
+  "themeId": "obgyn",
+  "themeName": "OB/GYN + Ethics",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-23",
+  "themeId": "em",
+  "themeName": "Emergency medicine & toxicology + Biostatistics",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-24",
+  "themeId": "gi",
+  "themeName": "GI & hepatology + Epidemiology",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-25",
+  "themeId": "id",
+  "themeName": "Infectious disease + Epidemiology",
+  "objectives": [],
+  "imported": true
+ },
+ {
+  "date": "2026-11-27",
+  "themeId": "hemeonc",
+  "themeName": "Hematology & oncology + Biostatistics",
+  "objectives": [],
+  "imported": true
+ }
+]
