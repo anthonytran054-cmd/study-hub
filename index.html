@@ -34,6 +34,10 @@ a.card svg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
 .card p{position:relative;margin:0 0 18px;font-size:16px;opacity:.85}
 .go{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:600;font-size:15px}
 .note{margin-top:24px;color:var(--mute);font-size:14px}
+.status{position:relative;display:flex;align-items:center;gap:10px;margin:0 0 16px;font-size:15px;font-weight:500}
+.status:empty{display:none}
+.status i{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.75);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700}
+.status.done i{background:#fff;color:#0b5d63;border-color:#fff}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}a.card{min-height:220px}}
 @media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
 </style>
@@ -45,24 +49,43 @@ a.card svg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
     <span id="date"></span>
   </header>
   <div class="grid">
-    <a class="card" style="--c:var(--panel)" href="https://claude.ai/artifact/NQFzYCRcCKfBLKW9dFNZ5b" target="_blank" rel="noopener">
+    <a class="card" style="--c:var(--panel)" href="step3/" data-mod="s3daily" data-parts="qDone,ccsDone,articleDone">
       <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2"><path d="M40 150h60l20-50 30 110 25-80 15 20h210"/><circle cx="330" cy="70" r="34"/><path d="M330 50v40M310 70h40"/></g></svg>
       <h2>Step 3 Daily</h2>
       <p>Board prep for the day</p>
+      <span class="status" aria-live="polite"></span>
       <span class="go">Open →</span>
     </a>
-    <a class="card" style="--c:var(--panel2)" href="https://claude.ai/artifact/Q4qvXWFGiTMsxV9KcxFugF" target="_blank" rel="noopener">
+    <a class="card" style="--c:var(--panel2)" href="rad/" data-mod="ridaily" data-parts="qDone,labDone,articleDone">
       <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2"><rect x="230" y="40" width="140" height="140" rx="6"/><ellipse cx="300" cy="110" rx="48" ry="56"/><path d="M300 60v100M260 110h80"/><path d="M40 220h140M40 245h100M40 270h120"/></g></svg>
       <h2>Rad Informatics Daily</h2>
       <p>Imaging informatics reading</p>
+      <span class="status" aria-live="polite"></span>
       <span class="go">Open →</span>
     </a>
   </div>
-  <p class="note">Each panel opens the live artifact, so updates there show up automatically.</p>
+  <p class="note">Each panel shows today’s progress. A module is marked done once all three of its parts are finished.</p>
 </main>
 <script>{
-  const d=document.getElementById('date');
-  try{d.textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}catch(e){}
+  const pad=n=>String(n).padStart(2,'0');
+  const today=()=>{const d=new Date();return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`};
+  const read=k=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}};
+  function update(){
+    const d=document.getElementById('date');
+    try{d.textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}catch(e){}
+    for(const card of document.querySelectorAll('a.card[data-mod]')){
+      const parts=card.dataset.parts.split(','),p=read(card.dataset.mod+':prog-'+today());
+      const n=p?parts.filter(k=>p[k]).length:0,all=n===parts.length,el=card.querySelector('.status');
+      let t;
+      if(all){let when='';try{when=new Date(p.updatedAt).toLocaleTimeString(undefined,{hour:'numeric',minute:'2-digit'})}catch(e){}t=when?`Completed today at ${when}`:'Completed today'}
+      else t=n?`${n} of ${parts.length} parts done today`:'Not started today';
+      el.className='status'+(all?' done':'');
+      el.innerHTML='<i>'+(all?'✓':'')+'</i><span></span>';el.querySelector('span').textContent=t;
+    }
+  }
+  update();
+  addEventListener('pageshow',update);addEventListener('focus',update);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden)update()});
 }</script>
 </body>
 </html>

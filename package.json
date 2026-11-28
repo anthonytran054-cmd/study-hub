@@ -1,0 +1,7 @@
+{
+  "name": "study-hub",
+  "private": true,
+  "type": "module",
+  "description": "Daily Study Hub: static pages plus the morning generation tool",
+  "dependencies": { "jsdom": "^26.1.0" }
+}
