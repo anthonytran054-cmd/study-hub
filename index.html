@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Study Hub</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-title" content="Study Hub">
+<meta name="theme-color" content="#0b5d63">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, clinical, a morning launchpad
+   IDEA: a reading-room light box with two films clipped up
+   PICTURE: two large viewer panels, each one a link
+   COLOUR and TYPE: white, ink, deep teal; Libre Caslon + Inter
+   LAYOUT: modest title + date, two equal panels, stack under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6168,#9aa7ab);--teal:light-dark(#0b5d63,#5cc3c9);--panel:light-dark(#0b5d63,#123236);--panel2:light-dark(#14161a,#0a1f22);--rule:light-dark(#dde2e5,#22333a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;border-bottom:1px solid var(--rule);padding-bottom:18px;margin-bottom:28px}
+h1{font:400 clamp(32px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0;text-wrap:balance}
+#date{color:var(--mute);font-size:16px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px)}
+a.card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(260px,38vw,400px);padding:28px;border-radius:14px;color:#fff;text-decoration:none;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,rgba(255,255,255,.18),transparent 60%),var(--c);box-shadow:0 1px 0 rgba(255,255,255,.15) inset,0 10px 30px -12px rgba(0,0,0,.45);transition:transform .2s ease,box-shadow .2s ease}
+a.card:hover{transform:translateY(-3px);box-shadow:0 1px 0 rgba(255,255,255,.15) inset,0 18px 40px -14px rgba(0,0,0,.55)}
+a.card:focus-visible{outline:3px solid var(--teal);outline-offset:4px}
+a.card svg{position:absolute;inset:0;width:100%;height:100%;opacity:.22}
+.card h2{position:relative;font:700 clamp(26px,3.2vw,34px)/1.1 "Libre Caslon Text",Georgia,serif;margin:0 0 6px}
+.card p{position:relative;margin:0 0 18px;font-size:16px;opacity:.85}
+.go{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:600;font-size:15px}
+.note{margin-top:24px;color:var(--mute);font-size:14px}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}a.card{min-height:220px}}
+@media(prefers-reduced-motion:reduce){a.card{transition:none}a.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main class="band">
+  <header>
+    <h1>Today's study desk</h1>
+    <span id="date"></span>
+  </header>
+  <div class="grid">
+    <a class="card" style="--c:var(--panel)" href="https://claude.ai/artifact/NQFzYCRcCKfBLKW9dFNZ5b" target="_blank" rel="noopener">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2"><path d="M40 150h60l20-50 30 110 25-80 15 20h210"/><circle cx="330" cy="70" r="34"/><path d="M330 50v40M310 70h40"/></g></svg>
+      <h2>Step 3 Daily</h2>
+      <p>Board prep for the day</p>
+      <span class="go">Open →</span>
+    </a>
+    <a class="card" style="--c:var(--panel2)" href="https://claude.ai/artifact/Q4qvXWFGiTMsxV9KcxFugF" target="_blank" rel="noopener">
+      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="2"><rect x="230" y="40" width="140" height="140" rx="6"/><ellipse cx="300" cy="110" rx="48" ry="56"/><path d="M300 60v100M260 110h80"/><path d="M40 220h140M40 245h100M40 270h120"/></g></svg>
+      <h2>Rad Informatics Daily</h2>
+      <p>Imaging informatics reading</p>
+      <span class="go">Open →</span>
+    </a>
+  </div>
+  <p class="note">Each panel opens the live artifact, so updates there show up automatically.</p>
+</main>
+<script>{
+  const d=document.getElementById('date');
+  try{d.textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'})}catch(e){}
+}</script>
+</body>
+</html>
