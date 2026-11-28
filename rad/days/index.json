@@ -39,5 +39,22 @@
    "Explain what a vendor neutral archive is and why enterprises use one.",
    "Explain how structured reporting with common data elements makes report content usable as data."
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "themeId": "privacy",
+  "themeName": "Privacy, de-identification and security",
+  "anchor": "PHI in images: HIPAA basics for imaging data",
+  "level": "ms4",
+  "objectives": [
+   "Identify which date, age, number and location elements may remain in an imaging dataset under HIPAA Safe Harbor.",
+   "Contrast HIPAA Expert Determination with Safe Harbor and recognize when only Expert Determination can retain dates or detailed geography.",
+   "Apply the Safe Harbor 20,000-person rule to decide which three-digit ZIP codes must be changed to 000.",
+   "Explain why consistent per-patient date shifting preserves intervals between studies and calculate an interval from shifted dates.",
+   "Use a confusion matrix to count how many images with burned-in PHI escape an automated detection step.",
+   "Find a residual identifier in a de-identified DICOM header and explain why secondary fields must be cleaned.",
+   "Recognize that burned-in pixel annotations survive header de-identification and plan pixel-level screening and redaction.",
+   "Describe what federated learning shares between sites and why it reduces but does not eliminate privacy risk."
+  ]
  }
 ]

@@ -72,5 +72,23 @@
    "Select appropriate timing and spectrum of antibiotic prophylaxis for colorectal surgery.",
    "Prescribe pharmacologic and extended-duration VTE prophylaxis after major abdominal-pelvic cancer surgery."
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "themeId": "hemeonc",
+  "themeName": "Hematology & oncology + Biostatistics",
+  "anchor": "venous thromboembolism",
+  "objectives": [
+   "Calculate the number needed to harm from adverse-event rates and weigh it against the number needed to treat.",
+   "Interpret a hazard ratio and its confidence interval from a time-to-event analysis.",
+   "Disclose a medication error that reached the patient promptly and honestly, even when no harm has yet occurred.",
+   "Explain how the short half-life of protein C causes warfarin-induced skin necrosis early in therapy without parenteral overlap.",
+   "Use the PERC rule and D-dimer testing in a patient with low pretest probability of pulmonary embolism.",
+   "Diagnose heparin-induced thrombocytopenia using the timing, degree of platelet fall and new thrombosis (4Ts).",
+   "Give rasburicase with hydration to a child at high risk for tumor lysis syndrome after confirming normal G6PD activity.",
+   "Start empiric antipseudomonal β-lactam monotherapy after cultures in a stable patient with high-risk febrile neutropenia.",
+   "Evaluate iron deficiency anemia in a man or postmenopausal woman with bidirectional endoscopy.",
+   "Identify eligibility for annual low-dose CT lung cancer screening using age, pack-years and years since quitting."
+  ]
  }
 ]

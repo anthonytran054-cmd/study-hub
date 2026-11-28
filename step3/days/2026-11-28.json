@@ -1,0 +1,1298 @@
+{
+ "kind": "day",
+ "date": "2026-11-28",
+ "theme": {
+  "id": "hemeonc",
+  "name": "Hematology & oncology + Biostatistics"
+ },
+ "anchor": "venous thromboembolism",
+ "source": "daily",
+ "createdAt": 1795846123463,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to harm for extended anticoagulation",
+   "stem": "A 57-year-old man comes to the office 6 months after starting anticoagulation for an unprovoked proximal deep venous thrombosis of the left leg. He asks whether he should continue the medication. To counsel him, you review a randomized, double-blind trial that enrolled 2,400 adults who had completed 6 months of anticoagulation for unprovoked venous thromboembolism. Participants were assigned to an oral anticoagulant or placebo for 12 more months. Recurrent venous thromboembolism occurred in 1.5% of the anticoagulant group and 8.5% of the placebo group. Major bleeding occurred in 1.2% of the anticoagulant group and 0.4% of the placebo group.",
+   "leadIn": "Based on these results, approximately how many patients would need to receive the anticoagulant for 12 months to cause one additional major bleeding event?",
+   "choices": [
+    {
+     "text": "250",
+     "why": "This is 1 / 0.004, the reciprocal of the placebo bleeding rate, which ignores the treatment group."
+    },
+    {
+     "text": "125",
+     "why": "Correct: the absolute risk increase in major bleeding is 1.2% − 0.4% = 0.8%, and 1 / 0.008 = 125."
+    },
+    {
+     "text": "15",
+     "why": "This is the number needed to treat to prevent one recurrent VTE (1 / (0.085 − 0.015) ≈ 14.3), not the number needed to harm."
+    },
+    {
+     "text": "50",
+     "why": "This does not correspond to any difference in the trial's event rates."
+    },
+    {
+     "text": "83",
+     "why": "This is 1 / 0.012, the reciprocal of the bleeding rate in the treated group alone; NNH uses the difference between groups."
+    },
+    {
+     "text": "300",
+     "why": "This does not follow from any calculation using the trial's bleeding rates."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The number needed to harm is the reciprocal of the absolute risk increase for the adverse outcome. Major bleeding was 1.2% with the anticoagulant and 0.4% with placebo, an absolute increase of 0.8 percentage points (0.008). 1 / 0.008 = 125, so about 125 patients treated for 12 months would produce one extra major bleed. In the same trial the NNT to prevent one recurrent VTE is about 15 (1 / 0.07), which is the trade-off to discuss with this patient with an unprovoked DVT when deciding on extended therapy.",
+   "objective": "Calculate the number needed to harm from adverse-event rates and weigh it against the number needed to treat.",
+   "source": "Principles of evidence-based medicine (absolute risk increase and NNH); CHEST Guideline and Expert Panel Report: Antithrombotic Therapy for VTE Disease, second update (2021) on extended-phase therapy"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Interpreting a hazard ratio from survival analysis",
+   "stem": "A 63-year-old woman with metastatic pancreatic adenocarcinoma has a new pulmonary embolism. Her oncologist reviews a randomized trial in patients with cancer-associated venous thromboembolism that compared a new oral anticoagulant with low-molecular-weight heparin for 6 months. Time to first recurrent venous thromboembolism was analyzed with Kaplan-Meier curves and a Cox proportional hazards model. Patients who died or were lost to follow-up were censored. The hazard ratio for recurrent venous thromboembolism with the new drug compared with low-molecular-weight heparin was 0.65 (95% CI, 0.48–0.88). The proportional hazards assumption was met.",
+   "leadIn": "Which of the following is the most accurate interpretation of this result?",
+   "choices": [
+    {
+     "text": "The absolute risk of recurrence fell by 35 percentage points with the new drug",
+     "why": "This confuses a relative measure with absolute risk reduction, which requires the event rates in each group."
+    },
+    {
+     "text": "About 35% of patients receiving the new drug had a recurrence by 6 months",
+     "why": "The hazard ratio is a relative measure; it says nothing about the absolute proportion of patients with events."
+    },
+    {
+     "text": "Patients receiving the new drug went 35% longer before a recurrence",
+     "why": "A hazard ratio compares event rates, not the length of event-free time."
+    },
+    {
+     "text": "About 3 patients must be treated with the new drug to prevent one recurrence",
+     "why": "NNT requires the absolute risk reduction; it cannot be calculated as 1 / (1 − HR)."
+    },
+    {
+     "text": "The result is not statistically significant because the interval is below 1",
+     "why": "A 95% CI that excludes 1 indicates statistical significance at the 0.05 level."
+    },
+    {
+     "text": "The recurrence rate was about 35% lower with the new drug over follow-up",
+     "why": "Correct: a hazard ratio of 0.65 means the instantaneous event rate in the new-drug group was 0.65 times that of the comparison group throughout follow-up."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "In a Cox model the hazard ratio compares the instantaneous rate of the event (here, recurrent VTE) between groups; with the proportional hazards assumption met, an HR of 0.65 means the rate was 35% lower in the new-drug group at any time during follow-up. The 95% CI of 0.48–0.88 excludes 1, so the result is statistically significant. Because the HR is relative, it cannot be turned into an absolute risk reduction or NNT without the actual event rates. Censoring of patients who died or were lost to follow-up lets them contribute time at risk until they leave the study.",
+   "objective": "Interpret a hazard ratio and its confidence interval from a time-to-event analysis.",
+   "source": "Principles of survival analysis (Kaplan-Meier method and Cox proportional hazards model) as applied in the ASCO guideline on VTE prophylaxis and treatment in patients with cancer (2023)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Disclosure of a heparin infusion error",
+   "stem": "A 54-year-old woman is admitted to the hospital with an acute left femoral deep venous thrombosis and is started on a weight-based intravenous unfractionated heparin infusion. Six hours later, the activated partial thromboplastin time is greater than 150 seconds. Review shows that the infusion pump was programmed at 10 times the ordered rate for about 2 hours. The infusion is stopped and restarted at the correct rate 1 hour later. She has no bleeding, headache or change in neurologic status. Temperature is 36.9°C (98.4°F), pulse is 82/min, respirations are 14/min and blood pressure is 128/76 mm Hg. Hemoglobin is unchanged from admission. She asks why her blood has been drawn so many times this evening.",
+   "leadIn": "Which of the following is the most appropriate response by the physician?",
+   "choices": [
+    {
+     "text": "Defer any discussion until the risk management review is complete",
+     "why": "Disclosure should not wait for an internal review; the facts known now can be shared, with follow-up as more is learned."
+    },
+    {
+     "text": "Tell her the extra blood tests are part of routine heparin monitoring",
+     "why": "This is deceptive; withholding a known error violates the duty of honesty and erodes trust."
+    },
+    {
+     "text": "Discuss the event with her family before telling the patient",
+     "why": "She has decision-making capacity, so information goes to her first; family can be involved only with her permission."
+    },
+    {
+     "text": "File an incident report and tell her only if bleeding develops",
+     "why": "Reporting is appropriate but does not replace disclosure; patients should be told of errors that reach them even without harm."
+    },
+    {
+     "text": "Ask the nurse who programmed the pump to explain the event to her",
+     "why": "Disclosure is the attending physician's responsibility, and the event is a system issue rather than one person's to explain."
+    },
+    {
+     "text": "Explain the dosing error, apologize and describe the monitoring plan",
+     "why": "Correct: errors that reach the patient should be disclosed promptly and honestly, with an apology and a plan to prevent harm."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "A 10-fold overdose of heparin reached this patient, as shown by the aPTT greater than 150 seconds. Even though she has no bleeding so far, an error that reaches the patient should be disclosed promptly: explain what happened, express regret, describe how she will be monitored (repeat hemoglobin, neurologic checks, aPTT) and what is being done to prevent recurrence. She is asking directly, has capacity and is entitled to the truth. The event should also be reported through the hospital safety system, but reporting does not replace disclosure.",
+   "objective": "Disclose a medication error that reached the patient promptly and honestly, even when no harm has yet occurred.",
+   "source": "AMA Code of Medical Ethics Opinion 8.6, Promoting Patient Safety; The Joint Commission standards on disclosure of unanticipated outcomes"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Warfarin-induced skin necrosis",
+   "stem": "A 48-year-old woman is seen in the hospital for painful skin lesions on her thighs. Four days ago she was diagnosed with a right popliteal deep venous thrombosis and was started on warfarin 10 mg daily; no parenteral anticoagulant was given. Yesterday she noticed tender red patches on both thighs that have become dark purple with central blistering. Temperature is 37.2°C (99.0°F), pulse is 90/min, respirations are 16/min and blood pressure is 134/82 mm Hg. Examination shows sharply demarcated, purpuric plaques with hemorrhagic bullae on the anterior thighs. Platelet count is 245,000/mm3 and INR is 2.6. A skin biopsy shows thrombi in dermal venules with surrounding necrosis and no vasculitis.",
+   "leadIn": "Which of the following best explains the pathogenesis of this patient's skin lesions?",
+   "choices": [
+    {
+     "text": "Rapid fall in protein C activity after starting warfarin",
+     "why": "Correct: protein C has a short half-life, so warfarin started without parenteral overlap creates a transient procoagulant state that causes dermal microvascular thrombosis."
+    },
+    {
+     "text": "Direct inhibition of activated factor X in the dermis",
+     "why": "Warfarin does not directly inhibit factor Xa; it reduces synthesis of vitamin K–dependent factors."
+    },
+    {
+     "text": "Excess anticoagulation causing bleeding into the skin",
+     "why": "The INR is therapeutic, and the biopsy shows thrombosis rather than simple hemorrhage."
+    },
+    {
+     "text": "Antibodies against platelet factor 4–heparin complexes",
+     "why": "This is the mechanism of heparin-induced thrombocytopenia; she received no heparin and has a normal platelet count."
+    },
+    {
+     "text": "Immune complex deposition in dermal arteriolar walls",
+     "why": "This describes leukocytoclastic vasculitis; the biopsy shows thrombi without vasculitis."
+    },
+    {
+     "text": "Calcification of small dermal vessels from vitamin K antagonism",
+     "why": "Calciphylaxis occurs mostly in end-stage kidney disease and develops over weeks, not days."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Warfarin blocks vitamin K epoxide reductase, lowering all vitamin K–dependent proteins, but at different rates set by their half-lives. Protein C (an anticoagulant) and factor VII fall within the first day or two, while prothrombin (factor II) and factor X fall more slowly. Starting warfarin at a high dose without overlapping heparin therefore produces a brief hypercoagulable state that can thrombose dermal venules, typically in fatty areas such as the thighs, breasts and buttocks, within the first days of therapy. The clues are onset on day 3–4, no parenteral bridge, a normal platelet count and thrombi without vasculitis on biopsy. This is why acute VTE is treated with a parenteral anticoagulant overlapping warfarin until the INR is therapeutic.",
+   "objective": "Explain how the short half-life of protein C causes warfarin-induced skin necrosis early in therapy without parenteral overlap.",
+   "source": "Ageno W et al. Oral Anticoagulant Therapy: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: ACCP Evidence-Based Clinical Practice Guidelines. CHEST 2012"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Low pretest probability pulmonary embolism",
+   "stem": "A 52-year-old woman comes to the emergency department because of right-sided chest pain for 2 days. The pain began after she moved furniture, is worse with twisting and deep breaths, and has not been accompanied by dyspnea, hemoptysis or leg swelling. She has hypertension treated with amlodipine. She has no history of venous thromboembolism, cancer, recent surgery or immobilization, and she takes no hormonal therapy. Temperature is 37.0°C (98.6°F), pulse is 88/min, respirations are 16/min, blood pressure is 132/80 mm Hg and SpO2 is 97% on room air. The right lower anterior chest wall is tender to palpation and reproduces her pain. Lungs are clear. The legs are symmetric without tenderness. ECG shows normal sinus rhythm without ST changes. Chest x-ray is normal. The physician considers a musculoskeletal cause most likely but cannot exclude pulmonary embolism, and estimates a low pretest probability.",
+   "leadIn": "Which of the following is the most appropriate next step in evaluating for pulmonary embolism?",
+   "choices": [
+    {
+     "text": "No further testing for pulmonary embolism",
+     "why": "Testing can be skipped only if all PERC criteria are met; her age of 52 fails PERC."
+    },
+    {
+     "text": "Lower extremity compression ultrasonography",
+     "why": "Leg ultrasound helps when there are leg symptoms or imaging of the chest is contraindicated; she has no leg findings."
+    },
+    {
+     "text": "Ventilation-perfusion scan",
+     "why": "V/Q scanning is an alternative to CTPA when imaging is needed and contrast is contraindicated; imaging is not yet indicated."
+    },
+    {
+     "text": "D-dimer measurement",
+     "why": "Correct: she has a low pretest probability but fails the PERC rule because of age 50 or older, so a D-dimer (age-adjusted threshold allowed) is next."
+    },
+    {
+     "text": "CT pulmonary angiography",
+     "why": "CTPA is the first test for high pretest probability; in low-probability patients a negative D-dimer avoids radiation and contrast."
+    },
+    {
+     "text": "Transthoracic echocardiography",
+     "why": "Echocardiography assesses right ventricular strain in confirmed or high-risk PE; it is not a diagnostic test for PE in a stable patient."
+    },
+    {
+     "text": "Empiric therapeutic enoxaparin",
+     "why": "Empiric anticoagulation while awaiting testing is reserved for high clinical suspicion; her probability is low."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This patient has a low pretest probability of PE: an alternative diagnosis (reproducible chest wall pain after lifting) is more likely, with normal vital signs and no leg findings. The PERC rule could exclude PE without testing only if all 8 criteria are met; her age of 52 fails the age criterion. The next step is a D-dimer, and an age-adjusted cutoff (age × 10 µg/L for patients over 50) may be used. A normal result excludes PE; an elevated result leads to CT pulmonary angiography.",
+   "objective": "Use the PERC rule and D-dimer testing in a patient with low pretest probability of pulmonary embolism.",
+   "source": "American College of Physicians Best Practice Advice: Evaluation of Patients With Suspected Acute Pulmonary Embolism (Raja et al., Ann Intern Med 2015)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Surgery",
+   "task": "Diagnosis",
+   "topic": "Heparin-induced thrombocytopenia",
+   "stem": "A 67-year-old man is on postoperative day 8 after open sigmoid colectomy for diverticular stricture. He has received subcutaneous unfractionated heparin 5,000 units every 8 hours since the day of surgery. Today he reports new swelling and aching of the left calf. He has had no bleeding. Temperature is 37.1°C (98.8°F), pulse is 86/min, respirations are 16/min, blood pressure is 138/82 mm Hg and SpO2 is 97% on room air. The abdominal incision is healing well. The left calf is swollen and tender. There are no petechiae. Platelet count was 262,000/mm3 before surgery and 248,000/mm3 on postoperative day 2; today it is 108,000/mm3. Hemoglobin is stable at 11.6 g/dL. PT, aPTT and fibrinogen are normal. A peripheral smear shows no schistocytes and no platelet clumping. Compression ultrasonography shows an occlusive thrombus in the left popliteal vein.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Post-transfusion purpura",
+     "why": "This follows a blood transfusion, usually with severe thrombocytopenia and bleeding; he was not transfused."
+    },
+    {
+     "text": "Pseudothrombocytopenia",
+     "why": "EDTA-induced clumping would be seen on the smear and does not cause thrombosis."
+    },
+    {
+     "text": "Heparin-induced thrombocytopenia",
+     "why": "Correct: a fall in platelets of more than 50% beginning 5–10 days after heparin exposure, with new thrombosis and no other cause, is highly likely HIT."
+    },
+    {
+     "text": "Disseminated intravascular coagulation",
+     "why": "DIC causes prolonged PT and aPTT with low fibrinogen; his coagulation studies are normal."
+    },
+    {
+     "text": "Thrombotic thrombocytopenic purpura",
+     "why": "TTP causes microangiopathic hemolytic anemia with schistocytes on the smear, which are absent."
+    },
+    {
+     "text": "Postoperative dilutional thrombocytopenia",
+     "why": "Dilution after fluids or transfusion lowers platelets in the first days after surgery, not after a normal count on day 2, and does not cause thrombosis."
+    },
+    {
+     "text": "Immune thrombocytopenic purpura",
+     "why": "ITP is a diagnosis of exclusion that does not cause venous thrombosis; the timing with heparin points elsewhere."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The 4Ts score is high: platelets fell by more than 50% (262,000 to 108,000/mm3) with a nadir above 20,000/mm3, the fall began 5–10 days after starting heparin, there is a new thrombosis (popliteal DVT), and there is no other evident cause (normal coagulation studies, no schistocytes, no transfusion). HIT is caused by IgG antibodies against platelet factor 4–heparin complexes that activate platelets and cause thrombosis. Management is to stop all heparin, send a PF4 immunoassay with a functional assay as confirmation, and start a nonheparin anticoagulant such as argatroban, bivalirudin, fondaparinux or a direct oral anticoagulant.",
+   "objective": "Diagnose heparin-induced thrombocytopenia using the timing, degree of platelet fall and new thrombosis (4Ts).",
+   "source": "American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia (Cuker et al., Blood Adv 2018)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Pediatrics",
+   "task": "Pharmacotherapy",
+   "topic": "Tumor lysis syndrome prevention",
+   "stem": "A 9-year-old boy is admitted to the pediatric oncology ward with newly diagnosed Burkitt lymphoma. He presented with 3 weeks of abdominal distension and early satiety. Temperature is 37.2°C (99.0°F), pulse is 104/min, respirations are 20/min, blood pressure is 108/66 mm Hg and SpO2 is 98% on room air. A large, firm, nontender mass fills the right lower abdomen. CT shows a 12-cm ileocecal mass with bulky mesenteric lymphadenopathy. Laboratory studies show lactate dehydrogenase 2,400 U/L, uric acid 9.2 mg/dL, potassium 4.6 mEq/L, phosphorus 5.4 mg/dL, calcium 9.0 mg/dL and creatinine 0.6 mg/dL. Glucose-6-phosphate dehydrogenase activity is normal. Chemotherapy is planned to start tomorrow, and intravenous hydration has been started.",
+   "leadIn": "In addition to hydration, which of the following is the most appropriate pharmacotherapy to prevent complications before chemotherapy?",
+   "choices": [
+    {
+     "text": "Allopurinol",
+     "why": "Allopurinol prevents new uric acid formation but does not lower existing uric acid; it suits intermediate-risk patients, not high-risk patients with elevated uric acid."
+    },
+    {
+     "text": "Furosemide",
+     "why": "Loop diuretics are used only for fluid overload after adequate hydration, not for routine prevention."
+    },
+    {
+     "text": "Sevelamer",
+     "why": "Phosphate binders are adjuncts for established hyperphosphatemia and do not address the high uric acid or overall TLS risk."
+    },
+    {
+     "text": "Rasburicase",
+     "why": "Correct: bulky Burkitt lymphoma with high LDH and elevated uric acid is high risk for TLS, and rasburicase rapidly breaks down existing uric acid."
+    },
+    {
+     "text": "Sodium bicarbonate",
+     "why": "Urinary alkalinization is no longer recommended; it can promote calcium phosphate precipitation in the kidneys."
+    },
+    {
+     "text": "Probenecid",
+     "why": "Uricosuric agents increase urinary uric acid and would raise the risk of uric acid nephropathy."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Burkitt lymphoma is among the most rapidly proliferating tumors, and this boy has bulky disease (12-cm mass), an LDH far above normal and an elevated uric acid before treatment, so he is at high risk for tumor lysis syndrome. High-risk patients should receive aggressive intravenous hydration and rasburicase, a recombinant urate oxidase that converts uric acid to the soluble allantoin. Rasburicase is contraindicated in G6PD deficiency because it can cause hemolysis and methemoglobinemia; his G6PD activity is normal. Electrolytes, uric acid and creatinine should be monitored closely after chemotherapy starts.",
+   "objective": "Give rasburicase with hydration to a child at high risk for tumor lysis syndrome after confirming normal G6PD activity.",
+   "source": "Coiffier B et al. Guidelines for the management of pediatric and adult tumor lysis syndrome: an evidence-based review. J Clin Oncol 2008"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Febrile neutropenia",
+   "stem": "A 45-year-old man is in the hospital on day 10 after induction chemotherapy for acute myeloid leukemia. This evening he has a temperature of 38.6°C (101.5°F) with chills. He reports mild fatigue but no cough, abdominal pain, diarrhea, dysuria or rash. He has a tunneled central venous catheter in the right chest. Pulse is 104/min, respirations are 18/min, blood pressure is 118/72 mm Hg and SpO2 is 97% on room air. He has mild oral mucositis without ulceration. Lungs are clear. The abdomen is soft and nontender. The catheter exit site and tunnel show no erythema, tenderness or drainage. Leukocyte count is 400/mm3 with an absolute neutrophil count of 100/mm3. He has no known drug allergies and no history of resistant organisms.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Obtain blood cultures and hold antibiotics until results",
+     "why": "Delaying empiric antibiotics in febrile neutropenia increases mortality."
+    },
+    {
+     "text": "Obtain blood cultures and begin intravenous cefepime",
+     "why": "Correct: high-risk febrile neutropenia needs cultures and an empiric antipseudomonal β-lactam promptly, ideally within 1 hour."
+    },
+    {
+     "text": "Obtain blood cultures and begin vancomycin and cefepime",
+     "why": "Vancomycin is added for hemodynamic instability, pneumonia, skin or catheter-site infection, or known MRSA; none is present."
+    },
+    {
+     "text": "Begin filgrastim and observe for 24 hours",
+     "why": "Growth factors are not a substitute for empiric antibiotics and are not routinely given for established febrile neutropenia."
+    },
+    {
+     "text": "Begin intravenous fluconazole and remove the catheter",
+     "why": "Empiric antifungals are considered after 4–7 days of persistent fever; the catheter shows no sign of infection."
+    },
+    {
+     "text": "Begin oral ciprofloxacin and amoxicillin-clavulanate",
+     "why": "Oral therapy is an option for low-risk outpatients; prolonged profound neutropenia after AML induction is high risk."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Fever of 38.3°C or higher with an ANC below 500/mm3 defines febrile neutropenia. He is high risk because he is an inpatient with expected prolonged profound neutropenia after AML induction. After blood cultures (from the catheter and a peripheral vein), he should promptly receive empiric monotherapy with an antipseudomonal β-lactam such as cefepime. He is hemodynamically stable, with no pneumonia, skin or catheter-site infection, or MRSA history, so vancomycin is not part of initial therapy.",
+   "objective": "Start empiric antipseudomonal β-lactam monotherapy after cultures in a stable patient with high-risk febrile neutropenia.",
+   "source": "IDSA Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer (Freifeld et al., Clin Infect Dis 2011); ASCO/IDSA Outpatient Management of Fever and Neutropenia (2018)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Iron deficiency anemia in an older man",
+   "stem": "A 66-year-old man comes to the office because of fatigue and decreased exercise tolerance for 3 months. He has no abdominal pain, change in bowel habits, melena, hematochezia or weight loss. He has hypertension treated with lisinopril and takes no aspirin or NSAIDs. He eats a varied diet including meat. He has never had colorectal cancer screening. Temperature is 36.8°C (98.2°F), pulse is 92/min, respirations are 14/min and blood pressure is 128/76 mm Hg. He has conjunctival pallor. Abdominal and rectal examinations are normal. Laboratory studies show hemoglobin 10.1 g/dL, mean corpuscular volume 74 µm3, ferritin 8 ng/mL, platelet count 410,000/mm3 and normal creatinine.",
+   "leadIn": "In addition to iron replacement, which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Colonoscopy and upper endoscopy",
+     "why": "Correct: iron deficiency anemia in a man or postmenopausal woman needs bidirectional endoscopy to look for a gastrointestinal source, especially cancer."
+    },
+    {
+     "text": "Fecal immunochemical test only",
+     "why": "Stool testing is a screening test for average-risk adults; a negative result does not exclude a GI cause of iron deficiency anemia."
+    },
+    {
+     "text": "CT scan of the abdomen and pelvis",
+     "why": "CT is not the initial test for luminal sources of chronic blood loss."
+    },
+    {
+     "text": "Video capsule endoscopy",
+     "why": "Capsule endoscopy evaluates the small bowel after a negative upper and lower endoscopy."
+    },
+    {
+     "text": "Bone marrow biopsy",
+     "why": "A ferritin of 8 ng/mL establishes iron deficiency without marrow examination."
+    },
+    {
+     "text": "Hemoglobin electrophoresis",
+     "why": "This evaluates thalassemia trait, which causes microcytosis with normal or high ferritin; his ferritin is low."
+    },
+    {
+     "text": "Repeat blood counts in 3 months",
+     "why": "Watching without evaluation risks missing a GI malignancy in an older man with iron deficiency."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "A ferritin of 8 ng/mL with microcytic anemia confirms iron deficiency. In a man with an adequate diet and no obvious bleeding, the presumed cause is occult gastrointestinal blood loss until proven otherwise, and colorectal and gastric cancers must be excluded. Guidelines recommend bidirectional endoscopy (EGD and colonoscopy) for men and postmenopausal women with iron deficiency anemia; celiac serology or duodenal biopsies are also obtained. Fecal occult blood or FIT testing is not a substitute because a negative result does not rule out a source.",
+   "objective": "Evaluate iron deficiency anemia in a man or postmenopausal woman with bidirectional endoscopy.",
+   "source": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia (Ko et al., Gastroenterology 2020)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Psychiatry",
+   "task": "Screening/Prevention",
+   "topic": "Lung cancer screening",
+   "stem": "A 58-year-old woman with schizophrenia comes to the integrated primary care clinic at her community mental health center for a health maintenance visit. Her psychotic symptoms have been well controlled on clozapine for several years, and she lives in a supported apartment. She smoked 1.5 packs of cigarettes daily for 20 years and quit 6 years ago. She has no cough, hemoptysis or weight loss. She had a normal screening colonoscopy 4 years ago and a normal mammogram 1 year ago. Temperature is 36.7°C (98.1°F), pulse is 84/min, respirations are 14/min, blood pressure is 124/78 mm Hg and SpO2 is 98% on room air. Examination is normal. She understands the risks and benefits of screening and wants to proceed with recommended preventive care.",
+   "leadIn": "Which of the following is the most appropriate screening recommendation for lung cancer?",
+   "choices": [
+    {
+     "text": "Contrast-enhanced CT of the chest every 2 years",
+     "why": "Screening uses annual noncontrast low-dose CT, not contrast-enhanced CT."
+    },
+    {
+     "text": "Sputum cytology every 6 months",
+     "why": "Sputum cytology is not an effective screening test."
+    },
+    {
+     "text": "No screening because she quit smoking",
+     "why": "Former smokers remain eligible until 15 years after quitting; she quit 6 years ago."
+    },
+    {
+     "text": "Annual posteroanterior and lateral chest x-ray",
+     "why": "Chest radiography has not been shown to reduce lung cancer mortality and is not recommended for screening."
+    },
+    {
+     "text": "PET-CT of the chest at age 60",
+     "why": "PET-CT is used to characterize suspicious nodules or stage cancer, not for screening."
+    },
+    {
+     "text": "Annual low-dose CT of the chest",
+     "why": "Correct: she is 50–80 years old, has at least 20 pack-years and quit within the past 15 years, so annual LDCT is recommended."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The USPSTF recommends annual low-dose CT screening for adults aged 50 to 80 years with a 20 pack-year or greater smoking history who currently smoke or quit within the past 15 years. She is 58, has 30 pack-years (1.5 packs × 20 years) and quit 6 years ago. Serious mental illness is not a reason to withhold screening; she understands and wants it, and people with schizophrenia have high smoking rates and are often underscreened. Screening should stop once she has not smoked for 15 years or develops a condition that limits life expectancy or the ability to undergo curative surgery.",
+   "objective": "Identify eligibility for annual low-dose CT lung cancer screening using age, pack-years and years since quitting.",
+   "source": "US Preventive Services Task Force. Screening for Lung Cancer: Recommendation Statement. JAMA 2021"
+  }
+ ],
+ "article": {
+  "title": "Venous thromboembolism: diagnosis, treatment and duration of therapy",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Deep venous thrombosis (DVT) usually presents with unilateral leg swelling, pain, warmth or erythema. Pulmonary embolism (PE) presents with dyspnea, pleuritic chest pain, tachycardia, hypoxemia, hemoptysis or syncope, and sometimes with nothing more than unexplained tachycardia.\n\nLook for the risk factors in the stem: recent surgery or hospitalization, immobility or long travel, active cancer, pregnancy or the postpartum period, estrogen (combined contraceptives, hormone therapy), prior VTE, and inherited or acquired thrombophilia such as antiphospholipid syndrome.\n\nThe ECG most often shows sinus tachycardia. An S1Q3T3 pattern, new right bundle branch block or T-wave inversions in V1–V4 suggest right ventricular strain but are neither sensitive nor specific. The chest x-ray is often normal, which in a hypoxemic patient should raise suspicion for PE."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Is the patient hemodynamically unstable?** With sustained hypotension, obtain bedside echocardiography (RV dilation supports PE) or CT pulmonary angiography (CTPA) if the patient can be moved safely, and treat without delay.\n2. **Estimate pretest probability** with clinical gestalt or a validated score such as the Wells criteria.\n3. **Low probability:** apply the PERC rule. If all 8 criteria are met (age under 50, pulse under 100/min, SpO2 at least 95%, no hemoptysis, no estrogen use, no prior VTE, no unilateral leg swelling, no surgery or trauma requiring hospitalization in the past 4 weeks), no testing is needed. If not, check a **D-dimer**.\n4. **Intermediate probability:** check a high-sensitivity D-dimer; use an age-adjusted cutoff (age × 10 µg/L) after age 50.\n5. A normal D-dimer excludes VTE in low- or intermediate-probability patients. An elevated D-dimer leads to imaging.\n6. **High probability:** skip the D-dimer and go straight to imaging, starting anticoagulation while awaiting results if bleeding risk is acceptable.\n7. Imaging: **CTPA** for suspected PE; **V/Q scan** if contrast is contraindicated (severe kidney disease, contrast allergy) and the chest x-ray is normal; **compression ultrasonography** for suspected DVT.\n8. After confirming PE, **risk-stratify**: hypotension defines high-risk PE; RV dysfunction on imaging plus elevated troponin defines intermediate-high risk; the sPESI score identifies low-risk patients who may be treated at home."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Choice of anticoagulant**\n- Most patients: a direct oral anticoagulant (apixaban, rivaroxaban, dabigatran or edoxaban) rather than warfarin. Dabigatran and edoxaban require 5 or more days of parenteral therapy first; apixaban and rivaroxaban start with a higher initiation dose.\n- Cancer-associated VTE: an oral factor Xa inhibitor (apixaban, edoxaban or rivaroxaban) or low-molecular-weight heparin (LMWH). Prefer LMWH or apixaban when gastrointestinal or genitourinary bleeding risk is high.\n- Antiphospholipid syndrome, especially triple-positive: warfarin, not a DOAC.\n- Pregnancy: LMWH; warfarin and DOACs are avoided.\n- Severe renal impairment: unfractionated heparin bridging to warfarin, or agents dosed for kidney function.\n- If warfarin is used, overlap a parenteral anticoagulant for at least 5 days and until the INR is 2 or higher for 24 hours, to avoid the early hypercoagulable state from protein C depletion.\n\n**Escalation**\n- High-risk (hypotensive) PE: systemic thrombolysis unless contraindicated; catheter-directed therapy or surgical embolectomy if thrombolysis fails or is contraindicated.\n- Intermediate-high risk: anticoagulate, monitor closely and give rescue thrombolysis if the patient decompensates. Do not give routine thrombolysis to normotensive patients.\n- IVC filter only when anticoagulation is contraindicated (for example, active bleeding or recent neurosurgery).\n\n**Duration**\n1. All patients: a 3-month treatment phase.\n2. VTE provoked by a major transient risk factor (such as surgery): stop after 3 months.\n3. Unprovoked VTE or a persistent risk factor: offer extended therapy (reduced-dose apixaban or rivaroxaban is an option) and reassess at least yearly.\n4. Active cancer: continue as long as the cancer is active or treated.\n\n**Biostatistics link.** Extended therapy is an NNT-versus-NNH decision. In a hypothetical trial where extended anticoagulation lowers recurrence from 8% to 2% (ARR 6%, NNT about 17) and raises major bleeding from 0.5% to 1.5% (absolute increase 1%, NNH 100), about six recurrences are prevented for every major bleed caused. A patient's own bleeding risk shifts that ratio."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy:** with leg symptoms, start with compression ultrasonography; a positive study allows treatment without chest imaging. Otherwise obtain a chest x-ray, then V/Q scan if it is normal or CTPA if it is abnormal. Treat with LMWH and stop it before planned delivery or neuraxial anesthesia.\n- **Heparin-induced thrombocytopenia:** a platelet fall of more than 50% 5–10 days after heparin, often with new thrombosis. Stop all heparin, including flushes and LMWH, and start a nonheparin anticoagulant (argatroban, bivalirudin, fondaparinux or a DOAC). Do not transfuse platelets routinely or start warfarin until platelets recover.\n- **Isolated distal (calf) DVT** without severe symptoms or risk factors for extension: serial ultrasonography over 2 weeks is an alternative to anticoagulation.\n- **Subsegmental PE** with no proximal DVT and low recurrence risk: clinical surveillance is an option."
+   }
+  ],
+  "traps": [
+   "A high-probability patient goes straight to CTPA; ordering a D-dimer first is the wrong next step.",
+   "The PERC rule applies only to low-probability patients, and age 50 or older alone fails it.",
+   "Start anticoagulation before imaging when suspicion is high and bleeding risk is low.",
+   "Thrombolysis is for PE with sustained hypotension, not for a normotensive patient with RV strain.",
+   "An IVC filter is chosen only when anticoagulation is contraindicated, not as an add-on.",
+   "Use warfarin, not a DOAC, for VTE in antiphospholipid syndrome, and LMWH in pregnancy.",
+   "In suspected HIT, stop heparin and start a nonheparin anticoagulant even before antibody results return.",
+   "After a VTE, stop estrogen-containing contraception and choose a progestin-only or intrauterine method."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Preferred initial approach",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Low pretest probability, PERC negative",
+     "No testing",
+     "All 8 PERC criteria must be met"
+    ],
+    [
+     "Low or intermediate probability",
+     "D-dimer (age-adjusted after 50)",
+     "Normal result excludes VTE"
+    ],
+    [
+     "High pretest probability",
+     "CTPA; anticoagulate while waiting",
+     "Do not rely on D-dimer"
+    ],
+    [
+     "Contrast contraindicated",
+     "V/Q scan",
+     "Best with a normal chest x-ray"
+    ],
+    [
+     "Hypotensive PE",
+     "Systemic thrombolysis",
+     "Embolectomy if lysis is contraindicated"
+    ],
+    [
+     "Cancer-associated VTE",
+     "Oral factor Xa inhibitor or LMWH",
+     "LMWH or apixaban if GI or GU bleeding risk"
+    ],
+    [
+     "Pregnancy",
+     "LMWH",
+     "Avoid warfarin and DOACs"
+    ],
+    [
+     "Antiphospholipid syndrome",
+     "Warfarin",
+     "DOACs linked to more arterial events"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 35-year-old man has calf swelling 4 weeks after knee arthroscopy and a proximal DVT. How long should he be anticoagulated?",
+    "a": "Three months, because the DVT was provoked by a major transient risk factor (surgery)."
+   },
+   {
+    "q": "A normotensive patient with confirmed PE has RV dilation on CT and an elevated troponin. Should she receive thrombolysis?",
+    "a": "No; anticoagulate and monitor closely, reserving rescue thrombolysis for hemodynamic decompensation."
+   },
+   {
+    "q": "A 30-week pregnant woman has left leg swelling and dyspnea. What is the first imaging test?",
+    "a": "Compression ultrasonography of the left leg; a positive result allows treatment with LMWH without chest imaging."
+   }
+  ],
+  "guidelines": [
+   "Stevens SM et al. Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report. CHEST 2021",
+   "Ortel TL et al. American Society of Hematology 2020 guidelines for management of venous thromboembolism: treatment of deep vein thrombosis and pulmonary embolism. Blood Adv 2020",
+   "Raja AS et al. Evaluation of Patients With Suspected Acute Pulmonary Embolism: Best Practice Advice From the Clinical Guidelines Committee of the American College of Physicians. Ann Intern Med 2015",
+   "Key NS et al. Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: ASCO Guideline Update. J Clin Oncol 2023",
+   "Cuker A et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia. Blood Adv 2018",
+   "ACOG Practice Bulletin No. 196: Thromboembolism in Pregnancy. Obstet Gynecol 2018"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Shortness of breath and chest pain in a 44-year-old woman",
+  "patient": {
+   "age": 44,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "14:00",
+  "chiefComplaint": "Shortness of breath and left-sided chest pain for 2 days",
+  "history": "A 44-year-old woman has had progressive shortness of breath and sharp left-sided chest pain that worsens with deep breaths for 2 days. Five days ago she noticed swelling and aching of the left calf, beginning a day after a 12-hour international flight. She has had no fever, cough, hemoptysis or syncope. Past history: migraine without aura. Medications: combined oral contraceptive (ethinyl estradiol and norgestimate) for 6 years; occasional sumatriptan. Allergies: none known. Social: smokes 1 pack of cigarettes daily for 20 years; drinks 2–3 glasses of wine weekly; no drug use; works as an accountant. Last menstrual period 2 weeks ago. Family history: mother had a 'blood clot in the leg' after hip surgery. No personal history of venous thromboembolism, cancer, bleeding disorder or recent surgery.",
+  "exam": {
+   "General": "Anxious woman, mildly short of breath while speaking in full sentences.",
+   "HEENT": "Normocephalic; mucous membranes moist; no conjunctival pallor.",
+   "Neck": "Jugular venous pressure not elevated; no lymphadenopathy; trachea midline.",
+   "Chest/Lungs": "Tachypneic; breath sounds present bilaterally; a few crackles at the left base; no wheezes; no chest wall tenderness.",
+   "Cardiac": "Tachycardic regular rhythm; normal S1 and S2; no murmurs, rubs or gallops; no right ventricular heave.",
+   "Abdomen": "Soft, nontender, nondistended; normal bowel sounds; no hepatosplenomegaly.",
+   "Extremities": "Left calf is 3 cm larger in circumference than the right, with pitting edema and tenderness along the deep veins of the calf and popliteal fossa; right leg normal; distal pulses intact.",
+   "Neuro": "Alert and oriented; cranial nerves intact; strength and sensation normal throughout.",
+   "Skin": "Warm and dry; no rash, petechiae or ecchymoses.",
+   "Genitourinary/Pelvic": "Deferred; no complaints.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Anxious but appropriate; normal thought process."
+  },
+  "trueDiagnosis": "Acute bilateral pulmonary embolism (intermediate-low risk) from left popliteal-femoral deep venous thrombosis, provoked by estrogen-containing contraception and long-haul travel",
+  "states": {
+   "baseline": {
+    "label": "Tachycardic and hypoxemic",
+    "status": "She's still short of breath and her heart rate is up in the 110s.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 112,
+     "sbp": 128,
+     "dbp": 78,
+     "rr": 22,
+     "temp": 37.4,
+     "spo2": 90
+    }
+   },
+   "worse": {
+    "label": "Worsening hypoxemia",
+    "status": "She's more short of breath and her oxygen saturation keeps drifting down.",
+    "terminal": false,
+    "exam": {
+     "General": "Visibly dyspneic, speaking in short phrases.",
+     "Neck": "Jugular venous pressure mildly elevated."
+    },
+    "vitals": {
+     "hr": 124,
+     "sbp": 112,
+     "dbp": 70,
+     "rr": 28,
+     "temp": 37.4,
+     "spo2": 87
+    }
+   },
+   "critical": {
+    "label": "Hypotensive (high-risk PE)",
+    "status": "Her blood pressure has dropped into the 80s and she looks gray and diaphoretic.",
+    "terminal": false,
+    "exam": {
+     "General": "Diaphoretic, pale, confused and in severe respiratory distress.",
+     "Neck": "Jugular venous distension to the angle of the jaw.",
+     "Cardiac": "Tachycardic; loud P2; right ventricular heave.",
+     "Skin": "Cool, mottled extremities."
+    },
+    "vitals": {
+     "hr": 136,
+     "sbp": 82,
+     "dbp": 50,
+     "rr": 32,
+     "temp": 37.2,
+     "spo2": 84
+    }
+   },
+   "improved": {
+    "label": "Stable on anticoagulation",
+    "status": "She says breathing is easier and her heart rate has come down.",
+    "terminal": false,
+    "exam": {
+     "General": "Comfortable, speaking in full sentences."
+    },
+    "vitals": {
+     "hr": 92,
+     "sbp": 124,
+     "dbp": 76,
+     "rr": 18,
+     "temp": 37,
+     "spo2": 95
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She is unresponsive with no pulse; the monitor shows a narrow-complex rhythm without a pulse.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36.8,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 90,
+    "unless": [
+     "heparin",
+     "enoxaparin",
+     "apixaban"
+    ],
+    "toState": "worse",
+    "message": "Her oxygen saturation is falling and she's working harder to breathe."
+   },
+   {
+    "atMin": 300,
+    "unless": [
+     "heparin",
+     "enoxaparin",
+     "apixaban"
+    ],
+    "toState": "critical",
+    "message": "Her blood pressure is 82/50 and she's becoming confused."
+   },
+   {
+    "atMin": 420,
+    "unless": [
+     "heparin",
+     "enoxaparin",
+     "apixaban",
+     "tenecteplase"
+    ],
+    "toState": "arrest",
+    "message": "She's lost her pulse. We're starting CPR."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "heparin"
+    ],
+    "delayMin": 360,
+    "toState": "improved",
+    "message": "She's more comfortable on the heparin infusion and her heart rate is in the 90s."
+   },
+   {
+    "after": [
+     "enoxaparin"
+    ],
+    "delayMin": 360,
+    "toState": "improved",
+    "message": "She's more comfortable since the enoxaparin and her heart rate is in the 90s."
+   },
+   {
+    "after": [
+     "apixaban"
+    ],
+    "delayMin": 360,
+    "toState": "improved",
+    "message": "She's more comfortable since starting apixaban and her heart rate is in the 90s."
+   },
+   {
+    "after": [
+     "tenecteplase"
+    ],
+    "delayMin": 60,
+    "toState": "improved",
+    "message": "Her blood pressure has come up after the thrombolytic and her color is better."
+   }
+  ],
+  "orders": [
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Continuous cardiac monitoring: sinus tachycardia.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "SpO2 90% on room air.",
+    "stateResults": {
+     "worse": "SpO2 87% on room air.",
+     "critical": "SpO2 84% despite supplemental oxygen.",
+     "improved": "SpO2 95%."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV placed in the right antecubital vein.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oxygen 2 L/min by nasal cannula; SpO2 rises to 94%.",
+    "stateResults": {
+     "critical": "Oxygen by nonrebreather mask; SpO2 rises only to 88%."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 10,
+    "result": "Sinus tachycardia at 112/min; normal axis; nonspecific T-wave flattening in V1–V2; no ST elevation.",
+    "stateResults": {
+     "critical": "Sinus tachycardia at 136/min; new right bundle branch block; T-wave inversions V1–V4."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Leukocytes 9,800/mm3; hemoglobin 13.4 g/dL; platelets 246,000/mm3.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "PT 12.1 s; INR 1.0; aPTT 29 s.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 139 mEq/L; potassium 4.1 mEq/L; chloride 104 mEq/L; bicarbonate 23 mEq/L; BUN 12 mg/dL; creatinine 0.7 mg/dL; glucose 98 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "upt",
+    "name": "Pregnancy test (hCG)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Urine hCG negative.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin I 8 ng/L (normal).",
+    "stateResults": {
+     "critical": "High-sensitivity troponin I 410 ng/L (elevated)."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "BNP 45 pg/mL (normal).",
+    "stateResults": {
+     "critical": "BNP 880 pg/mL (elevated)."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Filling defects in the left lower lobe pulmonary artery and right lower lobe segmental arteries, consistent with acute pulmonary embolism. RV/LV diameter ratio 0.9; no septal bowing. Small peripheral left lower lobe opacity consistent with infarct.",
+    "stateResults": {
+     "critical": "Extensive bilateral pulmonary emboli including a saddle embolus. RV/LV ratio 1.6 with leftward septal bowing."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "heparin",
+    "name": "Heparin, unfractionated IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Weight-based unfractionated heparin bolus and infusion started per protocol.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Enoxaparin 1 mg/kg subcutaneously given.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "apixaban",
+    "name": "Apixaban",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Apixaban 10 mg orally given (initiation dosing).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Portable chest x-ray: small left basilar opacity with mild atelectasis; no pneumothorax, effusion or edema.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "duplex_le",
+    "name": "Duplex ultrasound, lower-extremity veins",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Left leg: noncompressible popliteal and distal femoral veins with echogenic thrombus. Right leg normal.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "Normal left ventricular function (EF 60%); right ventricle normal in size and function; no pericardial effusion.",
+    "stateResults": {
+     "critical": "Dilated, hypokinetic right ventricle with flattened septum; LV underfilled."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "On room air: pH 7.47; PaCO2 32 mm Hg; PaO2 60 mm Hg; HCO3 23 mEq/L.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lactate 1.4 mmol/L.",
+    "stateResults": {
+     "critical": "Lactate 4.6 mmol/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Type O positive; antibody screen negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "AST 22 U/L; ALT 19 U/L; alkaline phosphatase 68 U/L; total bilirubin 0.6 mg/dL; albumin 4.1 g/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen 1 g orally given; pleuritic pain improves.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Morphine 2 mg IV given; pain modestly improved.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer 3,100 ng/mL FEU (elevated).",
+    "class": "unnecessary",
+    "why": "With a high pretest probability, a D-dimer cannot exclude PE and should not delay CT pulmonary angiography."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 28 U/L (normal).",
+    "class": "unnecessary",
+    "why": "She has no abdominal symptoms suggesting pancreatitis."
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 1.8 µU/mL.",
+    "class": "unnecessary",
+    "why": "Thyroid testing does not contribute to the evaluation of acute PE."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Noncontrast head CT: no acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "She has no neurologic findings, and head CT adds radiation without changing management."
+   },
+   {
+    "key": "tenecteplase",
+    "name": "Fibrinolytic (tenecteplase/alteplase)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Tenecteplase given intravenously.",
+    "class": "harmful",
+    "why": "Systemic thrombolysis is for PE with sustained hypotension; in a normotensive patient bleeding risk outweighs benefit."
+   },
+   {
+    "key": "ivc_filter",
+    "name": "Inferior vena cava filter placement",
+    "aliases": [
+     "ivc filter",
+     "vena cava filter",
+     "greenfield filter",
+     "ivcf"
+    ],
+    "category": "procedure",
+    "delayMin": 120,
+    "result": "Retrievable infrarenal IVC filter placed by interventional radiology.",
+    "class": "harmful",
+    "why": "An IVC filter is indicated only when anticoagulation is contraindicated; she can be anticoagulated."
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ketorolac 15 mg IV given.",
+    "class": "harmful",
+    "why": "NSAIDs combined with therapeutic anticoagulation increase the risk of major bleeding."
+   },
+   {
+    "key": "warfarin",
+    "name": "Warfarin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Warfarin 5 mg orally given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_cardiology",
+    "name": "Cardiology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "Cardiology (PE response team) agrees with anticoagulation and ward admission given normal RV function and troponin; recommends escalation if hypotension develops.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_obgyn",
+    "name": "Obstetrics/gynecology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Gynecology recommends stopping the estrogen-containing contraceptive and offers a levonorgestrel IUD or copper IUD.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_contraception",
+    "name": "Counsel: contraception",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled to stop the combined oral contraceptive permanently and use non-estrogen contraception; she agrees to a progestin-only or intrauterine method.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled on smoking cessation; she agrees to nicotine replacement and a quit-line referral.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled on anticoagulant adherence, at least 3 months of therapy, bleeding warning signs and avoiding NSAIDs.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Reviewed warning signs requiring urgent care: worsening dyspnea, syncope, chest pain or bleeding.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "nicotine",
+    "name": "Nicotine replacement therapy",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Nicotine patch 21 mg/day applied.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "monitor",
+     "pulse_ox"
+    ],
+    "label": "Cardiac monitoring and pulse oximetry",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "A tachycardic, hypoxemic patient with suspected PE needs continuous monitoring."
+   },
+   {
+    "keys": [
+     "oxygen"
+    ],
+    "label": "Supplemental oxygen",
+    "deadlineMin": 20,
+    "points": 5,
+    "why": "Her SpO2 is 90% on room air."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 20,
+    "points": 5,
+    "why": "Needed for contrast imaging and parenteral anticoagulation."
+   },
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "ECG",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Assesses for alternative causes of chest pain and signs of right heart strain."
+   },
+   {
+    "keys": [
+     "cbc",
+     "coags"
+    ],
+    "label": "Baseline blood count and coagulation studies",
+    "deadlineMin": 90,
+    "points": 5,
+    "why": "Baseline platelets and coagulation values are needed before and during anticoagulation."
+   },
+   {
+    "keys": [
+     "bmp"
+    ],
+    "label": "Renal function",
+    "deadlineMin": 90,
+    "points": 5,
+    "why": "Creatinine guides contrast use and anticoagulant choice and dosing."
+   },
+   {
+    "keys": [
+     "upt"
+    ],
+    "label": "Pregnancy test",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "A woman of reproductive age needs pregnancy excluded before CT and anticoagulant selection."
+   },
+   {
+    "keys": [
+     "heparin",
+     "enoxaparin",
+     "apixaban"
+    ],
+    "label": "Start therapeutic anticoagulation",
+    "deadlineMin": 90,
+    "points": 20,
+    "why": "With high clinical probability and no bleeding risk, anticoagulation should start while confirmatory imaging is pending."
+   },
+   {
+    "keys": [
+     "ct_chest_angio"
+    ],
+    "label": "CT pulmonary angiography",
+    "deadlineMin": 180,
+    "points": 15,
+    "why": "CTPA confirms PE in a patient with high pretest probability and assesses RV size."
+   },
+   {
+    "keys": [
+     "troponin",
+     "bnp",
+     "echo"
+    ],
+    "label": "Risk stratification for RV strain",
+    "deadlineMin": 240,
+    "points": 10,
+    "why": "Troponin, BNP or echocardiography distinguishes intermediate-low from intermediate-high risk PE."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "tenecteplase"
+    ],
+    "penalty": 20,
+    "why": "Thrombolysis in a normotensive patient adds major and intracranial bleeding risk without proven mortality benefit."
+   },
+   {
+    "keys": [
+     "ivc_filter"
+    ],
+    "penalty": 15,
+    "why": "IVC filters are not indicated in patients who can receive anticoagulation."
+   },
+   {
+    "keys": [
+     "ketorolac"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs increase bleeding risk during anticoagulation."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_contraception",
+     "consult_obgyn"
+    ],
+    "label": "Stop estrogen-containing contraception",
+    "points": 10,
+    "why": "Estrogen raises VTE risk; after VTE she should use a non-estrogen method."
+   },
+   {
+    "keys": [
+     "counsel_smoking",
+     "nicotine"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking adds to her cardiovascular and thrombotic risk."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Anticoagulant education",
+    "points": 5,
+    "why": "Adherence and recognition of bleeding are essential for safe treatment of at least 3 months."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "She is hemodynamically stable but tachycardic and hypoxemic (sPESI not low risk), so she should be admitted to a monitored ward bed rather than discharged."
+  },
+  "idealManagement": [
+   "0–15 min: cardiac monitor, pulse oximetry, IV access and supplemental oxygen.",
+   "Within 30 min: ECG and portable chest x-ray.",
+   "Within 30 min: send CBC, coagulation studies, BMP, urine pregnancy test, troponin and BNP.",
+   "Because pretest probability is high (DVT signs, PE most likely, tachycardia), start therapeutic anticoagulation (weight-based unfractionated heparin, enoxaparin or apixaban) without waiting for imaging.",
+   "Within 2–3 hours: CT pulmonary angiography after a negative pregnancy test.",
+   "Risk-stratify with troponin, BNP and RV assessment on CT or echocardiography; normal results with sPESI ≥1 indicate intermediate-low risk.",
+   "Avoid thrombolysis and IVC filter in this normotensive patient who can be anticoagulated; reserve thrombolysis for sustained hypotension.",
+   "Counsel to stop the combined oral contraceptive and quit smoking; give anticoagulant and bleeding education.",
+   "Admit to a monitored ward bed; plan at least 3 months of anticoagulation, typically transitioning to a direct oral anticoagulant."
+  ],
+  "maxSimMin": 1440
+ }
+}

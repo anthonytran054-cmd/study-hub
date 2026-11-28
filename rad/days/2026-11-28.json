@@ -1,0 +1,516 @@
+{
+ "kind": "day",
+ "date": "2026-11-28",
+ "theme": {
+  "id": "privacy",
+  "name": "Privacy, de-identification and security",
+  "short": "Privacy & security"
+ },
+ "anchor": "PHI in images: HIPAA basics for imaging data",
+ "source": "daily",
+ "createdAt": 1795846317029,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Concept",
+   "topic": "HIPAA Safe Harbor identifiers",
+   "stem": "During a radiology research elective, you help a resident prepare 500 chest CT scans for a study of lung nodules. The hospital's privacy office says the dataset must be de-identified using the HIPAA Safe Harbor method, which requires removing 18 listed types of identifiers about the patient (and relatives, employers or household members). The resident's spreadsheet of candidate fields includes the date of each scan, the patient's age, the accession number (the number the radiology department assigns to each imaging exam) and the patient's home ZIP code.",
+   "figure": null,
+   "leadIn": "Which of the following elements may remain in the dataset under Safe Harbor?",
+   "choices": [
+    {
+     "text": "Month and day of the CT scan",
+     "why": "All date elements more specific than the year must be removed under Safe Harbor."
+    },
+    {
+     "text": "Accession number of the exam",
+     "why": "An accession number is a unique identifying number linked to the patient's record and must be removed."
+    },
+    {
+     "text": "Full five-digit home ZIP code",
+     "why": "Only the first three ZIP digits may stay, and only if that area holds more than 20,000 people."
+    },
+    {
+     "text": "Year of the CT scan",
+     "why": "Correct: Safe Harbor removes all elements of dates except the year, so the year alone may stay."
+    },
+    {
+     "text": "Exact age of a 93-year-old patient",
+     "why": "Ages over 89 must be grouped into a single category of 90 or older."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Safe Harbor lists 18 identifier types. For dates, every element directly related to the individual except the year must be removed, so 'month and day' must go but the year of the scan may remain. Ages over 89 (and any date element revealing such an age) must be aggregated into '90 or older'. Unique identifying numbers such as medical record and accession numbers must be removed. Geographic units smaller than a state must be removed, except that the first three ZIP digits can be kept when the combined area has more than 20,000 people. The method also requires that the organization has no actual knowledge that the remaining data could identify someone.",
+   "objective": "Identify which date, age, number and location elements may remain in an imaging dataset under HIPAA Safe Harbor.",
+   "source": "45 CFR 164.514(b)(2); HHS Office for Civil Rights, Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule (2012)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q2",
+   "skill": "Concept",
+   "topic": "Expert Determination vs Safe Harbor",
+   "stem": "A radiology research group wants to share a de-identified dataset of 20,000 pediatric chest radiographs with an outside university to study how air pollution affects asthma visits. The researchers say the study is only useful if each record keeps the exact date of the radiograph and the patient's full five-digit ZIP code. The privacy office explains that HIPAA offers two ways to de-identify data and that the dataset must meet one of them before it can be released as de-identified (not as a limited data set under a data use agreement).",
+   "figure": null,
+   "leadIn": "Which approach could allow this dataset to be de-identified while keeping exact dates and five-digit ZIP codes?",
+   "choices": [
+    {
+     "text": "The Safe Harbor method",
+     "why": "Safe Harbor requires removing all date elements except the year and all five-digit ZIP codes, so it cannot keep these fields."
+    },
+    {
+     "text": "Encrypting the dataset before transfer",
+     "why": "Encryption protects data in transit or storage but does not de-identify it; the recipient decrypts and sees the PHI."
+    },
+    {
+     "text": "Expert Determination",
+     "why": "Correct: a qualified expert can judge that the risk of re-identification is very small for this specific dataset and recipient, which may allow some elements Safe Harbor forbids."
+    },
+    {
+     "text": "Removing names and record numbers only",
+     "why": "Removing only direct identifiers satisfies neither HIPAA method; dates and ZIP codes are themselves identifiers."
+    },
+    {
+     "text": "Replacing dates and ZIP codes with hashes",
+     "why": "A hash of a date or ZIP code can be reversed by testing every possible value, and it would destroy the exact values the study needs."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Under Expert Determination, a person with appropriate statistical and scientific knowledge analyzes the dataset, the anticipated recipient and the available outside data, and documents that the risk of identifying anyone is very small. The expert may allow elements such as dates or ZIP codes when other safeguards (for example, removing rare values, limiting other fields or contractual controls on the recipient) keep the risk low. Safe Harbor is a fixed checklist that forbids exact dates and five-digit ZIP codes. Encryption and hashing are security measures, not de-identification methods.",
+   "objective": "Contrast HIPAA Expert Determination with Safe Harbor and recognize when only Expert Determination can retain dates or detailed geography.",
+   "source": "45 CFR 164.514(b)(1)–(2); HHS Office for Civil Rights, Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule (2012)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Three-digit ZIP codes under Safe Harbor",
+   "stem": "A team is de-identifying a mammography (breast x-ray screening) dataset under HIPAA Safe Harbor. They plan to keep the first three digits of each patient's ZIP code. The table shown lists, for each three-digit ZIP area in the dataset, the population from current Census data (illustrative values for this exercise) and the number of patients in the dataset from that area.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Three-digit ZIP area",
+     "Census population",
+     "Patients in dataset"
+    ],
+    "rows": [
+     [
+      "554",
+      "1,240,000",
+      "120"
+     ],
+     [
+      "556",
+      "18,500",
+      "7"
+     ],
+     [
+      "559",
+      "64,000",
+      "22"
+     ],
+     [
+      "563",
+      "145,000",
+      "40"
+     ],
+     [
+      "567",
+      "20,000",
+      "5"
+     ]
+    ],
+    "caption": "Populations of three-digit ZIP areas (illustrative) and patient counts in the dataset; 194 patients in total"
+   },
+   "leadIn": "For how many patients must the three-digit ZIP code be changed to 000?",
+   "choices": [
+    {
+     "text": "194",
+     "why": "This removes every ZIP prefix, which is allowed but not required for areas above 20,000 people."
+    },
+    {
+     "text": "12",
+     "why": "Correct: areas 556 (18,500) and 567 (20,000) are not above 20,000, so 7 + 5 = 12 patients get 000."
+    },
+    {
+     "text": "7",
+     "why": "This counts only area 556 and misses area 567, whose population of exactly 20,000 is not more than 20,000."
+    },
+    {
+     "text": "0",
+     "why": "Three digits are not always allowed; areas with 20,000 or fewer people must be changed to 000."
+    },
+    {
+     "text": "34",
+     "why": "This adds area 559 (22 patients), whose population of 64,000 is well above the threshold."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Safe Harbor allows the first three digits of a ZIP code only when the area formed by all ZIP codes sharing those digits contains more than 20,000 people; otherwise the digits must become 000. From the table, area 556 has 18,500 people and area 567 has exactly 20,000, and neither is more than 20,000. Patients affected: 7 (area 556) + 5 (area 567) = 12. Areas 554, 559 and 563 are all above 20,000 and can keep their prefixes.",
+   "objective": "Apply the Safe Harbor 20,000-person rule to decide which three-digit ZIP codes must be changed to 000.",
+   "source": "45 CFR 164.514(b)(2)(i)(B); HHS Office for Civil Rights de-identification guidance (2012)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "Date shifting for longitudinal imaging",
+   "stem": "An AI project studies how lung nodules grow between a baseline chest CT and a follow-up CT. To hide real dates, the de-identification software shifts every date for a given patient by the same random number of days; each patient gets a different random offset, and the offsets are kept secret. This matches the DICOM de-identification option that retains time relationships with modified dates. For one patient, the shifted baseline study date is 10 January 2031 and the shifted follow-up study date is 21 February 2031.",
+   "figure": null,
+   "leadIn": "What was the actual number of days between this patient's two CT scans?",
+   "choices": [
+    {
+     "text": "42 days",
+     "why": "Correct: shifting both dates by the same offset preserves the interval; 21 days left in January plus 21 days in February = 42."
+    },
+    {
+     "text": "41 days",
+     "why": "This is an off-by-one counting error; from 10 January to 21 February is 42 days."
+    },
+    {
+     "text": "It cannot be known without the offset",
+     "why": "The offset is needed to recover the real dates, but not the interval, because both dates moved by the same amount."
+    },
+    {
+     "text": "0 days, since shifted dates are random",
+     "why": "The offset is random across patients but constant within a patient, so intervals are kept."
+    },
+    {
+     "text": "42 days plus the patient's offset",
+     "why": "The offset cancels when one shifted date is subtracted from the other."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Because every date for this patient moved by the same number of days, subtracting one shifted date from another gives the true interval. From 10 January to 31 January is 21 days, and from 31 January to 21 February is 21 more days: 21 + 21 = 42 days. This is why consistent per-patient date shifting is useful for follow-up studies: growth rates stay correct while calendar dates are hidden. Whether shifted dates satisfy a particular HIPAA pathway is a decision for the privacy office, often under Expert Determination.",
+   "objective": "Explain why consistent per-patient date shifting preserves intervals between studies and calculate an interval from shifted dates.",
+   "source": "DICOM PS3.15 Annex E, Attribute Confidentiality Profiles (Retain Longitudinal Temporal Information with Modified Dates Option)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q5",
+   "skill": "Calculation",
+   "topic": "Detecting burned-in text with OCR",
+   "stem": "A hospital wants to release 2,000 ultrasound images for research. Ultrasound machines often write the patient's name and record number directly into the image pixels ('burned-in' text), which header cleaning does not remove. The team runs an optical character recognition (OCR) tool, software that finds text inside images, and redacts (blacks out) text only on images the tool flags. A manual check of all 2,000 images gives the results shown, where 'positive' means the image truly contains burned-in PHI.",
+   "figure": {
+    "type": "confusion",
+    "tp": 285,
+    "fp": 35,
+    "fn": 15,
+    "tn": 1665,
+    "caption": "OCR flagging versus manual review for burned-in PHI in 2,000 ultrasound images"
+   },
+   "leadIn": "If only flagged images are redacted, how many released images would still contain burned-in PHI?",
+   "choices": [
+    {
+     "text": "285",
+     "why": "These true positives were flagged and redacted, so they do not leak."
+    },
+    {
+     "text": "50",
+     "why": "This adds false positives and false negatives; only false negatives leak PHI."
+    },
+    {
+     "text": "0",
+     "why": "The tool missed some images; a sensitivity below 100% means some PHI leaks."
+    },
+    {
+     "text": "15",
+     "why": "Correct: the false negatives (images with PHI that were not flagged) are released unredacted."
+    },
+    {
+     "text": "35",
+     "why": "These are false positives, images without PHI that were redacted unnecessarily."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Images that contain PHI but were not flagged are the false negatives: 15. They are released with names or record numbers still visible. The tool's sensitivity is 285 / (285 + 15) = 95%, which sounds high but still leaks 15 patients' identifiers. The 35 false positives cost only some unnecessary redaction. Because even a small number of leaks is a privacy breach, teams usually add manual review or redact fixed screen regions where the scanner writes patient data.",
+   "objective": "Use a confusion matrix to count how many images with burned-in PHI escape an automated detection step.",
+   "source": "DICOM PS3.15 Annex E (Clean Pixel Data Option); basic 2×2 table definitions of sensitivity and false negatives",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q6",
+   "skill": "Interpretation",
+   "topic": "Reading a de-identified DICOM header",
+   "stem": "Every DICOM image (DICOM is the standard file format and network protocol for medical images) carries a header: a list of labeled data elements describing the patient, the study and how the image was acquired. A student on an informatics elective is checking a CT image after it passed through the department's de-identification tool. The study date was shifted by a secret per-patient offset, and the Patient Name and Patient ID were replaced with research codes. An excerpt of the header is shown.",
+   "figure": {
+    "type": "code",
+    "lang": "dicom",
+    "text": "(0008,0020) Study Date ............ 20310110\n(0008,0060) Modality .............. CT\n(0010,0010) Patient's Name ........ RESEARCH^0042\n(0010,0020) Patient ID ............ RES0042\n(0010,0030) Patient's Birth Date .. (empty)\n(0010,1000) Other Patient IDs ..... MRN 00481327\n(0010,1010) Patient's Age ......... 064Y\n(0018,0050) Slice Thickness ....... 1.25",
+    "caption": "Header excerpt from a CT image after de-identification"
+   },
+   "leadIn": "Which element in the excerpt still contains an identifier that must be removed?",
+   "choices": [
+    {
+     "text": "Other Patient IDs",
+     "why": "Correct: it still holds the hospital medical record number, a direct identifier the tool missed."
+    },
+    {
+     "text": "Study Date",
+     "why": "The stem states this date has already been shifted by a secret offset."
+    },
+    {
+     "text": "Patient ID",
+     "why": "RES0042 is a research code assigned during de-identification, not a hospital identifier."
+    },
+    {
+     "text": "Patient's Age",
+     "why": "An age of 64 years is allowed; only ages over 89 must be grouped."
+    },
+    {
+     "text": "Slice Thickness",
+     "why": "Slice thickness is an acquisition setting with no information about the patient."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The Other Patient IDs element still reads 'MRN 00481327', the patient's medical record number. Identifiers often hide in secondary or free-text fields (other IDs, comments, protocol names, private vendor elements) that a simple tool does not touch, which is why DICOM PS3.15 lists many elements to remove or replace, not just Patient Name and Patient ID. The age of 64 is permitted, the date has been shifted and the Patient ID is a research code. Slice thickness is technical.",
+   "objective": "Find a residual identifier in a de-identified DICOM header and explain why secondary fields must be cleaned.",
+   "source": "DICOM PS3.15 Annex E, Basic Application Level Confidentiality Profile; 45 CFR 164.514(b)(2)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Burned-in annotations and secondary captures",
+   "stem": "A PACS team (PACS is the picture archiving and communication system, the hospital's image storage and viewing system) prepares an abdominal imaging dataset for an outside AI company. Header de-identification was run on every file using the department's standard profile. A spot check finds that some ultrasound images show the patient's name across the top of the image, and some CT studies include 'secondary capture' images, which are screenshots of the scanner's dose report showing the patient's name and date of birth. The DICOM element meant to indicate burned-in annotation is blank in many of these files.",
+   "figure": null,
+   "leadIn": "Which of the following is the most appropriate next step before the dataset is released?",
+   "choices": [
+    {
+     "text": "Release the data because the headers have been fully cleaned",
+     "why": "Clean headers do not make the dataset de-identified when names are visible in the images."
+    },
+    {
+     "text": "Screen pixels for text and redact or exclude those images",
+     "why": "Correct: identifiers written into pixels survive header cleaning, so images must be screened and the text removed or the images left out."
+    },
+    {
+     "text": "Rerun the header tool with a stricter confidentiality profile",
+     "why": "Any header profile changes only metadata; the names are part of the image pixels."
+    },
+    {
+     "text": "Rely on the burned-in annotation element to select images",
+     "why": "That element is often blank or wrong, as here, so it cannot be trusted alone."
+    },
+    {
+     "text": "Convert all images to JPEG files to strip out the metadata",
+     "why": "Converting formats removes the header but keeps the visible text in the pixels and discards useful DICOM data."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Ultrasound machines and screenshot-type secondary captures commonly carry identifiers burned into the pixels, and header de-identification cannot touch them. The Burned In Annotation element is supposed to say whether this happens but is often blank or wrong, as the stem shows. The correct step is to screen the pixel data (OCR tools, known screen regions for each device model, and manual review) and then redact the text, which DICOM PS3.15 describes as the Clean Pixel Data option, or simply exclude image types such as dose-report screenshots that add nothing to the AI task.",
+   "objective": "Recognize that burned-in pixel annotations survive header de-identification and plan pixel-level screening and redaction.",
+   "source": "DICOM PS3.15 Annex E (Clean Pixel Data Option); DICOM PS3.3 Burned In Annotation attribute",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Federated learning and privacy",
+   "stem": "Five hospitals want to train one AI model to detect pneumothorax (collapsed lung) on chest radiographs. Their legal teams do not want images to leave each hospital. A vendor proposes federated learning: a copy of the model is trained on each hospital's own images inside that hospital, and a coordinating server combines what the copies learned into a single shared model over many rounds.",
+   "figure": null,
+   "leadIn": "Which of the following statements about this approach is most accurate?",
+   "choices": [
+    {
+     "text": "Sites share model updates while the images stay local",
+     "why": "Correct: in federated learning, only model parameters or their updates are sent to be combined; the training images do not leave the site."
+    },
+    {
+     "text": "No agreements between the hospitals are needed at all",
+     "why": "Sites still need agreements covering governance, security and use of the shared model."
+    },
+    {
+     "text": "Model updates cannot reveal anything about the training data",
+     "why": "Updates can leak information (for example through membership-inference or reconstruction attacks), so added protections may be needed."
+    },
+    {
+     "text": "Each site keeps a separate model that is never combined",
+     "why": "That is independent local training; federated learning aggregates the site updates into one model."
+    },
+    {
+     "text": "Images are pooled on the server after header cleaning",
+     "why": "Pooling images centrally is ordinary centralized training, the very thing federated learning avoids."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Federated learning sends the model to the data instead of the data to the model. Each hospital trains locally, and only model weights or weight updates go to the coordinating server, which averages or otherwise combines them. This reduces the need to move protected images, but it is not a guarantee of privacy: model updates can leak information about training cases, so projects often add secure aggregation, differential privacy or access controls, plus agreements between the sites.",
+   "objective": "Describe what federated learning shares between sites and why it reduces but does not eliminate privacy risk.",
+   "source": "Rieke N et al. The future of digital health with federated learning. npj Digital Medicine 2020; Sheller MJ et al. Federated learning in medicine: facilitating multi-institutional collaborations without sharing patient data. Scientific Reports 2020",
+   "domain": "Privacy & security"
+  }
+ ],
+ "article": {
+  "title": "PHI in images: where patient identity hides in imaging data",
+  "dek": "A CT scan carries a patient's name in more places than you would guess, and knowing where is the first step to sharing images safely for teaching, research and AI.",
+  "sections": [
+   {
+    "heading": "Why it matters on a rotation",
+    "markdown": "On a radiology rotation you will see images leave the department all the time: a case exported for teaching conference, a CD burned for an outside surgeon, a dataset pulled for a resident's research project or an AI model. Each of these is a moment when **protected health information (PHI)** can escape.\n\nPHI, under the HIPAA Privacy Rule, is health information that can be linked to a specific person and is held by a covered entity such as a hospital. A chest CT is health information; the name attached to it makes it PHI. When images are used for treatment, PHI is expected and necessary. When they are used for teaching slides, a public dataset or a vendor's AI project, the usual goal is to **de-identify** them first, so that HIPAA no longer treats the data as PHI.\n\nThe hard part with images is that identity is not stored in one place. It hides in at least three.",
+    "figure": null
+   },
+   {
+    "heading": "Three places identity hides",
+    "markdown": "1. **The DICOM header.** DICOM is the standard file format and network language for medical images. Every image file carries a header, a list of labeled fields such as Patient's Name, Patient ID (the medical record number), birth date, study date, the referring physician and the hospital's name. A single CT study may contain hundreds of image files, each with its own copy of the header. Identifiers also hide in free-text fields (comments, protocol names) and in private fields that vendors define for themselves.\n2. **The pixels.** Some devices write text directly into the image, called **burned-in annotation**. Ultrasound machines commonly print the patient's name at the top of each frame, and 'secondary capture' images, which are screenshots such as a CT dose report or a scanned requisition, often show the name and birth date. Cleaning the header does nothing to text that is part of the picture.\n3. **The anatomy itself.** A head CT or MRI can be rendered in 3D to reconstruct the face well enough for face-recognition software. Research groups often apply **defacing**, software that removes or blurs the face and ears while keeping the brain. Unusual implants or rare anatomy can also point to one person.\n\nFigure 1 shows where these fit in a typical export pipeline. A useful rule: every step that touches the file should ask 'header, pixels or anatomy?'",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Export from PACS",
+       "sub": "images plus full headers"
+      },
+      {
+       "label": "Header cleaning",
+       "sub": "remove or replace fields"
+      },
+      {
+       "label": "UID remapping",
+       "sub": "new IDs, same links"
+      },
+      {
+       "label": "Pixel review",
+       "sub": "find and redact burned-in text"
+      },
+      {
+       "label": "Defacing",
+       "sub": "head CT and MRI only"
+      },
+      {
+       "label": "Spot check",
+       "sub": "human review of a sample"
+      },
+      {
+       "label": "Release",
+       "sub": "with a data use agreement as required"
+      }
+     ],
+     "caption": "A typical imaging de-identification pipeline; each step targets a different place identity hides"
+    }
+   },
+   {
+    "heading": "HIPAA's two routes to de-identification",
+    "markdown": "HIPAA offers two ways to show that data are de-identified.\n\n**Safe Harbor** is a checklist. You remove 18 kinds of identifiers about the patient and their relatives, employers or household members, and you must have no actual knowledge that what remains could identify someone. Figure 2 lists the ones that matter most in imaging. Two rules trip people up:\n\n- **Dates:** every date element more specific than the year must go, including scan dates and birth dates. Ages over 89 must be grouped as '90 or older'.\n- **Geography:** anything smaller than a state goes, except that the first three ZIP digits may stay when all ZIP codes sharing those digits together hold more than 20,000 people; otherwise they become 000.\n\n**Expert Determination** is a judgment. A person with statistical and scientific expertise studies the specific dataset, who will receive it and what outside data exist, and documents that the risk of re-identification is very small. This route can allow fields that Safe Harbor forbids, such as exact dates for a study of seasonal disease, when other safeguards keep the risk low.\n\nA third option, a **limited data set**, keeps some dates and locations but is still PHI; it can be shared only for research, public health or health care operations under a data use agreement.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Safe Harbor identifier",
+      "Where it appears in imaging"
+     ],
+     "rows": [
+      [
+       "Names",
+       "Patient's Name field; burned-in ultrasound text; scanned requisitions"
+      ],
+      [
+       "Dates except year",
+       "Study, series and acquisition dates; birth date"
+      ],
+      [
+       "Ages over 89",
+       "Patient's Age field; implied by birth date"
+      ],
+      [
+       "Medical record and account numbers",
+       "Patient ID; Other Patient IDs; free-text comments"
+      ],
+      [
+       "Other unique numbers",
+       "Accession number; some UIDs that embed site or date information"
+      ],
+      [
+       "Geography below state",
+       "Patient address fields; institution address"
+      ],
+      [
+       "Full-face photographs and comparable images",
+       "3D reconstructions of head CT and MRI"
+      ]
+     ],
+     "caption": "Selected Safe Harbor identifiers and where they hide in imaging data"
+    }
+   },
+   {
+    "heading": "Keeping the data useful: UIDs and date shifting",
+    "markdown": "De-identification is easy if you are willing to break everything. The skill is removing identity while keeping the study usable.\n\n**UID remapping.** Each DICOM study, series and image has a globally unique identifier (UID), a long dotted number. UIDs tie images into series and series into studies, and some are built from the hospital's registered prefix or a timestamp. Deleting them breaks the dataset; keeping them can leak information. The usual answer is to replace each UID with a new one and use the same mapping for every file, so the links survive.\n\n**Date shifting.** For follow-up studies you need intervals. Consistent per-patient date shifting moves every date for one patient by the same secret number of days, with a different offset for each patient. DICOM's confidentiality profiles (PS3.15) include an option for exactly this. Whether shifted dates are acceptable for a given project is a decision for the privacy office, often under Expert Determination.\n\n**Worked example.** A patient's real baseline CT is 3 March and the follow-up is 14 April: 28 days left in March plus 14 in April = 42 days. With an offset of minus 50 days, the shifted dates become 12 January and 23 February. Count again: 19 days left in January plus 23 in February = 42 days. The nodule's growth rate per day is unchanged, but the real calendar dates are hidden.",
+    "figure": null
+   },
+   {
+    "heading": "Security is not de-identification",
+    "markdown": "Students often mix up two ideas. **Security** protects PHI from people who should not see it: encryption in transit and at rest, passwords and multifactor login, network segmentation that keeps scanners off the open internet, and audit logs. **De-identification** changes the data so it is no longer PHI. An encrypted CD of a patient's CT is still PHI; once decrypted, the name is back. A hash (a scrambled code) of a birth date can be reversed by trying every possible date.\n\nBoth matter. Imaging devices and PACS (the picture archiving and communication system that stores and displays images) run on hospital networks, and DICOM's original network protocol did not encrypt traffic; many sites now use TLS-secured connections or keep imaging traffic on restricted networks, but practice varies by site and vendor.\n\n**Federated learning** sits between the two: several hospitals train a shared AI model while images stay at each site and only model updates travel. It reduces data movement but is not automatic de-identification, because model updates can still leak information about training cases.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "In imaging, identity hides in the DICOM header, in burned-in pixel text and in the anatomy itself.",
+   "Safe Harbor removes 18 identifier types, including all date elements except the year and ZIP codes beyond qualifying three-digit prefixes.",
+   "Expert Determination uses a documented risk analysis and can sometimes keep fields Safe Harbor forbids.",
+   "Header cleaning cannot remove names written into ultrasound frames or screenshot images; pixel review is a separate step.",
+   "Remap UIDs consistently and shift dates by a per-patient offset so studies stay linked and intervals stay correct.",
+   "Encryption and hashing protect or disguise PHI but do not de-identify it.",
+   "Federated learning keeps images local but still needs privacy safeguards and agreements."
+  ],
+  "glossary": [
+   {
+    "term": "PHI",
+    "definition": "Protected health information: individually identifiable health information held by a HIPAA covered entity or its business associate."
+   },
+   {
+    "term": "DICOM header",
+    "definition": "The set of labeled data fields stored with each medical image describing the patient, study and acquisition."
+   },
+   {
+    "term": "Burned-in annotation",
+    "definition": "Text such as a name or date written into the image pixels rather than stored in the header."
+   },
+   {
+    "term": "Safe Harbor",
+    "definition": "The HIPAA de-identification method that removes 18 specified identifier types."
+   },
+   {
+    "term": "Expert Determination",
+    "definition": "The HIPAA de-identification method in which a qualified expert documents that re-identification risk is very small."
+   },
+   {
+    "term": "UID",
+    "definition": "A globally unique identifier that DICOM uses to label each study, series and image and link them together."
+   },
+   {
+    "term": "Date shifting",
+    "definition": "Moving all of a patient's dates by the same secret offset to hide real dates while keeping intervals."
+   },
+   {
+    "term": "Defacing",
+    "definition": "Removing or blurring facial features from head CT or MRI so the face cannot be reconstructed."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "You export an ultrasound case for a teaching slide after an anonymizer cleans the header. Is it safe to show?",
+    "a": "Not yet; check the frames themselves, because ultrasound often has the patient's name burned into the pixels."
+   },
+   {
+    "q": "A dataset keeps the year of each scan and the patient's age of 92. Does it meet Safe Harbor?",
+    "a": "No; the year is fine, but ages over 89 must be grouped as 90 or older."
+   },
+   {
+    "q": "A colleague replaces every Study Instance UID with a fresh random value for each file. What breaks?",
+    "a": "Images from the same study no longer share a UID, so the viewer cannot group them; the mapping must be consistent."
+   }
+  ],
+  "furtherReading": [
+   "HHS Office for Civil Rights. Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule (2012)",
+   "45 CFR 164.514, Other requirements relating to uses and disclosures of protected health information (HIPAA de-identification standard)",
+   "DICOM Standard PS3.15, Security and System Management Profiles, Annex E: Attribute Confidentiality Profiles",
+   "Rieke N et al. The future of digital health with federated learning. npj Digital Medicine 2020"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "deid",
+  "seed": 3310758129
+ }
+}
