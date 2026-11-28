@@ -27,8 +27,17 @@
   "date": "2026-11-27",
   "themeId": "workflow",
   "themeName": "Imaging workflow and enterprise systems",
+  "anchor": "the life of an imaging study, from order to signed report",
   "level": "ms4",
-  "objectives": [],
-  "imported": true
+  "objectives": [
+   "Interpret the message type and order control code of an HL7 v2 order message to explain a workflow event.",
+   "Explain why modality worklist matters and how manual entry produces unmatched, 'not in PACS' studies.",
+   "Calculate a turnaround-time metric from RIS time stamps using a stated definition.",
+   "Estimate the uncompressed storage size of a CT study from matrix size, bit depth and image count.",
+   "Distinguish MPPS from modality worklist, storage commitment, storage and query/retrieve.",
+   "Apply storage commitment to make scanner auto-delete rules safe.",
+   "Explain what a vendor neutral archive is and why enterprises use one.",
+   "Explain how structured reporting with common data elements makes report content usable as data."
+  ]
  }
 ]

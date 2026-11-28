@@ -1,0 +1,1228 @@
+{
+ "kind": "day",
+ "date": "2026-11-27",
+ "theme": {
+  "id": "surg",
+  "name": "Surgery & perioperative care + Ethics"
+ },
+ "anchor": "acute appendicitis",
+ "source": "daily",
+ "createdAt": 1795826913969,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Refusal of blood products by a capacitated adult",
+   "stem": "A 46-year-old man is brought to the emergency department 40 minutes after his car was struck on the driver's side. He is alert and oriented to person, place and time. He reports left upper quadrant pain. Pulse is 112/min, respirations are 22/min, and blood pressure is 98/64 mm Hg. A FAST examination shows free fluid in the left upper quadrant. Hemoglobin is 9.8 g/dL. The surgeon recommends splenectomy and explains that blood transfusion may be needed to save his life. The patient says he is a Jehovah's Witness and refuses transfusion of whole blood, red cells, plasma and platelets even if he might die. He accurately repeats back the risks of refusal and his reasons, which are consistent with his long-held beliefs. His wife, who is present, begs the team to transfuse him if needed.",
+   "leadIn": "Which of the following is the most appropriate course of action?",
+   "choices": [
+    {
+     "text": "Transfuse during surgery only if he loses consciousness",
+     "why": "Losing consciousness does not cancel an informed refusal made while he had capacity."
+    },
+    {
+     "text": "Decline to operate unless he accepts transfusion",
+     "why": "Withholding needed surgery to coerce consent is inappropriate; surgery can proceed with blood-sparing techniques."
+    },
+    {
+     "text": "Ask his wife to consent to transfusion as his surrogate",
+     "why": "A surrogate decides only when the patient lacks capacity; this patient has capacity and has decided."
+    },
+    {
+     "text": "Request a psychiatric consult before accepting the refusal",
+     "why": "His capacity is already evident; disagreement with medical advice is not evidence of incapacity, and delay is dangerous."
+    },
+    {
+     "text": "Proceed with surgery and honor his refusal of transfusion",
+     "why": "Correct: a capacitated adult may refuse any treatment, including life-saving transfusion; the team should respect it and use blood-conservation measures he accepts."
+    },
+    {
+     "text": "Obtain an emergency court order to permit transfusion",
+     "why": "Courts may intervene for minors, not for a competent adult who has made an informed refusal."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The patient is alert and oriented, understands his condition and the consequences of refusing, and gives reasons consistent with long-held religious beliefs, so he demonstrates decision-making capacity. A capacitated adult may refuse any intervention, even if refusal may lead to death. His wife cannot override his decision, and that decision remains binding if he later loses consciousness. The team should proceed with the recommended surgery, document the informed refusal, and ask which blood-sparing options he accepts (for example, intraoperative cell salvage or certain fractions, which individual Witnesses may accept or decline).",
+   "objective": "Respect an informed refusal of blood products by an adult with decision-making capacity, even when life-threatening.",
+   "source": "American Medical Association Code of Medical Ethics Opinion 2.1.1, Informed Consent (current edition)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Emergency exception to informed consent",
+   "stem": "A 34-year-old woman is brought to the emergency department after a fall from a third-floor balcony. She opens her eyes only to pain and makes incomprehensible sounds. Pulse is 132/min, respirations are 26/min, and blood pressure is 76/40 mm Hg despite 2 L of crystalloid and 2 units of packed red cells. FAST examination shows a large amount of free intraperitoneal fluid. She carries no identification other than a gym card, has no medical alert jewelry or advance directive, and police have not yet located any family. The trauma surgeon recommends immediate exploratory laparotomy.",
+   "leadIn": "Which of the following is the most appropriate next step regarding consent for surgery?",
+   "choices": [
+    {
+     "text": "Wait for the police to locate a family member",
+     "why": "Delay in a hemodynamically unstable patient with hemoperitoneum risks death; consent is presumed in this emergency."
+    },
+    {
+     "text": "Petition the court for an emergency guardian",
+     "why": "Guardianship takes time and is not needed when the emergency exception applies."
+    },
+    {
+     "text": "Continue resuscitation until she can consent herself",
+     "why": "She is unlikely to regain capacity without hemorrhage control, and waiting would let her bleed to death."
+    },
+    {
+     "text": "Proceed with surgery under the emergency exception",
+     "why": "Correct: when a patient lacks capacity, no surrogate is available and delay would risk death, treatment proceeds on implied consent."
+    },
+    {
+     "text": "Obtain written consent from two staff physicians",
+     "why": "A two-physician signature is not a substitute for consent; emergency treatment rests on the emergency exception itself."
+    },
+    {
+     "text": "Ask the hospital ethics committee for approval",
+     "why": "Ethics consultation is not required to act in a clear emergency and would delay life-saving care."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The emergency exception allows treatment without informed consent when the patient lacks capacity (she is not following commands or speaking coherently), no surrogate or known prior wishes are available, and delay would likely cause death or serious harm. Persistent hypotension despite blood and fluid, with free intraperitoneal fluid on FAST, indicates ongoing hemorrhage that requires immediate operation. The team should proceed, document the emergency and the attempts to reach family, and inform the family when they are found.",
+   "objective": "Apply the emergency exception to informed consent for an incapacitated patient with a life-threatening condition and no available surrogate.",
+   "source": "American Medical Association Code of Medical Ethics Opinion 2.1.1, Informed Consent; American College of Surgeons ATLS Advanced Trauma Life Support, 10th edition, 2018"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat",
+   "stem": "A hospital surgical quality team tests a new wound-care bundle in a randomized trial of 2,000 adults undergoing elective colorectal surgery. Of 1,000 patients assigned to usual care, 80 develop a surgical site infection within 30 days. Of 1,000 patients assigned to the bundle, 50 develop a surgical site infection within 30 days.",
+   "leadIn": "How many patients need to receive the bundle to prevent one surgical site infection?",
+   "choices": [
+    {
+     "text": "20",
+     "why": "This is the reciprocal of the treatment-group risk (1/0.05)."
+    },
+    {
+     "text": "33",
+     "why": "Correct: the absolute risk reduction is 0.08 - 0.05 = 0.03, and 1/0.03 is about 33."
+    },
+    {
+     "text": "38",
+     "why": "This is the relative risk reduction in percent (0.03/0.08 = 37.5%), not the NNT."
+    },
+    {
+     "text": "13",
+     "why": "This is the reciprocal of the control-group risk (1/0.08), not of the risk difference."
+    },
+    {
+     "text": "3",
+     "why": "This is the absolute risk reduction expressed in percent (3%), not its reciprocal."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Control event rate = 80/1,000 = 0.08. Experimental event rate = 50/1,000 = 0.05. Absolute risk reduction = 0.08 - 0.05 = 0.03. Number needed to treat = 1/ARR = 1/0.03 = 33.3, so about 33 patients must receive the bundle to prevent one infection. The relative risk reduction (37.5%) sounds larger but does not tell you how many patients must be treated.",
+   "objective": "Calculate absolute risk reduction and number needed to treat from trial event rates.",
+   "source": "Standard evidence-based medicine definitions (absolute risk reduction, relative risk reduction, number needed to treat)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Surgery",
+   "task": "Mechanism",
+   "topic": "Reperfusion injury after acute limb ischemia",
+   "stem": "A 72-year-old woman with atrial fibrillation who stopped taking her anticoagulant 2 months ago undergoes emergency femoral embolectomy for a cold, pulseless, numb left leg that began 9 hours before surgery. Flow is restored. Two hours after surgery, her left calf is tense and very painful on passive dorsiflexion of the foot, and her urine has turned dark brown. Pulse is 104/min and blood pressure is 118/70 mm Hg. Serum potassium is 6.6 mEq/L (preoperative value 4.2 mEq/L), and creatine kinase is markedly elevated. ECG shows peaked T waves.",
+   "leadIn": "Which of the following best explains the rise in this patient's serum potassium?",
+   "choices": [
+    {
+     "text": "Decreased Na+/K+-ATPase activity due to beta-agonist excess",
+     "why": "Beta-agonists stimulate the pump and drive potassium into cells, lowering the serum level."
+    },
+    {
+     "text": "Excess mineralocorticoid activity in the distal nephron",
+     "why": "Mineralocorticoid excess causes potassium wasting and hypokalemia, not hyperkalemia."
+    },
+    {
+     "text": "Shift of potassium into cells caused by metabolic alkalosis",
+     "why": "Alkalosis shifts potassium into cells and lowers serum potassium; reperfusion causes acidosis."
+    },
+    {
+     "text": "Laboratory artifact from in vitro hemolysis of the sample",
+     "why": "Artifact would not explain the peaked T waves, dark urine and elevated creatine kinase."
+    },
+    {
+     "text": "Release of intracellular contents from injured muscle",
+     "why": "Correct: reperfusion of ischemic muscle washes potassium, myoglobin and creatine kinase from damaged cells into the circulation."
+    },
+    {
+     "text": "Increased potassium secretion by the collecting duct",
+     "why": "Increased renal secretion lowers serum potassium rather than raising it."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Nine hours of ischemia injures skeletal muscle cells and depletes ATP, so the membrane Na+/K+-ATPase fails and cells lose integrity. When flow is restored, potassium, hydrogen ions, myoglobin and creatine kinase are washed into the systemic circulation, producing hyperkalemia with peaked T waves, metabolic acidosis and myoglobinuria (dark brown urine). Reperfusion edema also raises compartment pressure, explaining the tense calf with pain on passive stretch; this calls for urgent fasciotomy along with treatment of hyperkalemia.",
+   "objective": "Explain how reperfusion of ischemic muscle produces hyperkalemia, myoglobinuria and compartment syndrome.",
+   "source": "2024 ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Suspected appendicitis in pregnancy",
+   "stem": "A 28-year-old woman, gravida 2, para 1, at 24 weeks' gestation comes to the emergency department because of abdominal pain for 14 hours. The pain began around the umbilicus and is now in the right side of the abdomen. She has nausea and has vomited twice. Temperature is 38.1 C (100.6 F), pulse is 108/min, respirations are 18/min, and blood pressure is 112/68 mm Hg. There is tenderness in the right mid and lower abdomen without rebound. The uterus is soft and nontender, with fundal height appropriate for dates. Fetal heart rate is 150/min. There is no vaginal bleeding or leakage of fluid. Leukocyte count is 15,800/mm3. Urinalysis is normal. Graded-compression ultrasonography of the right lower quadrant does not visualize the appendix.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Admit for intravenous antibiotics and observation",
+     "why": "Antibiotics without a diagnosis may mask progression; the diagnosis should be established first."
+    },
+    {
+     "text": "Magnetic resonance imaging with gadolinium contrast",
+     "why": "Gadolinium is generally avoided in pregnancy and is not needed to diagnose appendicitis."
+    },
+    {
+     "text": "Diagnostic laparoscopy without further imaging",
+     "why": "Surgery may be appropriate if imaging is unavailable or the patient deteriorates, but a nondiagnostic ultrasound is usually followed by MRI to avoid a negative operation."
+    },
+    {
+     "text": "CT of the abdomen and pelvis with IV contrast",
+     "why": "CT is accurate and acceptable if MRI is unavailable, but MRI is preferred in pregnancy because it avoids fetal radiation."
+    },
+    {
+     "text": "MRI of the abdomen and pelvis without gadolinium",
+     "why": "Correct: when ultrasound is nondiagnostic in pregnancy, noncontrast MRI is the preferred next test for appendicitis and avoids ionizing radiation."
+    },
+    {
+     "text": "Discharge with repeat ultrasonography in 24 hours",
+     "why": "Fever, leukocytosis and migratory pain make appendicitis likely; delay risks perforation, which is dangerous for mother and fetus."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Migratory periumbilical-to-right-sided pain, fever and leukocytosis in a pregnant patient suggest appendicitis. In later pregnancy the gravid uterus displaces the appendix, and ultrasound often fails to visualize it. When ultrasound is nondiagnostic, MRI without gadolinium is the recommended next study: it is highly accurate and avoids fetal exposure to ionizing radiation. Gadolinium is avoided unless it is essential. CT remains an option when MRI is not available promptly, because delayed diagnosis and perforation carry substantial risk of fetal loss.",
+   "objective": "Choose noncontrast MRI after nondiagnostic ultrasound for suspected appendicitis in pregnancy.",
+   "source": "ACOG Committee Opinion No. 723, Guidelines for Diagnostic Imaging During Pregnancy and Lactation, 2017 (reaffirmed); ACR Appropriateness Criteria, Right Lower Quadrant Pain"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Adhesive small bowel obstruction without strangulation",
+   "stem": "A 63-year-old man comes to the emergency department because of crampy abdominal pain, bloating and vomiting for 18 hours. He has not passed flatus for 12 hours. He had an open sigmoid colectomy for diverticulitis 4 years ago. Temperature is 37.2 C (99.0 F), pulse is 94/min, respirations are 18/min, and blood pressure is 134/82 mm Hg. The abdomen is distended and tympanitic with a healed midline scar and mild diffuse tenderness without guarding or rebound. There are no hernias. Leukocyte count is 9,400/mm3, serum lactate is normal, and serum potassium is 3.4 mEq/L. CT of the abdomen and pelvis with IV contrast shows dilated small bowel loops with a transition point in the mid abdomen and decompressed distal ileum and colon. Bowel walls enhance normally, and there is no free fluid, pneumatosis or free air.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Emergency exploratory laparotomy with adhesiolysis",
+     "why": "Immediate surgery is for peritonitis, strangulation or ischemia on CT, or failure of nonoperative management; none is present."
+    },
+    {
+     "text": "Colonoscopy to evaluate for an obstructing mass",
+     "why": "The CT shows a small bowel transition point with a decompressed colon; colonoscopy would not address the obstruction."
+    },
+    {
+     "text": "Oral polyethylene glycol bowel preparation",
+     "why": "Osmotic laxatives by mouth worsen distention and vomiting in mechanical obstruction."
+    },
+    {
+     "text": "Intravenous metoclopramide to stimulate motility",
+     "why": "Prokinetic agents are contraindicated in mechanical bowel obstruction."
+    },
+    {
+     "text": "Nasogastric decompression and IV fluids",
+     "why": "Correct: adhesive SBO without signs of strangulation is managed initially with bowel rest, NG decompression and fluid and electrolyte repletion."
+    },
+    {
+     "text": "Discharge with a clear liquid diet and follow-up",
+     "why": "He is vomiting with a complete transition point on CT and needs admission and decompression."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Prior abdominal surgery and a CT transition point make adhesive small bowel obstruction the diagnosis. Normal temperature, white count and lactate, absence of peritoneal signs and normal bowel-wall enhancement without free fluid or pneumatosis argue against strangulation. Initial management is nonoperative: nothing by mouth, nasogastric decompression, IV fluids and correction of hypokalemia, with serial examinations. A water-soluble contrast challenge is commonly used to predict resolution. Surgery is indicated if he develops signs of ischemia or fails to improve.",
+   "objective": "Manage uncomplicated adhesive small bowel obstruction nonoperatively and recognize indications for surgery.",
+   "source": "Bologna guidelines for diagnosis and management of adhesive small bowel obstruction (World Society of Emergency Surgery), 2017 update"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Hemodynamically unstable blunt abdominal trauma",
+   "stem": "A 27-year-old man is brought to the emergency department 25 minutes after a motorcycle collision. He is awake but anxious and answers questions appropriately. His airway is patent, and breath sounds are equal bilaterally. Pulse is 128/min, respirations are 26/min, blood pressure is 82/50 mm Hg, and SpO2 is 97% on oxygen by face mask. After 1 L of warmed crystalloid and 2 units of uncrossmatched red cells, blood pressure is 86/52 mm Hg. There are abrasions across the upper abdomen, which is distended and diffusely tender. The pelvis is stable to gentle compression. Chest x-ray shows no pneumothorax or hemothorax and a normal mediastinum. FAST examination shows free fluid in the hepatorenal and splenorenal spaces; the pericardial view is normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Angiographic embolization",
+     "why": "Embolization can help selected patients with solid-organ or pelvic bleeding, but a persistently unstable patient with hemoperitoneum goes to the operating room."
+    },
+    {
+     "text": "Diagnostic peritoneal lavage",
+     "why": "The FAST already shows hemoperitoneum; DPL is used when FAST is unavailable or equivocal."
+    },
+    {
+     "text": "Exploratory laparotomy",
+     "why": "Correct: a hemodynamically unstable patient with a positive FAST after blunt trauma needs immediate operative hemorrhage control."
+    },
+    {
+     "text": "Repeat FAST examination in 30 minutes",
+     "why": "Repeat imaging only delays definitive treatment in a patient with ongoing hemorrhagic shock."
+    },
+    {
+     "text": "Pericardiocentesis",
+     "why": "The pericardial FAST view is normal, so tamponade is not the cause of shock."
+    },
+    {
+     "text": "CT of the abdomen and pelvis with contrast",
+     "why": "CT is for hemodynamically stable patients; moving an unstable patient to the scanner delays hemorrhage control."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "This patient has hemorrhagic shock that persists despite crystalloid and blood (transient or no response). The chest x-ray excludes a thoracic source, the pelvis is stable, and FAST shows free intraperitoneal fluid, so the abdomen is the source of bleeding. ATLS principles call for immediate laparotomy in a hemodynamically unstable patient with a positive FAST. CT is reserved for hemodynamically stable patients.",
+   "objective": "Send hemodynamically unstable blunt trauma patients with a positive FAST directly to laparotomy.",
+   "source": "American College of Surgeons, Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition, 2018"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Diagnosis",
+   "topic": "Fever after colorectal surgery",
+   "stem": "A 66-year-old woman is on the surgical ward 6 days after a laparoscopic sigmoid colectomy with primary colorectal anastomosis for recurrent diverticulitis. She had been tolerating a soft diet, but since last night she has had increasing abdominal pain, abdominal distention and two episodes of vomiting. She has not had diarrhea. Temperature is 38.9 C (102.0 F), pulse is 124/min, respirations are 24/min, and blood pressure is 102/60 mm Hg. Breath sounds are clear. The abdomen is distended with diffuse tenderness, guarding and rebound tenderness. The port-site incisions are clean and dry without erythema. Calves are nontender. Leukocyte count is 19,600/mm3, and urinalysis is normal. She has a peripheral IV and no urinary catheter.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Superficial surgical site infection",
+     "why": "The incisions are clean without erythema, and superficial infection would not cause diffuse peritonitis."
+    },
+    {
+     "text": "Anastomotic leak",
+     "why": "Correct: fever, tachycardia and new diffuse peritonitis about a week after colonic resection with primary anastomosis indicate leakage."
+    },
+    {
+     "text": "Pulmonary embolism",
+     "why": "Pulmonary embolism can cause fever and tachycardia but not guarding and rebound tenderness."
+    },
+    {
+     "text": "Atelectasis",
+     "why": "Atelectasis is a poorly supported explanation for fever and does not cause peritonitis or septic physiology on day 6."
+    },
+    {
+     "text": "Clostridioides difficile colitis",
+     "why": "C. difficile typically causes diarrhea; she has none, and peritonitis is more typical of a leak."
+    },
+    {
+     "text": "Postoperative ileus",
+     "why": "Ileus causes distention and vomiting but not high fever, marked leukocytosis and peritoneal signs."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Anastomotic leak typically appears around postoperative days 5 to 7, often after a period of apparent recovery. The clues are fever, tachycardia, hypotension, marked leukocytosis and new diffuse peritoneal signs after a colorectal anastomosis. Clean incisions, clear lungs, nontender calves, a normal urinalysis and no diarrhea point away from wound, pulmonary, venous thromboembolic, urinary and C. difficile sources. Management includes fluid resuscitation, broad-spectrum antibiotics, CT with contrast if she is stable enough, and urgent surgical source control for diffuse peritonitis.",
+   "objective": "Recognize anastomotic leak as a cause of fever and peritonitis about 1 week after colorectal surgery.",
+   "source": "American Society of Colon and Rectal Surgeons (ASCRS) Clinical Practice Guidelines for the Management of Left-Sided Colonic Diverticulitis, 2020"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Surgery",
+   "task": "Pharmacotherapy",
+   "topic": "Surgical antibiotic prophylaxis for colorectal surgery",
+   "stem": "A 58-year-old man is scheduled for elective laparoscopic right hemicolectomy for a cecal adenocarcinoma. He has type 2 diabetes and hypertension. He has no drug allergies and no history of MRSA infection or colonization. He completed the institution's mechanical and oral antibiotic bowel preparation the day before surgery. Temperature is 36.8 C (98.2 F), pulse is 76/min, and blood pressure is 132/80 mm Hg. Weight is 84 kg. Preoperative laboratory studies are normal except for hemoglobin A1c of 7.2%.",
+   "leadIn": "Which of the following is the most appropriate intravenous antibiotic regimen for surgical site infection prophylaxis?",
+   "choices": [
+    {
+     "text": "Cefazolin alone within 60 minutes before incision",
+     "why": "Cefazolin alone lacks reliable anaerobic coverage needed for colorectal surgery."
+    },
+    {
+     "text": "Cefazolin plus metronidazole, before incision",
+     "why": "Correct: this regimen covers skin flora, enteric gram-negative bacteria and anaerobes and is given so tissue levels are adequate at incision."
+    },
+    {
+     "text": "Ciprofloxacin for 7 days starting the day after surgery",
+     "why": "Postoperative courses are not prophylaxis and lack anaerobic coverage; they increase adverse effects without reducing infection."
+    },
+    {
+     "text": "Vancomycin alone within 120 minutes before incision",
+     "why": "Vancomycin is reserved for MRSA colonization or beta-lactam allergy and lacks gram-negative and anaerobic coverage."
+    },
+    {
+     "text": "Piperacillin-tazobactam continued for 5 days afterward",
+     "why": "Prophylaxis should be narrow-spectrum and stopped within 24 hours; prolonged courses add resistance and C. difficile risk without benefit."
+    },
+    {
+     "text": "Cefazolin plus metronidazole started after skin closure",
+     "why": "Prophylaxis given after closure does not protect the wound during the operation."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Colorectal surgery is clean-contaminated, so prophylaxis must cover skin flora, enteric gram-negative rods and anaerobes. A cefazolin-plus-metronidazole regimen (or cefoxitin, cefotetan or ertapenem as alternatives) is recommended, infused within 60 minutes before incision and redosed for long procedures, with no need to continue beyond 24 hours. He has no allergy or MRSA history that would call for vancomycin.",
+   "objective": "Select appropriate timing and spectrum of antibiotic prophylaxis for colorectal surgery.",
+   "source": "ASHP/IDSA/SIS/SHEA Clinical Practice Guidelines for Antimicrobial Prophylaxis in Surgery, 2013"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Surgery",
+   "task": "Screening/Prevention",
+   "topic": "VTE prophylaxis after abdominal cancer surgery",
+   "stem": "A 70-year-old woman is on the surgical ward on postoperative day 1 after an open low anterior resection for rectal adenocarcinoma. She has obesity and hypertension. Estimated blood loss was small, hemostasis was satisfactory, and she has no history of bleeding disorders. Temperature is 37.4 C (99.3 F), pulse is 88/min, respirations are 16/min, and blood pressure is 128/74 mm Hg. The incision is clean, the abdomen is appropriately tender, and the calves are nontender without swelling. Hemoglobin is 11.2 g/dL, platelet count is 246,000/mm3, and serum creatinine is 0.9 mg/dL. She is wearing intermittent pneumatic compression devices.",
+   "leadIn": "Which of the following is the most appropriate measure to prevent venous thromboembolism in this patient?",
+   "choices": [
+    {
+     "text": "Prophylactic inferior vena cava filter placement",
+     "why": "Prophylactic IVC filters are not recommended for primary prevention in surgical patients."
+    },
+    {
+     "text": "Pneumatic compression devices alone during admission",
+     "why": "Mechanical prophylaxis alone is for patients with high bleeding risk; she has low bleeding risk and high thrombosis risk."
+    },
+    {
+     "text": "Early ambulation alone without other measures",
+     "why": "Ambulation is encouraged but is not adequate prophylaxis for a high-risk cancer surgery patient."
+    },
+    {
+     "text": "Warfarin with a target INR of 2.0 to 3.0",
+     "why": "Full-intensity warfarin is treatment-level anticoagulation, adds bleeding risk and is not standard postoperative prophylaxis here."
+    },
+    {
+     "text": "Aspirin alone, continued until the incision heals",
+     "why": "Aspirin is used in some orthopedic settings but is not the recommended prophylaxis after major abdominal cancer surgery."
+    },
+    {
+     "text": "Low-molecular-weight heparin for an extended course",
+     "why": "Correct: high-risk patients after abdominal-pelvic cancer surgery with acceptable bleeding risk should receive pharmacologic prophylaxis, extended after discharge."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "She has several major thrombosis risk factors: age 70, obesity, active cancer and major open abdominal-pelvic surgery. Her bleeding risk is low (satisfactory hemostasis, normal platelets, no bleeding history). For such high-risk general surgery patients, guidelines recommend pharmacologic prophylaxis with low-molecular-weight heparin (or low-dose unfractionated heparin), adding mechanical prophylaxis, and extending LMWH after discharge for patients who had abdominal or pelvic cancer surgery.",
+   "objective": "Prescribe pharmacologic and extended-duration VTE prophylaxis after major abdominal-pelvic cancer surgery.",
+   "source": "American Society of Hematology 2019 Guidelines for Management of Venous Thromboembolism: Prevention of VTE in Surgical Hospitalized Patients; ASCO Guideline Update on VTE Prophylaxis and Treatment in Patients With Cancer, 2023"
+  }
+ ],
+ "article": {
+  "title": "Acute Appendicitis: Diagnosis, Imaging Choices and Shared Decisions",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Appendicitis is the most common emergency general surgery condition in children and young adults, but it occurs at every age. It usually starts when the appendiceal lumen is obstructed, which leads to distention, ischemia, bacterial invasion and, if untreated, perforation.\n\nThe classic sequence is vague **periumbilical pain** that migrates over hours to the **right lower quadrant**, followed by anorexia, nausea or vomiting, and low-grade fever. Tenderness at McBurney's point, rebound tenderness and the psoas, obturator and Rovsing signs support the diagnosis.\n\nThe classic pattern is often missing in the groups Step 3 likes to test:\n\n- **Young children** present late, with diffuse pain, and perforate more often.\n- **Older adults** may have little fever or tenderness and present with perforation.\n- **Pregnant patients** may have pain higher in the right abdomen as the uterus enlarges.\n- A **retrocecal or pelvic appendix** can cause flank pain, dysuria or diarrhea.\n\nAlways consider the alternatives: ectopic pregnancy, ovarian torsion, tubo-ovarian abscess, testicular torsion, Crohn disease, mesenteric adenitis, nephrolithiasis and right colonic diverticulitis."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Pregnancy test in every patient who could be pregnant**, before imaging.\n2. Obtain CBC (leukocytosis with left shift supports appendicitis but is not required), basic chemistries and urinalysis. Mild pyuria can occur when an inflamed appendix lies next to the ureter or bladder.\n3. Use a **clinical score** (for example Alvarado, or the Pediatric Appendicitis Score in children) to estimate risk and guide imaging.\n4. Choose imaging by patient group. Nonpregnant adults: **CT of the abdomen and pelvis with IV contrast**. Children and young adults: **ultrasound first**, then MRI or CT if it is nondiagnostic and suspicion remains, depending on local availability. Pregnancy: **ultrasound first, then MRI without gadolinium** if nondiagnostic.\n5. A patient with a classic presentation and peritonitis may go to the operating room after surgical evaluation without extensive imaging, depending on age, sex and local practice.\n6. If imaging is negative but symptoms persist, observe with serial examinations rather than discharging without follow-up."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Initial steps for all patients**\n- Nothing by mouth, IV fluids and **adequate analgesia**. Opioids do not mask peritoneal signs or delay diagnosis.\n- **Antibiotics** covering enteric gram-negative bacteria and anaerobes once the diagnosis is made (for example, a cephalosporin plus metronidazole).\n\n**Uncomplicated appendicitis**\n1. **Laparoscopic appendectomy** is the standard treatment for most patients.\n2. An **antibiotics-first strategy** is a reasonable option for selected patients with CT-confirmed uncomplicated appendicitis. A large US randomized trial (CODA) found antibiotics noninferior to surgery for overall health status, but a meaningful share of patients later needed appendectomy, and an **appendicolith** was linked to a higher risk of failure and complications.\n3. After an interval nonoperative course, adults over about 40 should be evaluated for an underlying neoplasm (for example colonoscopy), because some appendiceal tumors present as appendicitis.\n\n**Complicated appendicitis**\n1. **Perforation with diffuse peritonitis or sepsis**: resuscitation, broad-spectrum antibiotics and urgent operation.\n2. **Contained abscess** in a stable patient: antibiotics and **percutaneous drainage**, with appendectomy considered later.\n3. **Phlegmon** without abscess in a stable patient: often managed with antibiotics initially.\n\n**Ethics link:** the choice between appendectomy and antibiotics is a preference-sensitive decision. **Informed consent** means explaining both options, including the chance of recurrence with antibiotics and the risks of surgery, and documenting the patient's choice. If the patient is a minor, a parent gives permission, and the child's assent is sought when developmentally appropriate."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy:** appendectomy, usually laparoscopic, is safe in any trimester. Delayed diagnosis and perforation are more dangerous to the fetus than surgery, so do not wait for symptoms to declare themselves.\n- **Children:** ultrasound is the first imaging test to limit radiation. Perforation is more common in young children because of delayed presentation.\n- **Older adults:** have a lower threshold for CT, because perforation and atypical presentation are more common, and consider cecal or appendiceal cancer."
+   }
+  ],
+  "traps": [
+   "Get a pregnancy test before imaging any patient of reproductive potential with right lower quadrant pain.",
+   "Do not withhold opioid analgesia to preserve the examination; it does not impair diagnostic accuracy.",
+   "In pregnancy, a nondiagnostic ultrasound is followed by MRI without gadolinium, not by discharge.",
+   "In children, start with ultrasound rather than CT.",
+   "A stable patient with a periappendiceal abscess gets percutaneous drainage and antibiotics, not immediate appendectomy.",
+   "An appendicolith on CT makes antibiotics-only treatment more likely to fail.",
+   "After nonoperative management in an older adult, look for colon or appendiceal cancer.",
+   "Mild pyuria does not exclude appendicitis."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Scenario",
+    "First imaging",
+    "Management"
+   ],
+   "rows": [
+    [
+     "Nonpregnant adult, suspected appendicitis",
+     "CT abdomen/pelvis with IV contrast",
+     "Laparoscopic appendectomy; antibiotics-first for selected patients"
+    ],
+    [
+     "Child",
+     "Ultrasound",
+     "Appendectomy; MRI or CT if ultrasound is nondiagnostic"
+    ],
+    [
+     "Pregnant patient",
+     "Ultrasound, then MRI without gadolinium",
+     "Laparoscopic appendectomy in any trimester"
+    ],
+    [
+     "Contained abscess, stable",
+     "CT",
+     "Antibiotics plus percutaneous drainage"
+    ],
+    [
+     "Perforation with diffuse peritonitis",
+     "Often CT if stable; none if unstable",
+     "Resuscitation, antibiotics and urgent operation"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 9-year-old has 18 hours of migratory right lower quadrant pain and fever. What is the first imaging test?",
+    "a": "Right lower quadrant ultrasound, to avoid radiation in children."
+   },
+   {
+    "q": "A stable 35-year-old has a 4-cm periappendiceal abscess on CT on day 5 of symptoms. Next step?",
+    "a": "IV antibiotics and percutaneous drainage; immediate surgery in an inflamed field carries more morbidity."
+   },
+   {
+    "q": "A 30-year-old with CT-confirmed uncomplicated appendicitis without an appendicolith asks to avoid surgery. What must consent include?",
+    "a": "Both options, including the chance of later appendectomy with antibiotics, so the patient can make an informed choice."
+   }
+  ],
+  "guidelines": [
+   "WSES Jerusalem guidelines on diagnosis and treatment of acute appendicitis (World Society of Emergency Surgery), 2020",
+   "ACR Appropriateness Criteria: Right Lower Quadrant Pain (American College of Radiology)",
+   "ACOG Committee Opinion No. 723, Guidelines for Diagnostic Imaging During Pregnancy and Lactation, 2017",
+   "CODA Collaborative, A Randomized Trial Comparing Antibiotics with Appendectomy for Appendicitis, New England Journal of Medicine, 2020",
+   "American Medical Association Code of Medical Ethics Opinion 2.1.1, Informed Consent"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Abdominal pain in a 24-year-old man",
+  "patient": {
+   "age": 24,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "22:15",
+  "chiefComplaint": "Abdominal pain for 16 hours",
+  "history": "A 24-year-old man has abdominal pain that began this morning as a dull ache around the umbilicus. Over the afternoon it moved to the right lower abdomen and became sharper and constant. It is worse with walking and when the car went over bumps on the way here. He has had no appetite all day and vomited once. He has felt warm. No diarrhea, no blood in the stool, no dysuria, no testicular pain and no flank pain. He has never had similar pain. Past history: none; no prior surgery. Medications: none. Allergies: none known. Social: smokes half a pack of cigarettes daily; drinks 4-6 beers on weekends; no drug use; works as a line cook; sexually active with one female partner. Family history: noncontributory. Immunizations: has not had an influenza vaccine this season.",
+  "exam": {
+   "General": "Uncomfortable young man lying still on the stretcher with knees slightly flexed.",
+   "HEENT": "Dry mucous membranes. No scleral icterus.",
+   "Neck": "Supple, no lymphadenopathy.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Tachycardic, regular rhythm, no murmurs.",
+   "Abdomen": "Hypoactive bowel sounds. Focal tenderness at McBurney's point with voluntary guarding and rebound tenderness in the right lower quadrant. Pressure in the left lower quadrant causes right lower quadrant pain. Positive psoas sign. No masses, hernias or hepatosplenomegaly.",
+   "Extremities": "No edema; pulses normal.",
+   "Neuro": "Alert and oriented; nonfocal.",
+   "Skin": "Warm, no rash, no jaundice.",
+   "Genitourinary/Pelvic": "Normal testes without tenderness or swelling; normal cremasteric reflexes; no inguinal hernia.",
+   "Rectal": "Tenderness on the right side; brown stool, negative for occult blood.",
+   "Psychiatric": "Anxious but appropriate."
+  },
+  "trueDiagnosis": "Acute uncomplicated appendicitis",
+  "states": {
+   "baseline": {
+    "label": "Localized RLQ pain",
+    "status": "He is still having a lot of right-sided belly pain and doesn't want to move.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 102,
+     "sbp": 128,
+     "dbp": 78,
+     "rr": 18,
+     "temp": 38.1,
+     "spo2": 99
+    }
+   },
+   "perforated": {
+    "label": "Perforated appendicitis",
+    "status": "His pain is now all over his belly, and his fever is higher.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Diffuse tenderness with involuntary guarding and rebound throughout the lower abdomen; absent bowel sounds.",
+     "General": "Ill-appearing and lying motionless."
+    },
+    "vitals": {
+     "hr": 118,
+     "sbp": 118,
+     "dbp": 70,
+     "rr": 22,
+     "temp": 39,
+     "spo2": 98
+    }
+   },
+   "septic": {
+    "label": "Septic shock",
+    "status": "He's confused, his skin is mottled and his blood pressure is low.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Rigid, diffusely tender abdomen; absent bowel sounds.",
+     "Neuro": "Confused and drowsy; nonfocal.",
+     "Skin": "Mottled knees, cool extremities."
+    },
+    "vitals": {
+     "hr": 134,
+     "sbp": 82,
+     "dbp": 46,
+     "rr": 28,
+     "temp": 39.6,
+     "spo2": 94
+    }
+   },
+   "postop": {
+    "label": "After appendectomy",
+    "status": "He is back from surgery, comfortable, and his incisions look clean.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Three small laparoscopic port incisions, clean and dry; appropriate incisional tenderness only."
+    },
+    "vitals": {
+     "hr": 84,
+     "sbp": 124,
+     "dbp": 74,
+     "rr": 14,
+     "temp": 37.4,
+     "spo2": 98
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He is unresponsive and pulseless despite full resuscitation.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38.8,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 600,
+    "unless": [
+     "appendectomy"
+    ],
+    "toState": "perforated",
+    "message": "Doctor, his pain has spread across his whole abdomen and his temperature is 39.0 C."
+   },
+   {
+    "atMin": 1080,
+    "unless": [
+     "appendectomy"
+    ],
+    "toState": "septic",
+    "message": "Doctor, his blood pressure is 82/46 and he is confused."
+   },
+   {
+    "atMin": 2160,
+    "unless": [
+     "appendectomy"
+    ],
+    "toState": "arrest",
+    "message": "Code blue! He has no pulse."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "appendectomy"
+    ],
+    "delayMin": 30,
+    "toState": "postop",
+    "message": "He is in recovery after laparoscopic appendectomy and is comfortable."
+   }
+  ],
+  "orders": [
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "npo",
+    "name": "Nothing by mouth",
+    "aliases": [
+     "npo",
+     "nil per os",
+     "nothing by mouth",
+     "diet npo"
+    ],
+    "category": "nursing",
+    "delayMin": 1,
+    "result": "Patient made NPO.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Normal saline bolus infused; pulse decreases to 92/min.",
+    "stateResults": {
+     "septic": "Normal saline bolus infused; blood pressure rises only to 88/50 mm Hg."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "WBC 14,200/mm3 with 84% neutrophils; hemoglobin 15.1 g/dL; platelets 262,000/mm3.",
+    "stateResults": {
+     "perforated": "WBC 19,400/mm3 with 88% neutrophils and 8% bands.",
+     "septic": "WBC 22,600/mm3 with 14% bands; platelets 118,000/mm3."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 139 mEq/L, K 3.9 mEq/L, Cl 101 mEq/L, HCO3 24 mEq/L, BUN 18 mg/dL, creatinine 1.0 mg/dL, glucose 104 mg/dL.",
+    "stateResults": {
+     "septic": "Na 136 mEq/L, K 4.4 mEq/L, HCO3 17 mEq/L, BUN 30 mg/dL, creatinine 1.8 mg/dL."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Urinalysis: specific gravity 1.025; 3-5 WBC/hpf; no nitrite; no leukocyte esterase; no blood; no bacteria.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Total bilirubin 0.7 mg/dL, AST 22 U/L, ALT 19 U/L, alkaline phosphatase 74 U/L.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lipase 28 U/L (normal).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "crp",
+    "name": "C-reactive protein",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "C-reactive protein elevated at 6.2 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 1.3 mmol/L.",
+    "stateResults": {
+     "septic": "Lactate 4.8 mmol/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "PT 12.0 sec, INR 1.0, aPTT 28 sec.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Type A positive; antibody screen negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "No growth at 48 hours.",
+    "stateResults": {
+     "septic": "Escherichia coli and Bacteroides fragilis growing in 2 of 2 sets."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "hiv",
+    "name": "HIV-1/2 antigen/antibody test",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "HIV-1/2 antigen/antibody screen nonreactive.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT abdomen and pelvis with IV contrast: dilated appendix (11 mm) with wall thickening and enhancement and periappendiceal fat stranding; no appendicolith, abscess, extraluminal air or free fluid.",
+    "stateResults": {
+     "perforated": "CT abdomen and pelvis with IV contrast: thick-walled appendix with a focal wall defect, small bubbles of extraluminal air and periappendiceal and pelvic free fluid; no drainable abscess.",
+     "septic": "CT abdomen and pelvis with IV contrast: perforated appendix with free fluid throughout the pelvis and both paracolic gutters and extraluminal air."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "us_abd",
+    "name": "Ultrasound, abdomen/RUQ",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Right lower quadrant ultrasound: noncompressible, blind-ending tubular structure 10 mm in diameter with surrounding echogenic fat; no free fluid.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "xr_kub",
+    "name": "Abdominal x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Abdominal radiograph: nonspecific bowel gas pattern; no free air; no calcifications.",
+    "class": "unnecessary",
+    "why": "Plain radiographs rarely help diagnose appendicitis and do not change management."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Chest x-ray: clear lungs; no free air under the diaphragm.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 10,
+    "result": "Sinus tachycardia at 102/min; otherwise normal.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Noncontrast head CT: normal.",
+    "class": "unnecessary",
+    "why": "There are no neurologic symptoms or findings."
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin I below the 99th-percentile reference limit.",
+    "class": "unnecessary",
+    "why": "There is no chest pain or concern for myocardial ischemia in this healthy young man."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer mildly elevated.",
+    "class": "unnecessary",
+    "why": "There is no suspicion of venous thromboembolism, and inflammation raises D-dimer nonspecifically."
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "IV morphine given; pain decreases from 8/10 to 3/10. Right lower quadrant tenderness persists.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "fentanyl",
+    "name": "Fentanyl, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "IV fentanyl given; pain decreases to 3/10.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV acetaminophen given; temperature decreases to 37.6 C.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "IV ondansetron given; nausea improves.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "IV ceftriaxone given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "metronidazole",
+    "name": "Metronidazole IV",
+    "aliases": [
+     "metronidazole",
+     "flagyl",
+     "iv metronidazole"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "IV metronidazole given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pip_tazo",
+    "name": "Piperacillin-tazobactam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "IV piperacillin-tazobactam given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 30,
+    "result": "General surgery evaluates the patient, agrees with acute appendicitis and books laparoscopic appendectomy.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "appendectomy",
+    "name": "Laparoscopic appendectomy",
+    "aliases": [
+     "appendectomy",
+     "lap appy",
+     "laparoscopic appendectomy",
+     "appendicectomy",
+     "surgery"
+    ],
+    "category": "procedure",
+    "delayMin": 120,
+    "result": "Laparoscopic appendectomy: acutely inflamed, nonperforated appendix removed without complication. Pathology: acute suppurative appendicitis.",
+    "stateResults": {
+     "perforated": "Laparoscopic appendectomy: gangrenous appendix with a perforation at the tip and purulent pelvic fluid; appendix removed and peritoneal cavity irrigated.",
+     "septic": "Exploratory laparotomy: perforated appendix with generalized purulent peritonitis; appendectomy and extensive washout performed. Admitted to ICU afterward."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "barium_enema",
+    "name": "Barium enema",
+    "aliases": [
+     "barium enema",
+     "contrast enema",
+     "be"
+    ],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "Barium enema: nonfilling of the appendix; study otherwise unremarkable.",
+    "class": "harmful",
+    "why": "Barium enema is not a diagnostic test for appendicitis, delays treatment, and barium leaking through a perforation causes severe peritonitis."
+   },
+   {
+    "key": "colonoscopy",
+    "name": "Colonoscopy",
+    "aliases": [
+     "colonoscopy",
+     "lower endoscopy"
+    ],
+    "category": "procedure",
+    "delayMin": 240,
+    "result": "Colonoscopy: erythema around the appendiceal orifice; procedure limited by pain.",
+    "class": "harmful",
+    "why": "Insufflation and instrumentation during acute appendicitis risk perforation and delay surgery."
+   },
+   {
+    "key": "bisacodyl",
+    "name": "Bisacodyl",
+    "aliases": [
+     "bisacodyl",
+     "dulcolax",
+     "laxative"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Bisacodyl given; worsening cramping.",
+    "class": "harmful",
+    "why": "Laxatives are contraindicated in suspected appendicitis because they increase intraluminal pressure and may promote perforation."
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled to quit smoking; he is willing to try nicotine replacement.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled to return for fever, worsening pain, wound redness or drainage, or vomiting after discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled on safe alcohol limits and avoiding alcohol with opioid analgesics.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Inactivated influenza vaccine given.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Needed for fluids, analgesia and antibiotics."
+   },
+   {
+    "keys": [
+     "npo"
+    ],
+    "label": "NPO",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "He is likely to need surgery and is vomiting."
+   },
+   {
+    "keys": [
+     "morphine",
+     "fentanyl"
+    ],
+    "label": "Opioid analgesia",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Adequate analgesia is humane and does not impair diagnostic accuracy."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "CBC",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Leukocytosis supports the diagnosis and provides a baseline."
+   },
+   {
+    "keys": [
+     "ct_abd",
+     "us_abd"
+    ],
+    "label": "Diagnostic imaging",
+    "deadlineMin": 240,
+    "points": 15,
+    "why": "Imaging confirms appendicitis and excludes complications in an adult man; CT with contrast is the preferred test."
+   },
+   {
+    "keys": [
+     "pip_tazo",
+     "ceftriaxone",
+     "metronidazole"
+    ],
+    "label": "IV antibiotics",
+    "deadlineMin": 360,
+    "points": 15,
+    "why": "Antibiotics covering enteric gram-negative and anaerobic organisms are started once appendicitis is diagnosed."
+   },
+   {
+    "keys": [
+     "consult_surgery"
+    ],
+    "label": "Surgical consultation",
+    "deadlineMin": 360,
+    "points": 15,
+    "why": "Definitive treatment for this patient is appendectomy."
+   },
+   {
+    "keys": [
+     "appendectomy"
+    ],
+    "label": "Appendectomy",
+    "deadlineMin": 600,
+    "points": 20,
+    "why": "Timely appendectomy prevents perforation and sepsis."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "barium_enema"
+    ],
+    "penalty": 15,
+    "why": "Barium enema delays care and risks barium peritonitis if the appendix perforates."
+   },
+   {
+    "keys": [
+     "colonoscopy"
+    ],
+    "penalty": 15,
+    "why": "Colonoscopy in acute appendicitis risks perforation and delays surgery."
+   },
+   {
+    "keys": [
+     "bisacodyl"
+    ],
+    "penalty": 10,
+    "why": "Laxatives may promote perforation in appendicitis."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking impairs wound healing and is a major preventable health risk."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Postoperative return precautions",
+    "points": 5,
+    "why": "Early recognition of wound infection or abscess after appendectomy improves outcomes."
+   },
+   {
+    "keys": [
+     "flu_vax"
+    ],
+    "label": "Influenza vaccination",
+    "points": 3,
+    "why": "Annual influenza vaccination is recommended for all adults during the season."
+   },
+   {
+    "keys": [
+     "counsel_alcohol"
+    ],
+    "label": "Alcohol counseling",
+    "points": 3,
+    "why": "Weekend heavy drinking is a risk, especially combined with postoperative opioids."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 720,
+   "points": 10,
+   "why": "After uncomplicated laparoscopic appendectomy he can recover on the surgical ward."
+  },
+  "idealManagement": [
+   "0-15 min: IV access, NPO, IV fluids, IV opioid analgesia and an antiemetic.",
+   "0-30 min: CBC, BMP, urinalysis and type and screen.",
+   "Within 1-2 h: CT of the abdomen and pelvis with IV contrast to confirm appendicitis and exclude perforation or abscess.",
+   "On diagnosis: IV antibiotics covering enteric gram-negative bacteria and anaerobes (for example ceftriaxone plus metronidazole).",
+   "On diagnosis: General surgery consultation.",
+   "Within hours: Laparoscopic appendectomy before perforation.",
+   "Postoperatively: Admit to the surgical ward; advance diet and ambulate early.",
+   "Before discharge: Smoking and alcohol counseling, influenza vaccine, and return precautions for fever, worsening pain or wound changes."
+  ],
+  "maxSimMin": 2880
+ }
+}

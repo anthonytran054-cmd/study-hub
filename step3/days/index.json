@@ -57,9 +57,20 @@
  },
  {
   "date": "2026-11-27",
-  "themeId": "hemeonc",
-  "themeName": "Hematology & oncology + Biostatistics",
-  "objectives": [],
-  "imported": true
+  "themeId": "surg",
+  "themeName": "Surgery & perioperative care + Ethics",
+  "anchor": "acute appendicitis",
+  "objectives": [
+   "Respect an informed refusal of blood products by an adult with decision-making capacity, even when life-threatening.",
+   "Apply the emergency exception to informed consent for an incapacitated patient with a life-threatening condition and no available surrogate.",
+   "Calculate absolute risk reduction and number needed to treat from trial event rates.",
+   "Explain how reperfusion of ischemic muscle produces hyperkalemia, myoglobinuria and compartment syndrome.",
+   "Choose noncontrast MRI after nondiagnostic ultrasound for suspected appendicitis in pregnancy.",
+   "Manage uncomplicated adhesive small bowel obstruction nonoperatively and recognize indications for surgery.",
+   "Send hemodynamically unstable blunt trauma patients with a positive FAST directly to laparotomy.",
+   "Recognize anastomotic leak as a cause of fever and peritonitis about 1 week after colorectal surgery.",
+   "Select appropriate timing and spectrum of antibiotic prophylaxis for colorectal surgery.",
+   "Prescribe pharmacologic and extended-duration VTE prophylaxis after major abdominal-pelvic cancer surgery."
+  ]
  }
 ]

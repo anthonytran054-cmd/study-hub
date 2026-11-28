@@ -1,0 +1,498 @@
+{
+ "kind": "day",
+ "date": "2026-11-27",
+ "theme": {
+  "id": "workflow",
+  "name": "Imaging workflow and enterprise systems",
+  "short": "Workflow & systems"
+ },
+ "anchor": "the life of an imaging study, from order to signed report",
+ "source": "daily",
+ "createdAt": 1795826604948,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Interpretation",
+   "topic": "Reading an HL7 v2 order message",
+   "stem": "On your emergency radiology rotation, the CT technologist says that a CT of the abdomen and pelvis she was about to perform has vanished from her schedule. The interface analyst pulls the last HL7 version 2 message the radiology information system (RIS, the scheduling and tracking system for imaging exams) received about this patient, shown. HL7 v2 messages are made of lines called segments (MSH = message header, PID = patient identification, ORC = common order, OBR = observation request); fields are separated by the | character. The analyst reminds you that the message type in the header can be ORM (order), ORU (observation result) or ADT (admission, discharge, transfer), and that common order control codes in the ORC line include NW (new order), CA (cancel order request) and XO (change order request).",
+   "figure": {
+    "type": "code",
+    "lang": "hl7",
+    "text": "MSH|^~\\&|EHR|GENHOSP|RIS|GENHOSP|202611270846||ORM^O01|MSG00452|P|2.3\nPID|1||4417203^^^GENHOSP^MR||SMITH^JOHN^A||19620314|M\nORC|CA|ORD55821\nOBR|1|ORD55821||CTAPC^CT ABDOMEN PELVIS W CONTRAST",
+    "caption": "HL7 v2.3 message received by the RIS (simplified)."
+   },
+   "leadIn": "Which event does the message shown most likely represent?",
+   "choices": [
+    {
+     "text": "The EHR sent the RIS a brand-new CT order",
+     "why": "A new order would carry NW in the ORC line; this message carries CA."
+    },
+    {
+     "text": "Registration moved the patient to an inpatient bed",
+     "why": "Patient movement is sent as an ADT message, not an ORM order message."
+    },
+    {
+     "text": "The EHR asked the RIS to change the CT protocol",
+     "why": "A change request would carry XO; nothing here modifies the procedure."
+    },
+    {
+     "text": "The EHR asked the RIS to cancel the CT order",
+     "why": "Correct: the header shows an order message (ORM) from the EHR to the RIS, and the order control code is CA, a cancel request for order ORD55821."
+    },
+    {
+     "text": "The RIS sent the final CT report to the EHR",
+     "why": "A report would be a result message (ORU) sent from the RIS or reporting system to the EHR, the opposite direction."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Read the message in three steps. The header (MSH) names EHR as the sender and RIS as the receiver, and the message type is ORM^O01, an order message. The ORC line's order control code is CA, a cancel order request, for order number ORD55821, and the OBR line identifies that order as the CT abdomen and pelvis with contrast. Together these explain why the exam disappeared from the technologist's schedule: the ordering side canceled it. Message types and versions vary by site (some interfaces use OMI or newer HL7 versions), but order control codes such as NW and CA are a standard part of HL7 v2 order messages.",
+   "objective": "Interpret the message type and order control code of an HL7 v2 order message to explain a workflow event.",
+   "source": "HL7 Version 2.x Standard, Chapter 4 (Order Entry: ORC segment, order control codes)",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q2",
+   "skill": "Interpretation",
+   "topic": "Unmatched study after manual demographic entry",
+   "stem": "A CT technologist's modality worklist (the scanner's electronic list of scheduled patients pulled from the RIS) is down, so she types the patient's information into the scanner by hand. The RIS order is for SMITH^JOHN, medical record number 4417203, accession number A2611270031 (the accession number is the unique ID for this one exam). After the scan, the radiologist cannot find the study on her reading worklist. The PACS (picture archiving and communication system, which stores and displays images) administrator finds it in an exception queue for unmatched studies and shows you the DICOM header excerpt shown.",
+   "figure": {
+    "type": "code",
+    "lang": "dicom",
+    "text": "(0008,0020) Study Date ............ 20261127\n(0008,0050) Accession Number ...... \n(0008,0060) Modality .............. CT\n(0010,0010) Patient's Name ........ SMITH^JON\n(0010,0020) Patient ID ............ 4471203\n(0020,000D) Study Instance UID .... 2.25.330471528612098577184402196351",
+    "caption": "Excerpt of the DICOM header from the manually entered CT study."
+   },
+   "leadIn": "Based on the header shown, which is the best explanation for why the study did not match its order?",
+   "choices": [
+    {
+     "text": "The study date does not match the date of the order",
+     "why": "The study date matches today's exam and is not used as the primary matching key."
+    },
+    {
+     "text": "The modality should have been entered as computed tomography",
+     "why": "CT is the correct DICOM code for computed tomography; this field is not the problem."
+    },
+    {
+     "text": "The images were never transmitted from the scanner to PACS",
+     "why": "The study is sitting in the PACS exception queue, so it did reach PACS."
+    },
+    {
+     "text": "The Study Instance UID is formatted in an invalid way",
+     "why": "UIDs beginning with 2.25 are a valid UUID-derived form; the UID is not what failed to match."
+    },
+    {
+     "text": "Typed identifiers do not match those in the order",
+     "why": "Correct: the accession number is blank, the patient ID has transposed digits (4471203 vs 4417203) and the name is misspelled, so PACS cannot link the images to the RIS order."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "PACS and the RIS typically link images to an order using the accession number and patient ID. In this header the accession number is empty, the patient ID 4471203 has two transposed digits compared with the order's 4417203, and the name is SMITH^JON instead of SMITH^JOHN. These are classic errors of manual entry, which is exactly what the modality worklist is designed to prevent by copying the identifiers electronically from the RIS. The study must be reconciled (corrected and linked to the order) by PACS staff; the exact matching rules vary by vendor and site.",
+   "objective": "Explain why modality worklist matters and how manual entry produces unmatched, 'not in PACS' studies.",
+   "source": "DICOM PS3.4 (Modality Worklist Information Model) and PS3.3; IHE Radiology Technical Framework, Scheduled Workflow and Patient Information Reconciliation profiles",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Report turnaround time",
+   "stem": "A quality committee is reviewing an emergency CT. The department defines report turnaround time as the interval from exam completion (the technologist marks the exam complete) to the radiologist signing the final report. The time stamps from the RIS for one exam are shown.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Event",
+     "Time stamp"
+    ],
+    "rows": [
+     [
+      "Order placed in EHR",
+      "13:05"
+     ],
+     [
+      "Exam completed by technologist",
+      "14:10"
+     ],
+     [
+      "Preliminary report issued",
+      "14:40"
+     ],
+     [
+      "Final report signed",
+      "15:25"
+     ]
+    ],
+    "caption": "RIS time stamps for one CT exam."
+   },
+   "leadIn": "Using the department's definition, what is the report turnaround time for this exam?",
+   "choices": [
+    {
+     "text": "75 minutes",
+     "why": "Correct: 14:10 to 15:25 is 75 minutes."
+    },
+    {
+     "text": "45 minutes",
+     "why": "This is preliminary to final report, which starts from the wrong time stamp."
+    },
+    {
+     "text": "65 minutes",
+     "why": "This is order to exam completion, which is a scheduling or acquisition interval, not report turnaround."
+    },
+    {
+     "text": "30 minutes",
+     "why": "This is completion to preliminary report, not to the signed final report."
+    },
+    {
+     "text": "140 minutes",
+     "why": "This is order to final report, a broader order-to-report interval than the department's definition."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Report turnaround as defined here runs from exam completion (14:10) to final signature (15:25): 50 minutes to 15:00 plus 25 minutes = 75 minutes. Departments track several intervals (order to completion, completion to preliminary, completion to final), and definitions vary by site, so a metric is only meaningful with its start and end events stated.",
+   "objective": "Calculate a turnaround-time metric from RIS time stamps using a stated definition.",
+   "source": "General radiology operations practice; definitions vary by institution",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "Uncompressed size of a CT study",
+   "stem": "A PACS team is estimating storage needs. A typical chest-abdomen-pelvis CT study contains 600 axial images. Each image is a matrix of 512 x 512 pixels, and each pixel is stored in 16 bits (2 bytes). Ignore header data and compression. Use 1 MB = 1,048,576 bytes (1,024 x 1,024).",
+   "figure": null,
+   "leadIn": "Approximately how much storage does one uncompressed study require?",
+   "choices": [
+    {
+     "text": "0.5 MB",
+     "why": "This is the size of a single image (512 x 512 x 2 bytes); the study has 600 images."
+    },
+    {
+     "text": "2,400 MB",
+     "why": "This treats 16 bits as 16 bytes per pixel, confusing bits with bytes."
+    },
+    {
+     "text": "150 MB",
+     "why": "This assumes 1 byte per pixel; the stem specifies 2 bytes."
+    },
+    {
+     "text": "300 MB",
+     "why": "Correct: 512 x 512 x 2 bytes = 0.5 MB per image, times 600 images = 300 MB."
+    },
+    {
+     "text": "600 MB",
+     "why": "This doubles the correct result, as if each pixel used 4 bytes."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Per image: 512 x 512 = 262,144 pixels; x 2 bytes = 524,288 bytes = 0.5 MB. Per study: 0.5 MB x 600 = 300 MB. Real studies are somewhat larger because of header data and extra series, and smaller once lossless compression is applied, which is why archives often report compressed sizes.",
+   "objective": "Estimate the uncompressed storage size of a CT study from matrix size, bit depth and image count.",
+   "source": "DICOM PS3.3 (Image Pixel Module: Rows, Columns, Bits Allocated)",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Modality Performed Procedure Step",
+   "stem": "A CT head with and without contrast is ordered, but the patient declines contrast, so only the noncontrast series is acquired. When the technologist ends the exam at the scanner, the scanner automatically sends the RIS a notice that the exam has been completed and lists what was actually performed (one noncontrast series), so the RIS can update the exam status and flag the change for the billing and reading teams.",
+   "figure": null,
+   "leadIn": "Which DICOM service is designed to carry this information from the scanner to the RIS?",
+   "choices": [
+    {
+     "text": "Image storage (C-STORE) to the PACS archive",
+     "why": "C-STORE sends the images themselves to PACS; it does not tell the RIS that the procedure is complete or what changed."
+    },
+    {
+     "text": "Modality Worklist query",
+     "why": "The worklist flows the other way, from RIS to scanner, and describes what is scheduled, not what was performed."
+    },
+    {
+     "text": "Performed Procedure Step (MPPS)",
+     "why": "Correct: Modality Performed Procedure Step reports that the exam started and completed and what was actually done."
+    },
+    {
+     "text": "Storage Commitment request",
+     "why": "Storage Commitment asks the archive to confirm it has safely stored images; it does not report what was performed."
+    },
+    {
+     "text": "Query/Retrieve from the PACS archive",
+     "why": "Query/Retrieve finds and fetches stored images; it does not update exam status in the RIS."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Modality Performed Procedure Step (MPPS) lets the modality tell the RIS (directly or through a broker) that a procedure is in progress, completed or discontinued, and what was actually performed, which may differ from what was scheduled, as here. Not every site enables MPPS; many still rely on technologists completing exams manually in the RIS, so practice varies.",
+   "objective": "Distinguish MPPS from modality worklist, storage commitment, storage and query/retrieve.",
+   "source": "DICOM PS3.4 (Modality Performed Procedure Step SOP Class); IHE Radiology Technical Framework, Scheduled Workflow profile",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Safe deletion of images from a scanner",
+   "stem": "An MRI scanner's local disk keeps filling up, and the technologists ask the PACS team to make the scanner delete studies automatically after sending them to PACS. Last year, a network outage during a transfer meant a study was deleted from another scanner before PACS had a complete copy, and the patient had to be rescanned.",
+   "figure": null,
+   "leadIn": "Which auto-delete rule best prevents image loss?",
+   "choices": [
+    {
+     "text": "Apply lossy compression on the scanner before sending",
+     "why": "This reduces size but discards image data and does nothing to confirm that PACS received the study."
+    },
+    {
+     "text": "Delete a study as soon as the send to PACS has started",
+     "why": "A transfer that has only started can fail partway, which is the exact failure seen last year."
+    },
+    {
+     "text": "Delete a study after the archive confirms safe storage",
+     "why": "Correct: with DICOM Storage Commitment, the archive formally accepts responsibility for the images before the scanner deletes them."
+    },
+    {
+     "text": "Delete any study older than 24 hours regardless of status",
+     "why": "Age alone does not show that a complete copy exists in PACS; failed sends would be lost."
+    },
+    {
+     "text": "Copy each study to a USB drive and then delete it",
+     "why": "Removable media is insecure and unmanaged, raises privacy risk and does not ensure PACS has the study."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The problem is deleting images before the archive has a complete, safe copy. DICOM Storage Commitment lets the scanner ask the archive to confirm that it has stored specific images and takes responsibility for them; the scanner deletes only after a positive reply. Not all devices or archives support it, and configuration varies by vendor, but it is the standard mechanism for this exact situation.",
+   "objective": "Apply storage commitment to make scanner auto-delete rules safe.",
+   "source": "DICOM PS3.4 (Storage Commitment Service Class)",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Vendor neutral archive",
+   "stem": "A health system is replacing its radiology PACS vendor. Migrating 10 years of images out of the old vendor's system has been slow and expensive. The system also wants cardiology echo clips, dermatology photographs and endoscopy images stored in one place that the EHR's image viewer can reach, regardless of which department's viewing software is used.",
+   "figure": null,
+   "leadIn": "Which approach best meets these goals?",
+   "choices": [
+    {
+     "text": "A vendor neutral archive using standard formats",
+     "why": "Correct: a VNA stores images from many departments in standard formats (such as DICOM) independent of any one viewer, easing future vendor changes."
+    },
+    {
+     "text": "Copies of every study burned to CD for each patient",
+     "why": "Discs are not a searchable enterprise archive and are unsuitable for system-wide access."
+    },
+    {
+     "text": "Added storage on each modality so images stay local",
+     "why": "Scattered local storage is hard to back up, is not reachable from the EHR and is not a long-term archive."
+    },
+    {
+     "text": "A second copy kept in the old vendor's proprietary format",
+     "why": "Proprietary formats are what made migration hard; this repeats the problem."
+    },
+    {
+     "text": "A radiology-only PACS with additional storage licenses",
+     "why": "This keeps other departments' images in separate silos and does not reduce dependence on one vendor."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "A vendor neutral archive (VNA) separates long-term storage from the viewing and workflow software. It keeps images and related objects in standard formats with standard interfaces, so departments can change PACS viewers without migrating the archive, and the EHR can access images across specialties. What counts as 'neutral' varies by product, so standards conformance should be checked rather than assumed.",
+   "objective": "Explain what a vendor neutral archive is and why enterprises use one.",
+   "source": "DICOM Standard (PS3.x); IHE Radiology and IT Infrastructure profiles (for example XDS-I.b for cross-enterprise image sharing)",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Structured reporting and common data elements",
+   "stem": "A lung cancer screening program wants to build a registry automatically from radiology reports. Currently radiologists dictate free text, so the same finding appears as '8 mm nodule', '0.8 cm nodule' or 'subcentimeter nodule', and the Lung-RADS category (the standardized assessment category for screening CT) is sometimes missing.",
+   "figure": null,
+   "leadIn": "Which change would most reliably allow this information to be extracted?",
+   "choices": [
+    {
+     "text": "Saving every finalized report as a PDF attachment",
+     "why": "PDF preserves appearance but makes the content harder, not easier, to extract as data."
+    },
+    {
+     "text": "Faster speech recognition software for dictation",
+     "why": "Faster dictation does not change what is said or ensure required fields are completed."
+    },
+    {
+     "text": "Structured templates built on common data elements",
+     "why": "Correct: common data elements define each finding's name and allowed values, so templates capture size and category consistently for software to read."
+    },
+    {
+     "text": "Requiring radiologists to dictate in all capital letters",
+     "why": "Capitalization does not standardize terms, units or required fields."
+    },
+    {
+     "text": "A keyword search of free-text reports for 'nodule'",
+     "why": "Keyword search finds mentions but cannot reliably capture size, units or category from variable wording."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Common data elements (CDEs) are predefined questions with standard names, units and allowed answers, for example nodule size in millimeters and Lung-RADS category. When structured report templates are built on CDEs, the same finding is always recorded the same way and can flow to registries, quality programs and AI tools without guessing from free text. The ACR and RSNA maintain a shared CDE library for radiology.",
+   "objective": "Explain how structured reporting with common data elements makes report content usable as data.",
+   "source": "ACR-RSNA Common Data Elements (RadElement.org); ACR Lung-RADS",
+   "domain": "Workflow & systems"
+  }
+ ],
+ "article": {
+  "title": "The Life of an Imaging Study: From Order to Signed Report",
+  "dek": "Every 'the scan isn't in PACS' moment on a rotation is a break somewhere in a chain of systems, and knowing the chain tells you who to call.",
+  "sections": [
+   {
+    "heading": "Why the chain matters",
+    "markdown": "On a radiology rotation you will hear it daily: \"The CT was done an hour ago, but it isn't in PACS.\" The scan exists, and so does the patient, but somewhere between the order and the report, two computer systems failed to agree.\n\nAn imaging study passes through several systems, each with its own job (Figure 1):\n\n- The **EHR** (electronic health record), where the clinician places the order through **CPOE** (computerized provider order entry).\n- The **RIS** (radiology information system), which schedules and tracks exams and assigns each exam an **accession number**, a unique ID for that single exam.\n- The **modality**, the scanner itself (CT, MR, radiography, mammography).\n- The **PACS** (picture archiving and communication system), which stores images and displays them to radiologists.\n- The **reporting system**, where the radiologist dictates, and from which the signed report flows back to the EHR.\n\nIf you remember one idea, make it this: the accession number and the patient ID are the threads that tie these systems together. Most workflow failures are a thread that broke or never got tied.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Order (EHR/CPOE)",
+       "sub": "HL7 order message"
+      },
+      {
+       "label": "RIS",
+       "sub": "schedules, assigns accession"
+      },
+      {
+       "label": "Modality worklist",
+       "sub": "scanner pulls patient list"
+      },
+      {
+       "label": "Acquisition",
+       "sub": "images in DICOM"
+      },
+      {
+       "label": "PACS / archive",
+       "sub": "stores and displays"
+      },
+      {
+       "label": "Report",
+       "sub": "dictated and signed"
+      },
+      {
+       "label": "EHR",
+       "sub": "HL7 result message"
+      }
+     ],
+     "caption": "Figure 1. The main steps in the life of an imaging study and the main standard used at each handoff."
+    }
+   },
+   {
+    "heading": "The order: from EHR to RIS",
+    "markdown": "When a clinician orders \"CT abdomen and pelvis with contrast,\" the EHR sends a text message to the RIS using **HL7 version 2**, a decades-old messaging standard for healthcare. An HL7 v2 message is a set of lines called segments; each line starts with a three-letter label and splits into fields separated by the `|` character (Figure 2).\n\nYou do not need to memorize field positions. What matters is reading the story: the header says which system sent it and what kind of message it is (here, an order), the patient segment identifies the patient, and the order segments describe what was requested. When the RIS accepts the order, it creates the accession number. Later, the finished report travels back to the EHR as a result message. Newer interfaces may use **FHIR**, a web-based standard, but HL7 v2 still carries most hospital orders, and details vary by site and vendor.",
+    "figure": {
+     "type": "code",
+     "lang": "hl7",
+     "text": "MSH|^~\\&|EHR|GENHOSP|RIS|GENHOSP|202611270812||ORM^O01|MSG00417|P|2.3\nPID|1||4417203^^^GENHOSP^MR||SMITH^JOHN^A||19620314|M\nORC|NW|ORD55821\nOBR|1|ORD55821||CTAPC^CT ABDOMEN PELVIS W CONTRAST",
+     "caption": "Figure 2. A simplified HL7 v2 order message: header (MSH), patient (PID), new order (ORC with NW) and requested exam (OBR)."
+    }
+   },
+   {
+    "heading": "At the scanner: worklist and performed steps",
+    "markdown": "The technologist should not retype the patient's name. Instead, the scanner queries the RIS for its **modality worklist**, an electronic list of scheduled exams, using **DICOM** (Digital Imaging and Communications in Medicine), the standard that defines both image files and the network services between imaging devices. Choosing the patient from the worklist copies the name, patient ID and accession number straight into every image's **header**, the block of labeled data attached to each image.\n\nWhen the worklist is down and someone types the information by hand, a single transposed digit in the patient ID or a missing accession number means PACS cannot match the images to the order. The study lands in an exception queue, and it is the classic \"not in PACS\" scan.\n\nWhen the exam ends, the scanner can send a **Modality Performed Procedure Step (MPPS)** message telling the RIS the exam is complete and what was actually done (for example, contrast was planned but not given). Many sites have not enabled MPPS and rely on the technologist to mark the exam complete in the RIS.",
+    "figure": null
+   },
+   {
+    "heading": "Storage: PACS, storage commitment and the archive",
+    "markdown": "Images are sent from the scanner to PACS. Before the scanner deletes its local copy, it can use **storage commitment**, a DICOM request in which the archive confirms that it has safely stored specific images. Deleting before that confirmation risks losing a study if the transfer failed.\n\nHow big is a study? Worked example: a CT image of 512 x 512 pixels at 2 bytes per pixel is 512 x 512 x 2 = 524,288 bytes, or 0.5 MB. A 600-image chest-abdomen-pelvis CT is therefore about 600 x 0.5 = 300 MB before compression. Multiply that by the volume of a busy department and you see why long-term storage is planned carefully.\n\nMany health systems now separate viewing from storage with a **vendor neutral archive (VNA)**, an archive that keeps images in standard formats so departments can change viewers without migrating years of data. When a radiologist opens a study, a **hanging protocol**, a saved rule for how series and prior exams are arranged on the screens, lays out the images so comparisons are consistent.",
+    "figure": null
+   },
+   {
+    "heading": "The report and turnaround time",
+    "markdown": "The radiologist dictates, often with speech recognition. Many departments use **structured reporting**, templates with defined sections, and **common data elements (CDEs)**, standard named fields with allowed values (for example, nodule size in millimeters). CDEs let reports feed registries, quality programs and AI tools without guessing from free text.\n\nDepartments measure **turnaround time (TAT)** between time stamps in the RIS (Figure 3). Definitions vary, so always ask what the start and end events are. Worked example using completion-to-final as the definition: exam completed at 14:10, final report signed at 15:25 gives 75 minutes. Order-to-final for the same exam is 140 minutes, a very different number from the same data.\n\nDuring **downtime**, when the RIS, PACS or network is unavailable, departments switch to paper requisitions and manual entry. The main risk comes afterward: every study done during downtime must be reconciled to its correct patient and order.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Event",
+      "Time stamp",
+      "Interval from completion"
+     ],
+     "rows": [
+      [
+       "Order placed in EHR",
+       "13:05",
+       "65 minutes before"
+      ],
+      [
+       "Exam completed",
+       "14:10",
+       "0"
+      ],
+      [
+       "Preliminary report",
+       "14:40",
+       "30 minutes"
+      ],
+      [
+       "Final report signed",
+       "15:25",
+       "75 minutes"
+      ]
+     ],
+     "caption": "Figure 3. RIS time stamps for one CT exam; turnaround depends on which two events the department chooses."
+    }
+   }
+  ],
+  "keyPoints": [
+   "An imaging study moves through the EHR, RIS, scanner, PACS and reporting system, and each handoff can fail.",
+   "The accession number and patient ID tie the order, images and report together.",
+   "HL7 v2 messages carry orders and results between the EHR and RIS; DICOM carries images and scanner services.",
+   "Modality worklist prevents typing errors that create unmatched 'not in PACS' studies.",
+   "Storage commitment lets a scanner delete images only after the archive confirms it has them.",
+   "Structured reporting with common data elements turns report content into usable data.",
+   "Turnaround time is meaningful only when its start and end events are stated."
+  ],
+  "glossary": [
+   {
+    "term": "RIS",
+    "definition": "Radiology information system: schedules and tracks imaging exams and assigns accession numbers."
+   },
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system: stores imaging studies and displays them for interpretation."
+   },
+   {
+    "term": "Accession number",
+    "definition": "A unique identifier for a single imaging exam, used to link the order, images and report."
+   },
+   {
+    "term": "DICOM",
+    "definition": "The standard for medical image files and the network services between imaging devices and archives."
+   },
+   {
+    "term": "HL7 v2",
+    "definition": "A text messaging standard used to exchange orders, results and patient events between hospital systems."
+   },
+   {
+    "term": "Modality worklist",
+    "definition": "A DICOM service that gives the scanner the list of scheduled exams with patient identifiers from the RIS."
+   },
+   {
+    "term": "Vendor neutral archive",
+    "definition": "An enterprise image archive that stores data in standard formats independent of any one viewer."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A technologist typed a patient's details by hand during a worklist outage, and the scan is missing from the radiologist's list. What is the most likely reason?",
+    "a": "The typed patient ID or accession number does not match the order, so PACS could not link the study."
+   },
+   {
+    "q": "A scanner is set to delete studies once sending begins. Why is this unsafe, and what fixes it?",
+    "a": "A failed transfer would lose the study; storage commitment delays deletion until the archive confirms storage."
+   },
+   {
+    "q": "Exam completed at 09:20, preliminary report at 09:45, final at 10:35. What is completion-to-final turnaround?",
+    "a": "75 minutes, from 09:20 to 10:35."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard, NEMA PS3 (especially PS3.3 Information Object Definitions and PS3.4 Service Class Specifications)",
+   "HL7 Version 2.x Standard, Chapter 4: Order Entry",
+   "IHE Radiology Technical Framework: Scheduled Workflow (SWF.b) and Patient Information Reconciliation profiles",
+   "ACR-RSNA Common Data Elements library (RadElement.org)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "workflow",
+  "seed": 4161644416
+ }
+}
