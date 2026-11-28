@@ -2354,7 +2354,7 @@ function renderChrome() {
   if (sync) {
     const m = { loading: ["Loading…", "neutral", "Connecting to your saved progress."], cloud: ["Synced", "ok", "Progress is saved to your Claude account and follows you across devices."],
       local: ["This browser only", "warn", "Progress is saved in this browser only, because account storage isn't available in this view."], memory: ["Not saved", "bad", "Storage is unavailable here, so progress will be lost when you close the page."] }[Store.mode];
-    sync.textContent = m[0]; sync.className = "chip chip-" + m[1]; sync.title = Store.note || m[2];
+    sync.textContent = m[0]; sync.className = "chip chip-" + m[1]; sync.title = Store.note || m[2]; sync.style.display = Store.mode === "local" ? "none" : "";
   }
   if (cd) {
     if (S.profile.goalDate) { const n = daysBetween(S.today, S.profile.goalDate); cd.textContent = n > 0 ? `Goal in ${n} day${n === 1 ? "" : "s"}` : n === 0 ? "Goal day" : "Goal date passed"; }
