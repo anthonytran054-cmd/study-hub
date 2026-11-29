@@ -90,5 +90,23 @@
    "Evaluate iron deficiency anemia in a man or postmenopausal woman with bidirectional endoscopy.",
    "Identify eligibility for annual low-dose CT lung cancer screening using age, pack-years and years since quitting."
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "themeId": "neuro",
+  "themeName": "Neurology + Ethics",
+  "anchor": "acute ischemic stroke",
+  "objectives": [
+   "Correct hypothermia to a core temperature of at least 36°C before examining a patient for death by neurologic criteria.",
+   "Honor a designated health care agent's decision to withdraw life-sustaining treatment when it reflects the patient's documented wishes, despite another relative's objection.",
+   "Calculate positive predictive value from a 2×2 table and distinguish it from sensitivity, specificity and negative predictive value.",
+   "Explain how molecular mimicry between Campylobacter jejuni lipooligosaccharide and nerve gangliosides causes Guillain-Barré syndrome.",
+   "Lower blood pressure below 185/110 mm Hg with an IV agent such as labetalol before giving IV thrombolysis for acute ischemic stroke.",
+   "Give IV magnesium sulfate as the anticonvulsant of choice to prevent recurrent seizures in eclampsia.",
+   "Perform lumbar puncture when noncontrast CT is negative more than 6 hours after a thunderclap headache suspicious for subarachnoid hemorrhage.",
+   "Diagnose normal pressure hydrocephalus from gait apraxia, urinary incontinence and cognitive slowing with disproportionate ventriculomegaly on MRI.",
+   "Refer a patient with a recent TIA and ipsilateral 70% to 99% carotid stenosis for endarterectomy within 2 weeks.",
+   "Treat Guillain-Barré syndrome with IVIG or plasma exchange when the patient cannot walk unaided, and avoid corticosteroids."
+  ]
  }
 ]

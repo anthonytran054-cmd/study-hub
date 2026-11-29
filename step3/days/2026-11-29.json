@@ -1,0 +1,1309 @@
+{
+ "kind": "day",
+ "date": "2026-11-29",
+ "theme": {
+  "id": "neuro",
+  "name": "Neurology + Ethics"
+ },
+ "anchor": "acute ischemic stroke",
+ "source": "daily",
+ "createdAt": 1795932782231,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Ethics/Patient safety",
+   "task": "Next best step",
+   "topic": "Prerequisites for brain death determination",
+   "stem": "A 52-year-old man is in the neurologic ICU 2 days after a large left middle cerebral artery infarction complicated by malignant cerebral edema and transtentorial herniation. Repeat CT of the head shows extensive left hemispheric infarction with 14 mm of midline shift and effacement of the basal cisterns. Propofol was stopped 48 hours ago, and he has received no other sedatives, opioids or neuromuscular blockers. He is mechanically ventilated. Core (bladder) temperature is 35.1°C (95.2°F), pulse is 84/min, and blood pressure is 118/70 mm Hg on a low-dose norepinephrine infusion. SpO2 is 99%. He has no response to noxious stimuli in any extremity. Pupils are 6 mm, round and unreactive. Corneal, oculocephalic, cough and gag reflexes are absent. Serum sodium is 141 mEq/L, glucose is 138 mg/dL, and arterial PaCO2 is 40 mm Hg. His wife has been told that the team is concerned he may have died by neurologic criteria.",
+   "leadIn": "Which of the following is the most appropriate next step before completing the evaluation for death by neurologic criteria?",
+   "choices": [
+    {
+     "text": "Order four-vessel cerebral angiography",
+     "why": "Ancillary tests are reserved for when the examination or apnea test cannot be completed safely; they do not replace correcting reversible confounders."
+    },
+    {
+     "text": "Rewarm him to normothermia",
+     "why": "Hypothermia can depress brainstem function and must be corrected to a core temperature of at least 36°C before the clinical examination and apnea test."
+    },
+    {
+     "text": "Obtain written consent from his wife",
+     "why": "The 2023 consensus guideline does not require surrogate consent to evaluate for brain death, although the family should be informed and supported."
+    },
+    {
+     "text": "Obtain a routine electroencephalogram",
+     "why": "EEG is not an accepted ancillary test in adults under the 2023 guideline and would not address the hypothermia."
+    },
+    {
+     "text": "Proceed with the apnea test",
+     "why": "Apnea testing is performed only after all prerequisites, including normothermia, are met; doing it now could yield an invalid determination."
+    },
+    {
+     "text": "Discontinue the norepinephrine infusion",
+     "why": "Vasopressors are used to maintain the required blood pressure target; stopping it would create hypotension, another confounder."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Before death by neurologic criteria can be declared, there must be a known catastrophic, irreversible brain injury (massive MCA infarction with herniation on CT) and confounders must be excluded. He has had adequate time off a short-acting sedative, his sodium, glucose and PaCO2 are acceptable, and his blood pressure meets the target on vasopressor support. However, his core temperature of 35.1°C is below the guideline threshold of 36°C. Hypothermia can suppress brainstem reflexes and alter CO2 production during the apnea test, so he must be actively rewarmed before the examination and apnea test are completed. Consent is not required to perform the evaluation, and ancillary testing is used only when the examination cannot be completed.",
+   "objective": "Correct hypothermia to a core temperature of at least 36°C before examining a patient for death by neurologic criteria.",
+   "source": "AAN/AAP/CNS/SCCM Pediatric and Adult Brain Death/Death by Neurologic Criteria Determination Consensus Guideline, 2023"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Withdrawal of life-sustaining treatment by a designated surrogate",
+   "stem": "A 79-year-old woman has been in the ICU for 6 days after a basilar artery occlusion that caused extensive bilateral pontine and cerebellar infarction. She remains intubated and unresponsive except for intermittent vertical eye movements that are not reproducible on command. Temperature is 37.2°C (99°F), pulse is 76/min, respirations are 14/min on the ventilator, blood pressure is 132/74 mm Hg, and SpO2 is 97% on 30% FiO2. The neurology and critical care teams agree that she lacks decision-making capacity and that meaningful recovery of communication is very unlikely. Two years ago she executed a durable power of attorney for health care naming her husband, and a living will stating that she would not want prolonged mechanical ventilation if she were unlikely to regain the ability to communicate with her family. Her husband asks that she be extubated and kept comfortable. Her adult daughter, who arrived today, insists that 'everything be done' and says she will contact a lawyer if the ventilator is removed.",
+   "leadIn": "Which of the following is the most appropriate course of action?",
+   "choices": [
+    {
+     "text": "Continue ventilation until the family agrees",
+     "why": "Unanimous family agreement is not required when a legally designated agent is acting on the patient's documented wishes."
+    },
+    {
+     "text": "Arrange tracheostomy and gastrostomy",
+     "why": "Long-term life support contradicts her living will and her agent's decision."
+    },
+    {
+     "text": "Proceed with extubation and comfort care",
+     "why": "The designated agent's request matches her written wishes, so the team should honor it while meeting with the daughter and providing palliative symptom management."
+    },
+    {
+     "text": "Continue ventilation with a DNR order",
+     "why": "A DNR order addresses only CPR and would not honor her stated refusal of prolonged mechanical ventilation."
+    },
+    {
+     "text": "Defer to the daughter as next of kin",
+     "why": "A durable power of attorney takes priority over other relatives in the surrogate hierarchy."
+    },
+    {
+     "text": "Petition the court to appoint a guardian",
+     "why": "Court involvement is reserved for cases with no valid surrogate or a surrogate acting against the patient's known wishes."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The patient lacks capacity, so decisions fall to her surrogate. She named her husband as her durable power of attorney for health care, and she left a living will stating she would not want prolonged ventilation if she could not regain the ability to communicate, which is her projected outcome. Her husband's request is therefore an exercise of substituted judgment consistent with her own written wishes. Withdrawing life-sustaining treatment is ethically and legally equivalent to withholding it. The team should meet with the daughter to explain the plan and the patient's wishes, offer support (for example chaplaincy or palliative care), and then proceed with compassionate extubation with medications to relieve dyspnea and distress. A relative's disagreement or threat of litigation does not override a valid advance directive and designated agent.",
+   "objective": "Honor a designated health care agent's decision to withdraw life-sustaining treatment when it reflects the patient's documented wishes, despite another relative's objection.",
+   "source": "AMA Code of Medical Ethics, Opinions 2.1.2 (Decisions for Adult Patients Who Lack Capacity) and 5.3 (Withholding or Withdrawing Life-Sustaining Treatment)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Positive predictive value of a prehospital stroke scale",
+   "stem": "A regional emergency medical services agency studies a prehospital scale intended to identify large vessel occlusion (LVO) so that patients can be routed directly to thrombectomy-capable centers. Over 1 year, paramedics apply the scale to 400 consecutive adults with suspected acute stroke, and every patient then undergoes CT angiography at the receiving hospital. CT angiography confirms LVO in 100 patients. The scale was positive in 80 of the 100 patients with LVO and in 60 of the 300 patients without LVO.",
+   "leadIn": "In this population, what is the probability that a patient with a positive scale result has a large vessel occlusion?",
+   "choices": [
+    {
+     "text": "20%",
+     "why": "This is the false-negative rate (20 of 100 patients with LVO were missed), not the positive predictive value."
+    },
+    {
+     "text": "92%",
+     "why": "This is the negative predictive value, 240 / (240 + 20)."
+    },
+    {
+     "text": "35%",
+     "why": "This is the proportion of all patients who screened positive (140 of 400)."
+    },
+    {
+     "text": "80%",
+     "why": "This is both the sensitivity (80/100) and the specificity (240/300), neither of which answers the question asked."
+    },
+    {
+     "text": "57%",
+     "why": "PPV = true positives / all positives = 80 / (80 + 60) = 57%."
+    },
+    {
+     "text": "43%",
+     "why": "This is the proportion of positive results that were false positives (60 of 140), which is 1 minus the PPV."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The question asks for the probability of disease given a positive test, which is the positive predictive value. Building the 2×2 table: true positives = 80, false negatives = 20, false positives = 60, true negatives = 240. PPV = 80 / (80 + 60) = 80/140 ≈ 57%. Sensitivity (80/100) and specificity (240/300) are both 80%, but PPV also depends on prevalence, which here is 100/400 = 25%. Because most patients with suspected stroke do not have LVO, a scale with good sensitivity and specificity still produces many false positives.",
+   "objective": "Calculate positive predictive value from a 2×2 table and distinguish it from sensitivity, specificity and negative predictive value.",
+   "source": "Standard diagnostic test accuracy definitions (2×2 table); no clinical guideline numbers used"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Molecular mimicry in Guillain-Barré syndrome",
+   "stem": "A 28-year-old man comes to the emergency department because of 4 days of progressive weakness that began in his feet and now involves his hands. Three weeks ago he had 5 days of fever, abdominal cramps and bloody diarrhea after eating undercooked chicken at a barbecue; it resolved without treatment. Temperature is 37.0°C (98.6°F), pulse is 96/min, respirations are 16/min, blood pressure is 128/80 mm Hg, and SpO2 is 98% on room air. Strength is 3/5 in the ankle dorsiflexors and hip flexors and 4/5 in the hand intrinsics. Deep tendon reflexes are absent throughout. Sensation is mildly decreased in the feet. Pupils are reactive and extraocular movements are full. Cerebrospinal fluid shows a protein of 95 mg/dL and 2 leukocytes/mm3. Nerve conduction studies show reduced motor amplitudes without conduction block.",
+   "leadIn": "Which of the following best explains the pathogenesis of this patient's condition?",
+   "choices": [
+    {
+     "text": "Toxin blocking inhibitory neurotransmitter release",
+     "why": "This is tetanus, which causes rigidity and spasms rather than flaccid weakness."
+    },
+    {
+     "text": "Antibodies against postsynaptic acetylcholine receptors",
+     "why": "This is myasthenia gravis, which causes fatigable weakness with preserved reflexes and normal CSF."
+    },
+    {
+     "text": "Antibodies against presynaptic calcium channels",
+     "why": "This is Lambert-Eaton syndrome, which causes proximal weakness that improves with repeated effort and autonomic symptoms."
+    },
+    {
+     "text": "Direct viral infection of anterior horn cells",
+     "why": "This describes poliovirus or acute flaccid myelitis, which causes asymmetric weakness with CSF pleocytosis."
+    },
+    {
+     "text": "Cross-reactive antibodies against nerve gangliosides",
+     "why": "Antibodies to Campylobacter jejuni lipooligosaccharide cross-react with peripheral nerve gangliosides such as GM1 (molecular mimicry)."
+    },
+    {
+     "text": "Toxin blocking presynaptic acetylcholine release",
+     "why": "This is botulism, which causes descending weakness with early cranial nerve and pupillary involvement."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Ascending symmetric weakness with areflexia weeks after a diarrheal illness from undercooked poultry, together with albuminocytologic dissociation in the CSF (high protein, normal cell count), indicates Guillain-Barré syndrome. Campylobacter jejuni is the most commonly identified antecedent infection. Its lipooligosaccharide resembles peripheral nerve gangliosides, so the antibodies the host makes against the bacterium also bind the nerve (molecular mimicry), activating complement and injuring the axolemma or myelin. Reduced motor amplitudes without conduction block fit the axonal motor variant that is especially linked to C. jejuni and anti-GM1 or anti-GD1a antibodies.",
+   "objective": "Explain how molecular mimicry between Campylobacter jejuni lipooligosaccharide and nerve gangliosides causes Guillain-Barré syndrome.",
+   "source": "European Academy of Neurology/Peripheral Nerve Society Guideline on Diagnosis and Treatment of Guillain-Barré Syndrome, 2023"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Blood pressure before IV thrombolysis",
+   "stem": "A 67-year-old woman is brought to the emergency department 80 minutes after her husband saw her suddenly develop left arm and leg weakness and slurred speech while gardening. She has hypertension and type 2 diabetes mellitus treated with amlodipine and metformin. She takes no anticoagulants and has had no recent surgery, bleeding or prior stroke. Temperature is 36.9°C (98.4°F), pulse is 92/min and regular, respirations are 16/min, blood pressure is 198/112 mm Hg on two measurements 5 minutes apart, and SpO2 is 97% on room air. She has dysarthria, left facial droop, a left pronator drift and left leg weakness; NIH Stroke Scale score is 8. Fingerstick glucose is 146 mg/dL. Noncontrast CT of the head shows no hemorrhage and no early ischemic changes. CT angiography shows no large vessel occlusion. Platelet count and INR are pending; the stroke team plans IV thrombolysis.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Begin an intravenous heparin infusion",
+     "why": "Urgent anticoagulation does not improve outcomes in acute ischemic stroke and increases hemorrhage risk."
+    },
+    {
+     "text": "Administer intravenous thrombolysis now",
+     "why": "Thrombolysis is contraindicated until blood pressure is below 185/110 mm Hg because uncontrolled hypertension raises the risk of hemorrhage."
+    },
+    {
+     "text": "Defer blood pressure treatment for 24 hours",
+     "why": "Permissive hypertension applies to patients who are not receiving reperfusion therapy; this patient is a thrombolysis candidate."
+    },
+    {
+     "text": "Administer oral aspirin 325 mg",
+     "why": "Aspirin should be held for 24 hours after thrombolysis; it does not address the blood pressure barrier to reperfusion."
+    },
+    {
+     "text": "Administer sublingual nifedipine",
+     "why": "Sublingual nifedipine causes abrupt, unpredictable drops in blood pressure that can worsen cerebral ischemia."
+    },
+    {
+     "text": "Administer intravenous labetalol",
+     "why": "Blood pressure must be lowered to below 185/110 mm Hg before thrombolysis, and IV labetalol is a recommended first-line agent."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "She has a disabling acute ischemic stroke within the 4.5-hour window (witnessed onset 80 minutes ago), no hemorrhage on CT and no known contraindication, so she is a candidate for IV thrombolysis. Her blood pressure of 198/112 mm Hg, confirmed on repeat measurement, exceeds the threshold of 185/110 mm Hg that must be met before thrombolysis. IV labetalol (or a nicardipine or clevidipine infusion) should be given promptly; once the pressure is below 185/110 mm Hg, thrombolysis can proceed, and pressure is then kept below 180/105 mm Hg for 24 hours. Treatment should not wait for the platelet count or INR in a patient with no reason to suspect an abnormality.",
+   "objective": "Lower blood pressure below 185/110 mm Hg with an IV agent such as labetalol before giving IV thrombolysis for acute ischemic stroke.",
+   "source": "AHA/ASA Guidelines for the Early Management of Patients With Acute Ischemic Stroke, 2019 update"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Pharmacotherapy",
+   "topic": "Seizure prophylaxis in eclampsia",
+   "stem": "A 24-year-old primigravid woman at 35 weeks' gestation is brought to the labor and delivery unit after a generalized tonic-clonic seizure at home that lasted about 1 minute. For 2 days she has had a persistent frontal headache and blurred vision. Her prenatal course had been uncomplicated, and she has no history of seizures. She is now drowsy but arousable and oriented to person. Temperature is 37.0°C (98.6°F), pulse is 104/min, respirations are 18/min, blood pressure is 168/112 mm Hg, and SpO2 is 97% on room air. There is 2+ pitting edema of the legs, and patellar reflexes are 3+ bilaterally. Urine dipstick shows 3+ protein. Fetal heart rate tracing shows a baseline of 150/min with moderate variability. Platelet count is 142,000/mm3, AST is 48 U/L, and creatinine is 0.9 mg/dL.",
+   "leadIn": "Which of the following is the most appropriate medication to prevent further seizures?",
+   "choices": [
+    {
+     "text": "Intravenous valproate",
+     "why": "Valproate is not used for eclampsia and carries fetal risks."
+    },
+    {
+     "text": "Intravenous lorazepam",
+     "why": "Benzodiazepines are reserved for seizures that persist despite magnesium; they are less effective at preventing recurrence and add respiratory depression."
+    },
+    {
+     "text": "Intravenous levetiracetam",
+     "why": "Levetiracetam is not a recommended first-line agent for eclampsia; magnesium is superior."
+    },
+    {
+     "text": "Intravenous magnesium sulfate",
+     "why": "Magnesium sulfate is the drug of choice for treating eclamptic seizures and preventing recurrence."
+    },
+    {
+     "text": "Intravenous phenobarbital loading dose",
+     "why": "Phenobarbital is not first-line for eclampsia and causes maternal and neonatal sedation."
+    },
+    {
+     "text": "Intravenous fosphenytoin",
+     "why": "Phenytoin is inferior to magnesium sulfate for preventing recurrent eclamptic seizures."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A new-onset generalized seizure in a pregnant woman after 20 weeks with severe-range blood pressure (168/112 mm Hg), proteinuria, headache, visual symptoms and hyperreflexia is eclampsia. Magnesium sulfate, given as an IV loading dose followed by a maintenance infusion, is the first-line agent to prevent recurrent seizures and is superior to phenytoin and diazepam. She also needs prompt treatment of severe-range blood pressure (for example IV labetalol or hydralazine), maternal and fetal stabilization, and delivery after stabilization. While on magnesium, monitor reflexes, respirations and urine output for toxicity, especially if renal function is impaired.",
+   "objective": "Give IV magnesium sulfate as the anticonvulsant of choice to prevent recurrent seizures in eclampsia.",
+   "source": "ACOG Practice Bulletin No. 222, Gestational Hypertension and Preeclampsia, 2020"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Suspected subarachnoid hemorrhage with negative late CT",
+   "stem": "A 44-year-old man comes to the emergency department because of a severe headache that began 9 hours ago while he was lifting weights. The pain reached maximal intensity within a minute, and he describes it as the worst headache of his life. He vomited twice. He has occasional tension-type headaches that are never this severe. He smokes half a pack of cigarettes daily. Temperature is 37.1°C (98.8°F), pulse is 88/min, respirations are 16/min, blood pressure is 154/92 mm Hg, and SpO2 is 99% on room air. He is alert and oriented, with mild discomfort on neck flexion. Pupils are equal and reactive, fundi are normal, and there are no focal neurologic deficits. Noncontrast CT of the head, performed 9 hours after headache onset and read by a neuroradiologist, shows no abnormality. His headache has improved slightly after IV metoclopramide.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Measure erythrocyte sedimentation rate",
+     "why": "ESR screens for giant cell arteritis, which is unlikely at age 44 with abrupt-onset headache."
+    },
+    {
+     "text": "Obtain an electroencephalogram",
+     "why": "EEG evaluates seizures and does not detect subarachnoid blood."
+    },
+    {
+     "text": "Repeat noncontrast CT in 24 hours",
+     "why": "CT sensitivity for subarachnoid blood falls further over time, so delayed repeat CT is less useful than immediate CSF analysis."
+    },
+    {
+     "text": "Perform lumbar puncture",
+     "why": "When CT is negative more than 6 hours after a thunderclap headache, CSF analysis for xanthochromia and red blood cells is needed to exclude subarachnoid hemorrhage."
+    },
+    {
+     "text": "Obtain carotid duplex ultrasonography",
+     "why": "Carotid duplex evaluates extracranial stenosis and does not assess intracranial hemorrhage or aneurysm."
+    },
+    {
+     "text": "Discharge home with oral naproxen",
+     "why": "Discharge without further testing risks missing a sentinel aneurysmal bleed, which carries high rebleeding risk."
+    },
+    {
+     "text": "Administer subcutaneous sumatriptan",
+     "why": "Triptans are vasoconstrictors and are inappropriate before subarachnoid hemorrhage is excluded."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A thunderclap headache (maximal within a minute, during exertion, 'worst of life') with vomiting and meningismus must be evaluated for aneurysmal subarachnoid hemorrhage. Noncontrast CT is highly sensitive only within about 6 hours of onset; his CT was performed 9 hours after onset, so a normal scan does not exclude SAH. The next step is lumbar puncture, looking for xanthochromia and red blood cells that do not clear across tubes. CT angiography is an alternative in some protocols, and either positive result leads to vascular imaging and neurosurgical consultation.",
+   "objective": "Perform lumbar puncture when noncontrast CT is negative more than 6 hours after a thunderclap headache suspicious for subarachnoid hemorrhage.",
+   "source": "AHA/ASA Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage, 2023; ACEP Clinical Policy on Acute Headache, 2019"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Normal pressure hydrocephalus",
+   "stem": "A 74-year-old man is brought to the office by his daughter because of 1 year of progressive difficulty walking. He takes short steps, has trouble starting to walk and turning, and has fallen twice. Over the past 6 months he has developed urinary urgency with occasional incontinence, and his daughter says he has become slower in conversation and less attentive, although he still manages his finances. He has hypertension controlled with lisinopril. He has no tremor, visual hallucinations or fluctuations in alertness. Temperature is 36.8°C (98.2°F), pulse is 72/min, and blood pressure is 134/80 mm Hg without orthostatic change. He walks with a wide-based, short-stepped gait in which his feet appear to stick to the floor; arm swing is preserved. There is no rigidity, resting tremor or limb weakness. He recalls 2 of 3 words at 5 minutes. MRI of the brain shows enlargement of the lateral ventricles out of proportion to sulcal widening, with no infarcts and minimal white matter change. Serum vitamin B12 and TSH are normal.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Frontotemporal dementia",
+     "why": "FTD presents with early personality change, disinhibition or language decline and frontal or temporal atrophy."
+    },
+    {
+     "text": "Normal pressure hydrocephalus",
+     "why": "Gait apraxia, urinary incontinence and cognitive slowing with ventriculomegaly out of proportion to atrophy is the classic presentation."
+    },
+    {
+     "text": "Vascular dementia",
+     "why": "Vascular dementia can cause gait and urinary symptoms but requires infarcts or extensive white matter disease on MRI."
+    },
+    {
+     "text": "Dementia with Lewy bodies",
+     "why": "This causes fluctuating cognition, visual hallucinations and parkinsonism, none of which he has."
+    },
+    {
+     "text": "Parkinson disease",
+     "why": "Parkinson disease causes rigidity, resting tremor, bradykinesia and reduced arm swing, which are absent here."
+    },
+    {
+     "text": "Progressive supranuclear palsy",
+     "why": "PSP causes early backward falls, axial rigidity and vertical gaze palsy with midbrain atrophy, not ventriculomegaly or incontinence early."
+    },
+    {
+     "text": "Alzheimer disease",
+     "why": "Alzheimer disease begins with prominent memory loss; gait and continence are typically preserved until late stages."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This patient has the triad of normal pressure hydrocephalus: a magnetic, wide-based, short-stepped gait that appeared first, urinary urgency and incontinence, and subcortical cognitive slowing with inattention. MRI shows ventriculomegaly out of proportion to sulcal enlargement without infarcts, which argues against vascular dementia. The absence of rigidity, tremor and reduced arm swing argues against Parkinson disease, and the lack of hallucinations or fluctuations argues against Lewy body dementia. The next steps are a high-volume lumbar tap test or external lumbar drainage to predict response to ventriculoperitoneal shunting, which most often improves gait.",
+   "objective": "Diagnose normal pressure hydrocephalus from gait apraxia, urinary incontinence and cognitive slowing with disproportionate ventriculomegaly on MRI.",
+   "source": "Guidelines for the Diagnosis and Management of Idiopathic Normal-Pressure Hydrocephalus (Relkin et al., Neurosurgery, 2005)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Surgery",
+   "task": "Screening/Prevention",
+   "topic": "Symptomatic severe carotid stenosis",
+   "stem": "A 69-year-old man comes to the office 5 days after a 20-minute episode of right hand weakness and difficulty finding words that resolved completely. He went to an urgent care center at the time, where he was started on aspirin and atorvastatin. He has hypertension and a 45-pack-year smoking history; he quit 2 years ago. He walks 2 miles daily without chest pain. Temperature is 36.7°C (98.1°F), pulse is 70/min and regular, respirations are 14/min, blood pressure is 138/84 mm Hg, and SpO2 is 98% on room air. There is a bruit over the left carotid artery. Neurologic examination is normal. MRI of the brain shows no infarction. Carotid duplex ultrasonography, confirmed by CT angiography, shows 80% stenosis of the left internal carotid artery and 30% stenosis of the right. ECG shows normal sinus rhythm. The vascular surgeon judges his operative risk to be low.",
+   "leadIn": "In addition to continued medical therapy, which of the following is the most appropriate intervention to reduce his risk of stroke?",
+   "choices": [
+    {
+     "text": "Right carotid endarterectomy",
+     "why": "The right carotid is not symptomatic and has only 30% stenosis."
+    },
+    {
+     "text": "Repeat carotid duplex in 6 months",
+     "why": "Surveillance alone forgoes revascularization during the period of highest early recurrence risk."
+    },
+    {
+     "text": "Left carotid endarterectomy",
+     "why": "Endarterectomy within 2 weeks is recommended for a recent TIA with ipsilateral 70% to 99% stenosis in a patient with low surgical risk."
+    },
+    {
+     "text": "Bilateral carotid artery stenting",
+     "why": "There is no indication to treat the asymptomatic, mildly stenotic right carotid."
+    },
+    {
+     "text": "Vertebral artery angioplasty",
+     "why": "His symptoms localize to the left anterior circulation, not the posterior circulation."
+    },
+    {
+     "text": "Long-term warfarin anticoagulation",
+     "why": "Anticoagulation is not indicated for atherosclerotic carotid disease in sinus rhythm and adds bleeding risk."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "His transient right hand weakness and word-finding difficulty localize to the left hemisphere, making his 80% left internal carotid stenosis symptomatic. For a TIA or nondisabling stroke with ipsilateral 70% to 99% stenosis and low perioperative risk, carotid endarterectomy is recommended in addition to antiplatelet therapy, statin and risk-factor control, and it should be performed within 2 weeks of the event because the risk of recurrent stroke is highest early. Carotid stenting is an alternative in selected patients at high surgical risk, but there is no reason to treat the asymptomatic right side.",
+   "objective": "Refer a patient with a recent TIA and ipsilateral 70% to 99% carotid stenosis for endarterectomy within 2 weeks.",
+   "source": "AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack, 2021"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Immunotherapy for Guillain-Barré syndrome",
+   "stem": "A 34-year-old woman is admitted to the hospital because of 5 days of progressive weakness and tingling that began in her feet and now involves her hands. Two weeks ago she had an upper respiratory infection. She can no longer walk without assistance. She has no difficulty swallowing or breathing. Temperature is 37.0°C (98.6°F), pulse is 90/min, respirations are 16/min, blood pressure is 124/78 mm Hg without orthostatic change, and SpO2 is 98% on room air. Strength is 3/5 in the hip flexors and ankle dorsiflexors and 4/5 in the arms. Deep tendon reflexes are absent. Vibration sense is reduced at the toes. There is no sensory level. Forced vital capacity is 2.7 L (about 40 mL/kg) and unchanged over 12 hours. MRI of the spine is normal. Cerebrospinal fluid shows a protein of 110 mg/dL, glucose of 62 mg/dL and 1 leukocyte/mm3. Nerve conduction studies show prolonged distal latencies and conduction block consistent with demyelination.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous methylprednisolone",
+     "why": "Corticosteroids, alone or added to IVIG, do not improve outcomes in GBS."
+    },
+    {
+     "text": "Supportive care and observation",
+     "why": "Observation alone is reasonable only for mild disease in which the patient can still walk independently."
+    },
+    {
+     "text": "Intravenous rituximab",
+     "why": "Rituximab is not a treatment for GBS."
+    },
+    {
+     "text": "Oral pyridostigmine",
+     "why": "Cholinesterase inhibitors treat myasthenia gravis, not demyelinating neuropathy."
+    },
+    {
+     "text": "Intravenous immune globulin",
+     "why": "IVIG (or plasma exchange) started within 2 weeks of onset hastens recovery in patients with GBS who cannot walk unaided."
+    },
+    {
+     "text": "Oral prednisone taper",
+     "why": "Oral corticosteroids are ineffective in GBS and may delay recovery."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Rapidly progressive, symmetric ascending weakness with areflexia after a viral illness, albuminocytologic dissociation (CSF protein 110 mg/dL with 1 cell) and demyelinating nerve conduction findings establish Guillain-Barré syndrome. Because she can no longer walk unaided and is within 2 weeks of onset, she should receive immunotherapy with IVIG or plasma exchange, which are equally effective; IVIG is often chosen for ease of administration. Corticosteroids are not effective. She should also be monitored closely with serial vital capacity and negative inspiratory force, telemetry for dysautonomia, and venous thromboembolism prophylaxis.",
+   "objective": "Treat Guillain-Barré syndrome with IVIG or plasma exchange when the patient cannot walk unaided, and avoid corticosteroids.",
+   "source": "AAN Practice Parameter: Immunotherapy for Guillain-Barré Syndrome, 2003 (reaffirmed); EAN/PNS Guideline on Guillain-Barré Syndrome, 2023"
+  }
+ ],
+ "article": {
+  "title": "Acute Ischemic Stroke: The First Hours, Step by Step",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Acute ischemic stroke is a sudden focal neurologic deficit that fits a vascular territory. The single most important historical fact is the **last known well time**: the last moment the patient was seen at their neurologic baseline. A patient who wakes with symptoms was last known well when they went to sleep, not when they woke up.\n\nTypical syndromes:\n- **Left MCA:** right face and arm more than leg weakness, right sensory loss, aphasia, left gaze deviation.\n- **Right MCA:** left face and arm weakness, left hemineglect, right gaze deviation.\n- **ACA:** contralateral leg more than arm weakness, abulia.\n- **Posterior circulation:** vertigo, diplopia, dysarthria, ataxia, crossed signs, visual field loss or decreased consciousness.\n- **Lacunar:** pure motor or pure sensory deficits without cortical signs such as aphasia or neglect.\n\nStroke mimics include hypoglycemia, seizure with postictal (Todd) paralysis, complicated migraine, conversion disorder, and intracranial mass or hemorrhage. Hemorrhage cannot be excluded clinically, which is why imaging comes before any antithrombotic drug.\n\nThe NIH Stroke Scale (NIHSS) quantifies severity and is repeated to track change. Cortical signs, gaze deviation and a high NIHSS raise suspicion for a large vessel occlusion (LVO)."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Stabilize and time-stamp.** Assess airway, breathing and circulation; establish last known well; activate the stroke team.\n2. **Check fingerstick glucose** before anything else; it is the only lab required before thrombolysis in most patients.\n3. **Noncontrast CT of the head** immediately to exclude hemorrhage. Early ischemic changes are often subtle or absent.\n4. **CT angiography of the head and neck** in patients who may be thrombectomy candidates, without waiting for creatinine.\n5. **Decide on IV thrombolysis** if within 4.5 hours of last known well with a disabling deficit and no contraindication. Do not delay for the platelet count or INR unless a coagulopathy or anticoagulant use is suspected.\n6. **Decide on thrombectomy** for an LVO of the internal carotid or proximal MCA. Within 6 hours, CT and CTA usually suffice; from 6 to 24 hours, perfusion imaging or MRI is used to show a small core with salvageable tissue.\n7. **Send other studies in parallel:** CBC, electrolytes, renal function, coagulation studies, troponin and ECG. They should not delay reperfusion.\n8. **Later etiologic workup:** echocardiography, cardiac rhythm monitoring for atrial fibrillation, carotid imaging, lipid panel and hemoglobin A1c."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Reperfusion is time-critical.** The goal is a door-to-needle time of 60 minutes or less.\n\n**Blood pressure.**\n- Before thrombolysis, BP must be below 185/110 mm Hg; use IV labetalol, nicardipine or clevidipine.\n- After thrombolysis, keep BP below 180/105 mm Hg for 24 hours with frequent neurologic checks.\n- If no reperfusion therapy is given, allow permissive hypertension and treat only very high pressures, because lowering pressure can extend the ischemic penumbra.\n\n**IV thrombolysis.** Alteplase or tenecteplase are options within 4.5 hours. Key contraindications include any intracranial hemorrhage on CT, a recent ischemic stroke or serious head trauma, recent intracranial or spinal surgery, active internal bleeding, therapeutic anticoagulation, and BP that cannot be brought below 185/110 mm Hg. Watch for angioedema and for sudden headache, vomiting or neurologic decline, which suggest hemorrhage: stop the infusion and obtain an emergent CT.\n\n**Mechanical thrombectomy.** For an anterior circulation LVO, thrombectomy is given in addition to thrombolysis when the patient is eligible for both. Do not wait to see whether the thrombolytic works.\n\n**Antithrombotics.**\n- No reperfusion: aspirin within 24 to 48 hours.\n- After thrombolysis: hold antiplatelets and anticoagulants for 24 hours, until follow-up imaging excludes hemorrhage.\n- Minor stroke or high-risk TIA: short-term dual antiplatelet therapy with aspirin and clopidogrel, then a single agent.\n- Urgent full-dose heparin does not improve outcomes and increases bleeding.\n\n**Supportive care.** Keep the patient NPO until a swallow screen is passed. Give oxygen only if SpO2 is 94% or less. Treat fever and hyperglycemia, and correct hypoglycemia. Use intermittent pneumatic compression for VTE prophylaxis in immobile patients, and avoid indwelling urinary catheters where possible.\n\n**Malignant MCA infarction.** Large hemispheric infarcts can swell over 2 to 5 days. Decompressive hemicraniectomy in selected patients reduces mortality but often leaves survivors with severe disability. That trade-off should be discussed openly with the patient or surrogate, which leads into goals-of-care and, for some families, withdrawal of life-sustaining treatment or eventual evaluation for death by neurologic criteria."
+   },
+   {
+    "heading": "Secondary prevention",
+    "markdown": "- **Atrial fibrillation:** long-term oral anticoagulation, with a DOAC preferred over warfarin for nonvalvular AF. Timing after the stroke depends on infarct size and hemorrhage risk.\n- **Symptomatic carotid stenosis of 70% to 99%:** carotid endarterectomy, ideally within 2 weeks.\n- **High-intensity statin** for atherosclerotic stroke, plus blood pressure control, diabetes management, smoking cessation and physical activity.\n- **Cryptogenic stroke:** prolonged cardiac rhythm monitoring to look for paroxysmal atrial fibrillation."
+   }
+  ],
+  "traps": [
+   "A patient who wakes up with deficits was last known well at bedtime, not at the time of waking.",
+   "Check fingerstick glucose before calling a deficit a stroke; hypoglycemia is a common mimic.",
+   "Do not wait for platelet count or INR before thrombolysis unless a coagulopathy or anticoagulant use is suspected.",
+   "Blood pressure must be below 185/110 mm Hg before thrombolysis, but without reperfusion therapy the right answer is usually permissive hypertension.",
+   "Eligible patients with a large vessel occlusion get both IV thrombolysis and thrombectomy; do not wait to see if the thrombolytic works.",
+   "Hold aspirin and all anticoagulants for 24 hours after thrombolysis.",
+   "Sudden headache, vomiting or neurologic decline during thrombolysis means stop the infusion and obtain an emergent CT.",
+   "A swallow screen comes before any oral medication, including aspirin."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Scenario",
+    "Key action",
+    "Pitfall to avoid"
+   ],
+   "rows": [
+    [
+     "Onset within 4.5 h, disabling deficit, CT without hemorrhage",
+     "IV thrombolysis after BP is below 185/110 mm Hg",
+     "Delaying for nonessential labs"
+    ],
+    [
+     "Proximal anterior circulation LVO",
+     "Mechanical thrombectomy, plus thrombolysis if eligible",
+     "Waiting to see if the thrombolytic works"
+    ],
+    [
+     "Not a reperfusion candidate",
+     "Aspirin within 24-48 h; permissive hypertension",
+     "Aggressive BP lowering"
+    ],
+    [
+     "After thrombolysis",
+     "BP below 180/105 mm Hg, neuro checks, imaging at 24 h",
+     "Giving antiplatelets or heparin within 24 h"
+    ],
+    [
+     "Minor stroke or high-risk TIA",
+     "Short-course aspirin plus clopidogrel",
+     "Long-term dual antiplatelet therapy"
+    ],
+    [
+     "New atrial fibrillation",
+     "Oral anticoagulation, timed to infarct size",
+     "Urgent IV heparin"
+    ],
+    [
+     "Symptomatic 70-99% carotid stenosis",
+     "Carotid endarterectomy within 2 weeks",
+     "Surveillance imaging alone"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 72-year-old woman has aphasia and right hemiparesis that began 2 hours ago. CT shows no hemorrhage. BP is 202/115 mm Hg. What should be done first?",
+    "a": "Give IV labetalol or nicardipine to bring BP below 185/110 mm Hg; thrombolysis cannot be given until it is."
+   },
+   {
+    "q": "A man woke at 07:00 with left hemiparesis; he was normal at 23:00 the night before. CTA shows a right M1 occlusion. Is he too late for any reperfusion therapy?",
+    "a": "No; he is outside the standard 4.5-hour thrombolysis window by last known well, but he may qualify for thrombectomy up to 24 hours if perfusion imaging shows salvageable tissue."
+   },
+   {
+    "q": "Thirty minutes into an alteplase infusion, a patient develops a severe headache and vomits. What is the next step?",
+    "a": "Stop the infusion and obtain an emergent noncontrast CT; suspect symptomatic intracranial hemorrhage."
+   }
+  ],
+  "guidelines": [
+   "AHA/ASA Guidelines for the Early Management of Patients With Acute Ischemic Stroke, 2019 update",
+   "AHA/ASA Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack, 2021",
+   "AAN/AAP/CNS/SCCM Brain Death/Death by Neurologic Criteria Determination Consensus Guideline, 2023"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Sudden weakness and trouble speaking in a 66-year-old man",
+  "patient": {
+   "age": 66,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "10:40",
+  "chiefComplaint": "Sudden right-sided weakness and difficulty speaking",
+  "history": "A 66-year-old right-handed man is brought by ambulance after his wife saw him suddenly drop his coffee cup and slump to the right at the breakfast table at 09:30; he was talking normally at 09:25. Since then he has been unable to move his right arm well and his speech is garbled; he seems to understand some simple commands. EMS fingerstick glucose was 131 mg/dL and they pre-notified the stroke team. No headache, seizure activity, head trauma or vomiting. Past history: hypertension (stopped lisinopril on his own 3 months ago), hyperlipidemia (never treated), no known heart disease. No prior stroke, intracranial hemorrhage, gastrointestinal bleeding, recent surgery or recent arterial puncture. Medications: none. He takes no anticoagulants or antiplatelet drugs. Allergies: none known. Social: smokes 1 pack per day for 40 years; drinks 2 beers on weekends; no drug use. Retired electrician, lives with his wife. Family: father had a stroke in his 70s. He has no advance directive and has never named a health care agent.",
+  "exam": {
+   "General": "Awake, alert, in no respiratory distress; weight 84 kg.",
+   "HEENT": "Normocephalic, no signs of trauma. Moist mucous membranes.",
+   "Neck": "Supple. No carotid bruits.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Irregularly irregular rhythm, rate about 90/min. No murmurs.",
+   "Abdomen": "Soft, nontender, nondistended.",
+   "Extremities": "No edema. Radial and pedal pulses intact and symmetric.",
+   "Neuro": "Nonfluent aphasia with partial comprehension; follows one-step midline commands. Forced left gaze deviation that does not cross midline. Right lower facial droop. Right arm drifts to the bed within 10 seconds (no effort against gravity); right leg drifts but has some effort against gravity. Decreased sensation to pinprick on the right face and arm. NIH Stroke Scale score 17.",
+   "Skin": "No petechiae, bruising or rash.",
+   "Genitourinary/Pelvic": "Deferred.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Appears frustrated by his speech difficulty; cooperative."
+  },
+  "trueDiagnosis": "Acute ischemic stroke from cardioembolic left middle cerebral artery (M1) occlusion due to newly recognized atrial fibrillation",
+  "states": {
+   "baseline": {
+    "label": "Acute left MCA syndrome",
+    "status": "He is still aphasic with a dense right arm weakness and looks toward the left.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 92,
+     "sbp": 194,
+     "dbp": 108,
+     "rr": 16,
+     "temp": 36.8,
+     "spo2": 97
+    }
+   },
+   "improved": {
+    "label": "Reperfused",
+    "status": "His speech is much clearer and he can now lift his right arm off the bed.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Mild word-finding difficulty, follows complex commands. Gaze is conjugate. Mild right facial droop. Right arm drifts but does not hit the bed; right leg has no drift. NIH Stroke Scale score 5."
+    },
+    "vitals": {
+     "hr": 84,
+     "sbp": 162,
+     "dbp": 88,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Infarct progression",
+    "status": "He is more drowsy and no longer moving his right side at all.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Drowsy, arouses to voice. Global aphasia. Forced left gaze deviation. Dense right hemiplegia and hemisensory loss. NIH Stroke Scale score 22."
+    },
+    "vitals": {
+     "hr": 98,
+     "sbp": 188,
+     "dbp": 104,
+     "rr": 18,
+     "temp": 37.1,
+     "spo2": 96
+    }
+   },
+   "critical": {
+    "label": "Malignant cerebral edema",
+    "status": "He is hard to wake and his left pupil is bigger than the right.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Responds only to pain with extension on the left. Left pupil 6 mm and sluggish, right 3 mm and reactive. Right hemiplegia."
+    },
+    "vitals": {
+     "hr": 58,
+     "sbp": 196,
+     "dbp": 92,
+     "rr": 10,
+     "temp": 37.4,
+     "spo2": 93
+    }
+   },
+   "hemorrhage": {
+    "label": "Intracranial hemorrhage",
+    "status": "He suddenly vomited, complains of headache with gestures and is much harder to arouse.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Stuporous, localizes to pain with the left arm only. Left pupil 5 mm and sluggish. Dense right hemiplegia."
+    },
+    "vitals": {
+     "hr": 64,
+     "sbp": 210,
+     "dbp": 112,
+     "rr": 12,
+     "temp": 37,
+     "spo2": 94
+    }
+   },
+   "death": {
+    "label": "Cardiac arrest",
+    "status": "He is pulseless and apneic after transtentorial herniation.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37.2,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 150,
+    "unless": [
+     "thrombectomy"
+    ],
+    "toState": "worse",
+    "message": "Nurse: his NIH Stroke Scale has gone up and he is sleepier; the occluded artery has not been opened."
+   },
+   {
+    "atMin": 720,
+    "unless": [
+     "thrombectomy",
+     "hemicraniectomy"
+    ],
+    "toState": "critical",
+    "message": "Nurse: he is now difficult to arouse and his left pupil is dilated."
+   },
+   {
+    "atMin": 1380,
+    "unless": [
+     "thrombectomy",
+     "hemicraniectomy"
+    ],
+    "toState": "death",
+    "message": "Code blue: the patient has become pulseless after signs of herniation."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "thrombectomy"
+    ],
+    "delayMin": 30,
+    "toState": "improved",
+    "message": "Interventional neuroradiology: left M1 recanalized with near-complete reperfusion; patient's speech and arm strength are improving."
+   },
+   {
+    "after": [
+     "heparin"
+    ],
+    "delayMin": 120,
+    "toState": "hemorrhage",
+    "message": "Nurse: he vomited and became much less responsive after the heparin was started."
+   },
+   {
+    "after": [
+     "enoxaparin"
+    ],
+    "delayMin": 120,
+    "toState": "hemorrhage",
+    "message": "Nurse: he vomited and became much less responsive after the anticoagulant injection."
+   }
+  ],
+  "orders": [
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2,
+    "result": "Fingerstick glucose 128 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 15,
+    "result": "Noncontrast CT head: no intracranial hemorrhage. Hyperdense left middle cerebral artery sign. Subtle loss of gray-white differentiation in the left insular ribbon; ASPECTS 9. No mass effect.",
+    "stateResults": {
+     "worse": "Noncontrast CT head: evolving hypodensity throughout the left MCA territory without hemorrhage; mild sulcal effacement.",
+     "critical": "Noncontrast CT head: large left MCA territory infarction with edema, 8 mm of rightward midline shift and effacement of the left lateral ventricle.",
+     "hemorrhage": "Noncontrast CT head: new parenchymal hematoma within the left MCA infarct with surrounding edema and 6 mm of midline shift.",
+     "improved": "Noncontrast CT head: small left insular and basal ganglia infarct without hemorrhage."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cta_head_neck",
+    "name": "CT angiography of head and neck",
+    "aliases": [
+     "cta head",
+     "cta neck",
+     "ct angiogram head",
+     "ct angiography brain",
+     "cta",
+     "ct perfusion"
+    ],
+    "category": "imaging",
+    "delayMin": 15,
+    "result": "CTA head and neck: abrupt occlusion of the proximal left M1 segment of the middle cerebral artery with moderate collateral filling. Cervical carotid arteries have mild plaque without significant stenosis.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "WBC 8,200/mm3, hemoglobin 14.3 g/dL, platelets 226,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 139 mEq/L, K 4.1 mEq/L, Cl 103 mEq/L, HCO3 25 mEq/L, BUN 17 mg/dL, creatinine 1.0 mg/dL, glucose 130 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "PT 12.0 s, INR 1.0, aPTT 29 s.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "High-sensitivity troponin T within the normal range.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Atrial fibrillation, ventricular rate 92/min. No acute ST-segment changes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Cardiac monitor: atrial fibrillation, rate 85-95/min.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "SpO2 97% on room air.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 2,
+    "result": "Two peripheral IV catheters placed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "labetalol",
+    "name": "Labetalol IV",
+    "aliases": [
+     "labetalol",
+     "iv labetalol",
+     "trandate"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Labetalol 10 mg IV given over 2 minutes. Repeat blood pressure 176/98 mm Hg.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "nicardipine",
+    "name": "Nicardipine IV infusion",
+    "aliases": [
+     "nicardipine",
+     "cardene",
+     "nicardipine drip",
+     "clevidipine"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Nicardipine infusion started and titrated. Blood pressure 174/96 mm Hg.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "tenecteplase",
+    "name": "Fibrinolytic (tenecteplase/alteplase)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Tenecteplase 0.25 mg/kg IV bolus given (maximum 25 mg). Neurologic checks and blood pressure every 15 minutes; goal BP below 180/105 mm Hg.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "alteplase",
+    "name": "Alteplase IV",
+    "aliases": [
+     "alteplase",
+     "tpa",
+     "t-pa",
+     "activase",
+     "rtpa",
+     "iv thrombolysis"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Alteplase 0.9 mg/kg IV (maximum 90 mg), 10% as a bolus and the rest over 60 minutes. Neurologic checks and blood pressure every 15 minutes; goal BP below 180/105 mm Hg.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "thrombectomy",
+    "name": "Mechanical thrombectomy",
+    "aliases": [
+     "thrombectomy",
+     "endovascular thrombectomy",
+     "evt",
+     "clot retrieval",
+     "stent retriever",
+     "neurointerventional angiography"
+    ],
+    "category": "procedure",
+    "delayMin": 60,
+    "result": "Cerebral angiography with stent-retriever thrombectomy of the left M1: near-complete reperfusion achieved. No procedural complication.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_neuro",
+    "name": "Neurology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 10,
+    "result": "Stroke neurology at bedside: agrees with IV thrombolysis and emergent thrombectomy; recommends admission to the neuro ICU.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "swallow_screen",
+    "name": "Bedside swallow screen",
+    "aliases": [
+     "swallow screen",
+     "dysphagia screen",
+     "bedside swallow",
+     "npo until swallow screen",
+     "speech swallow evaluation"
+    ],
+    "category": "nursing",
+    "delayMin": 15,
+    "result": "Fails bedside swallow screen; keep NPO, give medications IV until speech-language pathology evaluation.",
+    "stateResults": {
+     "improved": "Passes bedside swallow screen for a soft diet with supervision."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Transthoracic echo: LVEF 55%, moderate left atrial enlargement, no left ventricular thrombus, no valvular vegetation.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lipid",
+    "name": "Lipid panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Total cholesterol 238 mg/dL, LDL 156 mg/dL, HDL 38 mg/dL, triglycerides 220 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "a1c",
+    "name": "Hemoglobin A1c",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Hemoglobin A1c 5.8%.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "atorvastatin",
+    "name": "Atorvastatin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "High-intensity atorvastatin ordered once swallowing is safe.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_pt",
+    "name": "Physical therapy consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 240,
+    "result": "Physical and occupational therapy will evaluate after the 24-hour post-reperfusion window; early inpatient rehabilitation assessment planned.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Smoking cessation counseling provided to patient and wife; nicotine replacement offered.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on long-term blood pressure control, statin therapy and planned anticoagulation for atrial fibrillation.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "advance_directive",
+    "name": "Discuss advance directives",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Discussed goals of care with patient (using yes/no questions) and wife; he indicates his wife as his health care agent and wants full treatment now.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Chest x-ray: no acute cardiopulmonary process.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Type O positive, antibody screen negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "MRI brain: restricted diffusion in the left insula and basal ganglia; left M1 flow void absent.",
+    "class": "unnecessary",
+    "why": "MRI before reperfusion adds delay; CT and CTA are sufficient to select this patient for thrombolysis and thrombectomy."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "D-dimer 0.4 µg/mL FEU (normal).",
+    "class": "unnecessary",
+    "why": "D-dimer has no role in the acute stroke evaluation."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lipase 32 U/L (normal).",
+    "class": "unnecessary",
+    "why": "There are no abdominal symptoms to justify a lipase."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT abdomen and pelvis: no acute abnormality.",
+    "class": "unnecessary",
+    "why": "Abdominal imaging is not indicated and delays reperfusion."
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Oxygen 2 L/min by nasal cannula applied; SpO2 99%.",
+    "class": "unnecessary",
+    "why": "Supplemental oxygen is not recommended in stroke when SpO2 is above 94%."
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Indwelling urinary catheter placed.",
+    "class": "unnecessary",
+    "why": "Indwelling catheters increase urinary tract infection risk and should be avoided unless clearly needed; insertion soon after thrombolysis can cause bleeding."
+   },
+   {
+    "key": "aspirin",
+    "name": "Aspirin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Aspirin given.",
+    "class": "harmful",
+    "why": "Antiplatelet therapy should be held for 24 hours after IV thrombolysis because it increases intracranial hemorrhage risk."
+   },
+   {
+    "key": "heparin",
+    "name": "Heparin, unfractionated IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Unfractionated heparin infusion started.",
+    "class": "harmful",
+    "why": "Urgent anticoagulation does not improve outcomes in acute ischemic stroke and markedly increases hemorrhage risk, especially after thrombolysis."
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Therapeutic enoxaparin given.",
+    "class": "harmful",
+    "why": "Therapeutic anticoagulation in the first 24 hours after a large infarct and thrombolysis increases the risk of hemorrhagic transformation."
+   },
+   {
+    "key": "apixaban",
+    "name": "Apixaban",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Apixaban ordered.",
+    "class": "harmful",
+    "why": "Anticoagulation for atrial fibrillation is deferred until after the 24-hour post-thrombolysis imaging and is timed to infarct size, and he cannot swallow safely."
+   },
+   {
+    "key": "warfarin",
+    "name": "Warfarin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Warfarin ordered.",
+    "class": "harmful",
+    "why": "Starting warfarin within 24 hours of thrombolysis increases hemorrhage risk, and a DOAC is preferred for nonvalvular atrial fibrillation."
+   },
+   {
+    "key": "lp",
+    "name": "Lumbar puncture",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 30,
+    "result": "Lumbar puncture: clear CSF, opening pressure 16 cm H2O, normal cell count.",
+    "class": "harmful",
+    "why": "Lumbar puncture is not indicated, delays reperfusion and is a bleeding risk with thrombolysis."
+   },
+   {
+    "key": "hemicraniectomy",
+    "name": "Decompressive hemicraniectomy (neurosurgery)",
+    "aliases": [
+     "hemicraniectomy",
+     "decompressive craniectomy",
+     "consult neurosurgery",
+     "neurosurgery consult",
+     "craniectomy"
+    ],
+    "category": "procedure",
+    "delayMin": 120,
+    "result": "Neurosurgery evaluated: no mass effect at present; will reassess if the patient's level of consciousness declines.",
+    "stateResults": {
+     "critical": "Decompressive left hemicraniectomy performed after discussion with his wife; intracranial pressure controlled.",
+     "hemorrhage": "Neurosurgery evaluated the hematoma; decompression performed after discussion with his wife."
+    },
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "glucose_poc"
+    ],
+    "label": "Check fingerstick glucose",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "Hypoglycemia can mimic stroke and must be excluded before thrombolysis."
+   },
+   {
+    "keys": [
+     "consult_neuro"
+    ],
+    "label": "Activate the stroke team",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "Early stroke team involvement shortens door-to-needle and door-to-groin times."
+   },
+   {
+    "keys": [
+     "ct_head"
+    ],
+    "label": "Noncontrast CT of the head",
+    "deadlineMin": 25,
+    "points": 15,
+    "why": "CT must exclude hemorrhage before thrombolysis."
+   },
+   {
+    "keys": [
+     "cta_head_neck"
+    ],
+    "label": "CT angiography of head and neck",
+    "deadlineMin": 45,
+    "points": 10,
+    "why": "Vessel imaging identifies the large vessel occlusion that qualifies him for thrombectomy."
+   },
+   {
+    "keys": [
+     "labetalol",
+     "nicardipine"
+    ],
+    "label": "Lower BP below 185/110 mm Hg",
+    "deadlineMin": 45,
+    "points": 10,
+    "why": "Blood pressure must be below 185/110 mm Hg before thrombolysis."
+   },
+   {
+    "keys": [
+     "tenecteplase",
+     "alteplase"
+    ],
+    "label": "IV thrombolysis",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "He is within 4.5 hours of a witnessed onset with a disabling deficit and no contraindication; the door-to-needle goal is 60 minutes or less."
+   },
+   {
+    "keys": [
+     "thrombectomy"
+    ],
+    "label": "Mechanical thrombectomy",
+    "deadlineMin": 150,
+    "points": 20,
+    "why": "Proximal M1 occlusion with a small core within 6 hours of onset is a strong indication for thrombectomy."
+   },
+   {
+    "keys": [
+     "swallow_screen"
+    ],
+    "label": "Swallow screen before oral intake",
+    "deadlineMin": 240,
+    "points": 5,
+    "why": "Dysphagia screening before any oral intake reduces aspiration pneumonia."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "heparin",
+     "enoxaparin",
+     "apixaban",
+     "warfarin"
+    ],
+    "penalty": 15,
+    "why": "Anticoagulation within 24 hours of thrombolysis for a large infarct greatly increases the risk of hemorrhagic transformation."
+   },
+   {
+    "keys": [
+     "aspirin"
+    ],
+    "penalty": 10,
+    "why": "Antiplatelet drugs are held for 24 hours after IV thrombolysis."
+   },
+   {
+    "keys": [
+     "lp"
+    ],
+    "penalty": 10,
+    "why": "An unnecessary invasive procedure that delays reperfusion and risks bleeding after thrombolysis."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking cessation is a key part of secondary stroke prevention."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "BP, statin and anticoagulation adherence",
+    "points": 5,
+    "why": "He stopped his antihypertensive; adherence to BP control, statin and eventual anticoagulation for atrial fibrillation prevents recurrence."
+   },
+   {
+    "keys": [
+     "advance_directive"
+    ],
+    "label": "Goals of care and health care agent",
+    "points": 5,
+    "why": "A serious stroke with risk of deterioration warrants identifying a surrogate and his treatment preferences early."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 240,
+   "points": 10,
+   "why": "After thrombolysis and thrombectomy he needs neuro ICU or stroke unit care with frequent neurologic and blood pressure checks for 24 hours."
+  },
+  "idealManagement": [
+   "0-10 min: ABCs, cardiac monitor, pulse oximetry, IV access, fingerstick glucose and stroke team activation; confirm last known well 09:30.",
+   "0-25 min: Noncontrast CT head to exclude hemorrhage, immediately followed by CT angiography of the head and neck.",
+   "10-30 min: Send CBC, BMP, coagulation studies and troponin and obtain an ECG, without delaying treatment for results.",
+   "15-45 min: Lower blood pressure below 185/110 mm Hg with IV labetalol or a nicardipine infusion.",
+   "Within 60 min of arrival: Give IV thrombolysis (tenecteplase bolus or alteplase) once BP is controlled and CT shows no hemorrhage.",
+   "Do not wait to see a response to thrombolysis: move directly to mechanical thrombectomy for the left M1 occlusion.",
+   "Keep NPO until a bedside swallow screen; avoid aspirin, heparin and other anticoagulants for 24 hours after thrombolysis.",
+   "Admit to the neuro ICU with neurologic checks and BP below 180/105 mm Hg; repeat CT at 24 hours.",
+   "Discuss goals of care and identify his health care agent with him and his wife.",
+   "Before discharge: echo, lipid panel and A1c; high-intensity statin, smoking cessation, BP control and timed anticoagulation for atrial fibrillation."
+  ],
+  "maxSimMin": 1440
+ }
+}

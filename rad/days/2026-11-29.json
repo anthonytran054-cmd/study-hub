@@ -1,0 +1,484 @@
+{
+ "kind": "day",
+ "date": "2026-11-29",
+ "theme": {
+  "id": "display",
+  "name": "Image display, storage and networks",
+  "short": "Display & infrastructure"
+ },
+ "anchor": "why radiology monitors, storage and networks matter to patient care",
+ "source": "daily",
+ "createdAt": 1795932987818,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Network transfer time for a CT study",
+   "stem": "On your emergency radiology rotation, an outside hospital pushes a trauma CT to your hospital's PACS (picture archiving and communication system, the server that stores and displays images). The study is 600 megabytes (MB). The connection between the hospitals is rated at 100 megabits per second (Mb/s). Network speeds are quoted in bits, while file sizes are quoted in bytes, and 1 byte = 8 bits. Assume the full rated speed is available and ignore protocol overhead.",
+   "figure": null,
+   "leadIn": "About how long will the transfer take?",
+   "choices": [
+    {
+     "text": "4.8 seconds",
+     "why": "This divides 480 by 100 by mistake; it is off by a factor of 10."
+    },
+    {
+     "text": "48 seconds",
+     "why": "600 MB × 8 = 4,800 Mb, and 4,800 Mb ÷ 100 Mb/s = 48 seconds."
+    },
+    {
+     "text": "480 seconds",
+     "why": "This is 10 times too long, as if the link were 10 Mb/s."
+    },
+    {
+     "text": "75 seconds",
+     "why": "This divides by 8 instead of multiplying (600 ÷ 8 = 75), confusing the direction of the bit-byte conversion."
+    },
+    {
+     "text": "6 seconds",
+     "why": "This divides 600 by 100 without converting bytes to bits."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Convert the file size to the same unit as the link speed. 600 MB × 8 bits per byte = 4,800 megabits. At 100 megabits per second, 4,800 ÷ 100 = 48 seconds. In practice transfers take longer because of protocol overhead, shared bandwidth and latency (the delay for each request and reply), so real-world times vary by network and PACS configuration.",
+   "objective": "Convert study size from bytes to bits and divide by link speed to estimate image transfer time.",
+   "source": "General networking units (SI prefixes; 1 byte = 8 bits); ACR-AAPM-SIIM Technical Standard for Electronic Practice of Medical Imaging",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Annual archive capacity with compression and an offsite copy",
+   "stem": "A hospital's imaging department produces about 2 terabytes (TB) of new image data per month before compression. The archive stores images with lossless compression (compression that can be reversed so every pixel value is restored exactly) that achieves an average ratio of 2.5:1. For disaster recovery, the hospital also keeps one complete copy of the archive in a second data center in another city.",
+   "figure": null,
+   "leadIn": "How much total storage capacity, counting both copies, is needed for one year of new images?",
+   "choices": [
+    {
+     "text": "24.0 TB",
+     "why": "This is one uncompressed copy; it ignores both compression and the second copy."
+    },
+    {
+     "text": "48.0 TB",
+     "why": "This counts two copies but ignores compression."
+    },
+    {
+     "text": "120.0 TB",
+     "why": "This multiplies by the compression ratio instead of dividing by it."
+    },
+    {
+     "text": "9.6 TB",
+     "why": "This is the compressed size of one copy (24 ÷ 2.5) and forgets the offsite copy."
+    },
+    {
+     "text": "19.2 TB",
+     "why": "2 TB × 12 = 24 TB; 24 ÷ 2.5 = 9.6 TB per copy; × 2 copies = 19.2 TB."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "One year of uncompressed data is 2 TB/month × 12 months = 24 TB. Lossless compression at 2.5:1 reduces this to 24 ÷ 2.5 = 9.6 TB. A full second copy for disaster recovery doubles the capacity: 9.6 × 2 = 19.2 TB. Real planning would add headroom for growth and for systems that keep extra copies, which varies by site and vendor.",
+   "objective": "Estimate yearly archive capacity by applying compression ratio and the number of stored copies.",
+   "source": "DICOM PS3.5 (lossless transfer syntaxes); ACR-AAPM-SIIM Technical Standard for Electronic Practice of Medical Imaging",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Display quality control results",
+   "stem": "The PACS team shares the quarterly quality control (QC) results for four diagnostic reading monitors, shown in the table. Maximum luminance (Lmax) is the brightest white the monitor produces and minimum luminance (Lmin) is its darkest black, both measured in candela per square meter (cd/m²). The luminance ratio is Lmax ÷ Lmin. 'GSDF deviation' is how far the monitor's measured brightness steps differ from the DICOM Grayscale Standard Display Function target curve. This department's written policy requires, for diagnostic monitors: Lmax at least 350 cd/m², luminance ratio at least 250, and GSDF deviation within ±10%.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Monitor",
+     "Lmax (cd/m²)",
+     "Lmin (cd/m²)",
+     "GSDF deviation"
+    ],
+    "rows": [
+     [
+      "A",
+      "420",
+      "1.2",
+      "6%"
+     ],
+     [
+      "B",
+      "380",
+      "1.0",
+      "17%"
+     ],
+     [
+      "C",
+      "360",
+      "1.1",
+      "8%"
+     ],
+     [
+      "D",
+      "400",
+      "1.4",
+      "4%"
+     ]
+    ],
+    "caption": "Quarterly QC measurements for four diagnostic monitors."
+   },
+   "leadIn": "Which monitor fails the department's policy and should be recalibrated or removed from diagnostic use?",
+   "choices": [
+    {
+     "text": "Monitor B",
+     "why": "Its brightness and ratio (380) pass, but its 17% GSDF deviation exceeds the ±10% limit."
+    },
+    {
+     "text": "Monitor C",
+     "why": "Lmax 360 just passes, ratio 360 ÷ 1.1 ≈ 327 passes and deviation 8% passes."
+    },
+    {
+     "text": "Monitor A",
+     "why": "Lmax 420, ratio 420 ÷ 1.2 = 350 and deviation 6% all pass."
+    },
+    {
+     "text": "Monitor D",
+     "why": "Lmax 400, ratio 400 ÷ 1.4 ≈ 286 and deviation 4% all pass."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Check each criterion. A: 420 ≥ 350, 420/1.2 = 350 ≥ 250, 6% within 10%: pass. B: 380 ≥ 350, 380/1.0 = 380 ≥ 250, but 17% is outside ±10%: fail. C: 360 ≥ 350, 360/1.1 ≈ 327, 8%: pass. D: 400 ≥ 350, 400/1.4 ≈ 286, 4%: pass. Monitor B is bright enough, but its gray steps no longer follow the GSDF, so subtle differences in density may look different than on other monitors. Specific QC thresholds come from each site's policy and professional guidance and can differ between sites.",
+   "objective": "Apply stated display QC criteria (maximum luminance, luminance ratio and GSDF conformance) to decide whether a monitor is fit for diagnostic use.",
+   "source": "DICOM PS3.14 Grayscale Standard Display Function; AAPM Report TG-270 (Display Quality Assurance); ACR-AAPM-SIIM Technical Standard for Electronic Practice of Medical Imaging",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Reading compression information in a DICOM header",
+   "stem": "During a surgery rotation, you open an outside chest radiograph that was imported into your hospital's PACS. A radiology resident shows you part of its DICOM header (the metadata stored with every image), shown in the figure. The resident explains that the transfer syntax identifies how the pixel data are encoded, and that this particular value means JPEG 2000 encoding that allows irreversible compression.",
+   "figure": {
+    "type": "code",
+    "lang": "dicom",
+    "text": "(0002,0010) Transfer Syntax UID          UI  1.2.840.10008.1.2.4.91\n(0008,0060) Modality                     CS  CR\n(0028,0010) Rows                         US  2500\n(0028,0011) Columns                      US  2048\n(0028,0101) Bits Stored                  US  12\n(0028,2110) Lossy Image Compression      CS  01\n(0028,2112) Lossy Image Compression Ratio DS  15\n(0028,2114) Lossy Image Compression Method CS  ISO_15444_1",
+    "caption": "Excerpt of the DICOM header of an imported chest radiograph."
+   },
+   "leadIn": "Which conclusion about this image is best supported by the header?",
+   "choices": [
+    {
+     "text": "Only its header was compressed",
+     "why": "Transfer syntax and the compression attributes describe the pixel data, not the header text."
+    },
+    {
+     "text": "It was lossy compressed about 15:1",
+     "why": "Lossy Image Compression = 01 with a ratio of 15 indicates irreversible compression of about 15:1."
+    },
+    {
+     "text": "It is stored uncompressed",
+     "why": "A compressed transfer syntax and the lossy compression attributes show it is compressed."
+    },
+    {
+     "text": "It holds 15 bits per pixel",
+     "why": "Bits Stored is 12; the 15 is a compression ratio, not a bit depth."
+    },
+    {
+     "text": "It was losslessly compressed about 15:1",
+     "why": "Lossy Image Compression = 01 means irreversible compression has been applied at some point."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The Lossy Image Compression attribute is set to 01, which in DICOM means the image has undergone irreversible (lossy) compression, and the Lossy Image Compression Ratio of 15 records about 15:1. The method ISO_15444_1 is JPEG 2000, consistent with the transfer syntax. Lossy compression discards some information, and once applied it cannot be undone even if the image is later stored uncompressed, which is why DICOM keeps this flag. Whether such an image is acceptable for primary interpretation depends on the exam type, the ratio and institutional and regulatory policy.",
+   "objective": "Use DICOM compression attributes to recognize that an image has undergone irreversible compression and at what ratio.",
+   "source": "DICOM PS3.3 (General Image Module, Lossy Image Compression attributes) and PS3.5 (Transfer Syntaxes)",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Reducing data loss in PACS disaster recovery",
+   "stem": "Your hospital's PACS archive is backed up to tape every night at midnight, and the tapes are sent to an offsite vault. A pipe bursts in the data center at 4:00 PM and destroys the archive servers. The PACS team explains two disaster-recovery terms: the recovery point objective (RPO) is the maximum amount of recent data, measured in time, that the hospital can afford to lose, and the recovery time objective (RTO) is how long it can take to get the system working again. Leadership wants to shrink the RPO.",
+   "figure": null,
+   "leadIn": "Which change most directly reduces the amount of image data that could be lost in a similar event?",
+   "choices": [
+    {
+     "text": "Replicate images to a second site",
+     "why": "Copying each study to a geographically separate archive soon after it arrives shrinks the window of unprotected data, reducing the RPO."
+    },
+    {
+     "text": "Higher lossy compression ratios",
+     "why": "Compression reduces storage use but does not change when data are protected and degrades image quality."
+    },
+    {
+     "text": "A longer tape retention period",
+     "why": "Keeping old tapes longer protects history but does not protect the most recent images."
+    },
+    {
+     "text": "Buy faster hardware for restoring tapes",
+     "why": "Faster restores shorten the RTO but do not recover images acquired after the last backup."
+    },
+    {
+     "text": "More diagnostic reading monitors",
+     "why": "Monitors affect reading capacity, not protection of stored data."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "With a nightly backup, everything acquired since midnight (here up to 16 hours of images) exists only on the destroyed servers, so the RPO is up to about a day. Continuous or near-continuous replication to a second, geographically separate archive copies each study soon after it is stored, so a disaster loses at most minutes of data. Faster restore hardware improves the RTO, a different goal. Many sites combine replication with offline or immutable backups, because replication can also copy corruption or ransomware encryption; the exact design varies by site and vendor.",
+   "objective": "Distinguish RPO from RTO and choose replication to a second site to reduce potential image data loss.",
+   "source": "HIPAA Security Rule, 45 CFR 164.308(a)(7) (contingency plan: data backup and disaster recovery); NIST SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Purpose of the DICOM Grayscale Standard Display Function",
+   "stem": "A medical student notices that a subtle pneumothorax is easy to see on the reading-room monitor but hard to see on an uncalibrated office laptop. The radiologist explains that diagnostic monitors are calibrated to the DICOM Grayscale Standard Display Function (GSDF), which is defined in terms of just-noticeable differences (JNDs): the smallest change in brightness an average observer can detect at a given brightness level.",
+   "figure": null,
+   "leadIn": "What is the main purpose of calibrating diagnostic monitors to the GSDF?",
+   "choices": [
+    {
+     "text": "To reduce the size of stored image files",
+     "why": "Display calibration does not change stored data or file size."
+    },
+    {
+     "text": "To increase the spatial resolution of displayed images",
+     "why": "Resolution depends on matrix and pixel pitch, not on the grayscale response."
+    },
+    {
+     "text": "To make equal pixel steps look equally different",
+     "why": "GSDF perceptually linearizes the display so gray levels are spread evenly in JNDs and images look consistent across calibrated monitors."
+    },
+    {
+     "text": "To match colors between different vendors",
+     "why": "GSDF addresses grayscale; color management is handled separately."
+    },
+    {
+     "text": "To make each display as bright as possible",
+     "why": "GSDF shapes how gray levels map to brightness across the range; it does not maximize brightness."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The human eye is more sensitive to brightness differences at some luminance levels than others. The GSDF maps each digital driving level to a luminance so that equal steps in input correspond to roughly equal numbers of just-noticeable differences. This perceptual linearization means subtle density differences, like the edge of a pneumothorax, are as visible as the display's range allows, and the same image looks similar on any GSDF-calibrated monitor. An uncalibrated consumer display may compress some gray levels together, hiding subtle findings.",
+   "objective": "Explain that GSDF calibration perceptually linearizes grayscale display so images look consistent across monitors.",
+   "source": "DICOM PS3.14 Grayscale Standard Display Function",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Ambient light in the reading room",
+   "stem": "A radiologist moves a workstation next to a bright window and reports that subtle low-contrast findings in dark regions of CT and radiograph images, such as a faint lung nodule behind the heart, have become harder to see, even though the monitor recently passed its calibration check.",
+   "figure": null,
+   "leadIn": "Which best explains this problem?",
+   "choices": [
+    {
+     "text": "Bright rooms force lossy compression",
+     "why": "Compression is set by the archive or viewer, not by room lighting."
+    },
+    {
+     "text": "Sunlight reduces the display matrix size",
+     "why": "Matrix size is a fixed property of the monitor and image."
+    },
+    {
+     "text": "Room light lowers the stored bit depth",
+     "why": "Ambient light does not change the data stored in the image file."
+    },
+    {
+     "text": "Glare raises the effective black level",
+     "why": "Reflected room light adds to the screen's darkest level, compressing contrast in dark areas."
+    },
+    {
+     "text": "Daylight corrupts the DICOM header data",
+     "why": "Lighting has no effect on header metadata."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Light from the room reflects off the screen and adds to the luminance the reader sees. The darkest gray levels are no longer dark, so differences between them shrink relative to the added glare and low-contrast details in dark regions are lost. That is why reading rooms are kept dim and why display QC programs consider ambient light when setting the minimum luminance used in calibration. The fix here is to reduce room light or move the workstation, then recheck calibration under actual reading conditions.",
+   "objective": "Explain how ambient light raises effective minimum luminance and reduces perceived contrast on diagnostic displays.",
+   "source": "AAPM Report TG-270 (Display Quality Assurance); DICOM PS3.14 Grayscale Standard Display Function",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Zero-footprint image viewers",
+   "stem": "Your hospital is rolling out a zero-footprint viewer, a web-browser image viewer that needs no software installed on the device, so that emergency physicians and surgeons can open CT and MR studies on any hospital computer or tablet. The vendor's documentation says the viewer pulls images from the hospital's archive using a standards-based DICOM interface carried over ordinary HTTPS web traffic, so the network team does not need to open special firewall ports for each device. Traditional diagnostic workstations, by contrast, use DICOM's older network services, which run over their own dedicated connections between configured systems.",
+   "figure": null,
+   "leadIn": "Which interface is the viewer most likely using to retrieve the images?",
+   "choices": [
+    {
+     "text": "FHIR ImagingStudy resources alone",
+     "why": "A FHIR ImagingStudy describes and points to a study; it does not itself contain the image pixels, which are usually fetched with DICOMweb."
+    },
+    {
+     "text": "HL7 v2 result messages from the RIS",
+     "why": "HL7 v2 result messages carry report text and order status, not image pixel data."
+    },
+    {
+     "text": "DICOMweb retrieval over HTTPS",
+     "why": "DICOMweb (for example WADO-RS) defines RESTful web services for querying and retrieving DICOM objects over HTTP(S), which suits browser-based viewers."
+    },
+    {
+     "text": "DICOM C-MOVE to each tablet",
+     "why": "C-MOVE is a traditional DIMSE service that pushes images to a preconfigured network node over a dedicated association, which browsers cannot accept."
+    },
+    {
+     "text": "Direct file reads from the scanner",
+     "why": "Viewers retrieve images from PACS or the archive, not from modality disks, which are temporary and not exposed to clinical devices."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The clue is that images travel as a standards-based DICOM interface over ordinary HTTPS. That describes DICOMweb, Part 18 of the DICOM standard, which defines web services such as QIDO-RS (query), WADO-RS (retrieve) and STOW-RS (store). Because it uses the same protocol as web pages, a browser can request images without special ports or per-device configuration. Traditional DIMSE services like C-MOVE require each receiving device to be configured as a DICOM node. FHIR ImagingStudy can index studies but points to DICOMweb endpoints for pixels, and HL7 v2 carries orders and reports. Some vendors also stream server-rendered images through proprietary protocols, so implementations vary.",
+   "objective": "Recognize that browser-based zero-footprint viewers typically retrieve images through DICOMweb services over HTTPS rather than traditional DIMSE network services.",
+   "source": "DICOM PS3.18 Web Services (DICOMweb: QIDO-RS, WADO-RS, STOW-RS); DICOM PS3.4 Service Class Specifications; HL7 FHIR R4 ImagingStudy resource",
+   "domain": "Display & infrastructure"
+  }
+ ],
+ "article": {
+  "title": "Pixels to Patients: Why Monitors, Storage and Networks Matter",
+  "dek": "A finding is only as visible, available and safe as the screen, archive and network that carry the image to the person reading it.",
+  "sections": [
+   {
+    "heading": "Why a student should care",
+    "markdown": "On a radiology rotation you will hear complaints that sound like IT problems: \"the CT isn't in PACS yet,\" \"the priors won't load,\" \"this monitor looks washed out.\" Each one is also a patient-care problem. A trauma scan that takes ten minutes to appear delays a diagnosis. A prior study that cannot be retrieved means a radiologist cannot say whether a nodule is new or stable. A poorly calibrated screen can hide a faint pneumothorax.\n\n**PACS** (picture archiving and communication system) is the set of servers and software that receives images from scanners, stores them and shows them to readers. Images travel in **DICOM** (Digital Imaging and Communications in Medicine), the standard that defines both the image file format and the network messages used to send and retrieve images. Figure 1 shows the path an image takes, and each step is a place where delay or loss can occur.",
+    "figure": null
+   },
+   {
+    "heading": "The image's journey",
+    "markdown": "When a CT scanner (a **modality**, meaning any imaging device) finishes a study, it sends the images over the hospital network to PACS. PACS keeps recent studies on fast storage and writes every study to a long-term **archive**, often a vendor neutral archive or cloud storage. Many hospitals also copy each study to a second data center for **disaster recovery**, so that a fire or flood in one building does not erase years of imaging. When a radiologist or clinician opens the study, a **viewer** retrieves the images: a diagnostic workstation in the reading room, or a web-based viewer on any hospital computer.\n\nIf any link in Figure 1 fails, the symptom you see is the same: the images are \"not in PACS.\" The cause might be a scanner that never sent them, a full disk, a network outage or a study filed under the wrong patient. Knowing the path helps you ask the right question.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Modality",
+       "sub": "CT, MR, radiograph"
+      },
+      {
+       "label": "Network",
+       "sub": "DICOM send"
+      },
+      {
+       "label": "PACS",
+       "sub": "fast short-term storage"
+      },
+      {
+       "label": "Archive",
+       "sub": "long-term, plus offsite copy"
+      },
+      {
+       "label": "Viewer",
+       "sub": "reading room or web"
+      },
+      {
+       "label": "Reader",
+       "sub": "report to clinician"
+      }
+     ],
+     "caption": "Figure 1. The path of an imaging study from scanner to reader. A failure at any step makes the study appear 'not in PACS.'"
+    }
+   },
+   {
+    "heading": "Storage and networks: a worked example",
+    "markdown": "Imaging data are large. A single radiograph is tens of megabytes; a CT with thousands of thin slices can be hundreds of megabytes to a few gigabytes; breast tomosynthesis and some MR studies are larger still. Sizes vary widely by scanner and protocol.\n\nNetwork speed is quoted in **bits per second**, while file sizes are quoted in **bytes**, and 1 byte = 8 bits. This mismatch is the most common arithmetic trap.\n\nWorked example: a 1-gigabyte (GB) CT study is 1,000 megabytes (MB), which is 8,000 megabits (Mb).\n1. On a 10 Mb/s link: 8,000 ÷ 10 = 800 seconds, over 13 minutes.\n2. On a 100 Mb/s link: 8,000 ÷ 100 = 80 seconds.\n3. On a 1,000 Mb/s (1 Gb/s) link: 8,000 ÷ 1,000 = 8 seconds.\n\nFigure 2 shows these times side by side. Real transfers are slower because of protocol overhead, shared traffic and **latency** (the delay for each request to travel and be answered), which matters when a viewer requests images one at a time over a long distance. This is why sites often **prefetch** priors (move older studies to fast storage before the patient's appointment) and why web viewers stream the slices you are looking at first.\n\n**Compression** shrinks files. **Lossless** compression is fully reversible: every pixel comes back exactly. **Lossy** compression discards some information for much smaller files; DICOM records when it has been applied, and whether it is acceptable for interpretation depends on the exam type and on institutional and regulatory policy.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "10 Mb/s",
+      "100 Mb/s",
+      "1 Gb/s"
+     ],
+     "series": [
+      {
+       "label": "Ideal transfer time",
+       "values": [
+        800,
+        80,
+        8
+       ]
+      }
+     ],
+     "yLabel": "Seconds to transfer a 1 GB study",
+     "caption": "Figure 2. Ideal transfer time for a 1 GB study at three link speeds (8,000 megabits ÷ link speed), ignoring overhead and latency."
+    }
+   },
+   {
+    "heading": "Monitors: seeing what is there",
+    "markdown": "A diagnostic monitor is not just a bright screen. The eye detects brightness differences better at some brightness levels than others. The DICOM **Grayscale Standard Display Function (GSDF)** defines how a monitor should map each gray value to brightness so that equal steps in the image look like equally noticeable steps to the eye. A monitor calibrated to the GSDF shows subtle density differences consistently, and the same image looks similar in the reading room, the emergency department and the clinic.\n\nThree things degrade what you see:\n- **Aging backlights** dim over time, lowering maximum brightness.\n- **Drift** from the calibration curve, which compresses some gray levels together.\n- **Ambient light**: room light reflecting off the screen raises the darkest black you see, washing out low-contrast detail in dark areas. This is why reading rooms are dim.\n\nDepartments run display quality control, measuring brightness and conformance on a schedule set by their policy and professional guidance. On rotation, if a radiologist moves you to a different workstation for a subtle case, the screen may be the reason.",
+    "figure": null
+   },
+   {
+    "heading": "Availability and disaster recovery",
+    "markdown": "Two terms describe how well a system survives an outage. The **recovery point objective (RPO)** is how much recent data, measured in time, the hospital can afford to lose; the **recovery time objective (RTO)** is how quickly the system must be working again. A nightly backup alone can lose up to a day of images. Replicating each study to a second site soon after it arrives shrinks that window to minutes. Separate offline or immutable backups protect against ransomware, which can encrypt both the main system and its replica.\n\nThe HIPAA Security Rule requires covered entities to have contingency plans, including data backup and disaster recovery, so these designs are both clinical and legal obligations. Hospitals also plan downtime procedures so that urgent scans can still be read when PACS is unavailable; details vary by site.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Display, storage and network problems become patient-care problems when they delay, hide or lose images.",
+   "Network speed is in bits per second and file size in bytes, so multiply bytes by 8 before dividing by link speed.",
+   "Latency and overhead make real transfers slower than ideal, which is why sites prefetch priors and stream images.",
+   "Lossless compression is fully reversible; lossy compression is not, and DICOM records when it has been applied.",
+   "GSDF calibration makes equal gray steps look equally different so images appear consistent across monitors.",
+   "Ambient light raises the effective black level and hides low-contrast findings, so reading rooms are kept dim.",
+   "RPO is how much data you can lose and RTO is how fast you recover; replication to a second site reduces RPO."
+  ],
+  "glossary": [
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system: the servers and software that receive, store and display medical images."
+   },
+   {
+    "term": "DICOM",
+    "definition": "The international standard for medical image files and the network services used to send, store and retrieve them."
+   },
+   {
+    "term": "Modality",
+    "definition": "Any imaging device that produces images, such as a CT scanner, MR scanner or radiography unit."
+   },
+   {
+    "term": "GSDF",
+    "definition": "The DICOM Grayscale Standard Display Function, which defines how monitors map gray values to brightness for consistent perception."
+   },
+   {
+    "term": "Latency",
+    "definition": "The delay for a message to travel across a network and receive a reply, separate from how much data the link can carry per second."
+   },
+   {
+    "term": "Lossless compression",
+    "definition": "Compression that restores every original pixel value exactly when the image is decompressed."
+   },
+   {
+    "term": "Recovery point objective (RPO)",
+    "definition": "The maximum amount of recent data, measured in time, an organization can afford to lose after a disaster."
+   },
+   {
+    "term": "Zero-footprint viewer",
+    "definition": "A browser-based image viewer that needs no software installed on the user's device."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A 500 MB MR study is sent over a 50 Mb/s link at full speed. About how long does it take?",
+    "a": "80 seconds: 500 × 8 = 4,000 megabits, and 4,000 ÷ 50 = 80."
+   },
+   {
+    "q": "A radiologist says a chest radiograph looks fine in the reading room but the surgeon cannot see the subtle pneumothorax on a laptop in a bright office. What is the most likely reason?",
+    "a": "The laptop is not GSDF-calibrated and ambient light raises its black level, so low-contrast detail is lost."
+   },
+   {
+    "q": "A hospital backs up PACS nightly and wants to lose no more than a few minutes of images in a disaster. Which objective is it trying to improve, and how?",
+    "a": "The recovery point objective, by replicating each study to a second site soon after it is stored."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard PS3.14: Grayscale Standard Display Function (NEMA)",
+   "AAPM Report No. 270: Display Quality Assurance (2019)",
+   "ACR-AAPM-SIIM Technical Standard for Electronic Practice of Medical Imaging",
+   "HIPAA Security Rule, 45 CFR 164.308(a)(7): Contingency plan",
+   "NIST Special Publication 800-34 Rev. 1: Contingency Planning Guide for Federal Information Systems"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "window",
+  "seed": 401554807
+ }
+}

@@ -56,5 +56,22 @@
    "Recognize that burned-in pixel annotations survive header de-identification and plan pixel-level screening and redaction.",
    "Describe what federated learning shares between sites and why it reduces but does not eliminate privacy risk."
   ]
+ },
+ {
+  "date": "2026-11-29",
+  "themeId": "display",
+  "themeName": "Image display, storage and networks",
+  "anchor": "why radiology monitors, storage and networks matter to patient care",
+  "level": "ms4",
+  "objectives": [
+   "Convert study size from bytes to bits and divide by link speed to estimate image transfer time.",
+   "Estimate yearly archive capacity by applying compression ratio and the number of stored copies.",
+   "Apply stated display QC criteria (maximum luminance, luminance ratio and GSDF conformance) to decide whether a monitor is fit for diagnostic use.",
+   "Use DICOM compression attributes to recognize that an image has undergone irreversible compression and at what ratio.",
+   "Distinguish RPO from RTO and choose replication to a second site to reduce potential image data loss.",
+   "Explain that GSDF calibration perceptually linearizes grayscale display so images look consistent across monitors.",
+   "Explain how ambient light raises effective minimum luminance and reduces perceived contrast on diagnostic displays.",
+   "Recognize that browser-based zero-footprint viewers typically retrieve images through DICOMweb services over HTTPS rather than traditional DIMSE network services."
+  ]
  }
 ]
