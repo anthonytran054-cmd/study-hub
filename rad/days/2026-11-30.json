@@ -1,0 +1,528 @@
+{
+ "kind": "day",
+ "date": "2026-11-30",
+ "theme": {
+  "id": "design",
+  "name": "Study design and data pitfalls: leakage, bias and reporting standards",
+  "short": "Study design"
+ },
+ "anchor": "how to read an imaging AI paper critically",
+ "source": "daily",
+ "createdAt": 1796019370531,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "External validation: sensitivity from a confusion matrix",
+   "stem": "A vendor's AI tool flags intracranial hemorrhage on noncontrast head CT (computed tomography, the cross-sectional x-ray scan ordered for most head trauma and stroke patients in the ED). Before buying it, your hospital runs an external validation: the model reads 1,000 consecutive local head CTs it has never seen, and neuroradiologists' consensus reads serve as the reference standard. The results are shown in the figure as a confusion matrix (a 2×2 table of model output against the truth). The vendor's brochure reported a sensitivity of 93% on its own internal test set.",
+   "figure": {
+    "type": "confusion",
+    "tp": 72,
+    "fp": 45,
+    "fn": 28,
+    "tn": 855,
+    "caption": "External validation at your hospital: 1,000 head CTs, 100 with hemorrhage by consensus read."
+   },
+   "leadIn": "What is the model's sensitivity for hemorrhage at your hospital?",
+   "choices": [
+    {
+     "text": "95%",
+     "why": "This is the specificity, TN / (TN + FP) = 855 / 900."
+    },
+    {
+     "text": "28%",
+     "why": "This is the false-negative rate, FN / (TP + FN) = 28 / 100, the complement of sensitivity."
+    },
+    {
+     "text": "93%",
+     "why": "This is roughly the accuracy, (72 + 855) / 1,000 = 92.7%, which is dominated by the many normal scans; it also matches the brochure figure, a tempting but irrelevant number."
+    },
+    {
+     "text": "72%",
+     "why": "Correct: sensitivity = TP / (TP + FN) = 72 / (72 + 28) = 72 / 100."
+    },
+    {
+     "text": "62%",
+     "why": "This is the positive predictive value, TP / (TP + FP) = 72 / 117, which answers a different question (how often a flag is right)."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Sensitivity is the fraction of truly positive scans that the model flags: TP / (TP + FN). From the figure, 72 hemorrhages were flagged and 28 were missed, so sensitivity = 72 / 100 = 72%. This is well below the 93% internal figure, which is the usual pattern when a model meets a new site's scanners, protocols and patients. Accuracy (92.7%) looks reassuring only because 900 of the 1,000 scans are normal; it hides the 28 missed bleeds. The PPV (72/117, about 62%) tells you how often a flag is correct, and specificity (855/900, 95%) tells you how often normal scans are left unflagged.",
+   "objective": "Calculate sensitivity from an external-validation confusion matrix and recognize that accuracy can mask missed positives when prevalence is low.",
+   "source": "Standard diagnostic accuracy definitions; STARD 2015 statement (Bossuyt PM et al., BMJ 2015)",
+   "domain": "Study design"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Enriched test sets and PPV at deployment",
+   "stem": "A research team builds a model that flags pulmonary nodules needing follow-up on chest radiographs (plain x-ray images of the chest). Their test set was deliberately enriched to 50% positive cases, and on it the model had 90% sensitivity and 90% specificity. Your outpatient clinic plans to run it on routine chest radiographs, where about 5% of studies have such a nodule. Assume the sensitivity and specificity carry over unchanged, and consider 1,000 consecutive clinic radiographs.",
+   "figure": null,
+   "leadIn": "In the clinic, approximately what proportion of the model's positive flags will be true nodules?",
+   "choices": [
+    {
+     "text": "90%",
+     "why": "This is the PPV on the 50%-prevalence enriched test set (and also the sensitivity); it does not hold at 5% prevalence."
+    },
+    {
+     "text": "32%",
+     "why": "Correct: 45 true positives / (45 + 95) total flags = 45/140, about 32%."
+    },
+    {
+     "text": "45%",
+     "why": "This mistakes the count of true positives (45) for a percentage without dividing by all flags."
+    },
+    {
+     "text": "99%",
+     "why": "This is roughly the negative predictive value, 855 / (855 + 5), which answers how often an unflagged study is truly negative."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Out of 1,000 clinic radiographs, 5% = 50 have a nodule and 950 do not. True positives = 0.90 × 50 = 45. False positives = (1 − 0.90) × 950 = 95. Total flags = 45 + 95 = 140, so PPV = 45 / 140 ≈ 32%. On the enriched test set (500 positive, 500 negative), PPV was 450 / (450 + 50) = 90%. Sensitivity and specificity may transfer between settings, but predictive values depend on prevalence, so a paper's enriched-set PPV overstates how often flags will be right in routine practice.",
+   "objective": "Recalculate positive predictive value at the deployment prevalence instead of relying on results from an enriched test set.",
+   "source": "Standard diagnostic accuracy definitions (Bayes theorem applied to 2×2 tables)",
+   "domain": "Study design"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Hidden stratification and shortcut learning",
+   "stem": "A paper reports that a pneumothorax (collapsed lung) detection model for chest radiographs has 92% sensitivity on its test set. In a subgroup analysis, the authors split the positive cases by whether a chest drain (a tube placed through the chest wall to treat a pneumothorax, clearly visible on the radiograph) was already present. The results are shown in the figure. On your radiology rotation, the cases where an AI flag would matter most are new pneumothoraces seen before anyone has placed a drain.",
+   "figure": {
+    "type": "bars",
+    "labels": [
+     "All pneumothoraces",
+     "Chest drain present",
+     "No chest drain"
+    ],
+    "series": [
+     {
+      "label": "Model sensitivity",
+      "values": [
+       92,
+       98,
+       70
+      ]
+     }
+    ],
+    "yLabel": "Sensitivity (%)",
+    "caption": "Sensitivity of the pneumothorax model overall and by presence of a chest drain on the radiograph."
+   },
+   "leadIn": "Which conclusion is best supported by the figure?",
+   "choices": [
+    {
+     "text": "The test set was too small to report sensitivity",
+     "why": "Nothing in the figure indicates sample size; the issue is the pattern across subgroups, not precision."
+    },
+    {
+     "text": "The model performs well enough for untreated cases",
+     "why": "The 70% sensitivity in patients without a drain is the relevant figure, and it is much lower than the headline 92%."
+    },
+    {
+     "text": "The drain subgroup shows the model is overfitted",
+     "why": "Overfitting is a gap between training and test performance; this is a gap between subgroups within the same test set."
+    },
+    {
+     "text": "Specificity must be low in the no-drain group",
+     "why": "The figure reports only sensitivity among positive cases; it gives no information about specificity."
+    },
+    {
+     "text": "The model likely uses the drain as a shortcut cue",
+     "why": "Correct: much higher sensitivity when a drain is visible suggests the model partly detects the treatment device rather than the pneumothorax."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Overall sensitivity (92%) averages two very different subgroups: 98% when a chest drain is visible and 70% when it is not. A drain is a treatment marker, and in many training datasets most labeled pneumothorax images come from patients who already have one, so a model can learn to find the tube rather than the collapsed lung. This is shortcut learning, and the hidden subgroup with poor performance (hidden stratification) is the one that matters clinically: untreated pneumothoraces. A good paper reports subgroup results like these; a reader should ask for them when they are missing.",
+   "objective": "Recognize hidden stratification and shortcut learning when subgroup results show a model performs well mainly on cases with a treatment marker.",
+   "source": "Oakden-Rayner L, Dunnmon J, Carneiro G, Ré C. Hidden stratification causes clinically meaningful failures in machine learning for medical imaging. ACM CHIL 2020",
+   "domain": "Study design"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Internal versus external ROC performance",
+   "stem": "A fracture-detection model for wrist radiographs was trained and tested at Hospital A, using a random hold-out test set drawn from the same years, scanners and patient population. It was then tested without retraining at Hospital B, which uses a different x-ray equipment vendor and sees more children. The ROC curves (receiver operating characteristic curves, which plot the true-positive rate against the false-positive rate as the model's decision threshold moves) are shown in the figure, with the operating point the vendor chose marked on each curve.",
+   "figure": {
+    "type": "roc",
+    "curves": [
+     {
+      "label": "Hospital A internal test",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.02,
+        0.6
+       ],
+       [
+        0.05,
+        0.8
+       ],
+       [
+        0.1,
+        0.9
+       ],
+       [
+        0.2,
+        0.95
+       ],
+       [
+        0.4,
+        0.98
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "label": "Hospital B external test",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        0.4
+       ],
+       [
+        0.1,
+        0.6
+       ],
+       [
+        0.2,
+        0.75
+       ],
+       [
+        0.4,
+        0.88
+       ],
+       [
+        0.6,
+        0.95
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.1,
+      "y": 0.9,
+      "label": "A: chosen threshold"
+     },
+     {
+      "x": 0.2,
+      "y": 0.75,
+      "label": "B: same threshold"
+     }
+    ],
+    "caption": "ROC curves for the wrist fracture model at the development site (A) and an external site (B). The same score threshold gives different operating points."
+   },
+   "leadIn": "Which interpretation of the figure is most accurate?",
+   "choices": [
+    {
+     "text": "A lower threshold at Hospital B would fully restore A's results",
+     "why": "Moving the threshold only slides along Hospital B's curve; it cannot lift the curve itself to match Hospital A."
+    },
+    {
+     "text": "Hospital B's result is better because its curve is longer",
+     "why": "Both curves run from (0,0) to (1,1); what matters is how close a curve lies to the top-left corner."
+    },
+    {
+     "text": "Performance fell at the external site",
+     "why": "Correct: Hospital B's curve lies below Hospital A's, and the same threshold gives lower sensitivity (75% vs 90%) with more false positives (20% vs 10%)."
+    },
+    {
+     "text": "The model is equally accurate at both sites",
+     "why": "The curves clearly separate; at the fixed threshold both sensitivity and false-positive rate are worse at Hospital B."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "An ROC curve closer to the top-left corner means better discrimination. Hospital B's curve lies below Hospital A's at every false-positive rate, so the model discriminates fractures less well there. At the vendor's fixed threshold, the operating point moves from 90% sensitivity with a 10% false-positive rate at A to 75% sensitivity with a 20% false-positive rate at B. Changing the threshold only slides along B's curve; it can trade sensitivity against false positives but cannot recover A's performance. A random hold-out test set from the same hospital mostly measures performance under the same conditions as training; external validation reveals the effect of different equipment and patient mix (dataset shift), which is why a site should check performance locally before relying on a model.",
+   "objective": "Interpret a drop between internal and external ROC curves as dataset shift and explain why threshold changes cannot restore lost discrimination.",
+   "source": "Park SH, Han K. Methodologic guide for evaluating clinical performance and effect of artificial intelligence technology for medical diagnosis and prediction. Radiology 2018",
+   "domain": "Study design"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Patient-level splitting to prevent leakage",
+   "stem": "You join a student research project building a model that detects liver metastases on abdominal CT. The dataset has 3,000 CT studies from 1,000 patients; most patients had several follow-up scans over time. A teammate randomly assigned each study to training (70%), validation (15%) or test (15%) and reports an excellent test AUC (area under the ROC curve). When you check, many patients have some scans in the training set and other scans in the test set.",
+   "figure": null,
+   "leadIn": "What is the most appropriate way to fix the evaluation?",
+   "choices": [
+    {
+     "text": "Add more studies from the same patients to the test set",
+     "why": "Adding more scans from the same patients increases, rather than removes, overlap between training and test data."
+    },
+    {
+     "text": "Keep the split and report the result as internal testing",
+     "why": "Labeling the result internal does not remove the leakage; the AUC is still inflated."
+    },
+    {
+     "text": "Increase the test set to 30% using the same method",
+     "why": "A larger test set with the same study-level split keeps the same leakage."
+    },
+    {
+     "text": "Re-run the random study-level split with a new seed",
+     "why": "A new random seed still splits by study, so the same patients would still appear on both sides."
+    },
+    {
+     "text": "Re-split so each patient's studies are in only one set",
+     "why": "Correct: splitting at the patient level stops the model from being tested on the same patients' anatomy and lesions it learned from."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Scans from the same patient share anatomy, lesions, scanner and often near-identical appearance. When one patient's earlier scan is in training and a later scan is in the test set, the model can partly recognize the patient rather than generalize, so the test AUC overstates performance on new patients. This is data leakage. The fix is a grouped split: assign patients (not studies) to training, validation and test sets, typically using the patient identifier or a stable pseudonymous ID, and do it before any preprocessing choices or tuning. Reporting checklists such as CLAIM ask authors to state how data were partitioned and at what level.",
+   "objective": "Split imaging data at the patient level so no patient contributes studies to both training and test sets.",
+   "source": "Checklist for Artificial Intelligence in Medical Imaging (CLAIM), Radiology: Artificial Intelligence (2020; 2024 update)",
+   "domain": "Study design"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Verification (work-up) bias",
+   "stem": "A paper evaluates an AI model that reads screening mammograms (low-dose breast x-rays done in women without symptoms). The authors define a 'cancer' case only when a recalled woman went on to biopsy and pathology confirmed cancer. Women who were not recalled by the original radiologist were all labeled cancer-free without any follow-up, such as checking the next year's screening or a cancer registry. Model sensitivity was then calculated against these labels.",
+   "figure": null,
+   "leadIn": "Which bias most threatens the reported sensitivity?",
+   "choices": [
+    {
+     "text": "Recall bias",
+     "why": "Recall bias is differential memory of exposures in case-control studies; 'recall' at mammography is a different meaning of the word."
+    },
+    {
+     "text": "Healthy volunteer bias",
+     "why": "Healthy volunteer bias is a selection effect in which people who choose screening are healthier than the general population; it does not explain unverified negative labels."
+    },
+    {
+     "text": "Verification bias",
+     "why": "Correct: only screen-positive women received the reference standard, so cancers missed at screening were never counted as cancers."
+    },
+    {
+     "text": "Spectrum bias",
+     "why": "Spectrum bias comes from testing on unrepresentative mixes of disease severity, such as obvious cases and healthy volunteers, not from who receives the reference test."
+    },
+    {
+     "text": "Lead-time bias",
+     "why": "Lead-time bias inflates survival time by earlier diagnosis in screening outcome studies; it does not affect how test accuracy labels are assigned."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Verification (work-up) bias occurs when the reference standard is applied only to some patients, usually those with a positive or suspicious initial test. Here, only recalled women had biopsy; non-recalled women were assumed negative without follow-up. Cancers the original radiologist missed are therefore counted as negatives, and if the model also misses them they never appear as false negatives. Both sensitivity and the comparison with radiologists are distorted. A stronger design uses follow-up for all women, for example the next screening round or linkage to a cancer registry, so interval cancers are captured.",
+   "objective": "Recognize verification bias when only test-positive patients receive the reference standard in an imaging AI study.",
+   "source": "STARD 2015 statement (Bossuyt PM et al., BMJ 2015); CLAIM checklist (Radiology: Artificial Intelligence)",
+   "domain": "Study design"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Spectrum bias from case-control test sets",
+   "stem": "A startup's preprint describes a model that detects pulmonary embolism (a blood clot in the lung arteries) on CT pulmonary angiograms, which are chest CT scans timed to opacify the lung arteries with IV contrast. The test set combines large, central clots chosen from the teaching file with scans from young outpatients imaged for unrelated reasons. The model's AUC is 0.99. In your hospital, CT angiograms are ordered for ED and inpatients with dyspnea, many of whom have small peripheral clots, pneumonia, motion artifacts or poor contrast timing.",
+   "figure": null,
+   "leadIn": "Why is the reported AUC likely to overestimate performance in your hospital?",
+   "choices": [
+    {
+     "text": "The test patients have a narrower range of difficulty",
+     "why": "Correct: obvious cases against clean controls is spectrum bias; real referrals include small clots and look-alike findings that are harder to classify."
+    },
+    {
+     "text": "The model was trained on too many images",
+     "why": "A large training set does not explain the gap; the problem lies in how the test cases were chosen."
+    },
+    {
+     "text": "Contrast-enhanced scans contain protected health information",
+     "why": "Privacy rules are unrelated to the accuracy estimate."
+    },
+    {
+     "text": "AUC cannot be calculated for CT angiograms",
+     "why": "AUC can be calculated for any binary diagnostic task scored by a continuous output."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Spectrum bias arises when a test set does not reflect the range of patients in whom the test will actually be used. Choosing striking, central clots as positives and young patients scanned for unrelated reasons as negatives produces a set that is easy to separate, so the AUC is inflated. Real referrals include small subsegmental clots, mimics such as mixing artifact and motion, and sick patients with other lung disease. Reporting standards ask authors to describe how patients were selected and to test in a consecutive, clinically representative cohort.",
+   "objective": "Explain how case-control style test sets of obvious cases and healthy controls cause spectrum bias and inflated AUC.",
+   "source": "STARD 2015 statement (Bossuyt PM et al., BMJ 2015); Park SH, Han K, Radiology 2018",
+   "domain": "Study design"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Choosing a reporting checklist",
+   "stem": "A radiology resident asks for your help writing up a retrospective study. The team developed a deep-learning model that classifies knee MRI examinations (magnetic resonance imaging, which shows soft tissues such as menisci and ligaments) as showing or not showing an anterior cruciate ligament tear, and measured its diagnostic accuracy against arthroscopy findings. The target journal asks authors to submit the reporting checklist that best fits the study design.",
+   "figure": null,
+   "leadIn": "Which reporting checklist is most appropriate for this manuscript?",
+   "choices": [
+    {
+     "text": "CONSORT-AI",
+     "why": "CONSORT-AI is an extension for randomized clinical trials of AI interventions; this study is not a trial."
+    },
+    {
+     "text": "PRISMA",
+     "why": "PRISMA is for systematic reviews and meta-analyses, not original model development studies."
+    },
+    {
+     "text": "STROBE",
+     "why": "STROBE covers observational studies of exposures and outcomes such as cohort and case-control designs, not diagnostic AI models."
+    },
+    {
+     "text": "CLAIM",
+     "why": "Correct: the Checklist for Artificial Intelligence in Medical Imaging covers development and evaluation of AI models on medical images."
+    },
+    {
+     "text": "CARE",
+     "why": "CARE is the reporting guideline for individual case reports."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "CLAIM (Checklist for Artificial Intelligence in Medical Imaging), published in Radiology: Artificial Intelligence and updated in 2024, was designed for studies that develop or evaluate AI models on medical images. It asks for details such as data sources, how data were split and at what level, the reference standard, and external testing. CONSORT-AI is for randomized trials, PRISMA for systematic reviews, STROBE for observational exposure–outcome studies and CARE for case reports. Related guidelines include STARD for diagnostic accuracy studies in general and TRIPOD+AI for prediction models.",
+   "objective": "Match an imaging AI diagnostic accuracy study to the CLAIM reporting checklist and distinguish it from guidelines for trials, reviews and observational studies.",
+   "source": "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence 2020; EQUATOR Network reporting guideline library",
+   "domain": "Study design"
+  }
+ ],
+ "article": {
+  "title": "Reading an imaging AI paper critically: where the headline number comes from",
+  "dek": "Most imaging AI papers report an impressive accuracy figure; knowing how the data were split, chosen and labeled tells you whether that figure will survive in your hospital.",
+  "sections": [
+   {
+    "heading": "Why this matters on a radiology rotation",
+    "markdown": "Many radiology departments now run AI tools in the background. On a rotation you may see a CT study marked in the worklist (the queue of exams waiting to be read) because an algorithm suspects a brain bleed, or a chest radiograph with a colored box over a possible nodule. These tools are usually sold with a single headline number, such as an AUC of 0.97 or a sensitivity of 94%.\n\nThat number is only as good as the study behind it. A model is a pattern-finder trained on example images with labels (for example, 'bleed' or 'no bleed'). If the examples, labels or test set were chosen badly, the model can look excellent on paper and still miss bleeds in your ED. Reading the methods section with a few questions in mind is the skill that protects patients, and it is the same critical appraisal you already use for drug trials, applied to images.",
+    "figure": null
+   },
+   {
+    "heading": "Question 1: How were the data split?",
+    "markdown": "A model is built with three groups of data. The **training set** teaches the model. The **validation set** (sometimes called the tuning set) is used to choose settings and decide when to stop training. The **test set** is held back and used once, at the end, to estimate performance on new patients.\n\n**Data leakage** happens when information from the test set sneaks into training. The most common form in imaging is splitting by image or by study instead of by patient. A patient with five follow-up CTs may have three in training and two in the test set. The model then partly recognizes that patient's anatomy and lesion, and the test score is inflated. Other forms include tuning the model repeatedly on the test set, or normalizing images using statistics calculated from all data before splitting.\n\nWhat to look for: a statement that the split was done **at the patient level**, before any tuning, and that the test set was used once. Figure 1 shows a clean pipeline.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "All studies",
+       "sub": "3,000 CTs, 1,000 patients"
+      },
+      {
+       "label": "Group by patient",
+       "sub": "one ID per person"
+      },
+      {
+       "label": "Split patients",
+       "sub": "70 / 15 / 15%"
+      },
+      {
+       "label": "Train and tune",
+       "sub": "training + validation only"
+      },
+      {
+       "label": "Test once",
+       "sub": "held-out patients"
+      }
+     ],
+     "caption": "Figure 1. A leak-resistant pipeline: patients, not images, are assigned to sets before any tuning, and the test set is used once."
+    }
+   },
+   {
+    "heading": "Question 2: Who is in the test set, and who checked the answers?",
+    "markdown": "Even a leak-free test set can mislead if it does not look like real practice.\n\n- **Selection and spectrum bias**: if the test set pairs obvious, textbook-sized lesions with healthy young volunteers, the task is easier than real life. Your hospital's patients include small lesions, artifacts and look-alike diseases. Prefer studies that test on consecutive patients from the setting where the tool will be used.\n- **Verification bias**: the reference standard (the 'truth', such as biopsy or expert consensus) should be applied to everyone. If only patients with a suspicious scan got a biopsy and everyone else was assumed normal, missed cancers become false 'normals' and sensitivity looks better than it is.\n- **Shortcut learning and hidden stratification**: models can learn cues that travel with the label rather than the disease, such as a chest drain on a radiograph of a treated pneumothorax, or a hospital's text marker on images from its ICU. The overall score then hides a subgroup where the model fails. Look for subgroup results by scanner, site, age and disease severity.\n\nFinally, ask whether there was **external validation**: testing on data from a different hospital, scanner vendor or time period that played no part in development.",
+    "figure": null
+   },
+   {
+    "heading": "Worked example: the same model at two hospitals",
+    "markdown": "Suppose a paper reports that a hemorrhage-detection model has 93% sensitivity on its internal test set. Your hospital runs it on 1,000 consecutive head CTs, of which 100 contain hemorrhage by expert consensus. The results are in Figure 2.\n\n1. Sensitivity = true positives / all hemorrhages = 72 / (72 + 28) = **72%**, not 93%.\n2. Specificity = true negatives / all normals = 855 / (855 + 45) = **95%**.\n3. Positive predictive value (how often a flag is right) = 72 / (72 + 45) ≈ **62%**.\n4. Accuracy = (72 + 855) / 1,000 ≈ **93%**. This looks fine only because 900 scans are normal; it hides 28 missed bleeds.\n\nThe drop from 93% to 72% sensitivity is typical when a model meets new scanners, protocols and patients, which is called **dataset shift**. It is why many departments run a local silent trial (the model runs in the background and its output is compared with radiologists' reports) before switching a tool on. Note also that predictive values depend on prevalence: a paper tested on a set enriched to 50% positive cases will overstate PPV for a clinic where disease is rare.",
+    "figure": {
+     "type": "confusion",
+     "tp": 72,
+     "fp": 45,
+     "fn": 28,
+     "tn": 855,
+     "caption": "Figure 2. Local external validation of a hemorrhage model on 1,000 head CTs (100 with hemorrhage)."
+    }
+   },
+   {
+    "heading": "Question 3: Is it reported completely?",
+    "markdown": "Reporting checklists help authors include, and readers find, the details above. For imaging AI, the main one is **CLAIM** (Checklist for Artificial Intelligence in Medical Imaging), published by Radiology: Artificial Intelligence and updated in 2024. It asks about data sources, how data were split, the reference standard, and external testing. **STARD** covers diagnostic accuracy studies in general, **TRIPOD+AI** covers prediction models, and **CONSORT-AI** covers randomized trials of AI interventions.\n\nA checklist does not make a study good, but missing items are a warning. A quick reading routine:\n\n1. Find the sentence that describes the split. Patient level? Test set used once?\n2. Find how patients were selected. Consecutive? Same population as yours?\n3. Find the reference standard. Applied to everyone?\n4. Look for external validation and subgroup results.\n5. Recompute one number yourself from any 2×2 table provided.\n\nIf you can answer these, you can discuss an AI tool intelligently with an attending or a vendor.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "A headline AUC or sensitivity is only meaningful if the test set was isolated from training and resembles the patients where the tool will be used.",
+   "Split imaging data at the patient level, before any tuning, to avoid leakage from follow-up scans of the same person.",
+   "Case-control style test sets of obvious cases and healthy controls produce spectrum bias and inflated accuracy.",
+   "If only test-positive patients receive the reference standard, verification bias inflates sensitivity.",
+   "Subgroup results can expose shortcut learning, such as a model that detects chest drains instead of pneumothoraces.",
+   "External validation at a different site often shows lower performance because of dataset shift, so local testing before deployment is prudent.",
+   "Reporting checklists such as CLAIM, STARD and TRIPOD+AI help you find the details that decide whether results are trustworthy."
+  ],
+  "glossary": [
+   {
+    "term": "Data leakage",
+    "definition": "Any route by which information from the test data influences model training or tuning, inflating test performance."
+   },
+   {
+    "term": "External validation",
+    "definition": "Testing a finished model on data from a different site, scanner or time period that was not used in development."
+   },
+   {
+    "term": "Reference standard",
+    "definition": "The best available method of establishing the true diagnosis, such as pathology, follow-up or expert consensus."
+   },
+   {
+    "term": "Spectrum bias",
+    "definition": "Distorted accuracy that results when the test population has a different range of disease severity or mimics than real practice."
+   },
+   {
+    "term": "Verification bias",
+    "definition": "Bias that occurs when only some patients, usually those with positive tests, receive the reference standard."
+   },
+   {
+    "term": "Shortcut learning",
+    "definition": "A model's reliance on cues that are correlated with the label in the training data, such as devices or text markers, rather than the disease itself."
+   },
+   {
+    "term": "Dataset shift",
+    "definition": "A difference between the data a model was developed on and the data it meets in use, such as new scanners or patient populations."
+   },
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system, the hospital system that stores and displays medical images."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A paper randomly splits 20,000 chest radiographs from 6,000 patients into training and test sets by image. What is the main concern?",
+    "a": "Leakage: the same patients appear in both sets, so the test score overstates performance on new patients."
+   },
+   {
+    "q": "A model has 90% sensitivity and 90% specificity on a test set with 50% prevalence. Will its PPV stay near 90% in a clinic with 5% prevalence?",
+    "a": "No; per 1,000 patients it gives 45 true and 95 false positives, so PPV falls to about 32%."
+   },
+   {
+    "q": "A fracture model scores AUC 0.96 internally and 0.84 at a second hospital with a different x-ray vendor. What does this suggest?",
+    "a": "Dataset shift; performance should be checked locally before the tool is relied on at the new site."
+   }
+  ],
+  "furtherReading": [
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): a guide for authors and reviewers. Radiology: Artificial Intelligence, 2020 (updated 2024)",
+   "Bossuyt PM et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ, 2015",
+   "Park SH, Han K. Methodologic guide for evaluating clinical performance and effect of artificial intelligence technology for medical diagnosis and prediction. Radiology, 2018",
+   "Oakden-Rayner L, Dunnmon J, Carneiro G, Ré C. Hidden stratification causes clinically meaningful failures in machine learning for medical imaging. ACM Conference on Health, Inference, and Learning, 2020"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "leakage",
+  "seed": 488043627
+ }
+}

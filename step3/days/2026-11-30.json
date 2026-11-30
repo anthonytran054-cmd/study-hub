@@ -1,0 +1,1258 @@
+{
+ "kind": "day",
+ "date": "2026-11-30",
+ "theme": {
+  "id": "msk",
+  "name": "Rheumatology, MSK & dermatology + Patient safety"
+ },
+ "anchor": "acute gout",
+ "source": "daily",
+ "createdAt": 1796019193228,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Anchoring bias in a hot joint",
+   "stem": "A 67-year-old man comes to the emergency department at 7 PM with 1 day of pain and swelling of the right knee. The triage note reads 'known gout, here for flare.' He has had two prior flares of the left first metatarsophalangeal joint. The physician examines a warm, swollen knee, prescribes oral prednisone and plans discharge. Two hours later, while the patient waits for his ride, the nurse reports a temperature of 39.1°C (102.4°F) and a pulse of 112/min; a complete blood count drawn at triage shows a leukocyte count of 17,800/mm3. The physician comments that gout flares often cause fever and leukocytosis, does not reexamine the knee, and discharges the patient. He returns 36 hours later with septic shock; aspiration of the knee yields purulent fluid that grows methicillin-susceptible Staphylococcus aureus. At the case review, the team examines how new information was handled before discharge.",
+   "leadIn": "Which of the following cognitive biases best explains the physician's error?",
+   "choices": [
+    {
+     "text": "Availability heuristic",
+     "why": "Availability is judging likelihood by how easily a recent or vivid case comes to mind; nothing in the stem describes a memorable recent case driving the decision."
+    },
+    {
+     "text": "Gambler's fallacy",
+     "why": "The gambler's fallacy expects a run of outcomes to be balanced by the opposite outcome; it does not describe discounting new clinical data."
+    },
+    {
+     "text": "Hindsight bias",
+     "why": "Hindsight bias distorts the reviewers' judgment after the outcome is known; it does not explain the physician's real-time reasoning."
+    },
+    {
+     "text": "Framing effect",
+     "why": "The framing effect is a change in choice depending on whether options are presented as gains or losses; no such presentation is described."
+    },
+    {
+     "text": "Anchoring",
+     "why": "Correct: the physician held to the initial impression of gout and explained away new fever and leukocytosis instead of revising the diagnosis."
+    },
+    {
+     "text": "Base-rate neglect",
+     "why": "Base-rate neglect ignores disease prevalence when estimating probability; the error here was failing to update on new findings, not misjudging prevalence."
+    },
+    {
+     "text": "Sunk cost fallacy",
+     "why": "Sunk cost reasoning continues a course because of resources already invested; little had been invested in the discharge plan."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The physician formed an early impression (gout, reinforced by the triage label 'known gout, here for flare') and then failed to adjust when new, discordant data arrived: a temperature of 39.1°C, tachycardia and a leukocyte count of 17,800/mm3. Instead of reexamining the knee and aspirating it, the physician explained the new data away as features of gout. Locking onto an initial impression and insufficiently adjusting to later information is anchoring. A hot, swollen joint with fever requires arthrocentesis to exclude septic arthritis even in a patient with known gout, because gout and infection can coexist and an untreated septic joint can progress to bacteremia and septic shock. Practical countermeasures include a deliberate 'what else could this be?' pause and treating new abnormal vital signs as a trigger to reassess before discharge.",
+   "objective": "Recognize anchoring bias when a clinician explains away new fever and leukocytosis to keep an initial gout diagnosis, and aspirate a febrile hot joint to exclude septic arthritis.",
+   "source": "National Academies of Sciences, Engineering, and Medicine, Improving Diagnosis in Health Care, 2015; American College of Rheumatology, 2020 Guideline for the Management of Gout"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Opioid overdose risk mitigation",
+   "stem": "A 59-year-old man comes to the office for a follow-up visit for chronic low back pain due to lumbar spondylosis without radiculopathy. He has taken extended-release oxycodone twice daily for 4 years at a dose that has been stable for 2 years; he reports that it lets him walk his dog and do light yard work. A psychiatrist prescribes clonazepam for panic disorder, which has been well controlled, and the patient does not want to change it. He also has obstructive sleep apnea and uses CPAP inconsistently. The state prescription drug monitoring program shows prescriptions from only these two clinicians and one pharmacy. A urine drug test is consistent with his prescribed medications. He lives with his wife. Temperature is 36.8°C (98.2°F), pulse is 72/min, respirations are 14/min, blood pressure is 128/80 mm Hg, and SpO2 is 95% on room air. Examination shows paraspinal tenderness and a normal neurologic examination.",
+   "leadIn": "In addition to continuing his current regimen, which of the following is the most appropriate measure to reduce his risk of a fatal overdose?",
+   "choices": [
+    {
+     "text": "Add gabapentin to allow a lower oxycodone dose",
+     "why": "Gabapentinoids add to opioid-related respiratory depression, especially with a benzodiazepine, and would increase rather than lower overdose risk."
+    },
+    {
+     "text": "Increase visit frequency to every week",
+     "why": "Monitoring frequency is individualized; weekly visits do not address the overdose risk and add burden without benefit."
+    },
+    {
+     "text": "Discontinue oxycodone at this visit",
+     "why": "Abrupt discontinuation of long-term opioids in a patient with stable function risks withdrawal, uncontrolled pain and illicit opioid use; CDC advises against it."
+    },
+    {
+     "text": "Switch oxycodone to a transdermal fentanyl patch",
+     "why": "Fentanyl patches are not safer; conversion errors and heat-related absorption can cause overdose, and switching does nothing about his combined risk factors."
+    },
+    {
+     "text": "Prescribe naloxone with family training",
+     "why": "Correct: concurrent benzodiazepine use and sleep apnea raise overdose risk, and CDC advises offering naloxone with training for household members."
+    },
+    {
+     "text": "Add zolpidem to improve his sleep quality",
+     "why": "Adding another sedative-hypnotic further increases the risk of respiratory depression in a patient with sleep apnea."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This patient has several features that increase the risk of opioid overdose: long-term opioid therapy, concurrent benzodiazepine use (clonazepam) and obstructive sleep apnea with poor CPAP adherence. The 2022 CDC Clinical Practice Guideline recommends that clinicians offer naloxone when there is increased risk of overdose, including concurrent benzodiazepine use and sleep-disordered breathing, and that household members be taught to use it. His function is stable, his monitoring (PDMP and urine drug testing) is reassuring, and he declines a benzodiazepine change, so abruptly stopping the opioid is inappropriate. Adding gabapentin or zolpidem would compound central nervous system and respiratory depression, and a fentanyl patch adds risk without addressing the problem. Encouraging CPAP adherence is also reasonable.",
+   "objective": "Offer naloxone with household training to a patient on long-term opioids who also takes a benzodiazepine or has sleep-disordered breathing.",
+   "source": "Centers for Disease Control and Prevention, CDC Clinical Practice Guideline for Prescribing Opioids for Pain, 2022"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Likelihood ratios for a diagnostic test",
+   "stem": "A rheumatology group evaluates ultrasonography of the temporal and axillary arteries as a test for giant cell arteritis in adults older than 50 years who are referred with suspected disease. In a hypothetical study of 300 patients, the reference standard is the final clinical diagnosis at 6 months. Of 100 patients with giant cell arteritis, 80 have a positive ultrasound (a 'halo' sign). Of 200 patients without giant cell arteritis, 20 have a positive ultrasound. The group wants a single number that describes how much a positive ultrasound raises the odds of disease, independent of the prevalence in their referral population.",
+   "leadIn": "Which of the following is the positive likelihood ratio of ultrasonography in this study?",
+   "choices": [
+    {
+     "text": "0.80",
+     "why": "This is the sensitivity (80/100), not a likelihood ratio."
+    },
+    {
+     "text": "4.0",
+     "why": "This results from dividing true positives by false positives (80/20), which ignores the different sizes of the diseased and nondiseased groups."
+    },
+    {
+     "text": "0.22",
+     "why": "This is the negative likelihood ratio: (1 − sensitivity) / specificity = 0.20 / 0.90."
+    },
+    {
+     "text": "8.0",
+     "why": "Correct: sensitivity / (1 − specificity) = 0.80 / 0.10 = 8."
+    },
+    {
+     "text": "0.90",
+     "why": "This is the specificity (180/200), not a likelihood ratio."
+    },
+    {
+     "text": "36",
+     "why": "This is the diagnostic odds ratio (LR+ divided by LR−, or 80 × 180 / 20 × 20), not the positive likelihood ratio."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Sensitivity = 80/100 = 0.80. Specificity = true negatives / all without disease = (200 − 20)/200 = 180/200 = 0.90. The positive likelihood ratio is sensitivity / (1 − specificity) = 0.80 / 0.10 = 8.0. A likelihood ratio does not depend on prevalence, which is why the group wants it: pretest odds multiplied by 8 give post-test odds after a positive ultrasound. Common errors include dividing 80 by 20 (raw counts rather than proportions, giving 4.0), reporting the negative likelihood ratio (0.20/0.90 = 0.22) or the diagnostic odds ratio ((80 × 180)/(20 × 20) = 36). The numbers in this study are hypothetical.",
+   "objective": "Calculate a positive likelihood ratio as sensitivity divided by (1 − specificity) and distinguish it from the negative likelihood ratio and diagnostic odds ratio.",
+   "source": "Standard epidemiologic definitions (e.g., Fletcher RH, Fletcher SW, Fletcher GS, Clinical Epidemiology: The Essentials)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Allopurinol–azathioprine interaction",
+   "stem": "A 46-year-old man comes to the office because of fatigue, two nosebleeds and a sore throat for 4 days. He has Crohn disease that has been in remission on azathioprine for 3 years with stable blood counts. Five weeks ago, after a third flare of acute gout in 1 year, his primary care physician started allopurinol at the usual starting dose without changing the azathioprine. Temperature is 38.3°C (100.9°F), pulse is 104/min, respirations are 16/min, and blood pressure is 118/72 mm Hg. Examination shows pharyngeal erythema and scattered petechiae on the shins. Leukocyte count is 1,100/mm3 with an absolute neutrophil count of 300/mm3, hemoglobin is 8.9 g/dL, and platelet count is 22,000/mm3. Three months ago his counts were normal.",
+   "leadIn": "Which of the following best explains this patient's pancytopenia?",
+   "choices": [
+    {
+     "text": "Antibody-mediated destruction of marrow precursors",
+     "why": "An immune mechanism does not explain the dose-related toxicity that follows adding a xanthine oxidase inhibitor to a thiopurine."
+    },
+    {
+     "text": "Reduced xanthine oxidase metabolism of 6-mercaptopurine",
+     "why": "Correct: allopurinol inhibits xanthine oxidase, shunting 6-mercaptopurine toward cytotoxic thioguanine nucleotides that suppress the marrow."
+    },
+    {
+     "text": "Folate depletion from dihydrofolate reductase inhibition",
+     "why": "Dihydrofolate reductase inhibition is the mechanism of methotrexate and trimethoprim, not allopurinol or azathioprine."
+    },
+    {
+     "text": "Inhibition of hepatic CYP3A4 by allopurinol",
+     "why": "Azathioprine is not metabolized by CYP3A4, and allopurinol is not a meaningful CYP3A4 inhibitor."
+    },
+    {
+     "text": "Inhibition of thiopurine methyltransferase by allopurinol",
+     "why": "Allopurinol does not inhibit thiopurine methyltransferase; reduced TPMT activity is usually inherited and would have caused toxicity soon after azathioprine was started."
+    },
+    {
+     "text": "Displacement of azathioprine from albumin",
+     "why": "Protein-binding displacement causes only transient changes in free drug and does not explain prolonged marrow suppression."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Azathioprine is converted to 6-mercaptopurine, which has three fates: methylation by thiopurine methyltransferase, oxidation to inactive thiouric acid by xanthine oxidase, and conversion by HGPRT to active thioguanine nucleotides. Allopurinol (and febuxostat) inhibit xanthine oxidase, so more 6-mercaptopurine is shunted to thioguanine nucleotides, which accumulate in marrow precursors and cause myelosuppression. The timing here is the key clue: stable counts on azathioprine for 3 years, then severe pancytopenia with fever and bleeding within weeks of starting allopurinol at an unadjusted dose. If a xanthine oxidase inhibitor must be combined with a thiopurine, the thiopurine dose must be substantially reduced with close blood-count monitoring, or an alternative strategy chosen; this combination is a recognized medication-safety hazard when urate-lowering therapy is started.",
+   "objective": "Explain how xanthine oxidase inhibition by allopurinol increases thioguanine nucleotide levels and causes myelosuppression in patients taking azathioprine or 6-mercaptopurine.",
+   "source": "FDA prescribing information for allopurinol (Zyloprim) and azathioprine (Imuran), drug interaction sections; American College of Rheumatology, 2020 Guideline for the Management of Gout"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Febrile monoarthritis in a patient with gout",
+   "stem": "A 71-year-old man comes to the emergency department because of pain and swelling of the left knee that began 2 days ago and has made walking difficult. He has a 10-year history of gout with flares in the first metatarsophalangeal joints and takes allopurinol. He also has type 2 diabetes mellitus and has never had joint surgery. He received an intra-articular glucocorticoid injection in the same knee for osteoarthritis 3 weeks ago. Temperature is 38.6°C (101.5°F), pulse is 102/min, respirations are 18/min, blood pressure is 134/78 mm Hg, and SpO2 is 97% on room air. The left knee is warm, erythematous and has a large effusion; passive range of motion is severely painful. There are no skin lesions over the joint. Leukocyte count is 14,600/mm3, serum urate is 7.8 mg/dL, and C-reactive protein is elevated.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Repeat intra-articular glucocorticoid injection",
+     "why": "Injecting glucocorticoid into a possibly infected joint can worsen infection; infection must be excluded first."
+    },
+    {
+     "text": "Plain radiograph of the knee then discharge",
+     "why": "Radiographs may show effusion or chondrocalcinosis but cannot exclude infection; discharge would be unsafe."
+    },
+    {
+     "text": "Arthrocentesis of the left knee",
+     "why": "Correct: a febrile hot effusion after a recent joint injection must be aspirated before antibiotics to exclude septic arthritis and look for crystals."
+    },
+    {
+     "text": "Oral colchicine and outpatient follow-up",
+     "why": "Treating presumed gout without aspirating a febrile monoarthritis risks missing septic arthritis, which can coexist with gout."
+    },
+    {
+     "text": "MRI of the left knee with contrast",
+     "why": "MRI does not distinguish infection from crystal arthritis reliably and delays the diagnostic test, which is joint aspiration."
+    },
+    {
+     "text": "Increase the allopurinol dose",
+     "why": "Urate-lowering therapy is not changed to treat an acute flare and does nothing to evaluate possible infection."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Fever (38.6°C), leukocytosis, a warm erythematous knee with a large effusion and a recent intra-articular injection make septic arthritis a must-exclude diagnosis, even though the patient has known gout and a serum urate of 7.8 mg/dL. Gout and septic arthritis can coexist, and serum urate does not distinguish them. The next step is arthrocentesis, ideally before antibiotics in a hemodynamically stable patient, with synovial fluid leukocyte count and differential, Gram stain, culture and polarized light microscopy for crystals. Empiric antibiotics are started after fluid is obtained if infection is suspected, and orthopedic involvement follows if fluid is purulent or cultures are positive.",
+   "objective": "Aspirate a febrile, effused joint before antibiotics or anti-inflammatory therapy to exclude septic arthritis, even in a patient with known gout.",
+   "source": "American College of Rheumatology, 2020 Guideline for the Management of Gout; standard septic arthritis evaluation (synovial fluid analysis with Gram stain and culture)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Acute polyarticular gout flare in a transplant recipient",
+   "stem": "A 63-year-old man comes to the office because of 1 day of severe pain and swelling in both ankles and the right wrist. He has had two prior gout flares in the first metatarsophalangeal joint, both confirmed by synovial fluid crystal analysis. He received a deceased-donor kidney transplant 6 years ago and takes cyclosporine, mycophenolate mofetil and low-dose prednisone 5 mg daily. His estimated glomerular filtration rate has been stable at 27 mL/min/1.73 m2. Temperature is 37.4°C (99.3°F), pulse is 88/min, respirations are 14/min, and blood pressure is 138/84 mm Hg. Both ankles and the right wrist are warm, swollen and tender. There are no tophi. Serum creatinine is 2.4 mg/dL, at his baseline, and potassium is 5.0 mEq/L. He has no history of diabetes mellitus.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy for this flare?",
+   "choices": [
+    {
+     "text": "Febuxostat",
+     "why": "Starting urate-lowering therapy alone does not treat the acute inflammation and can initially provoke more flares."
+    },
+    {
+     "text": "Oral colchicine at the standard flare dose",
+     "why": "Cyclosporine inhibits P-glycoprotein and CYP3A4, raising colchicine levels; with reduced renal function this risks myopathy and marrow toxicity."
+    },
+    {
+     "text": "Probenecid",
+     "why": "Probenecid is a uricosuric for long-term urate lowering; it does not treat a flare and is ineffective at low eGFR."
+    },
+    {
+     "text": "Oral indomethacin",
+     "why": "NSAIDs reduce renal blood flow and can cause acute kidney injury in a transplant recipient with eGFR 27 who also takes cyclosporine."
+    },
+    {
+     "text": "Temporarily increase oral prednisone",
+     "why": "Correct: a short course of higher-dose oral glucocorticoid treats a polyarticular flare without the renal and drug-interaction risks of the alternatives."
+    },
+    {
+     "text": "Intravenous ketorolac",
+     "why": "Parenteral NSAIDs carry the same nephrotoxicity as oral NSAIDs and are inappropriate with this degree of renal impairment."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "ACR 2020 recommends colchicine, NSAIDs or glucocorticoids as first-line treatment of a gout flare, chosen by patient factors. This patient has three reasons to avoid the alternatives: an eGFR of 27 mL/min/1.73 m2, a kidney transplant, and cyclosporine, a strong P-glycoprotein and CYP3A4 inhibitor that markedly raises colchicine levels and can cause fatal colchicine toxicity. NSAIDs (indomethacin, ketorolac) are nephrotoxic and also interact with calcineurin inhibitors to worsen renal function. The flare is polyarticular (both ankles and a wrist), making intra-articular injection impractical, so a short course of higher-dose oral glucocorticoid, tapered back to his maintenance dose, is the best choice. Urate-lowering agents do not treat a flare.",
+   "objective": "Treat a gout flare with systemic glucocorticoids when NSAIDs and colchicine are unsafe because of advanced CKD and a cyclosporine interaction.",
+   "source": "American College of Rheumatology, 2020 Guideline for the Management of Gout; FDA prescribing information for colchicine (drug interactions with P-gp and strong CYP3A4 inhibitors)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Surgery",
+   "task": "Diagnosis",
+   "topic": "Postoperative crystal arthritis",
+   "stem": "An 81-year-old woman is on the orthopedic surgery ward on postoperative day 3 after open reduction and internal fixation of a right distal radius fracture. This morning she has sudden pain and swelling of the left knee. She has hypothyroidism and osteoarthritis and takes levothyroxine and acetaminophen. Temperature is 37.9°C (100.2°F), pulse is 92/min, respirations are 16/min, and blood pressure is 142/76 mm Hg. The left knee is warm with a moderate effusion; the surgical site is clean. Leukocyte count is 11,200/mm3. A knee radiograph shows linear calcification within the menisci and articular cartilage and a joint effusion. Arthrocentesis yields cloudy fluid with a leukocyte count of 21,000/mm3 (80% neutrophils). Gram stain shows no organisms. Polarized light microscopy shows intracellular rhomboid crystals with weakly positive birefringence; culture is pending.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Osteoarthritis flare",
+     "why": "Osteoarthritic effusions are noninflammatory, typically with fewer than 2,000 leukocytes/mm3 and no crystals."
+    },
+    {
+     "text": "Pseudogout",
+     "why": "Correct: rhomboid, weakly positively birefringent crystals with chondrocalcinosis indicate acute calcium pyrophosphate crystal arthritis."
+    },
+    {
+     "text": "Hemarthrosis",
+     "why": "Hemarthrosis yields bloody fluid, usually after trauma or with a bleeding disorder or anticoagulation."
+    },
+    {
+     "text": "Septic arthritis",
+     "why": "Possible in any hot joint, but the negative Gram stain and diagnostic crystals make crystal arthritis most likely while culture is pending."
+    },
+    {
+     "text": "Reactive arthritis",
+     "why": "Reactive arthritis follows a gastrointestinal or genitourinary infection and has no crystals in synovial fluid."
+    },
+    {
+     "text": "Gout",
+     "why": "Gout shows needle-shaped, strongly negatively birefringent monosodium urate crystals."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Acute monoarthritis of the knee in an elderly patient a few days after surgery or acute illness is a classic setting for calcium pyrophosphate (CPP) crystal arthritis. The diagnostic clues are rhomboid, weakly positively birefringent intracellular crystals in inflammatory synovial fluid (21,000 leukocytes/mm3) and chondrocalcinosis (linear calcification in menisci and cartilage) on radiography. Gout shows needle-shaped, strongly negatively birefringent crystals. Low-grade fever and mild leukocytosis can occur with crystal arthritis, but infection can coexist, so the culture should still be followed. Treatment options include joint aspiration with intra-articular glucocorticoid once infection is reasonably excluded, or systemic anti-inflammatory therapy.",
+   "objective": "Diagnose acute calcium pyrophosphate crystal arthritis from rhomboid, weakly positively birefringent crystals and chondrocalcinosis.",
+   "source": "American College of Rheumatology/EULAR, 2023 Classification Criteria for Calcium Pyrophosphate Deposition Disease; standard synovial fluid crystal analysis"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Suspected giant cell arteritis with visual symptoms",
+   "stem": "A 76-year-old woman comes to the emergency department because of a new right-sided headache for 3 weeks and two episodes of transient blurred vision in the right eye today, each lasting several minutes. She reports pain in her jaw when chewing and stiffness of the shoulders in the morning. Temperature is 37.6°C (99.7°F), pulse is 84/min, respirations are 14/min, blood pressure is 146/82 mm Hg, and SpO2 is 98% on room air. The right temporal artery is tender and thickened with a reduced pulse. Visual acuity is currently 20/25 in both eyes, and fundoscopy is unremarkable. Neurologic examination is otherwise normal. Erythrocyte sedimentation rate is 92 mm/h and C-reactive protein is elevated. Hemoglobin is 10.8 g/dL and platelet count is 486,000/mm3.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Outpatient ophthalmology visit next week",
+     "why": "Transient visual loss is an emergency warning of impending blindness; delaying treatment is unsafe."
+    },
+    {
+     "text": "Tocilizumab as sole initial therapy",
+     "why": "Tocilizumab is used with glucocorticoids to spare steroids and reduce relapse; it is not a substitute for immediate glucocorticoids."
+    },
+    {
+     "text": "Begin high-dose glucocorticoids now",
+     "why": "Correct: suspected giant cell arteritis with transient visual loss needs immediate glucocorticoids to prevent permanent blindness; biopsy can follow."
+    },
+    {
+     "text": "Temporal artery biopsy before any treatment",
+     "why": "Biopsy confirms the diagnosis but must not delay treatment; it remains diagnostic for days to weeks after glucocorticoids are started."
+    },
+    {
+     "text": "Noncontrast CT of the head",
+     "why": "CT is not needed with a normal neurologic examination and does not change urgent management of suspected giant cell arteritis."
+    },
+    {
+     "text": "Low-dose aspirin as sole therapy",
+     "why": "Aspirin alone does not treat the vasculitis and does not prevent ischemic vision loss."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "New headache, jaw claudication, polymyalgic stiffness, a tender thickened temporal artery, ESR 92 mm/h, anemia and thrombocytosis in a 76-year-old strongly suggest giant cell arteritis. Transient monocular blurred vision signals ocular ischemia and a high risk of permanent vision loss. Glucocorticoids must be started immediately on clinical suspicion; the 2021 ACR/Vasculitis Foundation guideline conditionally favors IV pulse glucocorticoids for patients with vision loss. Temporal artery biopsy (or vascular ultrasound where expertise exists) should be done promptly to confirm the diagnosis, but its yield persists after treatment begins, so testing must not delay therapy. Tocilizumab may be added as a glucocorticoid-sparing agent.",
+   "objective": "Start high-dose glucocorticoids immediately, before temporal artery biopsy, in suspected giant cell arteritis with visual symptoms.",
+   "source": "American College of Rheumatology/Vasculitis Foundation, 2021 Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Osteoporosis screening",
+   "stem": "A 66-year-old woman comes to the office for a health maintenance visit. She feels well and has no history of fracture. Menopause occurred at age 51; she never used hormone therapy. She has hypertension treated with amlodipine. She does not smoke, drinks one glass of wine weekly and walks 30 minutes most days. Her mother had a hip fracture at age 84. She has never had bone density testing. Temperature is 36.7°C (98.1°F), pulse is 70/min, respirations are 12/min, and blood pressure is 128/76 mm Hg. Height is 163 cm (5 ft 4 in), unchanged from her records, and weight is 64 kg (141 lb). Examination shows no kyphosis or spinal tenderness. Basic metabolic panel results are within the reference ranges.",
+   "leadIn": "Which of the following is the most appropriate screening test at this time?",
+   "choices": [
+    {
+     "text": "Serum bone-specific alkaline phosphatase",
+     "why": "Bone turnover markers are not used to screen for or diagnose osteoporosis."
+    },
+    {
+     "text": "Serum calcium and parathyroid hormone",
+     "why": "These evaluate secondary causes once osteoporosis is found; her calcium is normal and they are not screening tests."
+    },
+    {
+     "text": "Serum 25-hydroxyvitamin D level",
+     "why": "USPSTF does not recommend screening for vitamin D deficiency in asymptomatic adults, and the level does not diagnose osteoporosis."
+    },
+    {
+     "text": "Dual-energy x-ray absorptiometry",
+     "why": "Correct: USPSTF recommends osteoporosis screening with bone measurement testing for all women aged 65 years or older."
+    },
+    {
+     "text": "No testing until age 70 years",
+     "why": "Age 70 applies to men in some guidelines; USPSTF recommends screening women starting at age 65."
+    },
+    {
+     "text": "Plain radiographs of the thoracic and lumbar spine",
+     "why": "Radiographs detect fractures but are insensitive for low bone mass and are not a screening test for osteoporosis."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The 2025 USPSTF recommendation advises screening for osteoporosis to prevent fractures in women aged 65 years or older (B recommendation), and in postmenopausal women younger than 65 who are at increased risk. This 66-year-old woman qualifies on age alone; her mother's hip fracture adds risk but is not needed for eligibility. DXA of the hip and lumbar spine is the standard bone measurement test and provides the T-score used to diagnose osteoporosis and, with a fracture risk tool, to guide treatment. Radiographs, vitamin D levels, turnover markers and calcium/PTH are not screening tests for osteoporosis.",
+   "objective": "Screen all women aged 65 years or older for osteoporosis with bone density measurement (DXA).",
+   "source": "US Preventive Services Task Force, Screening for Osteoporosis to Prevent Fractures: Recommendation Statement, 2025"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Skin",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Changing pigmented lesion in pregnancy",
+   "stem": "A 31-year-old woman, gravida 2, para 1, at 20 weeks' gestation comes to the office because a mole on her left calf has changed over the past 4 months. She says it has become larger and darker and occasionally itches. Her pregnancy has been uncomplicated. She has fair skin, had several blistering sunburns as a teenager and used tanning beds in college. Her father had melanoma. Temperature is 36.9°C (98.4°F), pulse is 84/min, respirations are 14/min, and blood pressure is 112/68 mm Hg. On the left calf there is a 9-mm asymmetric macule with irregular, notched borders and areas of dark brown, black and pink. Her other nevi are small and uniform. There is no palpable inguinal or popliteal lymphadenopathy. Fetal heart tones are normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Reassess with photographs after delivery",
+     "why": "Attributing a changing lesion to pregnancy-related darkening delays the diagnosis of a possible melanoma."
+    },
+    {
+     "text": "Wide local excision with 2-cm margins",
+     "why": "Definitive margins are chosen after histology gives the Breslow thickness; wide excision before diagnosis is premature."
+    },
+    {
+     "text": "Excisional biopsy with narrow margins",
+     "why": "Correct: a lesion suspicious for melanoma needs a full-thickness biopsy now; pregnancy is not a reason to delay, and local anesthesia is safe."
+    },
+    {
+     "text": "Cryotherapy of the lesion",
+     "why": "Destructive therapy leaves no tissue for diagnosis or depth measurement and is inappropriate for a suspicious pigmented lesion."
+    },
+    {
+     "text": "PET-CT for staging",
+     "why": "Imaging is not indicated before a tissue diagnosis, and routine imaging is not recommended for early-stage melanoma."
+    },
+    {
+     "text": "Sentinel lymph node biopsy",
+     "why": "Sentinel node biopsy is considered only after melanoma is confirmed and staged by depth."
+    },
+    {
+     "text": "Topical imiquimod cream",
+     "why": "Imiquimod is not a treatment for invasive melanoma and would delay diagnosis."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The lesion shows several warning features of melanoma: asymmetry, irregular notched borders, multiple colors, a diameter of 9 mm and recent evolution in size, color and symptoms. It is also an 'ugly duckling' compared with her other nevi, and she has risk factors (blistering sunburns, tanning beds, family history). The AAD melanoma guideline recommends a biopsy that removes the entire lesion with narrow margins (an excisional biopsy) so that the pathologist can measure Breslow thickness, which drives definitive margins and the decision about sentinel node biopsy. Pregnancy should not delay evaluation; excision under local anesthesia is safe during pregnancy. Wide excision, nodal staging and imaging come only after the diagnosis is confirmed.",
+   "objective": "Perform a prompt narrow-margin excisional biopsy of a pigmented lesion suspicious for melanoma, without delaying for pregnancy.",
+   "source": "American Academy of Dermatology, Guidelines of care for the management of primary cutaneous melanoma, 2019"
+  }
+ ],
+ "article": {
+  "title": "Acute gout: diagnose the joint, treat the patient, plan the urate",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Acute gout is an inflammatory arthritis caused by monosodium urate (MSU) crystals shed into a joint. The classic first flare is **monoarticular**, peaks within 24 hours, and involves the first metatarsophalangeal joint (podagra), midfoot, ankle or knee. The joint is exquisitely tender, warm, swollen and often red; patients cannot tolerate a bedsheet on the toe. Untreated flares resolve over 1 to 2 weeks, but recurrences become more frequent and can become polyarticular.\n\nTypical triggers are alcohol (especially beer), large purine-rich meals, dehydration, surgery or acute illness, and any change in serum urate, including **starting** urate-lowering therapy. Risk factors include male sex, obesity, hypertension, chronic kidney disease (CKD), and drugs that raise urate such as thiazide and loop diuretics, low-dose aspirin, cyclosporine and tacrolimus.\n\nLow-grade fever and leukocytosis can accompany a flare, which is exactly why gout and septic arthritis are easy to confuse. Chronic disease adds tophi (ear helix, olecranon bursa, fingers) and erosions with overhanging edges on radiographs."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Hot, swollen joint with effusion: aspirate it.** Send synovial fluid for leukocyte count with differential, Gram stain, culture and polarized light microscopy. Aspirate before antibiotics in a stable patient.\n2. Interpret the fluid. MSU crystals are **needle-shaped and strongly negatively birefringent**, often inside neutrophils. Calcium pyrophosphate crystals are rhomboid and weakly positively birefringent. Inflammatory fluid usually has a leukocyte count above 2,000/mm3; very high counts raise concern for infection but overlap with crystal disease.\n3. **Crystals do not exclude infection.** If the patient looks septic, has a positive Gram stain, a prosthetic joint or a recent injection, treat for infection while cultures are pending.\n4. Measure serum urate, but know that it can be normal during a flare; recheck 2 or more weeks after the flare settles if the result will change management.\n5. Check renal function, a complete blood count and glucose: they decide which drugs are safe.\n6. Imaging is supportive, not first line. Radiographs exclude fracture and show erosions in chronic gout; ultrasound (double-contour sign) or dual-energy CT can show urate deposits when aspiration is not possible.\n7. If the joint cannot be aspirated, a clinical diagnosis is acceptable for a classic podagra in a patient without fever or other red flags."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Treat the flare early.** The 2020 American College of Rheumatology (ACR) guideline strongly recommends colchicine, an NSAID or a glucocorticoid as first-line therapy, chosen by comorbidities rather than by superiority. Topical ice is a reasonable adjunct.\n\n- **Colchicine**: low-dose regimens are preferred over high-dose regimens because they work as well with fewer gastrointestinal effects. Avoid or dose-adjust with strong CYP3A4 or P-glycoprotein inhibitors (clarithromycin, cyclosporine, some azole antifungals and protease inhibitors) and in severe kidney or liver disease.\n- **NSAIDs** at full anti-inflammatory doses: avoid in CKD, heart failure, peptic ulcer disease, anticoagulant use and in transplant recipients taking calcineurin inhibitors.\n- **Glucocorticoids**: oral, intramuscular or intra-articular. Intra-articular injection suits one or two large joints once infection is excluded. Systemic steroids are often the safest choice in CKD, but they raise glucose in diabetes.\n- IL-1 blockade is reserved for patients who cannot take or do not respond to the above.\n\n**Do not stop** urate-lowering therapy (ULT) during a flare if the patient already takes it.\n\n**Decide on ULT.** ACR strongly recommends ULT for one or more tophi, radiographic damage from gout, or frequent flares (2 or more per year). It is conditionally recommended for infrequent recurrent flares and, after a first flare, for patients with CKD stage 3 or worse, serum urate above 9 mg/dL or urolithiasis. ULT may be started during a flare.\n\n1. Allopurinol is first line, including in CKD stage 3 or worse; start low and titrate.\n2. Test for HLA-B*5801 before allopurinol in patients of Southeast Asian descent (such as Han Chinese, Korean or Thai) and African American patients, given higher risk of severe cutaneous reactions.\n3. Treat to a target serum urate below 6 mg/dL.\n4. Give anti-inflammatory prophylaxis (usually low-dose colchicine) for 3 to 6 months when starting ULT.\n5. Febuxostat is an alternative; switch away from it in patients with established cardiovascular disease when possible. Pegloticase is for refractory tophaceous gout.\n\n**Address contributors**: switch hydrochlorothiazide to another agent when feasible (losartan is preferred because it is mildly uricosuric), and counsel on limiting alcohol, purine intake and high-fructose corn syrup and on weight loss."
+   },
+   {
+    "heading": "Special populations and safety",
+    "markdown": "Kidney transplant recipients often combine CKD, a calcineurin inhibitor and diuretics, so NSAIDs and full-dose colchicine are both hazardous; a glucocorticoid is usually chosen. Patients taking azathioprine or 6-mercaptopurine need a different plan before a xanthine oxidase inhibitor is started, because allopurinol and febuxostat block thiopurine breakdown and can cause severe myelosuppression.\n\nA short diagnostic-error lesson: when a triage note says 'known gout, here for flare,' it is easy to **anchor** on that label. New fever, rigors, tachycardia or a joint that is worse than prior flares should trigger reassessment and aspiration, not explanation. A septic joint missed as gout can progress to bacteremia and permanent joint destruction."
+   }
+  ],
+  "traps": [
+   "A febrile patient with known gout and a hot knee needs arthrocentesis; crystals in the fluid do not exclude coexisting septic arthritis.",
+   "A normal serum urate during a flare does not rule out gout.",
+   "Needle-shaped negatively birefringent crystals are urate; rhomboid weakly positively birefringent crystals are calcium pyrophosphate.",
+   "Avoid NSAIDs in CKD, heart failure or with a calcineurin inhibitor; choose a glucocorticoid instead.",
+   "Colchicine plus clarithromycin or cyclosporine can cause life-threatening colchicine toxicity.",
+   "Do not stop allopurinol during a flare in a patient already taking it.",
+   "Adding allopurinol to azathioprine without a large azathioprine dose reduction causes marrow suppression.",
+   "Start ULT with anti-inflammatory prophylaxis and titrate to a serum urate below 6 mg/dL rather than using a fixed dose."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Clinical situation",
+    "Preferred flare therapy",
+    "Avoid or use caution",
+    "Key reason"
+   ],
+   "rows": [
+    [
+     "Healthy adult, normal kidney function",
+     "NSAID, low-dose colchicine or glucocorticoid",
+     "Nothing specific",
+     "All first-line options are effective"
+    ],
+    [
+     "CKD stage 3b or worse",
+     "Oral or intra-articular glucocorticoid",
+     "NSAIDs; colchicine needs dose caution",
+     "Nephrotoxicity and reduced colchicine clearance"
+    ],
+    [
+     "Kidney transplant on cyclosporine",
+     "Oral glucocorticoid",
+     "NSAIDs and standard-dose colchicine",
+     "Calcineurin inhibitor interactions and renal risk"
+    ],
+    [
+     "Taking clarithromycin or a strong CYP3A4 inhibitor",
+     "Glucocorticoid or NSAID if kidneys allow",
+     "Colchicine",
+     "Raised colchicine levels and toxicity"
+    ],
+    [
+     "Poorly controlled diabetes",
+     "Low-dose colchicine or NSAID; intra-articular steroid for one large joint",
+     "Systemic glucocorticoids",
+     "Hyperglycemia"
+    ],
+    [
+     "One large joint, infection excluded",
+     "Intra-articular glucocorticoid",
+     "Injection before Gram stain and culture",
+     "Local therapy with few systemic effects"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 70-year-old man with known gout has a hot knee, temperature 38.8°C and leukocyte count 16,000/mm3. What is the next step?",
+    "a": "Arthrocentesis with Gram stain, culture and crystal analysis before antibiotics, because gout and septic arthritis can coexist."
+   },
+   {
+    "q": "A woman with eGFR 25 and heart failure has acute podagra. Which flare therapy is best?",
+    "a": "A short course of oral glucocorticoid, because NSAIDs are contraindicated and colchicine clearance is reduced."
+   },
+   {
+    "q": "A patient with a third flare this year starts allopurinol. What must accompany it?",
+    "a": "Anti-inflammatory prophylaxis such as low-dose colchicine for 3 to 6 months, with titration to a serum urate below 6 mg/dL."
+   }
+  ],
+  "guidelines": [
+   "American College of Rheumatology, 2020 Guideline for the Management of Gout (FitzGerald JD et al., Arthritis Care & Research, 2020)",
+   "National Academies of Sciences, Engineering, and Medicine, Improving Diagnosis in Health Care, 2015",
+   "FDA prescribing information for colchicine, allopurinol and azathioprine (drug interaction sections)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Knee pain and swelling in a 62-year-old man",
+  "patient": {
+   "age": 62,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "07:30",
+  "chiefComplaint": "My right knee swelled up overnight and I can barely walk.",
+  "history": "A 62-year-old man woke at 3 AM with severe pain in the right knee, which is now swollen and warm; he can bear weight only briefly. He spent the weekend at a family reunion, where he drank 6 to 8 beers daily and ate large meals. He denies trauma, recent injections, skin wounds, rash, urethral discharge, diarrhea, tick bites or recent infections. Eighteen months ago he had a 'red, hot big toe' on the left that resolved over 10 days with ibuprofen from an urgent care clinic; no diagnosis was made. Past history: hypertension for 12 years; chronic kidney disease stage 3b attributed to hypertensive nephrosclerosis (creatinine 1.7 mg/dL 3 months ago); hyperlipidemia; obesity. Medications: hydrochlorothiazide, amlodipine and atorvastatin. No known drug allergies. Social history: works as a bus dispatcher; drinks 2 to 3 beers most evenings; never smoked; no illicit drug use; monogamous with his wife. Family history: father had gout and kidney stones.",
+  "exam": {
+   "General": "Obese man in moderate distress from knee pain, sitting with the right knee slightly flexed.",
+   "HEENT": "Normocephalic; no conjunctival injection; oropharynx clear; no tophi on the ear helices.",
+   "Neck": "Supple; no lymphadenopathy.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Regular rhythm; no murmurs.",
+   "Abdomen": "Obese, soft, nontender; no hepatosplenomegaly.",
+   "Extremities": "Right knee warm, erythematous over the anterior joint, with a large ballotable effusion; active and passive range of motion are severely limited by pain. No skin breaks over the knee. Left first metatarsophalangeal joint has mild bony enlargement without warmth. Other joints normal. Calves soft and nontender; no edema.",
+   "Neuro": "Alert and oriented; strength and sensation normal in all extremities apart from pain-limited right knee movement.",
+   "Skin": "No rash, pustules, nail pitting or tophi.",
+   "Genitourinary/Pelvic": "Normal male genitalia; no urethral discharge.",
+   "Rectal": "Deferred; no indication.",
+   "Psychiatric": "Anxious about missing work; normal mood and thought process."
+  },
+  "trueDiagnosis": "Acute gout flare of the right knee (monosodium urate crystal arthritis) in a patient with chronic kidney disease stage 3b taking hydrochlorothiazide",
+  "states": {
+   "baseline": {
+    "label": "Painful hot knee",
+    "status": "He rates his knee pain 9 out of 10 and is asking for something for the pain.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 98,
+     "sbp": 156,
+     "dbp": 90,
+     "rr": 18,
+     "temp": 37.9,
+     "spo2": 97
+    }
+   },
+   "improved": {
+    "label": "Pain controlled",
+    "status": "His knee pain is down to 3 out of 10 and he walked to the bathroom with crutches.",
+    "terminal": false,
+    "exam": {
+     "Extremities": "Right knee effusion smaller after aspiration; warmth and erythema decreasing; range of motion improved."
+    },
+    "vitals": {
+     "hr": 80,
+     "sbp": 138,
+     "dbp": 82,
+     "rr": 16,
+     "temp": 37.2,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Escalating flare",
+    "status": "His knee pain is 10 out of 10, the redness is spreading and he cannot bear any weight.",
+    "terminal": false,
+    "exam": {
+     "Extremities": "Right knee tensely swollen with erythema extending 5 cm above the patella; he will not allow passive motion."
+    },
+    "vitals": {
+     "hr": 108,
+     "sbp": 164,
+     "dbp": 94,
+     "rr": 20,
+     "temp": 38.3,
+     "spo2": 97
+    }
+   },
+   "aki": {
+    "label": "Acute kidney injury",
+    "status": "He has made very little urine since the anti-inflammatory dose and his repeat creatinine is up.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 92,
+     "sbp": 162,
+     "dbp": 92,
+     "rr": 18,
+     "temp": 37.6,
+     "spo2": 97
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 240,
+    "unless": [
+     "colchicine",
+     "prednisone",
+     "methylpred",
+     "ia_steroid"
+    ],
+    "toState": "worse",
+    "message": "Nurse: His knee pain is now 10 out of 10 and the redness is spreading up the thigh. He still has not had any anti-inflammatory treatment."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "colchicine"
+    ],
+    "delayMin": 180,
+    "toState": "improved",
+    "message": "Nurse: The pain is much better since the colchicine and he is walking with crutches."
+   },
+   {
+    "after": [
+     "prednisone"
+    ],
+    "delayMin": 180,
+    "toState": "improved",
+    "message": "Nurse: The pain is much better since the prednisone and he is walking with crutches."
+   },
+   {
+    "after": [
+     "methylpred"
+    ],
+    "delayMin": 150,
+    "toState": "improved",
+    "message": "Nurse: The pain eased after the methylprednisolone and he is walking with crutches."
+   },
+   {
+    "after": [
+     "ia_steroid"
+    ],
+    "delayMin": 120,
+    "toState": "improved",
+    "message": "Nurse: The knee feels much better since the joint injection and he can bend it."
+   },
+   {
+    "after": [
+     "ketorolac"
+    ],
+    "delayMin": 360,
+    "toState": "aki",
+    "message": "Nurse: He has passed very little urine since the ketorolac. The lab called with a repeat creatinine of 2.6 mg/dL."
+   },
+   {
+    "after": [
+     "ibuprofen"
+    ],
+    "delayMin": 360,
+    "toState": "aki",
+    "message": "Nurse: He has passed very little urine since the ibuprofen doses. The lab called with a repeat creatinine of 2.5 mg/dL."
+   }
+  ],
+  "orders": [
+   {
+    "key": "arthrocentesis",
+    "name": "Arthrocentesis of right knee with synovial fluid analysis",
+    "aliases": [
+     "joint aspiration",
+     "knee aspiration",
+     "knee tap",
+     "synovial fluid analysis",
+     "joint fluid analysis",
+     "aspirate knee"
+    ],
+    "category": "procedure",
+    "delayMin": 60,
+    "result": "45 mL of cloudy yellow fluid aspirated. Synovial fluid: leukocytes 24,000/mm3 (85% neutrophils); Gram stain: few neutrophils, no organisms; polarized light microscopy: abundant intracellular needle-shaped, strongly negatively birefringent crystals (monosodium urate); culture: no growth at 48 hours.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Leukocytes 11,400/mm3 (78% neutrophils); hemoglobin 14.1 g/dL; platelets 268,000/mm3.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 139 mEq/L; potassium 4.3 mEq/L; chloride 101 mEq/L; bicarbonate 24 mEq/L; BUN 30 mg/dL; creatinine 1.8 mg/dL (eGFR 41 mL/min/1.73 m2); glucose 108 mg/dL; calcium 9.4 mg/dL.",
+    "stateResults": {
+     "aki": "Sodium 138 mEq/L; potassium 5.2 mEq/L; chloride 102 mEq/L; bicarbonate 22 mEq/L; BUN 41 mg/dL; creatinine 2.6 mg/dL; glucose 112 mg/dL; calcium 9.2 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 139 mEq/L; potassium 4.3 mEq/L; BUN 30 mg/dL; creatinine 1.8 mg/dL (eGFR 41 mL/min/1.73 m2); glucose 108 mg/dL; calcium 9.4 mg/dL; albumin 4.1 g/dL; AST 28 U/L; ALT 31 U/L; alkaline phosphatase 82 U/L; total bilirubin 0.6 mg/dL.",
+    "stateResults": {
+     "aki": "BUN 41 mg/dL; creatinine 2.6 mg/dL; potassium 5.2 mEq/L; liver tests unchanged and normal."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uric_acid",
+    "name": "Uric acid, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Serum urate 8.4 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "esr",
+    "name": "Erythrocyte sedimentation rate",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Erythrocyte sedimentation rate 46 mm/h.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "crp",
+    "name": "C-reactive protein",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "C-reactive protein 7.8 mg/dL (reference <0.8).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Two sets: no growth at 48 hours.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Specific gravity 1.015; pH 5.5; protein 1+; no blood, leukocyte esterase or nitrite; no crystals.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "AST 28 U/L; ALT 31 U/L; alkaline phosphatase 82 U/L; total bilirubin 0.6 mg/dL; albumin 4.1 g/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "gc_ct",
+    "name": "Gonorrhea/chlamydia NAAT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Urine nucleic acid amplification test negative for Neisseria gonorrhoeae and Chlamydia trachomatis.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "xr_knee",
+    "name": "X-ray of right knee",
+    "aliases": [
+     "knee x-ray",
+     "knee radiograph",
+     "xr knee",
+     "knee films",
+     "plain film knee"
+    ],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Large suprapatellar effusion and soft-tissue swelling. No fracture, erosions or chondrocalcinosis. Mild medial joint-space narrowing.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mri_knee",
+    "name": "MRI of right knee",
+    "aliases": [
+     "knee mri",
+     "mri knee"
+    ],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Large joint effusion with synovitis; no bone marrow edema to suggest osteomyelitis; menisci and ligaments intact.",
+    "class": "unnecessary",
+    "why": "MRI adds cost and delay and does not establish the diagnosis, which comes from synovial fluid analysis."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No acute cardiopulmonary abnormality.",
+    "class": "unnecessary",
+    "why": "He has no respiratory symptoms or findings, so a chest radiograph does not inform management of a monoarthritis."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "No acute abdominal or pelvic abnormality. Small nonobstructing left renal calculus.",
+    "class": "unnecessary",
+    "why": "He has no abdominal symptoms; CT adds radiation and cost without changing management."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer 0.9 mcg/mL FEU (reference <0.5).",
+    "class": "unnecessary",
+    "why": "Nothing suggests venous thromboembolism, and a nonspecific elevation from inflammation invites unnecessary imaging."
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin T 9 ng/L (below the 99th percentile).",
+    "class": "unnecessary",
+    "why": "He has no chest pain or cardiac symptoms."
+   },
+   {
+    "key": "duplex_le",
+    "name": "Duplex ultrasound, lower-extremity veins",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "No deep venous thrombosis in the right lower extremity. Incidental 2-cm popliteal (Baker) cyst.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "other",
+    "delayMin": 10,
+    "result": "Normal sinus rhythm at 96/min; left ventricular hypertrophy by voltage criteria; no acute ST-T changes.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 10,
+    "result": "Peripheral IV placed.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "SpO2 97% on room air.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "colchicine",
+    "name": "Colchicine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Low-dose oral colchicine given (1.2 mg followed by 0.6 mg 1 hour later).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "prednisone",
+    "name": "Prednisone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Oral prednisone given; a short tapering course is prescribed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "methylpred",
+    "name": "Methylprednisolone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Methylprednisolone given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ia_steroid",
+    "name": "Intra-articular glucocorticoid injection of right knee",
+    "aliases": [
+     "intra-articular steroid",
+     "intraarticular triamcinolone",
+     "joint injection",
+     "steroid injection knee",
+     "triamcinolone injection"
+    ],
+    "category": "procedure",
+    "delayMin": 30,
+    "result": "Triamcinolone acetonide injected into the right knee after aspiration.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ketorolac given intravenously.",
+    "class": "harmful",
+    "why": "NSAIDs can precipitate acute kidney injury in CKD stage 3b, particularly with a thiazide diuretic."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ibuprofen given orally.",
+    "class": "harmful",
+    "why": "NSAIDs can precipitate acute kidney injury in CKD stage 3b, particularly with a thiazide diuretic."
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen given orally.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Morphine given intravenously; pain improves briefly.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ceftriaxone given intravenously.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "vancomycin",
+    "name": "Vancomycin, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Vancomycin infusion started.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "allopurinol",
+    "name": "Allopurinol",
+    "aliases": [
+     "zyloprim",
+     "urate-lowering therapy",
+     "start allopurinol"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Allopurinol started at a low dose with plan for gradual titration to a serum urate target below 6 mg/dL, with colchicine prophylaxis.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "stop_hctz",
+    "name": "Discontinue hydrochlorothiazide",
+    "aliases": [
+     "stop hydrochlorothiazide",
+     "discontinue hctz",
+     "stop hctz",
+     "stop thiazide"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Hydrochlorothiazide discontinued.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "losartan",
+    "name": "ARB (losartan)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Losartan prescribed in place of hydrochlorothiazide; recheck potassium and creatinine in 1 to 2 weeks.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Orthopedics: crystal-proven gout with negative Gram stain; no indication for surgical washout. Will follow cultures.",
+    "class": "unnecessary",
+    "why": "Surgical consultation is for septic arthritis; crystal-proven gout with a negative Gram stain does not need washout."
+   },
+   {
+    "key": "consult_rheum",
+    "name": "Rheumatology consultation",
+    "aliases": [
+     "rheumatology",
+     "consult rheumatology",
+     "rheum consult"
+    ],
+    "category": "consult",
+    "delayMin": 240,
+    "result": "Rheumatology agrees with the diagnosis of gout; recommends urate-lowering therapy given CKD stage 3 and recurrent flares, and outpatient follow-up.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to limit alcohol, especially beer, which raises urate and triggers flares.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to limit purine-rich meats and seafood and high-fructose corn syrup beverages.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Explained flare treatment, the plan for urate-lowering therapy to a target below 6 mg/dL, flare prophylaxis, and to avoid NSAIDs because of kidney disease.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_weight",
+    "name": "Counsel: weight loss",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed gradual weight loss to lower urate and blood pressure.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Advised to return for fever, worsening pain or swelling, or reduced urine output; follow-up with primary care in 1 to 2 weeks.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "arthrocentesis"
+    ],
+    "label": "Aspirate the knee",
+    "deadlineMin": 120,
+    "points": 20,
+    "why": "A hot effused joint with low-grade fever needs synovial fluid analysis to confirm crystals and exclude septic arthritis."
+   },
+   {
+    "keys": [
+     "colchicine",
+     "prednisone",
+     "methylpred",
+     "ia_steroid"
+    ],
+    "label": "Treat the flare",
+    "deadlineMin": 240,
+    "points": 15,
+    "why": "Early colchicine or glucocorticoid treatment shortens the flare; NSAIDs are avoided in CKD stage 3b."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Check renal function",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Renal function determines which flare therapies are safe and how to dose urate-lowering therapy."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Complete blood count",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Leukocytosis and baseline counts help assess infection risk and colchicine safety."
+   },
+   {
+    "keys": [
+     "uric_acid"
+    ],
+    "label": "Serum urate",
+    "deadlineMin": 360,
+    "points": 5,
+    "why": "A baseline urate guides urate-lowering therapy, though a normal level during a flare does not exclude gout."
+   },
+   {
+    "keys": [
+     "stop_hctz",
+     "losartan"
+    ],
+    "label": "Replace the thiazide",
+    "deadlineMin": 480,
+    "points": 5,
+    "why": "ACR conditionally recommends switching hydrochlorothiazide to an alternative such as losartan, which is mildly uricosuric."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "ketorolac"
+    ],
+    "penalty": 15,
+    "why": "Ketorolac in CKD stage 3b with a thiazide risks acute kidney injury."
+   },
+   {
+    "keys": [
+     "ibuprofen"
+    ],
+    "penalty": 10,
+    "why": "Ibuprofen in CKD stage 3b with a thiazide risks acute kidney injury."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_alcohol"
+    ],
+    "label": "Limit alcohol",
+    "points": 5,
+    "why": "Beer intake raises urate and precipitated this flare."
+   },
+   {
+    "keys": [
+     "counsel_diet",
+     "counsel_weight"
+    ],
+    "label": "Diet and weight",
+    "points": 5,
+    "why": "Limiting purines and fructose and losing weight lower urate and cardiovascular risk."
+   },
+   {
+    "keys": [
+     "counsel_meds",
+     "allopurinol"
+    ],
+    "label": "Urate-lowering plan",
+    "points": 10,
+    "why": "Recurrent flares with CKD stage 3 warrant urate-lowering therapy to a target below 6 mg/dL with flare prophylaxis."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Return precautions",
+    "points": 5,
+    "why": "Culture results are pending, so worsening fever or pain must prompt return to exclude infection."
+   }
+  ],
+  "disposition": {
+   "location": "Home",
+   "byMin": 480,
+   "points": 10,
+   "why": "Crystal-proven gout with a negative Gram stain, controlled pain and the ability to walk can be managed at home with follow-up of cultures."
+  },
+  "idealManagement": [
+   "0–15 min: Obtain history and examination; give acetaminophen for pain and avoid NSAIDs because of CKD stage 3b.",
+   "0–30 min: Order CBC, basic metabolic panel and serum urate; plain radiograph of the knee is reasonable.",
+   "Within 1–2 hours: Aspirate the right knee and send fluid for cell count, Gram stain, culture and crystal analysis.",
+   "On seeing monosodium urate crystals and a negative Gram stain: treat the flare with low-dose colchicine, oral prednisone or an intra-articular glucocorticoid.",
+   "Do not give NSAIDs or ketorolac given eGFR of about 41 and thiazide use.",
+   "Stop hydrochlorothiazide and substitute losartan, with potassium and creatinine recheck in 1 to 2 weeks.",
+   "Start or plan allopurinol at a low dose with flare prophylaxis and a treat-to-target serum urate below 6 mg/dL, given recurrent flares and CKD stage 3.",
+   "Counsel on alcohol, diet, weight and medication plan; give return precautions while culture results are pending.",
+   "By 6–8 hours: Discharge home with primary care or rheumatology follow-up in 1 to 2 weeks."
+  ],
+  "maxSimMin": 1440
+ }
+}

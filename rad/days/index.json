@@ -73,5 +73,22 @@
    "Explain how ambient light raises effective minimum luminance and reduces perceived contrast on diagnostic displays.",
    "Recognize that browser-based zero-footprint viewers typically retrieve images through DICOMweb services over HTTPS rather than traditional DIMSE network services."
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "themeId": "design",
+  "themeName": "Study design and data pitfalls: leakage, bias and reporting standards",
+  "anchor": "how to read an imaging AI paper critically",
+  "level": "ms4",
+  "objectives": [
+   "Calculate sensitivity from an external-validation confusion matrix and recognize that accuracy can mask missed positives when prevalence is low.",
+   "Recalculate positive predictive value at the deployment prevalence instead of relying on results from an enriched test set.",
+   "Recognize hidden stratification and shortcut learning when subgroup results show a model performs well mainly on cases with a treatment marker.",
+   "Interpret a drop between internal and external ROC curves as dataset shift and explain why threshold changes cannot restore lost discrimination.",
+   "Split imaging data at the patient level so no patient contributes studies to both training and test sets.",
+   "Recognize verification bias when only test-positive patients receive the reference standard in an imaging AI study.",
+   "Explain how case-control style test sets of obvious cases and healthy controls cause spectrum bias and inflated AUC.",
+   "Match an imaging AI diagnostic accuracy study to the CLAIM reporting checklist and distinguish it from guidelines for trials, reviews and observational studies."
+  ]
  }
 ]

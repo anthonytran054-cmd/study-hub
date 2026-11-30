@@ -108,5 +108,23 @@
    "Refer a patient with a recent TIA and ipsilateral 70% to 99% carotid stenosis for endarterectomy within 2 weeks.",
    "Treat Guillain-Barré syndrome with IVIG or plasma exchange when the patient cannot walk unaided, and avoid corticosteroids."
   ]
+ },
+ {
+  "date": "2026-11-30",
+  "themeId": "msk",
+  "themeName": "Rheumatology, MSK & dermatology + Patient safety",
+  "anchor": "acute gout",
+  "objectives": [
+   "Recognize anchoring bias when a clinician explains away new fever and leukocytosis to keep an initial gout diagnosis, and aspirate a febrile hot joint to exclude septic arthritis.",
+   "Offer naloxone with household training to a patient on long-term opioids who also takes a benzodiazepine or has sleep-disordered breathing.",
+   "Calculate a positive likelihood ratio as sensitivity divided by (1 − specificity) and distinguish it from the negative likelihood ratio and diagnostic odds ratio.",
+   "Explain how xanthine oxidase inhibition by allopurinol increases thioguanine nucleotide levels and causes myelosuppression in patients taking azathioprine or 6-mercaptopurine.",
+   "Aspirate a febrile, effused joint before antibiotics or anti-inflammatory therapy to exclude septic arthritis, even in a patient with known gout.",
+   "Treat a gout flare with systemic glucocorticoids when NSAIDs and colchicine are unsafe because of advanced CKD and a cyclosporine interaction.",
+   "Diagnose acute calcium pyrophosphate crystal arthritis from rhomboid, weakly positively birefringent crystals and chondrocalcinosis.",
+   "Start high-dose glucocorticoids immediately, before temporal artery biopsy, in suspected giant cell arteritis with visual symptoms.",
+   "Screen all women aged 65 years or older for osteoporosis with bone density measurement (DXA).",
+   "Perform a prompt narrow-margin excisional biopsy of a pigmented lesion suspicious for melanoma, without delaying for pregnancy."
+  ]
  }
 ]
