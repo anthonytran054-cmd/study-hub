@@ -1,0 +1,668 @@
+{
+ "kind": "day",
+ "date": "2026-12-01",
+ "theme": {
+  "id": "train",
+  "name": "Training dynamics: overfitting, regularization and augmentation",
+  "short": "Training dynamics"
+ },
+ "anchor": "training, validation and test sets: how models learn and how they overfit",
+ "source": "daily",
+ "createdAt": 1796105670408,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Interpretation",
+   "topic": "Early stopping from loss curves",
+   "stem": "A radiology AI team is training a neural network (a layered mathematical model that learns patterns from labeled examples) to detect pneumothorax on chest radiographs. After each epoch (one full pass through the training images), the software records the loss, a number that measures how wrong the model's predictions are; lower is better. Loss is recorded on the training set, which the model learns from, and on a separate validation set, which the model never learns from and which the team uses to choose settings. The team saved a copy of the model's weights at every epoch. The loss curves are shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Epoch",
+    "yLabel": "Loss",
+    "series": [
+     {
+      "label": "Training loss",
+      "points": [
+       [
+        1,
+        0.68
+       ],
+       [
+        4,
+        0.5
+       ],
+       [
+        8,
+        0.38
+       ],
+       [
+        12,
+        0.3
+       ],
+       [
+        16,
+        0.24
+       ],
+       [
+        20,
+        0.19
+       ],
+       [
+        25,
+        0.14
+       ],
+       [
+        30,
+        0.1
+       ],
+       [
+        35,
+        0.07
+       ],
+       [
+        40,
+        0.05
+       ]
+      ]
+     },
+     {
+      "label": "Validation loss",
+      "points": [
+       [
+        1,
+        0.69
+       ],
+       [
+        4,
+        0.53
+       ],
+       [
+        8,
+        0.42
+       ],
+       [
+        12,
+        0.36
+       ],
+       [
+        16,
+        0.38
+       ],
+       [
+        20,
+        0.42
+       ],
+       [
+        25,
+        0.48
+       ],
+       [
+        30,
+        0.55
+       ],
+       [
+        35,
+        0.61
+       ],
+       [
+        40,
+        0.66
+       ]
+      ]
+     }
+    ],
+    "marks": [],
+    "caption": "Training and validation loss for a pneumothorax classifier over 40 epochs."
+   },
+   "leadIn": "Which saved copy of the model should the team carry forward for final testing?",
+   "choices": [
+    {
+     "text": "The copy saved at epoch 25",
+     "why": "By epoch 25 validation loss has risen well above its minimum, so the model is already overfitting."
+    },
+    {
+     "text": "The copy saved at epoch 40",
+     "why": "Epoch 40 has the lowest training loss, but its validation loss is the highest of all; the model has memorized the training images."
+    },
+    {
+     "text": "The copy with the lowest training loss",
+     "why": "Training loss always keeps falling as a model memorizes its data, so it cannot be used to choose when to stop."
+    },
+    {
+     "text": "The copy saved at epoch 1",
+     "why": "At epoch 1 the model has barely learned; both losses are high, which is underfitting."
+    },
+    {
+     "text": "The copy saved at epoch 12",
+     "why": "Validation loss is lowest at epoch 12; after that the model fits the training set better while generalizing worse, so this is the early-stopping point."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Training loss falls steadily from 0.68 to 0.05, but validation loss falls only until epoch 12 (0.36) and then climbs to 0.66 by epoch 40. The widening gap after epoch 12 is the signature of overfitting: the model is learning details specific to the training images (noise, particular patients) that do not carry over to new images. Early stopping keeps the weights from the epoch with the best validation performance, here epoch 12. The chosen model should then be evaluated once on a held-out test set that played no part in this choice.",
+   "objective": "Use the minimum of the validation loss curve to choose an early-stopping point and recognize a widening train–validation gap as overfitting.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (chapter 7, Regularization for Deep Learning: early stopping)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q2",
+   "skill": "Interpretation",
+   "topic": "Recognizing underfitting",
+   "stem": "A medical student on a research elective trains a very small neural network to flag intracranial hemorrhage on head CT. To save computer memory, each CT slice is shrunk to 32 × 32 pixels before training (a typical CT slice is 512 × 512 pixels). The loss values for the training and validation sets are shown in the figure. Lower loss means fewer and less confident errors.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Epoch",
+    "yLabel": "Loss",
+    "series": [
+     {
+      "label": "Training loss",
+      "points": [
+       [
+        1,
+        0.69
+       ],
+       [
+        10,
+        0.66
+       ],
+       [
+        20,
+        0.65
+       ],
+       [
+        30,
+        0.64
+       ],
+       [
+        40,
+        0.64
+       ],
+       [
+        50,
+        0.64
+       ]
+      ]
+     },
+     {
+      "label": "Validation loss",
+      "points": [
+       [
+        1,
+        0.7
+       ],
+       [
+        10,
+        0.67
+       ],
+       [
+        20,
+        0.66
+       ],
+       [
+        30,
+        0.66
+       ],
+       [
+        40,
+        0.65
+       ],
+       [
+        50,
+        0.65
+       ]
+      ]
+     }
+    ],
+    "marks": [],
+    "caption": "Training and validation loss for a small hemorrhage classifier trained on 32 × 32 pixel images."
+   },
+   "leadIn": "Which change is most likely to improve this model's performance?",
+   "choices": [
+    {
+     "text": "Add more dropout to the existing network",
+     "why": "Dropout is a regularizer that reduces overfitting; this model is not overfitting, so more regularization would make it learn even less."
+    },
+    {
+     "text": "Increase the weight decay penalty substantially",
+     "why": "Weight decay also restrains the model and is used against overfitting, not underfitting."
+    },
+    {
+     "text": "Remove half of the training images",
+     "why": "Less data rarely helps and would not fix a model that is too simple to capture the signal."
+    },
+    {
+     "text": "Stop training at an earlier epoch",
+     "why": "Early stopping helps when validation loss starts rising; here neither curve has improved enough to need it."
+    },
+    {
+     "text": "Use a larger model on higher-resolution images",
+     "why": "Both losses are high, flat and close together, which indicates underfitting; more capacity and more image detail let the model learn real patterns."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Both curves stay near 0.64–0.65, barely below the starting value of about 0.69 (the loss a model gets by guessing), and they sit almost on top of each other. A small train–validation gap with high loss on both is underfitting (high bias): the model is too simple, or its input has lost too much information, to learn the task. Shrinking a 512 × 512 slice to 32 × 32 can erase a small hemorrhage entirely. The fix is more capacity or more informative input (larger model, higher resolution, longer training), not more regularization.",
+   "objective": "Recognize underfitting from high, flat and closely matched training and validation loss, and choose added capacity or information rather than more regularization.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (chapter 5, Capacity, Overfitting and Underfitting)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Class weights for imbalanced data",
+   "stem": "A hospital assembles 10,000 chest radiographs to train a pneumothorax detector. Radiologists label 200 images as positive for pneumothorax and 9,800 as negative. To keep the model from simply learning to call every image negative, the team uses class weighting: each training example's contribution to the loss is multiplied by a weight, and the weights are set so that the positive class and the negative class contribute equally in total. Each negative image is given a weight of 1.",
+   "figure": null,
+   "leadIn": "What weight should each positive image receive?",
+   "choices": [
+    {
+     "text": "50",
+     "why": "This divides the total dataset (10,000) by the positives (200) instead of dividing negatives by positives."
+    },
+    {
+     "text": "0.02",
+     "why": "This is the prevalence of positives as a fraction; using it would shrink the positive class further instead of balancing it."
+    },
+    {
+     "text": "2",
+     "why": "This is the percentage of positive images (200 / 10,000 = 2%), not a weight."
+    },
+    {
+     "text": "49",
+     "why": "Negatives contribute 9,800 × 1 = 9,800; positives must also total 9,800, so each of the 200 positives gets 9,800 / 200 = 49."
+    },
+    {
+     "text": "98",
+     "why": "This is the percentage of negative images, not the ratio of negatives to positives."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "For equal total contribution, (number of negatives × negative weight) = (number of positives × positive weight). So 9,800 × 1 = 200 × w, giving w = 9,800 / 200 = 49. Without weighting, a model that called every image negative would still be right 98% of the time and would get little pressure to find the rare pneumothoraces. Weighting (or oversampling positives) is one common response to class imbalance; the decision threshold should still be chosen on the validation set.",
+   "objective": "Calculate an inverse-frequency class weight that balances the total loss contribution of a rare positive class.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016; general machine learning practice for class imbalance",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "k-fold cross-validation",
+   "stem": "A research group has CT scans from 1,000 patients (one scan per patient) to build a model that classifies lung nodules as likely benign or likely malignant. Because the dataset is small, they use 5-fold cross-validation: the patients are divided into 5 equal groups (folds); a model is trained on 4 folds and evaluated on the remaining fold, and this is repeated so that each fold serves once as the evaluation fold. A separate test set from another hospital is kept aside for the end.",
+   "figure": null,
+   "leadIn": "How many patients are used to train each of the 5 models?",
+   "choices": [
+    {
+     "text": "833",
+     "why": "This comes from dividing 1,000 by 1.2, which does not correspond to any fold arrangement."
+    },
+    {
+     "text": "800",
+     "why": "Each fold has 1,000 / 5 = 200 patients; training uses the other 4 folds, 4 × 200 = 800."
+    },
+    {
+     "text": "1,000",
+     "why": "Training on all patients would leave none for evaluation in that round."
+    },
+    {
+     "text": "200",
+     "why": "This is the size of a single evaluation fold, not the training portion."
+    },
+    {
+     "text": "750",
+     "why": "This would be the training size for 4-fold cross-validation (3 of 4 folds of 250)."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "With 5 folds of equal size, each fold contains 1,000 / 5 = 200 patients. In each round, one fold (200 patients) is held out for evaluation and the other four folds (4 × 200 = 800 patients) are used for training. Over the 5 rounds, every patient is evaluated exactly once by a model that did not train on them, and the 5 results are averaged. This makes better use of a small dataset than a single split, but because the folds were used to make design choices, a separate untouched test set is still needed for the final estimate.",
+   "objective": "Calculate training and evaluation fold sizes in k-fold cross-validation and explain why each patient is evaluated once.",
+   "source": "Hastie T, Tibshirani R, Friedman J. The Elements of Statistical Learning, 2nd ed. Springer, 2009 (section 7.10, Cross-Validation)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Label-preserving data augmentation",
+   "stem": "A hospital's AI team is building a model that reads portable chest radiographs and reports whether a nasogastric tube (a feeding tube passed through the nose) ends in the stomach, which normally lies in the left upper abdomen. They have only 1,500 labeled images, so they plan data augmentation: during training, each image is randomly altered in ways that should not change its correct label, so the model sees more variety. A team member proposes several transformations.",
+   "figure": null,
+   "leadIn": "Which augmentation is least appropriate for this task?",
+   "choices": [
+    {
+     "text": "Rotating images by a few degrees",
+     "why": "Portable radiographs are often slightly tilted, so small rotations reflect real variation without changing the label."
+    },
+    {
+     "text": "Flipping images left to right",
+     "why": "A mirror image puts the stomach and tube on the right side while keeping the 'correct position' label, which teaches the model anatomy that does not exist and creates wrong labels."
+    },
+    {
+     "text": "Cropping and zooming by a small amount",
+     "why": "Positioning and field of view vary; modest crops that keep the tube and upper abdomen in view preserve the label."
+    },
+    {
+     "text": "Adding a small amount of random noise",
+     "why": "Portable images are often noisy, so mild noise can improve robustness without changing what the image shows."
+    },
+    {
+     "text": "Adjusting brightness and contrast slightly",
+     "why": "Exposure varies between machines and patients, so small intensity changes mimic real images and preserve the label."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Augmentation is a regularization technique: it enlarges the effective training set with realistic variations that leave the correct answer unchanged. Whether a transformation preserves the label depends on the task. Here the label depends on left–right anatomy (the stomach is on the left), and many radiographs also carry a side marker, so a horizontal flip produces an anatomically impossible image whose label is now misleading. Small rotations, intensity changes, modest crops and mild noise imitate real variation in portable radiography and keep the label valid.",
+   "objective": "Choose augmentations that preserve the label, and reject transformations such as horizontal flips when the task depends on laterality.",
+   "source": "Shorten C, Khoshgoftaar TM. A survey on image data augmentation for deep learning. Journal of Big Data, 2019",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Weight decay (L2 regularization)",
+   "stem": "A team training a model to grade knee osteoarthritis on radiographs sees training accuracy of 99% but validation accuracy of 78%. A colleague suggests adding weight decay (also called L2 regularization). In a neural network, weights are the many adjustable numbers the model learns during training.",
+   "figure": null,
+   "leadIn": "How does weight decay reduce this problem?",
+   "choices": [
+    {
+     "text": "It penalizes large weights in the loss",
+     "why": "Adding a penalty proportional to the squared size of the weights pushes the model toward simpler functions that rely less on quirks of the training data."
+    },
+    {
+     "text": "It lets the model train for more epochs",
+     "why": "Training longer generally worsens overfitting; weight decay does not extend training."
+    },
+    {
+     "text": "It removes images that are mislabeled",
+     "why": "Cleaning labels can help, but weight decay acts on the model's weights, not on the dataset."
+    },
+    {
+     "text": "It raises the learning rate over time",
+     "why": "Learning-rate schedules usually lower, not raise, the rate, and they are separate from weight decay."
+    },
+    {
+     "text": "It adds more labeled images to training",
+     "why": "Weight decay does not change the data; collecting more data is a different remedy."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "A 99% training versus 78% validation accuracy gap shows overfitting. Weight decay adds a term to the loss that grows with the squared size of the weights, so the optimizer trades a little training fit for smaller weights. Smaller weights produce smoother, less extreme decision rules that are less able to memorize individual training images, which usually narrows the gap between training and validation performance. Dropout, augmentation, early stopping and more data are other common tools against overfitting.",
+   "objective": "Explain that weight decay (L2 regularization) adds a penalty on large weights to the loss to reduce overfitting.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (section 7.1, Parameter Norm Penalties)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Learning rate too high",
+   "stem": "A resident trains a model to segment (outline) the liver on CT. The learning rate is the size of each step the optimizer takes when it adjusts the model's weights to lower the loss. Within the first few hundred training steps, the training loss swings up and down wildly, then grows larger and larger until the software reports it as 'NaN' (not a number, meaning the values overflowed). The data loader and labels have been checked and are correct.",
+   "figure": null,
+   "leadIn": "Which change is most likely to fix this problem?",
+   "choices": [
+    {
+     "text": "Train for more epochs",
+     "why": "Training longer with a diverging loss only produces more invalid values."
+    },
+    {
+     "text": "Increase the weight decay",
+     "why": "Weight decay is a regularizer for overfitting and does not address unstable optimization from oversized steps."
+    },
+    {
+     "text": "Add more augmentation",
+     "why": "Augmentation adds variety to the data; it does not change the step size that is causing divergence."
+    },
+    {
+     "text": "Add dropout layers",
+     "why": "Dropout reduces overfitting; it does not prevent the loss from exploding early in training."
+    },
+    {
+     "text": "Lower the learning rate",
+     "why": "Steps that are too large overshoot the minimum and make the loss oscillate and diverge; smaller steps let training settle."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "When the loss oscillates and then diverges to NaN early in training, with data and labels verified, the most common cause is a learning rate that is too high: each update jumps past the low point of the loss and lands somewhere worse, and the errors compound. Lowering the learning rate (sometimes with a warm-up period or gradient clipping) usually stabilizes training. A learning rate that is too low causes the opposite pattern, a loss that falls very slowly.",
+   "objective": "Recognize oscillating or diverging training loss as a sign of an excessive learning rate and correct it by lowering the step size.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (chapter 8, Optimization for Training Deep Models)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Why a separate test set is needed",
+   "stem": "A team building a mammography AI model splits its data into a training set, a validation set and a test set. Over 3 months they try 60 combinations of settings (learning rate, amount of augmentation, network size), and for each one they check the area under the ROC curve (AUC) on the validation set. The best combination reaches an AUC of 0.93 on the validation set. A team member suggests reporting 0.93 as the model's expected performance and skipping the test set to save time.",
+   "figure": null,
+   "leadIn": "What is the main problem with reporting the validation AUC as the final result?",
+   "choices": [
+    {
+     "text": "It reflects only the model's training loss",
+     "why": "The validation set is separate from the training set, so its AUC is not the training loss."
+    },
+    {
+     "text": "It cannot be calculated from one dataset",
+     "why": "AUC is routinely calculated on a single dataset; that is not the issue."
+    },
+    {
+     "text": "It measures calibration rather than discrimination",
+     "why": "AUC measures discrimination (ranking positives above negatives), not calibration."
+    },
+    {
+     "text": "It is always lower than the test AUC",
+     "why": "The opposite is expected: after heavy tuning, the validation AUC tends to be higher than performance on untouched data."
+    },
+    {
+     "text": "It is optimistically biased by tuning",
+     "why": "Choosing the best of 60 settings by validation AUC partly fits the validation set itself, so its score overstates performance on new patients."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Every time the team uses the validation results to make a decision, some information about that particular set of images leaks into the model's design. After 60 comparisons, the winning configuration is partly the one that happened to suit these validation images, so 0.93 is an optimistic estimate. An untouched test set, used once at the end after all choices are fixed, gives an unbiased estimate of performance on similar new patients; an external test set from other sites tests generalization further.",
+   "objective": "Explain that repeated tuning on a validation set biases its performance upward, so a held-out test set used once is needed for the final estimate.",
+   "source": "Hastie T, Tibshirani R, Friedman J. The Elements of Statistical Learning, 2nd ed. Springer, 2009 (section 7.2); Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence, 2020",
+   "domain": "Training dynamics"
+  }
+ ],
+ "article": {
+  "title": "Training, validation and test sets: how imaging AI learns, and how it fools itself",
+  "dek": "Every accuracy number you will see on an imaging AI product depends on how the data were split and when training was stopped, so knowing these basics lets you judge whether the number can be trusted.",
+  "sections": [
+   {
+    "heading": "Why this matters on a radiology rotation",
+    "markdown": "On a radiology rotation you may see an AI tool flag a 'possible intracranial hemorrhage' on a head CT, or put a box around a nodule on a chest radiograph before the radiologist opens the study in **PACS** (the picture archiving and communication system, the software that stores and displays images). Vendors and papers describe these tools with numbers such as 'sensitivity 94%' or 'AUC 0.95'. Whether those numbers hold up in your hospital depends heavily on how the model was trained and, above all, on which images were used to measure it.\n\nA machine learning model is a mathematical function with many adjustable numbers, called **weights** (often millions in an imaging model). Training means showing the model labeled examples, such as radiographs marked 'pneumothorax' or 'no pneumothorax', and nudging the weights so its answers get closer to the labels. The danger is that a model with enough weights can simply memorize its examples, including their quirks, instead of learning the general pattern a radiologist would recognize.",
+    "figure": null
+   },
+   {
+    "heading": "Three sets, three jobs",
+    "markdown": "To guard against memorization, developers divide their data into three parts, shown in Figure 1:\n\n- The **training set** is what the model learns from. Its weights are adjusted on these images, so performance here is always flattering.\n- The **validation set** (sometimes called the tuning or development set) is never used to adjust weights, but developers look at it repeatedly to make choices: when to stop training, how large a model to use, how much augmentation to add.\n- The **test set** is locked away and used once, at the end, after every choice is final. Its result is the honest estimate of how the model will perform on new patients like those in the data.\n\nTwo practical rules apply. First, split by **patient**, not by image, so the same person's prior and current CT never land on both sides of a split. Second, the more often the validation set is used to make decisions, the more its score becomes optimistic, which is why the test set must stay untouched. An **external test set**, from a different hospital, scanner vendor or time period, is stronger still, because it checks whether the model generalizes beyond the site where it was built.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "All labeled studies",
+       "sub": "2,000 patients"
+      },
+      {
+       "label": "Split by patient",
+       "sub": "no patient in two sets"
+      },
+      {
+       "label": "Training set",
+       "sub": "1,400 patients: adjust weights"
+      },
+      {
+       "label": "Validation set",
+       "sub": "300 patients: choose settings, stop training"
+      },
+      {
+       "label": "Test set",
+       "sub": "300 patients: used once at the end"
+      }
+     ],
+     "caption": "Figure 1. A typical 70/15/15 patient-level split and the job of each set."
+    }
+   },
+   {
+    "heading": "Reading loss curves: learning versus memorizing",
+    "markdown": "During training, the software computes a **loss** after each **epoch** (one full pass through the training images). Loss is a single number summarizing how wrong the predictions are; lower is better. Plotting loss for the training and validation sets over time is the main way developers watch a model learn (Figure 2).\n\nThree patterns matter:\n\n1. **Healthy learning:** both curves fall together.\n2. **Overfitting:** training loss keeps falling, but validation loss reaches a low point and then rises. The model is now learning details that are true only of its training images, such as a particular hospital's text overlay or one patient's unusual anatomy.\n3. **Underfitting:** both curves stay high and close together. The model is too simple, has not trained long enough, or has been given too little information (for example, images shrunk so far that a small hemorrhage disappears).\n\n**Early stopping** is the simplest defense against overfitting: save the weights at every epoch and keep the copy from the epoch with the lowest validation loss.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Epoch",
+     "yLabel": "Loss",
+     "series": [
+      {
+       "label": "Training loss",
+       "points": [
+        [
+         1,
+         0.7
+        ],
+        [
+         5,
+         0.48
+        ],
+        [
+         10,
+         0.34
+        ],
+        [
+         15,
+         0.25
+        ],
+        [
+         20,
+         0.18
+        ],
+        [
+         25,
+         0.12
+        ],
+        [
+         30,
+         0.08
+        ]
+       ]
+      },
+      {
+       "label": "Validation loss",
+       "points": [
+        [
+         1,
+         0.71
+        ],
+        [
+         5,
+         0.52
+        ],
+        [
+         10,
+         0.4
+        ],
+        [
+         15,
+         0.43
+        ],
+        [
+         20,
+         0.5
+        ],
+        [
+         25,
+         0.58
+        ],
+        [
+         30,
+         0.65
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 10,
+       "y": 0.4,
+       "label": "Early stop"
+      }
+     ],
+     "caption": "Figure 2. Training loss keeps falling, while validation loss is lowest at epoch 10 and then rises: overfitting begins after epoch 10."
+    }
+   },
+   {
+    "heading": "A worked example",
+    "markdown": "Imagine a hospital team building a pneumothorax detector from 2,000 patients' chest radiographs, split 70/15/15 as in Figure 1: 1,400 patients for training, 300 for validation and 300 for testing.\n\nAfter 30 epochs, the model classifies the training images with 99% accuracy, but validation accuracy is only 81%. That 18-point gap is a red flag for overfitting, and the loss curves look like Figure 2. The team goes back to the epoch-10 weights, where validation loss was lowest; validation accuracy there is 87%, and training accuracy is 90%. The gap has shrunk from 18 points to 3.\n\nThe team then tries 20 combinations of settings and picks the one with the best validation accuracy, 89%. Finally, they run the locked test set once and get 86%. The 3-point drop is expected: picking the best of 20 options on the validation set slightly flattered that set. The 86% is the number that should be reported, and an external test at a second hospital would be the next step before anyone relies on it clinically.\n\nIf pneumothorax were present in only a small fraction of these images, accuracy alone would mislead; the team should also report sensitivity and specificity from the 2 × 2 table, as you would for any diagnostic test.",
+    "figure": null
+   },
+   {
+    "heading": "Regularization and augmentation: making memorizing harder",
+    "markdown": "**Regularization** is any technique that discourages a model from memorizing. Common ones include:\n\n- **Weight decay** (L2 regularization): adds a penalty for large weights to the loss, nudging the model toward simpler, smoother rules.\n- **Dropout:** randomly switches off a portion of the network's units at each training step, so no single unit can carry a memorized detail.\n- **Data augmentation:** randomly alters each training image in ways that should not change its label, such as small rotations, slight brightness or contrast changes, small crops or mild noise. This mimics the real variety of scanners, patient positioning and exposure.\n\nAugmentation must respect the label. Flipping a chest radiograph left to right is harmless for detecting a pneumothorax that could be on either side, but wrong for a task that depends on laterality, such as checking that a feeding tube ends in the stomach on the left.\n\n**Class imbalance** also shapes training. If only 2% of images show a finding, a model can score 98% accuracy by never calling it. Developers counter this by weighting rare examples more heavily in the loss or by showing them more often. All of these choices are tuned on the validation set, never on the test set.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "The training set adjusts the weights, the validation set guides decisions such as when to stop, and the test set is used once for the final, honest estimate.",
+   "Split data by patient so no patient's images appear in more than one set.",
+   "Falling training loss with rising validation loss means overfitting; high, flat, matching curves mean underfitting.",
+   "Early stopping keeps the weights from the epoch with the lowest validation loss.",
+   "Weight decay, dropout and label-preserving augmentation are regularization techniques that make memorization harder.",
+   "Repeated tuning on the validation set makes its score optimistic, which is why the untouched test set matters.",
+   "An external test set from another site is the best check that a model will generalize to your hospital."
+  ],
+  "glossary": [
+   {
+    "term": "Weights",
+    "definition": "The adjustable numbers inside a model that training changes so its outputs match the labels."
+   },
+   {
+    "term": "Epoch",
+    "definition": "One complete pass of the training data through the model during training."
+   },
+   {
+    "term": "Loss",
+    "definition": "A single number measuring how wrong the model's predictions are, which training tries to minimize."
+   },
+   {
+    "term": "Overfitting",
+    "definition": "Learning patterns specific to the training data that do not hold for new data, seen as rising validation loss while training loss falls."
+   },
+   {
+    "term": "Underfitting",
+    "definition": "Failing to learn the real pattern, seen as high loss on both the training and validation sets."
+   },
+   {
+    "term": "Early stopping",
+    "definition": "Keeping the model weights from the point where validation performance was best, rather than from the last epoch."
+   },
+   {
+    "term": "Data augmentation",
+    "definition": "Randomly transforming training images in label-preserving ways to increase variety and reduce overfitting."
+   },
+   {
+    "term": "PACS",
+    "definition": "The picture archiving and communication system that stores and displays medical images in a radiology department."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A model's training loss keeps falling while its validation loss has risen for 15 epochs. What is happening, and which weights should be kept?",
+    "a": "The model is overfitting; keep the weights from the epoch with the lowest validation loss (early stopping)."
+   },
+   {
+    "q": "A vendor reports an AUC measured on the same validation set used to choose the model's settings. Why should you be cautious?",
+    "a": "Repeated tuning on that set makes its score optimistic; a separate untouched test set, ideally external, gives a fairer estimate."
+   },
+   {
+    "q": "A team adds horizontal flipping to train a model that checks whether the heart is on the normal (left) side. Is this a good augmentation?",
+    "a": "No; flipping changes left–right anatomy, so the label would no longer be correct for the flipped image."
+   }
+  ],
+  "furtherReading": [
+   "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (chapters 5 and 7)",
+   "Hastie T, Tibshirani R, Friedman J. The Elements of Statistical Learning, 2nd ed. Springer, 2009 (chapter 7, Model Assessment and Selection)",
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence, 2020",
+   "Shorten C, Khoshgoftaar TM. A survey on image data augmentation for deep learning. Journal of Big Data, 2019"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "training",
+  "seed": 1882469228
+ }
+}

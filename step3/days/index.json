@@ -126,5 +126,23 @@
    "Screen all women aged 65 years or older for osteoporosis with bone density measurement (DXA).",
    "Perform a prompt narrow-margin excisional biopsy of a pigmented lesion suspicious for melanoma, without delaying for pregnancy."
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "themeId": "cardio",
+  "themeName": "Cardiology + Biostatistics",
+  "anchor": "heart failure",
+  "objectives": [
+   "Calculate negative predictive value from a 2×2 table as true negatives divided by all negative results, and recognize that it depends on disease prevalence.",
+   "Calculate a post-test probability after a negative result by converting pretest probability to odds and multiplying by the negative likelihood ratio, (1 − sensitivity)/specificity.",
+   "Honor a request from a patient with decision-making capacity to deactivate ICD shock therapy, recognizing that withdrawal of an unwanted treatment is ethically and legally equivalent to refusing it.",
+   "Explain that neprilysin inhibition with sacubitril raises BNP but not NT-proBNP, making NT-proBNP the preferred biomarker in patients taking an ARNI.",
+   "Treat hypertensive acute pulmonary edema with noninvasive positive pressure ventilation and a rapidly titrated intravenous vasodilator such as nitroglycerin.",
+   "Add an SGLT2 inhibitor to complete four-class guideline-directed therapy in symptomatic HFrEF, regardless of diabetes status.",
+   "Diagnose peripartum cardiomyopathy in a woman with new left ventricular systolic dysfunction and heart failure in the months after delivery without another cause.",
+   "Confirm an elevated office blood pressure with out-of-office measurement, such as ambulatory monitoring, before diagnosing hypertension and starting treatment.",
+   "Perform immediate synchronized cardioversion for atrial fibrillation with rapid ventricular response causing hemodynamic instability.",
+   "Give an intravenous fluid bolus and avoid preload-reducing drugs for hypotension caused by right ventricular infarction complicating inferior STEMI."
+  ]
  }
 ]

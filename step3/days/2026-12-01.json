@@ -1,0 +1,1358 @@
+{
+ "kind": "day",
+ "date": "2026-12-01",
+ "theme": {
+  "id": "cardio",
+  "name": "Cardiology + Biostatistics"
+ },
+ "anchor": "heart failure",
+ "source": "daily",
+ "createdAt": 1796105532419,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Negative predictive value of BNP",
+   "stem": "An emergency department evaluates a B-type natriuretic peptide (BNP) assay for adults who present with acute dyspnea. Over 6 months, 400 consecutive patients have BNP measured on arrival, and the final diagnosis is assigned by two cardiologists who review the full hospital record, including echocardiography. Acute heart failure is confirmed in 160 patients. Using a cutoff of 100 pg/mL, the results are as follows:\n- Heart failure present: BNP at or above cutoff in 144, below cutoff in 16\n- Heart failure absent: BNP at or above cutoff in 72, below cutoff in 168\nA 66-year-old man with dyspnea in this emergency department has a BNP level below the cutoff.",
+   "leadIn": "Based on this study, which of the following is the probability that this patient does not have acute heart failure?",
+   "choices": [
+    {
+     "text": "78%",
+     "why": "This is the overall accuracy ((144 + 168)/400), which mixes positive and negative results and does not answer a question about a negative test."
+    },
+    {
+     "text": "67%",
+     "why": "This is the positive predictive value (144/216), the probability of heart failure given a result at or above the cutoff."
+    },
+    {
+     "text": "40%",
+     "why": "This is the prevalence of heart failure in the study sample (160/400), not a post-test probability."
+    },
+    {
+     "text": "91%",
+     "why": "Negative predictive value = true negatives / all negatives = 168/(168 + 16) = 168/184, or about 91%."
+    },
+    {
+     "text": "70%",
+     "why": "This is the specificity (168/240), the proportion of patients without heart failure who test negative; it conditions on disease status, not on the test result."
+    },
+    {
+     "text": "90%",
+     "why": "This is the sensitivity (144/160), the proportion of patients with heart failure who test positive."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The question asks for the probability of no disease given a negative result, which is the negative predictive value. All negative results are in the 'below cutoff' column: 16 false negatives (heart failure present) plus 168 true negatives (heart failure absent), for 184 negatives. NPV = 168/184 ≈ 91%. Sensitivity (90%) and specificity (70%) are calculated within disease groups (down the rows) and do not change with prevalence, whereas NPV and PPV are calculated within test-result groups and depend on the prevalence of heart failure (40% here). In a lower-prevalence setting, the same assay would have an even higher NPV.",
+   "objective": "Calculate negative predictive value from a 2×2 table as true negatives divided by all negative results, and recognize that it depends on disease prevalence.",
+   "source": "Standard epidemiologic definitions of diagnostic test characteristics; 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure (natriuretic peptides to support or exclude heart failure in dyspnea)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Negative likelihood ratio and post-test probability",
+   "stem": "A 58-year-old woman comes to the office because of 2 months of mild exertional dyspnea. She has hypertension treated with amlodipine. Temperature is 36.8°C (98.2°F), pulse is 78/min, respirations are 16/min, blood pressure is 136/82 mm Hg, and SpO2 is 97% on room air. There is no jugular venous distention, the lungs are clear, and there is no edema. Based on her history and examination, her physician estimates a 20% probability of heart failure. An N-terminal pro-B-type natriuretic peptide (NT-proBNP) assay used in the office has a sensitivity of 95% and a specificity of 60% for heart failure at its outpatient cutoff. Her NT-proBNP level is below that cutoff.",
+   "leadIn": "Which of the following is closest to the probability that this patient has heart failure after this result?",
+   "choices": [
+    {
+     "text": "2%",
+     "why": "Negative LR = (1 − 0.95)/0.60 ≈ 0.083; pretest odds 0.25 × 0.083 ≈ 0.021, which converts to a probability of about 2%."
+    },
+    {
+     "text": "40%",
+     "why": "This is the false-positive rate (1 − specificity), which applies to patients without disease who test positive."
+    },
+    {
+     "text": "12%",
+     "why": "This results from multiplying the pretest probability (not the odds) by 0.6, which mixes up specificity with the likelihood ratio."
+    },
+    {
+     "text": "20%",
+     "why": "This is the pretest probability; a negative result from a sensitive test lowers it substantially."
+    },
+    {
+     "text": "8%",
+     "why": "This is the negative likelihood ratio (about 0.083) read as a probability; it must be multiplied by the pretest odds, not used directly."
+    },
+    {
+     "text": "5%",
+     "why": "This is the false-negative rate (1 − sensitivity), which describes patients who have disease, not the probability of disease after a negative test."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "A negative result is interpreted with the negative likelihood ratio: LR− = (1 − sensitivity)/specificity = 0.05/0.60 ≈ 0.083. Convert the 20% pretest probability to odds: 0.20/0.80 = 0.25. Post-test odds = 0.25 × 0.083 ≈ 0.021, and post-test probability = 0.021/(1 + 0.021) ≈ 2%. Because the test is highly sensitive (95%), a negative result is strong evidence against disease (SnNout), even though the specificity is only modest. The clinical clues—no jugular venous distention, clear lungs and no edema—support the low pretest estimate.",
+   "objective": "Calculate a post-test probability after a negative result by converting pretest probability to odds and multiplying by the negative likelihood ratio, (1 − sensitivity)/specificity.",
+   "source": "Standard Bayesian methods for diagnostic test interpretation; 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Request to deactivate an ICD",
+   "stem": "A 79-year-old man with ischemic cardiomyopathy (left ventricular ejection fraction 15%), stage 4 chronic kidney disease and NYHA class IV symptoms despite maximally tolerated therapy is enrolled in home hospice. He has an implantable cardioverter-defibrillator (ICD) placed 6 years ago for primary prevention; device interrogation shows he is not pacemaker-dependent. He received two shocks last week and tells the hospice physician, 'I don't want to be shocked again. When my heart stops, let it stop.' He is alert, describes his prognosis accurately, explains that the shocks frighten him and would only prolong dying, and says his view has been the same for months. He has a do-not-resuscitate order. His daughter, who visits daily, supports his decision.",
+   "leadIn": "Which of the following is the most appropriate response to his request?",
+   "choices": [
+    {
+     "text": "Decline because deactivation would hasten his death",
+     "why": "Withdrawing an unwanted treatment allows the underlying disease to take its course; the intent and cause of death differ from physician-assisted death."
+    },
+    {
+     "text": "Refer him for psychiatric evaluation of depression",
+     "why": "Evaluation would be indicated if there were signs that depression or another condition impaired his capacity; here he reasons clearly and consistently."
+    },
+    {
+     "text": "Turn off both pacing and shocks at the same visit",
+     "why": "He has asked only to avoid shocks; pacing is not causing distress, and any change should match what the patient requests after discussion."
+    },
+    {
+     "text": "Obtain a court order before changing the device",
+     "why": "Courts are not involved when a patient with capacity refuses treatment; this would only delay care."
+    },
+    {
+     "text": "Place a magnet over the device until he dies",
+     "why": "A magnet temporarily suspends tachyarrhythmia therapy in an emergency, but programming by the device team is the reliable approach for planned deactivation."
+    },
+    {
+     "text": "Obtain approval from the hospital ethics committee",
+     "why": "Ethics consultation can help when there is disagreement or uncertain capacity; it is not required when a capable patient makes a clear, consistent request."
+    },
+    {
+     "text": "Arrange deactivation of the ICD's shock therapies",
+     "why": "A patient with decision-making capacity may refuse an ongoing therapy such as ICD shocks; withdrawing it is ethically equivalent to declining it and is not assisted suicide."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "The patient has decision-making capacity: he understands his condition and prognosis, appreciates the consequences, reasons about the burdens of shocks and expresses a stable choice. Patients may refuse or request withdrawal of any treatment, including implanted devices, and clinicians should honor that request; legally and ethically, withdrawing a treatment is no different from never starting it, and it is distinct from physician-assisted death. His DNR order and hospice enrollment are consistent with his request. The appropriate step is to arrange deactivation of tachyarrhythmia (shock) therapy by programming, ideally with the device team, while documenting the discussion. Ethics committee review, court involvement or psychiatric referral is not needed when capacity is clear and no one disputes the decision.",
+   "objective": "Honor a request from a patient with decision-making capacity to deactivate ICD shock therapy, recognizing that withdrawal of an unwanted treatment is ethically and legally equivalent to refusing it.",
+   "source": "Heart Rhythm Society, HRS Expert Consensus Statement on the Management of Cardiovascular Implantable Electronic Devices (CIEDs) in Patients Nearing End of Life or Requesting Withdrawal of Therapy, 2010"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Neprilysin inhibition and natriuretic peptide levels",
+   "stem": "A 64-year-old woman with heart failure with reduced ejection fraction (left ventricular ejection fraction 30%) comes to the office for follow-up. Three months ago, lisinopril was stopped and, after a 36-hour washout, sacubitril-valsartan was started; she continues metoprolol succinate, spironolactone, dapagliflozin and as-needed furosemide. She now walks two blocks farther than before without dyspnea and sleeps flat. Temperature is 36.7°C (98.1°F), pulse is 64/min, respirations are 14/min, blood pressure is 112/70 mm Hg, and SpO2 is 98% on room air. Jugular venous pressure is normal, the lungs are clear, and there is no edema. Laboratory studies show:\n- BNP: 410 pg/mL (480 pg/mL before the switch)\n- NT-proBNP: 900 pg/mL (2,100 pg/mL before the switch)",
+   "leadIn": "Which of the following best explains the difference in the change of these two biomarkers?",
+   "choices": [
+    {
+     "text": "Bradykinin stimulates atrial BNP release",
+     "why": "Neprilysin inhibition raises bradykinin, which is linked to angioedema, but bradykinin is not the reason BNP fails to fall."
+    },
+    {
+     "text": "Valsartan increases ventricular BNP secretion",
+     "why": "Angiotensin receptor blockade reduces afterload and wall stress, which lowers rather than raises natriuretic peptide secretion."
+    },
+    {
+     "text": "NT-proBNP is cleared mainly by the liver",
+     "why": "NT-proBNP is cleared largely by the kidneys; hepatic clearance does not explain why the two markers diverged."
+    },
+    {
+     "text": "Dapagliflozin blocks renal BNP excretion",
+     "why": "SGLT2 inhibitors act on proximal tubular glucose and sodium reabsorption and do not explain a selective rise in BNP relative to NT-proBNP."
+    },
+    {
+     "text": "Spironolactone interferes with the BNP assay",
+     "why": "Mineralocorticoid receptor antagonists do not cause analytic interference with BNP assays."
+    },
+    {
+     "text": "Neprilysin degrades BNP but not NT-proBNP",
+     "why": "Sacubitril inhibits neprilysin, so BNP clearance falls and BNP stays elevated, while NT-proBNP is not a neprilysin substrate and reflects wall stress."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Neprilysin is a neutral endopeptidase that breaks down natriuretic peptides (including BNP), bradykinin and other vasoactive peptides. Sacubitril inhibits neprilysin, which raises circulating BNP independently of cardiac wall stress, so BNP levels may stay high or rise modestly in a patient who is clinically improving. NT-proBNP, the inactive N-terminal fragment released with BNP, is not a neprilysin substrate, so its marked fall (2,100 to 900 pg/mL) reflects real reduction in wall stress, matching her improved exercise tolerance, normal jugular venous pressure and absence of edema. In patients taking sacubitril-valsartan, NT-proBNP is the preferred natriuretic peptide for monitoring.",
+   "objective": "Explain that neprilysin inhibition with sacubitril raises BNP but not NT-proBNP, making NT-proBNP the preferred biomarker in patients taking an ARNI.",
+   "source": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Hypertensive acute pulmonary edema",
+   "stem": "A 68-year-old woman is brought to the emergency department by ambulance because of severe shortness of breath that began abruptly 1 hour ago while she was watching television. She has hypertension and type 2 diabetes mellitus, and she ran out of her antihypertensive medications 2 weeks ago. She is sitting upright, diaphoretic and speaking in two- to three-word phrases. Temperature is 36.9°C (98.4°F), pulse is 112/min and regular, respirations are 32/min, blood pressure is 214/118 mm Hg, and SpO2 is 84% on room air. There are diffuse crackles to the lung apices bilaterally and an S4. Jugular venous pressure is mildly elevated, and there is trace ankle edema. ECG shows sinus tachycardia with left ventricular hypertrophy and no ST-segment elevation. Chest x-ray shows bilateral perihilar alveolar opacities with a normal-sized cardiac silhouette. She is placed on bilevel positive airway pressure, and SpO2 increases to 91%; she remains alert and able to protect her airway.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Oral lisinopril",
+     "why": "An oral agent acts too slowly for acute pulmonary edema with severe hypertension; it is appropriate later for long-term control."
+    },
+    {
+     "text": "Intravenous metoprolol tartrate",
+     "why": "Beta-blockade in acute decompensated heart failure can worsen cardiac output and pulmonary edema; the tachycardia here is compensatory."
+    },
+    {
+     "text": "Endotracheal intubation",
+     "why": "Intubation would be needed if she failed noninvasive ventilation or could not protect her airway; she is improving on bilevel ventilation and is alert."
+    },
+    {
+     "text": "Intravenous morphine sulfate",
+     "why": "Morphine can reduce anxiety but is associated with respiratory depression and worse outcomes in acute heart failure and is not a primary therapy."
+    },
+    {
+     "text": "Intravenous dobutamine infusion",
+     "why": "Inotropes are for low-output states with hypoperfusion or cardiogenic shock, not for a hypertensive patient with preserved perfusion."
+    },
+    {
+     "text": "Intravenous normal saline bolus",
+     "why": "She has fluid redistributed into the lungs; volume would worsen pulmonary edema."
+    },
+    {
+     "text": "Intravenous nitroglycerin",
+     "why": "Rapid venous and arterial vasodilation lowers preload and afterload and is the key therapy for hypertensive (sympathetic crashing) acute pulmonary edema."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "This is hypertensive acute heart failure (often called sympathetic crashing acute pulmonary edema): abrupt dyspnea, blood pressure 214/118 mm Hg after stopping her medications, diffuse crackles, perihilar opacities and only trace peripheral edema, so the main problem is fluid redistribution from sudden afterload rise rather than large total-body fluid overload. After noninvasive positive pressure ventilation is started, the priority is rapid afterload and preload reduction with an intravenous vasodilator; nitroglycerin, titrated quickly to effect, is the usual first choice. A loop diuretic may be added if there is volume overload, but vasodilation addresses the mechanism. Intubation is reserved for failure of noninvasive ventilation or declining mental status.",
+   "objective": "Treat hypertensive acute pulmonary edema with noninvasive positive pressure ventilation and a rapidly titrated intravenous vasodilator such as nitroglycerin.",
+   "source": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Completing GDMT in HFrEF",
+   "stem": "A 61-year-old man comes to the office for follow-up of heart failure with reduced ejection fraction due to nonischemic dilated cardiomyopathy. His left ventricular ejection fraction was 25% at diagnosis 4 months ago and is 30% on repeat echocardiography. He has mild dyspnea when climbing two flights of stairs. Current medications are sacubitril-valsartan at the target dose, metoprolol succinate at the target dose, spironolactone and furosemide 20 mg daily. He does not have diabetes mellitus. He identifies as White. Temperature is 36.8°C (98.2°F), pulse is 62/min and regular, respirations are 14/min, blood pressure is 108/68 mm Hg without orthostatic change, and SpO2 is 98% on room air. Jugular venous pressure is normal, the lungs are clear, and there is no edema. Laboratory studies show:\n- Sodium: 138 mEq/L\n- Potassium: 4.6 mEq/L\n- Creatinine: 1.3 mg/dL (eGFR 60 mL/min/1.73 m²)\nECG shows sinus rhythm with a QRS duration of 104 msec.",
+   "leadIn": "Which of the following is the most appropriate addition to his medication regimen?",
+   "choices": [
+    {
+     "text": "Ivabradine",
+     "why": "Ivabradine is considered only when resting sinus heart rate stays at or above 70/min on maximally tolerated beta-blocker; his rate is 62/min."
+    },
+    {
+     "text": "Amlodipine",
+     "why": "Amlodipine is neutral in HFrEF and has no indication here; his blood pressure is already low-normal."
+    },
+    {
+     "text": "Dapagliflozin",
+     "why": "SGLT2 inhibitors reduce heart failure hospitalization and cardiovascular death in HFrEF regardless of diabetes status and are part of the four-drug foundation of therapy."
+    },
+    {
+     "text": "Digoxin",
+     "why": "Digoxin may reduce hospitalizations in patients who remain symptomatic despite full therapy, but it does not lower mortality and is not added before an SGLT2 inhibitor."
+    },
+    {
+     "text": "Hydralazine-isosorbide dinitrate",
+     "why": "This combination is recommended for self-identified African American patients with persistent symptoms on optimal therapy, or for patients who cannot take an ACE inhibitor, ARB or ARNI."
+    },
+    {
+     "text": "Pioglitazone",
+     "why": "Thiazolidinediones cause fluid retention and worsen heart failure; he does not have diabetes in any case."
+    },
+    {
+     "text": "Diltiazem",
+     "why": "Nondihydropyridine calcium channel blockers are negatively inotropic and are harmful in HFrEF."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Guideline-directed medical therapy for symptomatic HFrEF rests on four drug classes: an ARNI (or ACE inhibitor/ARB), an evidence-based beta-blocker, a mineralocorticoid receptor antagonist and an SGLT2 inhibitor. He already takes the first three at appropriate doses but lacks an SGLT2 inhibitor. Dapagliflozin or empagliflozin is recommended in symptomatic chronic HFrEF to reduce hospitalization and cardiovascular death, with or without type 2 diabetes. His eGFR of 60, potassium of 4.6 mEq/L and blood pressure of 108/68 mm Hg allow it to be started. His heart rate of 62/min excludes ivabradine, his QRS of 104 msec excludes cardiac resynchronization, and he does not meet the indication for hydralazine-isosorbide dinitrate.",
+   "objective": "Add an SGLT2 inhibitor to complete four-class guideline-directed therapy in symptomatic HFrEF, regardless of diabetes status.",
+   "source": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Diagnosis",
+   "topic": "Postpartum heart failure",
+   "stem": "A 33-year-old woman, gravida 3, para 3, is admitted to the hospital 5 weeks after an uncomplicated vaginal delivery because of 10 days of progressive dyspnea on exertion, orthopnea and leg swelling. Her pregnancy was complicated by gestational hypertension at 37 weeks; she has no history of heart disease and had an unremarkable sports physical at age 20. She has had no fever, upper respiratory symptoms, chest pain or calf pain. She does not use alcohol or drugs. Her mother is alive and well at 60 years of age. Temperature is 36.8°C (98.2°F), pulse is 108/min, respirations are 22/min, blood pressure is 118/76 mm Hg, and SpO2 is 93% on room air. Jugular venous pressure is elevated to 12 cm H2O. There are bibasilar crackles, an S3 and a soft holosystolic murmur at the apex. There is 2+ pitting edema of both legs to the knees. Laboratory studies show:\n- Hemoglobin: 11.8 g/dL\n- Troponin I: slightly above the upper reference limit, unchanged at 3 hours\n- BNP: 1,250 pg/mL\n- Urine protein: negative\nECG shows sinus tachycardia with nonspecific T-wave changes. Echocardiography shows a mildly dilated left ventricle with global hypokinesis, an ejection fraction of 30% and mild functional mitral regurgitation.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Acute viral myocarditis",
+     "why": "Myocarditis usually follows a viral prodrome and often causes chest pain and a clear troponin rise; she has neither, and the postpartum timing points elsewhere."
+    },
+    {
+     "text": "Familial dilated cardiomyopathy",
+     "why": "A genetic cardiomyopathy can present in pregnancy, but she has no family history and her heart failure arose for the first time in the postpartum period."
+    },
+    {
+     "text": "Primary mitral valve prolapse",
+     "why": "Her mitral regurgitation is mild and functional, secondary to a dilated ventricle, and cannot explain an ejection fraction of 30%."
+    },
+    {
+     "text": "Pulmonary embolism",
+     "why": "Pulmonary embolism causes acute right ventricular strain, not global left ventricular systolic dysfunction with pulmonary edema."
+    },
+    {
+     "text": "Takotsubo cardiomyopathy",
+     "why": "Takotsubo usually follows an acute stressor, mimics acute coronary syndrome, and shows regional apical ballooning rather than global hypokinesis."
+    },
+    {
+     "text": "Peripartum cardiomyopathy",
+     "why": "New systolic dysfunction (ejection fraction below 45%) in late pregnancy or the months after delivery, with no other cause, defines this diagnosis."
+    },
+    {
+     "text": "Postpartum preeclampsia",
+     "why": "Preeclampsia requires hypertension, and her blood pressure is normal with negative urine protein."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Peripartum cardiomyopathy is heart failure from left ventricular systolic dysfunction (usually an ejection fraction below 45%) that develops toward the end of pregnancy or in the months after delivery in a woman without another identifiable cause. Key clues are the timing (5 weeks postpartum), new symptoms and signs of heart failure (orthopnea, elevated jugular venous pressure, S3, edema), an ejection fraction of 30% with global hypokinesis, and the absence of a viral prodrome, chest pain or prior heart disease. Gestational hypertension, multiparity and age are recognized risk factors. Management follows standard heart failure therapy adjusted for lactation and thromboembolic risk, and a future pregnancy carries a risk of relapse, so counseling about contraception is important.",
+   "objective": "Diagnose peripartum cardiomyopathy in a woman with new left ventricular systolic dysfunction and heart failure in the months after delivery without another cause.",
+   "source": "American College of Obstetricians and Gynecologists, Practice Bulletin No. 212: Pregnancy and Heart Disease, 2019"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Confirming elevated office blood pressure",
+   "stem": "A 46-year-old man comes to the office for a routine health maintenance examination. He feels well and has no history of chronic illness. He takes no medications and does not smoke. His father had a myocardial infarction at age 70. Temperature is 36.7°C (98.1°F), pulse is 74/min, respirations are 14/min, and BMI is 27 kg/m². Blood pressure, measured with an appropriately sized cuff after 5 minutes of seated rest, is 148/94 mm Hg; a repeat measurement 10 minutes later is 146/92 mm Hg. He has never had a blood pressure reading above 130/80 mm Hg at prior visits. Examination is otherwise normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Repeat office blood pressure in 1 year",
+     "why": "Annual rescreening is appropriate for normal readings; an elevated office reading needs prompt confirmation."
+    },
+    {
+     "text": "Start lisinopril therapy",
+     "why": "Starting medication before confirming hypertension with out-of-office readings risks unnecessary lifelong treatment."
+    },
+    {
+     "text": "Renal artery duplex ultrasonography",
+     "why": "Screening for renovascular hypertension is reserved for suggestive features such as onset after age 55 with resistant hypertension or an abdominal bruit."
+    },
+    {
+     "text": "Start hydrochlorothiazide therapy",
+     "why": "Drug therapy should follow confirmation of the diagnosis; a single elevated office visit in a low-risk patient may reflect white coat hypertension."
+    },
+    {
+     "text": "Transthoracic echocardiography",
+     "why": "Echocardiography is not part of routine evaluation of newly elevated blood pressure."
+    },
+    {
+     "text": "Ambulatory blood pressure monitoring",
+     "why": "Out-of-office measurement confirms the diagnosis of hypertension and excludes white coat hypertension before treatment is started."
+    },
+    {
+     "text": "Plasma aldosterone-renin ratio",
+     "why": "Screening for primary aldosteronism is indicated for resistant hypertension, hypokalemia or an adrenal mass, not for an unconfirmed elevated reading."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The USPSTF recommends screening adults 18 years and older for hypertension with office blood pressure measurement and obtaining blood pressure measurements outside the clinical setting for diagnostic confirmation before starting treatment. This man has elevated office readings at a single visit, no prior elevated readings, and no target-organ damage or compelling indication for immediate therapy. Ambulatory blood pressure monitoring (or well-performed home monitoring) confirms sustained hypertension and identifies white coat hypertension, which does not need medication. Secondary-cause testing and echocardiography are not indicated without specific clinical features.",
+   "objective": "Confirm an elevated office blood pressure with out-of-office measurement, such as ambulatory monitoring, before diagnosing hypertension and starting treatment.",
+   "source": "US Preventive Services Task Force, Hypertension in Adults: Screening, Recommendation Statement, 2021"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Unstable atrial fibrillation with rapid ventricular response",
+   "stem": "A 72-year-old man is brought to the emergency department because of 3 hours of palpitations, lightheadedness and confusion. He has hypertension and takes losartan. His wife says he was well this morning. Temperature is 36.9°C (98.4°F), pulse is 168/min and irregularly irregular, respirations are 24/min, blood pressure is 76/48 mm Hg, and SpO2 is 93% on room air. He is drowsy but responds to voice and is oriented only to person. His skin is cool and mottled. There are crackles at both lung bases. ECG shows atrial fibrillation with a rapid ventricular response, narrow QRS complexes and no ST-segment elevation. Two large-bore intravenous catheters are in place, and he is on a cardiac monitor with defibrillator pads applied.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Synchronized cardioversion",
+     "why": "Atrial fibrillation with rapid ventricular response causing hypotension, altered mentation and poor perfusion needs immediate electrical cardioversion."
+    },
+    {
+     "text": "Transesophageal echocardiography first",
+     "why": "Imaging to exclude atrial thrombus is used before elective cardioversion; it must not delay cardioversion in an unstable patient."
+    },
+    {
+     "text": "Intravenous heparin infusion alone",
+     "why": "Anticoagulation should be started around cardioversion but does not treat the hemodynamic instability."
+    },
+    {
+     "text": "Intravenous metoprolol bolus",
+     "why": "Beta-blockers are used for rate control in stable patients; they would worsen hypotension here."
+    },
+    {
+     "text": "Intravenous adenosine bolus",
+     "why": "Adenosine is used for reentrant supraventricular tachycardia; it does not terminate atrial fibrillation."
+    },
+    {
+     "text": "Intravenous diltiazem bolus",
+     "why": "Diltiazem is a rate-control option for stable patients but can worsen hypotension in an unstable patient with pulmonary congestion."
+    },
+    {
+     "text": "Unsynchronized defibrillation",
+     "why": "Unsynchronized shocks are for pulseless ventricular tachycardia or ventricular fibrillation; in atrial fibrillation a shock on the T wave can induce ventricular fibrillation."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This patient has atrial fibrillation with a ventricular rate of 168/min and signs of hemodynamic instability: hypotension (76/48 mm Hg), altered mental status, cool mottled skin and pulmonary congestion. In atrial fibrillation with rapid ventricular response causing instability, immediate synchronized electrical cardioversion is recommended regardless of the duration of the arrhythmia or anticoagulation status, because the risk of ongoing hypoperfusion outweighs the thromboembolic risk. Anticoagulation should be started as soon as possible and continued afterward. Rate-control drugs are for stable patients, and transesophageal echocardiography should not delay treatment.",
+   "objective": "Perform immediate synchronized cardioversion for atrial fibrillation with rapid ventricular response causing hemodynamic instability.",
+   "source": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Right ventricular infarction with hypotension",
+   "stem": "A 63-year-old man is admitted to the cardiac intensive care unit from the emergency department with chest pressure that began 90 minutes ago. He has hypertension, hyperlipidemia and a 40-pack-year smoking history. ECG shows ST-segment elevation in leads II, III and aVF with reciprocal ST depression in I and aVL. He received aspirin and a P2Y12 inhibitor, and the cardiac catheterization laboratory has been activated; the team will be ready in 20 minutes. Shortly after a sublingual nitroglycerin tablet given in the emergency department, his blood pressure fell. Now, temperature is 36.8°C (98.2°F), pulse is 58/min, respirations are 18/min, blood pressure is 82/54 mm Hg, and SpO2 is 96% on room air. Jugular veins are distended to the angle of the jaw, and the lungs are clear to auscultation. A right-sided ECG shows 1-mm ST-segment elevation in lead V4R. Bedside ultrasonography shows a dilated, hypokinetic right ventricle and no pericardial effusion.",
+   "leadIn": "While awaiting the catheterization team, which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous morphine sulfate",
+     "why": "Morphine causes venodilation and can worsen preload-dependent hypotension."
+    },
+    {
+     "text": "Intravenous tenecteplase",
+     "why": "Fibrinolysis is for STEMI when primary PCI cannot be done promptly; here PCI will start within minutes."
+    },
+    {
+     "text": "Pericardiocentesis",
+     "why": "Elevated jugular pressure with hypotension can suggest tamponade, but ultrasonography shows no effusion."
+    },
+    {
+     "text": "Intravenous nitroglycerin infusion",
+     "why": "Nitrates reduce preload and caused his hypotension; they are contraindicated in right ventricular infarction."
+    },
+    {
+     "text": "Intravenous furosemide",
+     "why": "Diuresis reduces preload and would worsen hypotension in right ventricular infarction; the elevated jugular pressure is from right ventricular failure, not volume overload."
+    },
+    {
+     "text": "Intravenous normal saline bolus",
+     "why": "Right ventricular infarction is preload-dependent, and cautious volume loading supports left ventricular filling when the lungs are clear."
+    },
+    {
+     "text": "Intravenous metoprolol tartrate",
+     "why": "Beta-blockade would worsen bradycardia and hypotension in a patient who is already hypotensive."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Inferior STEMI with hypotension, distended jugular veins and clear lungs—especially after a nitrate—suggests right ventricular infarction, confirmed by ST elevation in V4R and a dilated, hypokinetic right ventricle. A failing right ventricle depends on preload to deliver blood to the left side of the heart, so the immediate supportive step is an intravenous fluid bolus with close monitoring for pulmonary congestion; inotropic support is added if hypotension persists. Nitrates, diuretics and opioids, which reduce preload, should be avoided. Definitive treatment is prompt reperfusion with primary PCI, which is already arranged.",
+   "objective": "Give an intravenous fluid bolus and avoid preload-reducing drugs for hypotension caused by right ventricular infarction complicating inferior STEMI.",
+   "source": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes"
+  }
+ ],
+ "article": {
+  "title": "Heart failure: from the dyspneic patient to four-drug therapy",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Heart failure is a clinical syndrome: symptoms (dyspnea, orthopnea, paroxysmal nocturnal dyspnea, fatigue, reduced exercise tolerance) plus signs or evidence of elevated filling pressures or low output. The most specific bedside findings are an **elevated jugular venous pressure**, a positive hepatojugular reflux and an **S3**. Crackles and leg edema are common but nonspecific.\n\nStep 3 expects you to classify patients two ways:\n\n- **By ejection fraction:** HFrEF (LVEF 40% or less), HF with mildly reduced EF (41–49%), HFpEF (50% or more), and HF with improved EF (previously 40% or less, now above 40%).\n- **By ACC/AHA stage:** A (at risk, such as hypertension or diabetes), B (structural disease without symptoms, such as an asymptomatic low EF or LV hypertrophy), C (current or prior symptoms) and D (advanced, refractory symptoms). NYHA class describes symptom severity within stages C and D and can move up or down; stage only moves forward.\n\nIn the hospital, think in hemodynamic profiles: **warm and wet** (congested but perfused, the most common), **cold and wet** (congested and hypoperfused, with cool extremities, narrow pulse pressure, oliguria or confusion), and the less common warm-dry and cold-dry profiles. Always look for a precipitant: ischemia, uncontrolled hypertension, new atrial fibrillation, infection, nonadherence to medications or sodium restriction, and drugs such as NSAIDs, nondihydropyridine calcium channel blockers and thiazolidinediones."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Stabilize first.** Check airway, oxygenation and perfusion. Hypoxemia with respiratory distress calls for noninvasive positive pressure ventilation; shock calls for ICU-level care.\n2. **ECG and troponin** in every patient to detect acute coronary syndrome or an arrhythmia as the cause.\n3. **Natriuretic peptide (BNP or NT-proBNP)** when the diagnosis is uncertain. Its main strength is a **high negative predictive value**: a low level in a dyspneic patient makes heart failure unlikely. Levels run higher with age and kidney disease and lower with obesity, and BNP (but not NT-proBNP) rises with sacubitril.\n4. **Chest x-ray** for congestion and alternative diagnoses (pneumonia, pneumothorax).\n5. **Basic labs:** CBC, electrolytes, creatinine, liver tests, glucose, lipids, TSH and iron studies (ferritin and transferrin saturation).\n6. **Transthoracic echocardiography** in every new case to measure EF, wall motion, valves, diastolic function and pericardium. This step decides the treatment pathway.\n7. **Find the cause.** Evaluate for coronary disease (stress testing, coronary CT or angiography based on risk) in new HFrEF. Consider cardiac MRI for myocarditis, infiltrative disease or sarcoid; consider amyloidosis in older patients with HFpEF, thick ventricular walls and carpal tunnel syndrome; ask about alcohol, cocaine and anthracycline or trastuzumab exposure; take a three-generation family history."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Acute decompensated heart failure (warm and wet):** give an intravenous loop diuretic early, at a dose at least equal to the patient's home oral dose, and track urine output, weight, electrolytes and creatinine. For hypertensive acute pulmonary edema, rapid intravenous vasodilation with nitroglycerin is the priority alongside noninvasive ventilation. For cold-and-wet patients with hypoperfusion, inotropes or mechanical support may be needed; involve cardiology early. Continue the beta-blocker during mild decompensation, but hold it in shock.\n\n**Chronic HFrEF: four foundational drug classes,** started together or in quick succession and titrated to target or maximally tolerated doses:\n\n1. **ARNI** (sacubitril-valsartan) preferred; an ACE inhibitor or ARB if an ARNI is not possible. Allow a **36-hour washout** after an ACE inhibitor to avoid angioedema, and never use an ARNI in a patient with prior angioedema.\n2. **Evidence-based beta-blocker:** carvedilol, metoprolol succinate or bisoprolol.\n3. **Mineralocorticoid receptor antagonist** (spironolactone or eplerenone) if potassium and kidney function allow; monitor both closely.\n4. **SGLT2 inhibitor** (dapagliflozin or empagliflozin), with or without diabetes.\n\nAdd-ons: loop diuretics for congestion only (they relieve symptoms but do not improve survival); hydralazine-isosorbide dinitrate for self-identified African American patients with persistent moderate to severe symptoms despite optimal therapy; ivabradine for sinus rhythm with a resting heart rate still at or above 70/min on a maximally tolerated beta-blocker; intravenous iron for iron deficiency to improve symptoms. Avoid nondihydropyridine calcium channel blockers, NSAIDs and thiazolidinediones.\n\n**Devices:** after at least 3 months of optimal medical therapy, reassess EF. An ICD for primary prevention is considered when LVEF remains 35% or less with NYHA class II–III symptoms and a reasonable expected survival (and, after myocardial infarction, at least 40 days have passed). Cardiac resynchronization therapy is most beneficial with LVEF 35% or less, sinus rhythm and left bundle branch block with a wide QRS.\n\n**HFpEF:** use diuretics for congestion, an SGLT2 inhibitor, and treatment of hypertension, atrial fibrillation, obesity and sleep apnea. An MRA or ARNI may be considered in selected patients.\n\n**Everyone:** sodium and fluid guidance individualized to the patient, daily weights, influenza and pneumococcal vaccination, exercise training or cardiac rehabilitation, and a follow-up visit soon after discharge. For stage D, discuss goals of care, advanced therapies and palliative care."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Peripartum cardiomyopathy:** new systolic dysfunction late in pregnancy or the months after delivery. During pregnancy, ACE inhibitors, ARBs, ARNIs and MRAs are contraindicated; beta-blockers, hydralazine with nitrates and loop diuretics can be used. Counsel about the risk of relapse in a future pregnancy.\n- **Older adults:** watch for orthostatic hypotension, hyperkalemia and polypharmacy; consider transthyretin amyloid cardiomyopathy in HFpEF.\n- **CKD:** potassium and creatinine limit ACE inhibitor, ARNI and MRA titration; a small, stable creatinine rise after starting these drugs or an SGLT2 inhibitor is expected and is not a reason to stop."
+   }
+  ],
+  "traps": [
+   "A low BNP or NT-proBNP is most useful to rule out heart failure in dyspnea (high negative predictive value); a high level is less specific.",
+   "In a patient taking sacubitril-valsartan, follow NT-proBNP, because neprilysin inhibition raises BNP independently of heart failure status.",
+   "Switching from an ACE inhibitor to an ARNI requires a 36-hour washout to reduce the risk of angioedema.",
+   "Diltiazem and verapamil are harmful in HFrEF, so choose a beta-blocker, digoxin or amiodarone for rate control in atrial fibrillation with a low EF.",
+   "Do not stop a beta-blocker in mild decompensation without hypoperfusion; hold it only in cardiogenic shock or significant bradycardia.",
+   "An ICD for primary prevention needs reassessment of EF after about 3 months of optimal therapy, not at the time of diagnosis.",
+   "Loop diuretics improve congestion but not survival; mortality benefit comes from the four foundational drug classes.",
+   "New heart failure in the weeks after delivery is peripartum cardiomyopathy until proven otherwise, and RAAS blockers are contraindicated only while pregnant."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Drug or device",
+    "Main indication",
+    "Key caution"
+   ],
+   "rows": [
+    [
+     "ARNI (sacubitril-valsartan)",
+     "Symptomatic HFrEF; preferred RAAS blocker",
+     "36-hour ACE inhibitor washout; history of angioedema; pregnancy"
+    ],
+    [
+     "Beta-blocker (carvedilol, metoprolol succinate, bisoprolol)",
+     "All HFrEF once euvolemic or stable",
+     "Cardiogenic shock, symptomatic bradycardia"
+    ],
+    [
+     "MRA (spironolactone, eplerenone)",
+     "Symptomatic HFrEF",
+     "Hyperkalemia and reduced kidney function; gynecomastia with spironolactone"
+    ],
+    [
+     "SGLT2 inhibitor (dapagliflozin, empagliflozin)",
+     "HFrEF and HFpEF, with or without diabetes",
+     "Genital mycotic infection; euglycemic ketoacidosis in patients with diabetes"
+    ],
+    [
+     "Hydralazine-isosorbide dinitrate",
+     "Self-identified African American patients with persistent symptoms on optimal therapy",
+     "Headache, hypotension"
+    ],
+    [
+     "ICD / CRT",
+     "LVEF 35% or less after optimal therapy; CRT if LBBB with wide QRS",
+     "Limited expected survival; goals of care"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 70-year-old man with dyspnea has a normal jugular venous pressure, clear lungs and an NT-proBNP below the rule-out cutoff. How should this result change your thinking?",
+    "a": "Heart failure becomes unlikely, because natriuretic peptides have a high negative predictive value; look for another cause of dyspnea."
+   },
+   {
+    "q": "A patient with HFrEF and atrial fibrillation with a ventricular rate of 130/min is stable. The resident orders intravenous diltiazem. What is the problem?",
+    "a": "Nondihydropyridine calcium channel blockers are negatively inotropic and harmful in HFrEF; use a beta-blocker, or amiodarone or digoxin."
+   },
+   {
+    "q": "A patient with HFrEF on an ACE inhibitor is switching to sacubitril-valsartan. When can the first dose be given?",
+    "a": "At least 36 hours after the last ACE inhibitor dose, to reduce the risk of angioedema from combined bradykinin accumulation."
+   }
+  ],
+  "guidelines": [
+   "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+   "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+   "American College of Obstetricians and Gynecologists, Practice Bulletin No. 212: Pregnancy and Heart Disease, 2019"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Shortness of breath in a 67-year-old man",
+  "patient": {
+   "age": 67,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "21:15",
+  "chiefComplaint": "Worsening shortness of breath for 4 days, unable to lie flat last night",
+  "history": "A 67-year-old man presents with 4 days of progressive dyspnea on exertion, now short of breath walking across a room. Last night he slept sitting in a recliner and woke twice gasping for air. He has noticed ankle swelling and his home scale shows a 4-kg (9-lb) weight gain over 10 days. He denies chest pain, fever, cough productive of purulent sputum, hemoptysis, calf pain or palpitations. Two weeks ago he began taking ibuprofen 600 mg three times daily for right knee osteoarthritis, and over the holiday week he ate several restaurant and take-out meals. Past history: ischemic cardiomyopathy after an inferior myocardial infarction treated with a stent 5 years ago, with a left ventricular ejection fraction of 25–30% on echocardiography 1 year ago; hypertension; hyperlipidemia; chronic kidney disease with baseline creatinine 1.1 mg/dL. Medications: lisinopril 20 mg daily, carvedilol 12.5 mg twice daily, furosemide 40 mg daily, atorvastatin 80 mg daily, aspirin 81 mg daily, and over-the-counter ibuprofen. He reports taking his prescribed medications every day. Allergies: none known. Social history: retired machinist, lives with his wife, quit smoking 10 years ago after a 30-pack-year history, drinks one beer a week, no drug use. Family history: father died of a myocardial infarction at 72. He has not had an influenza vaccine this season.",
+  "exam": {
+   "General": "Anxious older man sitting upright, speaking in short sentences, mildly diaphoretic.",
+   "HEENT": "Moist mucous membranes, no conjunctival pallor.",
+   "Neck": "Jugular venous pressure elevated to 14 cm H2O; positive hepatojugular reflux. No thyromegaly.",
+   "Chest/Lungs": "Tachypneic with mild accessory muscle use. Crackles over the lower half of both lung fields; dullness to percussion at the right base. No wheezes.",
+   "Cardiac": "Tachycardic, regular rhythm. Laterally displaced point of maximal impulse. S3 gallop. Grade 2/6 holosystolic murmur at the apex radiating to the axilla.",
+   "Abdomen": "Soft, nontender. Liver edge palpable 3 cm below the right costal margin and mildly tender. No ascites.",
+   "Extremities": "2+ pitting edema of both legs to the mid-shin, symmetric; no calf tenderness. Extremities warm with brisk capillary refill. Right knee with crepitus, no effusion.",
+   "Neuro": "Alert and oriented. No focal deficits.",
+   "Skin": "Warm and slightly moist. No rash.",
+   "Genitourinary/Pelvic": "Normal external genitalia.",
+   "Rectal": "Normal tone, brown stool, negative for occult blood.",
+   "Psychiatric": "Anxious but cooperative; appropriate mood and affect."
+  },
+  "trueDiagnosis": "Acute decompensated heart failure with reduced ejection fraction (warm and wet profile) precipitated by NSAID use and dietary sodium excess",
+  "states": {
+   "baseline": {
+    "label": "Congested, dyspneic",
+    "status": "He's breathing fast and says he can't catch his breath, but he's talking and his hands are warm.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 104,
+     "sbp": 158,
+     "dbp": 94,
+     "rr": 26,
+     "temp": 36.8,
+     "spo2": 88
+    }
+   },
+   "improving": {
+    "label": "Diuresing, breathing easier",
+    "status": "He's put out a lot of urine and says his breathing is a little easier.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Fewer crackles, now at both bases only. Less accessory muscle use."
+    },
+    "vitals": {
+     "hr": 92,
+     "sbp": 138,
+     "dbp": 82,
+     "rr": 20,
+     "temp": 36.8,
+     "spo2": 94
+    }
+   },
+   "improved": {
+    "label": "Comfortable",
+    "status": "He's lying at 30 degrees, comfortable, and asking when he can eat.",
+    "terminal": false,
+    "exam": {
+     "General": "Comfortable, speaking in full sentences.",
+     "Chest/Lungs": "Faint crackles at the bases only.",
+     "Neck": "Jugular venous pressure 9 cm H2O."
+    },
+    "vitals": {
+     "hr": 84,
+     "sbp": 128,
+     "dbp": 76,
+     "rr": 16,
+     "temp": 36.8,
+     "spo2": 96
+    }
+   },
+   "worse": {
+    "label": "Increasing distress",
+    "status": "He's getting more short of breath and is sweating; he's pulling at the oxygen.",
+    "terminal": false,
+    "exam": {
+     "General": "Severe respiratory distress, speaking in two- to three-word phrases, diaphoretic.",
+     "Chest/Lungs": "Crackles throughout both lung fields with accessory muscle use."
+    },
+    "vitals": {
+     "hr": 118,
+     "sbp": 172,
+     "dbp": 100,
+     "rr": 32,
+     "temp": 36.8,
+     "spo2": 85
+    }
+   },
+   "critical": {
+    "label": "Respiratory failure",
+    "status": "He's barely answering me, his breathing is very labored and his sat is dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Drowsy, gasping, cool and clammy.",
+     "Neuro": "Responds only to loud voice.",
+     "Extremities": "Cool hands and feet with delayed capillary refill."
+    },
+    "vitals": {
+     "hr": 128,
+     "sbp": 96,
+     "dbp": 60,
+     "rr": 36,
+     "temp": 36.8,
+     "spo2": 80
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He's unresponsive with no pulse—we're starting CPR!",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36.6,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 60,
+    "unless": [
+     "furosemide"
+    ],
+    "toState": "worse",
+    "message": "Nurse: His breathing is getting worse and he's sweating heavily. Oxygen saturation is falling."
+   },
+   {
+    "atMin": 150,
+    "unless": [
+     "furosemide"
+    ],
+    "toState": "critical",
+    "message": "Nurse: He's very drowsy now and his pressure is starting to drop. He looks exhausted."
+   },
+   {
+    "atMin": 210,
+    "unless": [
+     "furosemide",
+     "intubation"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: He's gone unresponsive—no pulse! Calling a code."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "furosemide"
+    ],
+    "delayMin": 45,
+    "toState": "improving",
+    "message": "Nurse: He's put out 900 mL of urine since the furosemide, and he's breathing more easily."
+   },
+   {
+    "after": [
+     "furosemide",
+     "oxygen"
+    ],
+    "delayMin": 180,
+    "toState": "improved",
+    "message": "Nurse: Net 2 liters out so far. He's comfortable lying at 30 degrees on 2 L nasal cannula."
+   },
+   {
+    "after": [
+     "ns_bolus"
+    ],
+    "delayMin": 20,
+    "toState": "worse",
+    "message": "Nurse: Since the fluid bolus he's much more short of breath and his sats dropped."
+   },
+   {
+    "after": [
+     "metoprolol_iv"
+    ],
+    "delayMin": 20,
+    "toState": "worse",
+    "message": "Nurse: After the IV metoprolol his breathing is worse and his pressure is lower than before."
+   },
+   {
+    "after": [
+     "diltiazem"
+    ],
+    "delayMin": 20,
+    "toState": "worse",
+    "message": "Nurse: After the diltiazem he's more short of breath and his hands are getting cooler."
+   }
+  ],
+  "orders": [
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 2,
+    "result": "Oxygen started by nasal cannula, titrated to SpO2 92–96%.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous cardiac monitoring: sinus tachycardia, no ectopy.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous pulse oximetry: SpO2 88% on room air.",
+    "stateResults": {
+     "improving": "SpO2 94% on supplemental oxygen.",
+     "improved": "SpO2 96% on 2 L nasal cannula.",
+     "worse": "SpO2 85% on supplemental oxygen."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 3,
+    "result": "Peripheral intravenous catheter placed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Sinus tachycardia at 104/min, QRS 110 msec, Q waves in II, III and aVF, left ventricular hypertrophy by voltage, no acute ST-segment elevation or depression. Unchanged from prior except for rate.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin I: 24 ng/L (reference <20 ng/L); repeat at 3 hours 25 ng/L (flat, consistent with chronic myocardial injury from heart failure).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "BNP: 1,480 pg/mL (prior outpatient value 310 pg/mL).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Portable chest x-ray: cardiomegaly, cephalization of pulmonary vessels, bilateral interstitial edema with Kerley B lines, small right pleural effusion. No focal consolidation or pneumothorax.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 134 mEq/L, potassium 4.2 mEq/L, chloride 98 mEq/L, bicarbonate 23 mEq/L, BUN 34 mg/dL, creatinine 1.5 mg/dL (baseline 1.1), glucose 121 mg/dL.",
+    "stateResults": {
+     "improving": "Sodium 135 mEq/L, potassium 3.7 mEq/L, chloride 97 mEq/L, bicarbonate 25 mEq/L, BUN 33 mg/dL, creatinine 1.5 mg/dL, glucose 118 mg/dL.",
+     "improved": "Sodium 136 mEq/L, potassium 3.5 mEq/L, chloride 96 mEq/L, bicarbonate 26 mEq/L, BUN 32 mg/dL, creatinine 1.4 mg/dL, glucose 110 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Hemoglobin 12.9 g/dL, leukocyte count 8,200/mm3 with normal differential, platelets 214,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 1.9 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "AST 48 U/L, ALT 52 U/L, alkaline phosphatase 110 U/L, total bilirubin 1.4 mg/dL, albumin 3.8 g/dL (mild congestive hepatopathy).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 2.1 μU/mL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iron_studies",
+    "name": "Iron studies (iron, TIBC, ferritin)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 180,
+    "result": "Ferritin 62 ng/mL, transferrin saturation 14%, serum iron 48 μg/dL (iron deficiency).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Specific gravity 1.015, no protein, no blood, no leukocyte esterase or nitrites.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "vbg",
+    "name": "Venous blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.38, PCO2 42 mm Hg, bicarbonate 24 mEq/L.",
+    "stateResults": {
+     "worse": "pH 7.31, PCO2 50 mm Hg, bicarbonate 25 mEq/L.",
+     "critical": "pH 7.21, PCO2 62 mm Hg, bicarbonate 24 mEq/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 1.4 mmol/L.",
+    "stateResults": {
+     "critical": "Lactate 4.1 mmol/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Transthoracic echocardiogram: dilated left ventricle, ejection fraction 25%, akinesis of the inferior and inferolateral walls, moderate functional mitral regurgitation, estimated right ventricular systolic pressure 48 mm Hg, dilated inferior vena cava with less than 50% inspiratory collapse, no pericardial effusion.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Furosemide 80 mg IV given (twice his home oral dose); brisk diuresis begins.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "nitro_iv",
+    "name": "Nitroglycerin, IV infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Nitroglycerin infusion started and titrated; blood pressure falls modestly and dyspnea eases.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bipap",
+    "name": "Bilevel positive airway pressure",
+    "aliases": [
+     "BiPAP",
+     "noninvasive ventilation",
+     "NIPPV",
+     "CPAP",
+     "noninvasive positive pressure ventilation"
+    ],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Bilevel positive airway pressure applied; work of breathing decreases and SpO2 improves.",
+    "stateResults": {
+     "baseline": "Bilevel positive airway pressure applied; he tolerates the mask and SpO2 rises to 93%."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 20,
+    "result": "Rapid sequence intubation performed; placed on mechanical ventilation.",
+    "stateResults": {
+     "critical": "Rapid sequence intubation performed for hypercapnic respiratory failure; oxygenation improves on mechanical ventilation."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 10,
+    "result": "Urinary catheter placed for accurate output measurement.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "carvedilol",
+    "name": "Carvedilol",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Home carvedilol continued at the current dose.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lisinopril",
+    "name": "ACE inhibitor (lisinopril)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Home lisinopril continued; creatinine and potassium to be monitored.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "potassium",
+    "name": "Potassium chloride",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Oral potassium chloride given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "sglt2",
+    "name": "SGLT2 inhibitor",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Dapagliflozin 10 mg daily started once stable.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Enoxaparin started for venous thromboembolism prophylaxis.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_cardiology",
+    "name": "Cardiology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 90,
+    "result": "Cardiology agrees with IV diuresis, will follow on the telemetry unit and recommends optimizing guideline-directed therapy before discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer 0.9 μg/mL FEU (mildly elevated).",
+    "class": "unnecessary",
+    "why": "Pulmonary embolism is unlikely given the clear heart failure picture, and a mildly elevated D-dimer in this setting is nonspecific and leads to further unneeded testing."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT pulmonary angiography: no pulmonary embolism; bilateral pleural effusions, interstitial edema, cardiomegaly.",
+    "class": "unnecessary",
+    "why": "The findings explain the presentation, and contrast exposure adds risk in acute kidney injury without changing management."
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Blood cultures: no growth at 48 hours.",
+    "class": "unnecessary",
+    "why": "He is afebrile with a normal leukocyte count and no source of infection."
+   },
+   {
+    "key": "procalcitonin",
+    "name": "Procalcitonin",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 90,
+    "result": "Procalcitonin 0.06 ng/mL.",
+    "class": "unnecessary",
+    "why": "There is no clinical suspicion of bacterial infection, and the chest x-ray shows no consolidation."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 32 U/L.",
+    "class": "unnecessary",
+    "why": "He has no abdominal pain or other reason to suspect pancreatitis."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Noncontrast CT of the head: no acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "He has no neurologic symptoms or deficits."
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Morphine 2 mg IV given; he becomes drowsier.",
+    "class": "unnecessary",
+    "why": "Opioids are not recommended for dyspnea in acute heart failure and can cause respiratory depression."
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 20,
+    "result": "1 L normal saline bolus infused.",
+    "class": "harmful",
+    "why": "He is volume overloaded; fluid worsens pulmonary edema."
+   },
+   {
+    "key": "metoprolol_iv",
+    "name": "Metoprolol, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Metoprolol 5 mg IV given.",
+    "class": "harmful",
+    "why": "His sinus tachycardia is compensatory; acute IV beta-blockade in decompensated HFrEF can reduce cardiac output."
+   },
+   {
+    "key": "diltiazem",
+    "name": "Diltiazem, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Diltiazem 15 mg IV given.",
+    "class": "harmful",
+    "why": "Nondihydropyridine calcium channel blockers are negatively inotropic and harmful in HFrEF."
+   },
+   {
+    "key": "dobutamine",
+    "name": "Dobutamine infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Dobutamine infusion started; heart rate rises to 128/min with frequent premature ventricular contractions.",
+    "class": "harmful",
+    "why": "He is warm and well perfused; inotropes are for low-output states and increase arrhythmias."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ibuprofen 600 mg given by mouth.",
+    "class": "harmful",
+    "why": "NSAIDs cause sodium retention, worsen kidney function and precipitated this decompensation."
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to stop ibuprofen and other NSAIDs, to use acetaminophen or topical therapy for knee pain, and to bring all medications to follow-up.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on limiting sodium, reading food labels and choosing lower-sodium restaurant options, and on daily morning weights with a plan to call for a rapid gain.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Inactivated influenza vaccine given before discharge.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "oxygen",
+     "bipap"
+    ],
+    "label": "Supplemental oxygen or noninvasive ventilation",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "He is hypoxemic (SpO2 88%) with respiratory distress."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "Decompensated heart failure carries a risk of arrhythmia."
+   },
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "12-lead ECG",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "Exclude acute coronary syndrome or arrhythmia as the precipitant."
+   },
+   {
+    "keys": [
+     "furosemide"
+    ],
+    "label": "IV loop diuretic",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "Early IV loop diuretic at a dose at least equal to the home dose relieves congestion in warm-and-wet heart failure."
+   },
+   {
+    "keys": [
+     "cxr"
+    ],
+    "label": "Chest x-ray",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Confirms pulmonary congestion and looks for alternative causes such as pneumonia."
+   },
+   {
+    "keys": [
+     "troponin"
+    ],
+    "label": "Troponin",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Evaluates for acute myocardial infarction as a cause of decompensation."
+   },
+   {
+    "keys": [
+     "bnp"
+    ],
+    "label": "Natriuretic peptide",
+    "deadlineMin": 90,
+    "points": 5,
+    "why": "Supports the diagnosis and provides a baseline for comparison."
+   },
+   {
+    "keys": [
+     "bmp"
+    ],
+    "label": "Electrolytes and creatinine",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Needed before and during diuresis and RAAS blockade to monitor potassium and kidney function."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "ns_bolus"
+    ],
+    "penalty": 15,
+    "why": "Intravenous fluid worsens pulmonary edema in a volume-overloaded patient."
+   },
+   {
+    "keys": [
+     "metoprolol_iv"
+    ],
+    "penalty": 10,
+    "why": "Acute IV beta-blockade can reduce cardiac output in decompensated HFrEF."
+   },
+   {
+    "keys": [
+     "diltiazem"
+    ],
+    "penalty": 15,
+    "why": "Nondihydropyridine calcium channel blockers are contraindicated in HFrEF."
+   },
+   {
+    "keys": [
+     "dobutamine"
+    ],
+    "penalty": 10,
+    "why": "Inotropes are not indicated in a well-perfused patient and are proarrhythmic."
+   },
+   {
+    "keys": [
+     "ibuprofen"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs promote sodium retention and kidney injury and caused this episode."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Stop NSAIDs",
+    "points": 10,
+    "why": "Removing the precipitant prevents recurrence; NSAIDs should be avoided in heart failure."
+   },
+   {
+    "keys": [
+     "counsel_diet"
+    ],
+    "label": "Sodium and daily weights",
+    "points": 5,
+    "why": "Dietary sodium excess contributed, and daily weights allow early detection of fluid gain."
+   },
+   {
+    "keys": [
+     "flu_vax"
+    ],
+    "label": "Influenza vaccination",
+    "points": 5,
+    "why": "Annual influenza vaccination is recommended for patients with heart failure."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 300,
+   "points": 10,
+   "why": "He needs inpatient IV diuresis with telemetry and laboratory monitoring; he does not need ICU care if he responds to treatment."
+  },
+  "idealManagement": [
+   "0–5 min: Place on cardiac monitor and pulse oximetry, start oxygen titrated to SpO2 above 92%, establish IV access; apply bilevel ventilation if distress does not improve promptly.",
+   "0–15 min: Obtain a 12-lead ECG to exclude ischemia or arrhythmia.",
+   "0–15 min: Send BMP, magnesium, CBC, troponin, BNP and liver tests; obtain a portable chest x-ray.",
+   "Within 30–60 min: Give IV furosemide at a dose at least equal to (often twice) the home oral dose.",
+   "If hypertensive with marked distress: add an IV nitroglycerin infusion.",
+   "Avoid IV fluids, IV beta-blocker boluses, diltiazem, inotropes and NSAIDs.",
+   "Hours 1–4: Track urine output, symptoms and repeat BMP; replace potassium and magnesium as needed; repeat troponin.",
+   "Continue home carvedilol and ACE inhibitor if blood pressure and kidney function allow; obtain echocardiography; check iron studies and TSH.",
+   "Counsel to stop NSAIDs, limit sodium and weigh daily; give influenza vaccine.",
+   "Admit to a telemetry ward with cardiology follow-up and a plan to optimize guideline-directed therapy (ARNI, MRA, SGLT2 inhibitor) before discharge."
+  ],
+  "maxSimMin": 360
+ }
+}

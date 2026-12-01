@@ -90,5 +90,22 @@
    "Explain how case-control style test sets of obvious cases and healthy controls cause spectrum bias and inflated AUC.",
    "Match an imaging AI diagnostic accuracy study to the CLAIM reporting checklist and distinguish it from guidelines for trials, reviews and observational studies."
   ]
+ },
+ {
+  "date": "2026-12-01",
+  "themeId": "train",
+  "themeName": "Training dynamics: overfitting, regularization and augmentation",
+  "anchor": "training, validation and test sets: how models learn and how they overfit",
+  "level": "ms4",
+  "objectives": [
+   "Use the minimum of the validation loss curve to choose an early-stopping point and recognize a widening train–validation gap as overfitting.",
+   "Recognize underfitting from high, flat and closely matched training and validation loss, and choose added capacity or information rather than more regularization.",
+   "Calculate an inverse-frequency class weight that balances the total loss contribution of a rare positive class.",
+   "Calculate training and evaluation fold sizes in k-fold cross-validation and explain why each patient is evaluated once.",
+   "Choose augmentations that preserve the label, and reject transformations such as horizontal flips when the task depends on laterality.",
+   "Explain that weight decay (L2 regularization) adds a penalty on large weights to the loss to reduce overfitting.",
+   "Recognize oscillating or diverging training loss as a sign of an excessive learning rate and correct it by lowering the step size.",
+   "Explain that repeated tuning on a validation set biases its performance upward, so a held-out test set used once is needed for the final estimate."
+  ]
  }
 ]
