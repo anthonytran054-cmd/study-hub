@@ -107,5 +107,22 @@
    "Recognize oscillating or diverging training loss as a sign of an excessive learning rate and correct it by lowering the step size.",
    "Explain that repeated tuning on a validation set biases its performance upward, so a held-out test set used once is needed for the final estimate."
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "themeId": "cnn",
+  "themeName": "Deep learning foundations: convolution, CNNs and transfer learning",
+  "anchor": "how a neural network learns to read an image: an intuition-first tour",
+  "level": "ms4",
+  "objectives": [
+   "Calculate a convolutional layer's output size from input size, kernel size, stride and padding.",
+   "Count the parameters in a convolutional layer as (kernel height × kernel width × input channels + 1) × number of filters, independent of image size.",
+   "Interpret a convolution kernel's weights to predict which image feature, such as a vertical edge with a given polarity, gives the strongest response.",
+   "Interpret learning curves to recognize that transfer learning gives the largest benefit when labeled imaging data are limited.",
+   "Choose an encoder–decoder segmentation network such as U-Net, rather than an image-level classifier, when the task requires pixel-level outlines.",
+   "Explain that nonlinear activation functions such as ReLU are required so that stacked layers do not collapse into a single linear transformation.",
+   "Explain that residual (skip) connections add a block's input to its output, easing gradient flow and the optimization of very deep networks.",
+   "Calculate a gradient descent update as the old weight minus the learning rate times the gradient, moving opposite the gradient."
+  ]
  }
 ]

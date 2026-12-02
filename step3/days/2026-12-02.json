@@ -1,0 +1,1325 @@
+{
+ "kind": "day",
+ "date": "2026-12-02",
+ "theme": {
+  "id": "pulm",
+  "name": "Pulmonary & critical care + Ethics"
+ },
+ "anchor": "COPD exacerbation",
+ "source": "daily",
+ "createdAt": 1796192151804,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "POLST and health care agent conflict",
+   "stem": "A 79-year-old man with severe COPD is brought to the emergency department by his daughter because of 2 days of worsening dyspnea and increased sputum. He is drowsy but opens his eyes to voice, protects his airway and follows simple commands inconsistently; he cannot state where he is or engage in a discussion about treatment. Temperature is 37.8°C (100.0°F), pulse is 112/min, respirations are 28/min, blood pressure is 146/84 mm Hg, and SpO2 is 84% on room air. He has accessory muscle use and diffuse expiratory wheezes. Arterial blood gas on 2 L/min of oxygen shows pH 7.24, PaCO2 78 mm Hg and PaO2 58 mm Hg. Six months ago, while he had decision-making capacity, he completed a POLST form with his pulmonologist that states \"do not intubate\" and selects selective treatment that includes noninvasive ventilation; a signed copy is in the hospital record. The same day he named his daughter as his health care agent. The daughter is tearful and says, \"Please do everything. I'm not ready to lose him. Put him on the breathing machine.\"",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intubate now as the daughter requests, because she is his health care agent",
+     "why": "An agent must make the decision the patient would make (substituted judgment); she cannot override his clear, written refusal of intubation."
+    },
+    {
+     "text": "Request an ethics consultation and defer ventilatory support until it is complete",
+     "why": "An ethics consult can help the daughter later, but delaying indicated noninvasive ventilation for hypercapnic respiratory failure is unsafe."
+    },
+    {
+     "text": "Provide comfort-focused care only, without any form of ventilatory support",
+     "why": "He chose selective treatment that includes noninvasive ventilation, so withholding it would also disregard his stated wishes."
+    },
+    {
+     "text": "Intubate now and readdress his code status once he has stabilized",
+     "why": "Intubating against a valid, applicable DNI order violates his autonomy; the order is meant for exactly this situation."
+    },
+    {
+     "text": "Begin noninvasive positive pressure ventilation and do not intubate",
+     "why": "His own documented, specific wishes accept noninvasive ventilation and refuse intubation, and they govern now that he lacks capacity."
+    },
+    {
+     "text": "Ask the court to appoint an emergency guardian before starting any treatment",
+     "why": "Courts are a last resort for unresolvable conflict; here his written orders are clear and treatment cannot wait."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This patient lacks decision-making capacity (he cannot engage in a treatment discussion), so decisions rest on his previously expressed wishes. He completed a POLST with his physician that specifically addresses this scenario: no intubation, but selective treatment including noninvasive ventilation. A health care agent's role is substituted judgment, deciding as the patient would have decided, not as the agent would prefer; when the patient's own written, specific wishes are known, they take precedence over the agent's contrary request. Because he has acute hypercapnic respiratory acidosis (pH 7.24, PaCO2 78 mm Hg) and still protects his airway, noninvasive ventilation is both indicated and within his wishes. The team should explain this compassionately to the daughter while treating him.",
+   "objective": "When a patient without capacity has a valid POLST that refuses intubation, follow it over a health care agent's contrary request, because the agent must use substituted judgment.",
+   "source": "AMA Code of Medical Ethics, Opinions 5.2 (Advance Directives) and 2.1.2 (Decisions for Adult Patients Who Lack Capacity); National POLST program guidance"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "DNR does not mean do not treat",
+   "stem": "A 74-year-old woman with COPD and heart failure with preserved ejection fraction is admitted to the medical ward with community-acquired pneumonia and started on intravenous ceftriaxone and azithromycin. At admission she had decision-making capacity and, after a discussion with her physician, chose a do-not-resuscitate and do-not-intubate (DNR/DNI) order. She said she wants \"every treatment except CPR and a breathing tube,\" and this is documented in the chart. On hospital day 2 at 3 AM she is lethargic but arousable. Temperature is 38.9°C (102.0°F), pulse is 118/min, respirations are 26/min, blood pressure is 82/46 mm Hg, and SpO2 is 91% on 4 L/min of oxygen by nasal cannula. Lungs have right basilar crackles and no new wheezes; jugular venous pressure is not elevated. Serum lactate is 4.2 mmol/L. The covering resident suggests that, given her code status, she stay on the ward on her current therapy without escalation.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Perform endotracheal intubation for her impending respiratory failure",
+     "why": "Intubation violates her DNI order, and her immediate problem is hypotension and hypoperfusion."
+    },
+    {
+     "text": "Obtain an ethics consultation before any escalation of her treatment",
+     "why": "There is no ethical conflict to resolve, and waiting would delay time-sensitive sepsis care."
+    },
+    {
+     "text": "Give an intravenous crystalloid bolus and arrange ICU-level evaluation",
+     "why": "She has septic shock physiology and explicitly wants every treatment short of CPR and intubation, so resuscitation and escalation are indicated."
+    },
+    {
+     "text": "Transition to comfort-focused care and notify her family of the change",
+     "why": "Nothing suggests she has changed her goals; switching to comfort care would override her documented wishes."
+    },
+    {
+     "text": "Continue current therapy without further escalation, given her DNR/DNI order",
+     "why": "A DNR/DNI order addresses only CPR and intubation; it does not limit other treatments she has asked for."
+    },
+    {
+     "text": "Call her family to ask whether they wish to rescind the DNR/DNI order",
+     "why": "Her own capacitated decision stands, and the order is not the barrier to treatment; the question is unnecessary and delays care."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "She has sepsis from pneumonia with hypotension (82/46 mm Hg), tachycardia and a lactate of 4.2 mmol/L, which calls for prompt intravenous crystalloid resuscitation and evaluation for vasopressors and ICU-level care. Her DNR/DNI order was a capacitated choice limited to CPR and intubation, and she explicitly stated she wants every other treatment. A DNR order is not an order to withhold fluids, antibiotics, vasopressors or ICU transfer. Treating the order as a general limit on care is a common and dangerous error.",
+   "objective": "Recognize that a DNR/DNI order applies only to CPR and intubation and does not limit other indicated treatments, such as fluid resuscitation and ICU care for sepsis.",
+   "source": "AMA Code of Medical Ethics, Opinion 5.4 (Orders Not to Attempt Resuscitation); Surviving Sepsis Campaign international guidelines, 2021"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat",
+   "stem": "A hypothetical randomized, placebo-controlled trial enrolls 800 adults with moderate to severe COPD who had at least one exacerbation in the prior year. Patients are randomly assigned 1:1 to a new once-daily inhaled drug or placebo, in addition to usual care, and followed for 1 year. In the drug group, 96 of 400 patients have at least one moderate or severe exacerbation. In the placebo group, 120 of 400 patients have at least one moderate or severe exacerbation.",
+   "leadIn": "Approximately how many patients must be treated with the new drug for 1 year to prevent one patient from having a moderate or severe exacerbation?",
+   "choices": [
+    {
+     "text": "167",
+     "why": "This treats the 6% absolute risk reduction as 0.006, a decimal-place error."
+    },
+    {
+     "text": "20",
+     "why": "This would require an absolute risk reduction of 5%, not the 6% observed."
+    },
+    {
+     "text": "5",
+     "why": "This is 1 divided by the relative risk reduction (0.20); NNT uses the absolute risk reduction."
+    },
+    {
+     "text": "4",
+     "why": "This is 1 divided by the drug-group risk (0.24), which is not a treatment effect."
+    },
+    {
+     "text": "17",
+     "why": "Absolute risk reduction is 0.30 − 0.24 = 0.06, and 1/0.06 ≈ 16.7, rounded up to 17."
+    },
+    {
+     "text": "3",
+     "why": "This is 1 divided by the placebo-group risk (0.30); it ignores the treated group."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Risk in the placebo group = 120/400 = 0.30; risk in the drug group = 96/400 = 0.24. Absolute risk reduction = 0.30 − 0.24 = 0.06. Number needed to treat = 1/ARR = 1/0.06 ≈ 16.7, which by convention is rounded up to 17 patients treated for 1 year to prevent one patient from having an exacerbation. The relative risk reduction (0.06/0.30 = 20%) is a different measure and would give a misleadingly small number if inverted.",
+   "objective": "Calculate the number needed to treat as 1 divided by the absolute risk reduction, rounding up, and distinguish it from the inverse of the relative risk reduction.",
+   "source": "Standard epidemiologic definitions of absolute risk reduction and number needed to treat (e.g., JAMA Users' Guides to the Medical Literature)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Oxygen-associated hypercapnia in COPD",
+   "stem": "A 68-year-old man with severe COPD is brought to the emergency department because of 2 days of increasing dyspnea. On arrival he is alert. Respirations are 24/min and SpO2 is 82% on room air. Arterial blood gas on room air shows pH 7.36, PaCO2 52 mm Hg and PaO2 48 mm Hg. He is placed on a nonrebreather mask with high-flow oxygen. Forty-five minutes later he remains alert and oriented. His respiratory rate is still 24/min, and tidal volume measured by bedside spirometry is unchanged from arrival. Repeat arterial blood gas shows pH 7.25, PaCO2 70 mm Hg and PaO2 210 mm Hg.",
+   "leadIn": "Which of the following best explains the increase in this patient's PaCO2?",
+   "choices": [
+    {
+     "text": "Suppression of the peripheral chemoreceptor hypoxic drive, lowering minute ventilation",
+     "why": "His respiratory rate and measured tidal volume are unchanged, so minute ventilation did not fall."
+    },
+    {
+     "text": "Increased carbon dioxide production from oxygen-driven aerobic metabolism",
+     "why": "Supplemental oxygen does not meaningfully raise whole-body CO2 production."
+    },
+    {
+     "text": "Respiratory compensation for a newly developed primary metabolic alkalosis",
+     "why": "His pH fell to 7.25, so this is respiratory acidosis, not compensation for alkalosis."
+    },
+    {
+     "text": "Impaired carbon dioxide diffusion across a thickened alveolar-capillary membrane",
+     "why": "CO2 diffuses readily, and diffusion limitation would not appear acutely with oxygen therapy."
+    },
+    {
+     "text": "Loss of hypoxic pulmonary vasoconstriction, worsening ventilation-perfusion matching",
+     "why": "High inspired oxygen releases vasoconstriction in poorly ventilated units, diverting blood flow and increasing effective dead space."
+    },
+    {
+     "text": "Absorption atelectasis creating a large intrapulmonary right-to-left shunt",
+     "why": "Shunt mainly lowers PaO2 and has little effect on PaCO2; his PaO2 rose to 210 mm Hg."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "In COPD, hypoxic pulmonary vasoconstriction diverts blood away from poorly ventilated lung units. High inspired oxygen raises alveolar PO2 in those units and releases the vasoconstriction, so blood flow returns to areas with little ventilation while well-ventilated units receive relatively less flow. This worsens ventilation-perfusion matching and increases physiologic dead space, so the same minute ventilation removes less CO2. The stem rules out the popular 'loss of hypoxic drive' explanation: his respiratory rate and measured tidal volume did not change. This is why oxygen in COPD exacerbations is titrated to a target saturation rather than given at maximal flow.",
+   "objective": "Explain that oxygen-associated hypercapnia in COPD results mainly from worsened ventilation-perfusion matching after release of hypoxic pulmonary vasoconstriction, not from loss of hypoxic drive.",
+   "source": "Standard respiratory physiology (West's Respiratory Physiology); Global Initiative for Chronic Obstructive Lung Disease (GOLD) 2025 Report on controlled oxygen therapy"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Hypercapnic COPD exacerbation",
+   "stem": "A 71-year-old woman with COPD (FEV1 38% of predicted) comes to the emergency department because of 3 days of increasing dyspnea and a change in her sputum from white to green. She is alert and oriented and speaks in short phrases. Temperature is 37.9°C (100.2°F), pulse is 108/min, respirations are 28/min, blood pressure is 152/88 mm Hg, and SpO2 is 86% on room air, rising to 90% on 2 L/min of oxygen by nasal cannula. She uses accessory muscles and has diffuse expiratory wheezes with a prolonged expiratory phase. Arterial blood gas on 2 L/min of oxygen shows pH 7.29, PaCO2 66 mm Hg, PaO2 61 mm Hg and bicarbonate 31 mEq/L. Chest radiograph shows hyperinflation without infiltrate or pneumothorax. She has received nebulized albuterol and ipratropium, intravenous methylprednisolone and a first dose of an oral antibiotic. Thirty minutes later her work of breathing is unchanged.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Nonrebreather mask with high-flow oxygen to keep SpO2 above 98%",
+     "why": "Uncontrolled oxygen worsens hypercapnia in COPD; the target is about 88% to 92%."
+    },
+    {
+     "text": "Noninvasive positive pressure ventilation by face mask",
+     "why": "Acute hypercapnic respiratory acidosis in an alert, cooperative patient is the primary indication for noninvasive ventilation."
+    },
+    {
+     "text": "Heliox delivered by tight-fitting face mask",
+     "why": "Heliox has no established role in COPD exacerbations and does not treat ventilatory failure."
+    },
+    {
+     "text": "Endotracheal intubation and invasive mechanical ventilation",
+     "why": "Reserved for NIV failure or contraindications such as inability to protect the airway, coma, shock or cardiac arrest; she is alert."
+    },
+    {
+     "text": "Continuous intravenous aminophylline infusion",
+     "why": "Methylxanthines are not recommended for exacerbations because of side effects and lack of benefit."
+    },
+    {
+     "text": "Repeat arterial blood gas in 4 hours on the current therapy",
+     "why": "Waiting leaves acidemic ventilatory failure untreated; NIV should start now."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "She has a COPD exacerbation with acute-on-chronic hypercapnic respiratory acidosis: pH 7.29 with PaCO2 66 mm Hg (the elevated bicarbonate of 31 mEq/L shows chronic retention with an acute rise) and persistent increased work of breathing despite bronchodilators and corticosteroids. She is alert, protecting her airway and hemodynamically stable, so she has no contraindication to noninvasive ventilation. NIV in this setting reduces the need for intubation and lowers mortality, and it is the first-line ventilatory support. Intubation is for patients who fail or cannot tolerate NIV.",
+   "objective": "Start noninvasive positive pressure ventilation for a COPD exacerbation with acute hypercapnic respiratory acidosis in an alert patient without contraindications.",
+   "source": "Global Initiative for Chronic Obstructive Lung Disease (GOLD) 2025 Report; ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure, 2017"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Suspected pulmonary embolism in pregnancy",
+   "stem": "A 33-year-old woman, gravida 3, para 2, at 24 weeks' gestation comes to the emergency department because of 2 days of left calf pain and swelling and 1 day of mild pleuritic chest pain and shortness of breath. She has no fever, cough or hemoptysis. Temperature is 37.0°C (98.6°F), pulse is 104/min, respirations are 20/min, blood pressure is 116/70 mm Hg, and SpO2 is 96% on room air. Lungs are clear. The left calf is 3 cm larger in circumference than the right, with pitting edema and tenderness along the deep veins. Fundal height is appropriate for dates, and fetal heart tones are normal. ECG shows sinus tachycardia. Hemoglobin, platelet count and serum creatinine are normal.",
+   "leadIn": "Which of the following is the most appropriate next step in diagnosis?",
+   "choices": [
+    {
+     "text": "Transthoracic echocardiography",
+     "why": "Echo can show right ventricular strain but cannot confirm or exclude venous thromboembolism in a stable patient."
+    },
+    {
+     "text": "Compression ultrasonography of the legs",
+     "why": "With leg signs of DVT, compression ultrasound is the first test; a positive result establishes the need for anticoagulation without lung imaging or radiation."
+    },
+    {
+     "text": "CT pulmonary angiography of the chest",
+     "why": "CTPA is used when leg ultrasound is negative and the chest radiograph is abnormal or V/Q is nondiagnostic; it exposes mother and fetus to radiation that may be unnecessary."
+    },
+    {
+     "text": "Magnetic resonance angiography of the chest",
+     "why": "MRA is not recommended for diagnosing PE in pregnancy because of limited accuracy and frequent inadequate studies."
+    },
+    {
+     "text": "Serum D-dimer level",
+     "why": "D-dimer rises in normal pregnancy, and with clinical signs of DVT a normal value would not end the evaluation; imaging is needed regardless."
+    },
+    {
+     "text": "Ventilation-perfusion lung scan",
+     "why": "V/Q is the lung test of choice after a normal chest radiograph, but leg ultrasound comes first when DVT symptoms are present."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This hemodynamically stable pregnant patient has suspected PE (pleuritic pain, dyspnea, tachycardia) and clear signs of left leg DVT (unilateral calf swelling of 3 cm, pitting edema and tenderness along the deep veins). When DVT signs are present, the ATS/STR guideline recommends bilateral compression ultrasonography of the legs as the first test, and pregnancy-adapted algorithms used elsewhere agree. A positive study confirms venous thromboembolism, which is treated with anticoagulation (low-molecular-weight heparin in pregnancy) without further chest imaging, sparing mother and fetus radiation. If the ultrasound is negative, evaluation proceeds to a chest radiograph and then V/Q scan or CTPA.",
+   "objective": "In a pregnant patient with suspected PE and leg signs of DVT, obtain compression ultrasonography first, because a positive result confirms venous thromboembolism without radiation.",
+   "source": "American Thoracic Society/Society of Thoracic Radiology Clinical Practice Guideline: Evaluation of Suspected Pulmonary Embolism in Pregnancy, 2011; ACOG Practice Bulletin No. 196, Thromboembolism in Pregnancy, 2018"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "ARDS",
+   "stem": "A 46-year-old man is admitted to the intensive care unit with acute pancreatitis related to alcohol use. He receives intravenous fluids and analgesia. On hospital day 2 he develops progressive dyspnea and hypoxemia and is intubated. He has received no blood products. On volume-controlled ventilation with FiO2 0.6 and positive end-expiratory pressure (PEEP) of 8 cm H2O, arterial PaO2 is 84 mm Hg (PaO2/FiO2 ratio 140). Temperature is 38.2°C (100.8°F), pulse is 112/min and blood pressure is 108/66 mm Hg. Crackles are heard bilaterally. Chest radiograph shows new bilateral diffuse airspace opacities that are not explained by effusions, lobar collapse or nodules. Bedside echocardiography shows normal left ventricular size and systolic function (ejection fraction 60%), normal valves and no pericardial effusion.",
+   "leadIn": "Which of the following is the most likely cause of this patient's hypoxemia?",
+   "choices": [
+    {
+     "text": "Transfusion-related acute lung injury",
+     "why": "TRALI requires a recent transfusion; he has received no blood products."
+    },
+    {
+     "text": "Cardiogenic pulmonary edema",
+     "why": "Normal left ventricular function and valves on echocardiography make heart failure unlikely."
+    },
+    {
+     "text": "Bilateral pleural effusions",
+     "why": "The opacities are explicitly not explained by effusions."
+    },
+    {
+     "text": "Acute pulmonary embolism",
+     "why": "PE causes hypoxemia but not bilateral diffuse airspace opacities."
+    },
+    {
+     "text": "Hepatopulmonary syndrome",
+     "why": "This is a chronic shunt in advanced liver disease with orthodeoxia, not an acute process with diffuse infiltrates."
+    },
+    {
+     "text": "Acute respiratory distress syndrome",
+     "why": "Bilateral opacities and hypoxemia within a week of a known insult, not explained by cardiac failure, define ARDS."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The Berlin definition of ARDS requires onset within 1 week of a known clinical insult (here, acute pancreatitis), bilateral opacities not fully explained by effusions, collapse or nodules, respiratory failure not fully explained by cardiac failure or fluid overload (confirmed objectively here by a normal echocardiogram), and a PaO2/FiO2 ratio of 300 or less on PEEP of at least 5 cm H2O. His PaO2/FiO2 of 140 on PEEP 8 cm H2O meets criteria for moderate ARDS (100 to 200). Pancreatitis is a classic indirect cause of ARDS.",
+   "objective": "Diagnose ARDS using the Berlin criteria: timing within 1 week of an insult, bilateral opacities, a noncardiac cause and PaO2/FiO2 of 300 or less on PEEP of at least 5 cm H2O.",
+   "source": "ARDS Definition Task Force. Acute Respiratory Distress Syndrome: The Berlin Definition. JAMA, 2012"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Lung cancer screening",
+   "stem": "A 58-year-old woman comes to the office for a health maintenance visit. She smoked 1 pack of cigarettes daily from age 18 until she quit at age 50. She has no cough, hemoptysis, weight loss or dyspnea. She has hypertension controlled with amlodipine and no other medical problems. She has never had chest imaging. Vital signs are normal, and examination shows no abnormalities. She is willing to undergo treatment if cancer is found.",
+   "leadIn": "Which of the following is the most appropriate recommendation regarding lung cancer screening?",
+   "choices": [
+    {
+     "text": "A single low-dose CT of the chest, with no further screening if it is negative",
+     "why": "Screening is annual while she remains eligible; one negative scan does not end it."
+    },
+    {
+     "text": "No screening, because she quit smoking more than 5 years ago",
+     "why": "Former smokers remain eligible until 15 years after quitting."
+    },
+    {
+     "text": "Contrast-enhanced CT of the chest every 3 years",
+     "why": "Screening uses annual low-dose noncontrast CT, not contrast-enhanced CT."
+    },
+    {
+     "text": "Annual low-dose CT of the chest",
+     "why": "She is 50 to 80 years old, has a 32 pack-year history and quit 8 years ago, so she meets USPSTF criteria."
+    },
+    {
+     "text": "Sputum cytology once a year",
+     "why": "Sputum cytology is not a recommended screening test."
+    },
+    {
+     "text": "Annual posteroanterior and lateral chest radiographs",
+     "why": "Chest radiograph screening has not been shown to reduce lung cancer mortality."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The USPSTF (2021) recommends annual screening with low-dose CT for adults aged 50 to 80 years who have a 20 pack-year or greater smoking history and currently smoke or quit within the past 15 years. She smoked 1 pack per day for 32 years (32 pack-years), quit 8 years ago and is 58 years old, and she is healthy enough and willing to undergo curative treatment. Screening stops once she has not smoked for 15 years or develops a health problem that limits life expectancy or the ability to have lung surgery. Shared decision-making about benefits and harms should precede the first scan.",
+   "objective": "Recommend annual low-dose CT lung cancer screening for adults aged 50 to 80 with at least 20 pack-years who currently smoke or quit within 15 years.",
+   "source": "US Preventive Services Task Force. Screening for Lung Cancer: Recommendation Statement, 2021"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Outpatient community-acquired pneumonia",
+   "stem": "A 63-year-old man with COPD and type 2 diabetes mellitus comes to the office because of 3 days of fever, productive cough and right-sided pleuritic chest pain. He has not received antibiotics or been hospitalized in the past 90 days and has never had a respiratory culture positive for MRSA or Pseudomonas aeruginosa. He has no drug allergies. He is alert and oriented. Temperature is 38.4°C (101.1°F), pulse is 96/min, respirations are 20/min, blood pressure is 134/80 mm Hg, and SpO2 is 94% on room air. Crackles are heard at the right lung base. Blood urea nitrogen is 14 mg/dL. Chest radiograph shows right lower lobe consolidation. He is able to take oral medications and has reliable support at home, and outpatient treatment is planned.",
+   "leadIn": "Which of the following is the most appropriate antibiotic regimen?",
+   "choices": [
+    {
+     "text": "Azithromycin alone",
+     "why": "Macrolide monotherapy is reserved for healthy outpatients where pneumococcal macrolide resistance is low; he has comorbidities."
+    },
+    {
+     "text": "Ciprofloxacin alone",
+     "why": "Ciprofloxacin has poor activity against Streptococcus pneumoniae and is not a respiratory fluoroquinolone."
+    },
+    {
+     "text": "Doxycycline alone",
+     "why": "Doxycycline monotherapy is an option for healthy outpatients without comorbidities."
+    },
+    {
+     "text": "Intravenous vancomycin plus piperacillin-tazobactam",
+     "why": "Broad MRSA and Pseudomonas coverage is for patients with specific risk factors or severe disease, which he lacks."
+    },
+    {
+     "text": "Amoxicillin-clavulanate plus azithromycin",
+     "why": "For outpatients with comorbidities, a beta-lactam plus a macrolide (or a respiratory fluoroquinolone alone) is recommended."
+    },
+    {
+     "text": "Amoxicillin alone",
+     "why": "High-dose amoxicillin monotherapy is an option for healthy outpatients without comorbidities."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "He has CAP that is appropriate for outpatient management (alert, normal BUN, respirations 20/min, normal blood pressure, age under 65). Because he has comorbidities (chronic lung disease and diabetes), the ATS/IDSA guideline recommends either combination therapy with a beta-lactam such as amoxicillin-clavulanate plus a macrolide (or doxycycline), or monotherapy with a respiratory fluoroquinolone. Monotherapy with amoxicillin, doxycycline or a macrolide is for healthy outpatients without comorbidities. He has no risk factors for MRSA or Pseudomonas.",
+   "objective": "Treat outpatient community-acquired pneumonia in a patient with comorbidities such as COPD or diabetes with a beta-lactam plus a macrolide, or a respiratory fluoroquinolone alone.",
+   "source": "ATS/IDSA Clinical Practice Guideline: Diagnosis and Treatment of Adults with Community-acquired Pneumonia, 2019"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Severe pediatric asthma exacerbation",
+   "stem": "An 8-year-old boy with persistent asthma is brought to the emergency department because of 1 day of worsening cough and wheezing after a viral upper respiratory infection. During the past hour he received three treatments of nebulized albuterol with ipratropium, a dose of oral prednisolone and supplemental oxygen. He is now sitting upright, speaks only in single words and is alert and anxious. Temperature is 37.6°C (99.7°F), pulse is 140/min, respirations are 36/min, and SpO2 is 91% on oxygen by face mask. He has suprasternal and intercostal retractions, diffuse wheezes and poor air movement. Chest radiograph shows hyperinflation without infiltrate or pneumothorax.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous magnesium sulfate",
+     "why": "Recommended for severe exacerbations that persist after an hour of intensive bronchodilator therapy and systemic corticosteroids."
+    },
+    {
+     "text": "Intravenous ceftriaxone",
+     "why": "Antibiotics are not indicated; the trigger was viral and the radiograph shows no pneumonia."
+    },
+    {
+     "text": "Oral montelukast",
+     "why": "Leukotriene receptor antagonists are controller medications with no established role in a severe acute attack."
+    },
+    {
+     "text": "Chest physiotherapy with postural drainage",
+     "why": "Not recommended for acute asthma and may worsen distress."
+    },
+    {
+     "text": "Immediate endotracheal intubation",
+     "why": "He is alert and still moving air; intubation is for impending respiratory arrest or failure of maximal therapy."
+    },
+    {
+     "text": "Intravenous aminophylline infusion",
+     "why": "Methylxanthines are not recommended for acute exacerbations because of toxicity without added benefit."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This child has a severe asthma exacerbation (speaks in single words, retractions, poor air movement, SpO2 91% on oxygen) that has not responded to an hour of inhaled short-acting beta-agonist with ipratropium plus systemic corticosteroids. NAEPP guidelines recommend intravenous magnesium sulfate as adjunctive therapy for severe exacerbations unresponsive to initial treatment, alongside continued bronchodilators and close monitoring. He is alert and not tiring, so intubation is not yet indicated. Aminophylline, antibiotics and chest physiotherapy are not recommended.",
+   "objective": "Add intravenous magnesium sulfate for a severe pediatric asthma exacerbation that persists after an hour of inhaled albuterol with ipratropium and systemic corticosteroids.",
+   "source": "National Asthma Education and Prevention Program Expert Panel Report 3 (EPR-3), 2007, and 2020 Focused Updates"
+  }
+ ],
+ "article": {
+  "title": "COPD Exacerbation: From the Triage Desk to Discharge",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "A COPD exacerbation is an acute worsening of respiratory symptoms (more dyspnea, more cough, more sputum or a change in sputum color) over days, beyond normal day-to-day variation, that needs a change in treatment. Most are triggered by respiratory infections, viral more often than bacterial, and air pollution; in many no cause is found.\n\nThe classic Step 3 patient is an older current or former smoker who has used a rescue inhaler every hour for a day and now speaks in short phrases. Look for tachypnea, accessory muscle use, pursed-lip breathing, diffuse wheezes and a prolonged expiratory phase. A quiet chest with poor air movement is more worrying than loud wheezing.\n\nMarkers of severe disease and impending ventilatory failure include **new confusion or drowsiness**, paradoxical chest or abdominal movement, inability to speak, worsening hypoxemia despite oxygen and **acidemia on blood gas**. Drowsiness in a COPD patient is hypercapnia until proven otherwise.\n\nAlways think about mimics and complications that look the same: pneumonia, pneumothorax, pulmonary embolism, acute heart failure and arrhythmias. These change management, and several can coexist with a true exacerbation."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Assess severity at the bedside**: mental status, ability to speak, respiratory rate, accessory muscle use, SpO2 and hemodynamics.\n2. Start controlled oxygen and place the patient on continuous pulse oximetry and a cardiac monitor.\n3. **Obtain an arterial blood gas** in any patient with hypoxemia, significant distress or altered mentation. A high PaCO2 with a low pH means acute (or acute-on-chronic) hypercapnic respiratory failure; an elevated bicarbonate points to chronic retention.\n4. Chest radiograph to look for pneumonia, pneumothorax, effusion or pulmonary edema.\n5. ECG for arrhythmia and ischemia; troponin and natriuretic peptide if cardiac disease is in the differential.\n6. CBC and basic metabolic panel; viral testing (influenza, SARS-CoV-2) when it would change treatment or isolation.\n7. Sputum culture is reasonable in hospitalized patients, especially those with frequent exacerbations or prior resistant organisms.\n8. Consider pulmonary embolism when the story does not fit an infectious trigger or the patient fails to improve; do not image everyone reflexively.\n9. Spirometry is **not** done during an exacerbation; it is inaccurate and unhelpful acutely."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Oxygen**: titrate to a target SpO2 of 88% to 92%. Uncontrolled high-flow oxygen raises PaCO2, mainly by worsening ventilation-perfusion matching. Recheck a blood gas after starting oxygen if the patient was hypercapnic.\n\n**Bronchodilators**: inhaled short-acting beta-agonist, with or without a short-acting antimuscarinic, by nebulizer or metered-dose inhaler with spacer. Methylxanthines (aminophylline, theophylline) are not recommended.\n\n**Systemic corticosteroids**: GOLD recommends prednisone 40 mg daily for 5 days. Oral is as effective as intravenous when the patient can swallow. Longer courses add side effects without benefit.\n\n**Antibiotics**: give when there is increased sputum purulence plus either increased dyspnea or increased sputum volume, or when the patient needs invasive or noninvasive ventilation. A typical course is 5 days. Choose based on local resistance and the patient's history: an aminopenicillin with clavulanate, a macrolide or a tetracycline are common choices; consider Pseudomonas coverage in those with risk factors such as prior isolation.\n\n**Ventilatory support**: noninvasive ventilation is first line for acute hypercapnic respiratory acidosis (pH 7.35 or lower with PaCO2 45 mm Hg or higher), severe dyspnea with fatigue, or persistent hypoxemia despite oxygen. It lowers intubation rates and mortality. Contraindications include inability to protect the airway, copious secretions, coma, hemodynamic instability, recent facial or upper airway surgery and cardiac arrest. Intubate if NIV fails or is contraindicated. Recheck a blood gas after about 1 to 2 hours on NIV; a falling PaCO2 and rising pH predict success.\n\n**Avoid** sedatives and opioids in a hypercapnic patient who is not intubated.\n\n**Disposition**: patients on NIV belong in an ICU or step-down unit. Outpatient management fits mild exacerbations with good home support and no hypoxemia or acidosis.\n\n**Goals of care**: ask early whether the patient would want intubation or NIV, and who their health care agent is. A patient with capacity can decline intubation but accept NIV, and a POLST that documents this applies when the patient later becomes too hypercapnic to decide. An agent must decide as the patient would have, not as the agent prefers."
+   },
+   {
+    "heading": "After the exacerbation",
+    "markdown": "Discharge is the time to prevent the next exacerbation:\n\n- Review inhaler technique with teach-back and confirm adherence.\n- Escalate maintenance therapy: most patients with exacerbations should be on a long-acting beta-agonist plus long-acting muscarinic antagonist; add an inhaled corticosteroid when exacerbations continue and blood eosinophils are elevated.\n- Smoking cessation with counseling plus pharmacotherapy.\n- Influenza, pneumococcal, COVID-19 and RSV vaccination as recommended by CDC/ACIP for age and condition; Tdap if not previously given.\n- **Pulmonary rehabilitation** started within about 4 weeks of discharge.\n- Assess for long-term oxygen: PaO2 of 55 mm Hg or less or SpO2 of 88% or less at rest, rechecked after recovery.\n- Follow-up within a few weeks."
+   }
+  ],
+  "traps": [
+   "Giving a nonrebreather to keep SpO2 near 100% in a COPD exacerbation is wrong; the target is 88% to 92%.",
+   "An alert patient with pH below 7.35 and a high PaCO2 needs noninvasive ventilation, not immediate intubation and not watchful waiting.",
+   "An obtunded patient who cannot protect the airway should be intubated; NIV is contraindicated.",
+   "Benzodiazepines or opioids for 'anxiety' in a hypercapnic patient can cause respiratory arrest.",
+   "Systemic corticosteroids are a 5-day course; oral prednisone works as well as IV when the patient can take it.",
+   "Antibiotics are indicated for purulent sputum plus another cardinal symptom, or for anyone needing ventilatory support.",
+   "Do not order spirometry during an acute exacerbation.",
+   "A DNI order does not mean no NIV, no antibiotics or no ICU care when that is what the patient chose."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Key finding",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Hypoxemia",
+     "SpO2 below 88%",
+     "Controlled oxygen to SpO2 88–92%; recheck blood gas"
+    ],
+    [
+     "Acute hypercapnic acidosis, alert",
+     "pH ≤7.35, PaCO2 ≥45 mm Hg",
+     "Noninvasive ventilation; ICU or step-down"
+    ],
+    [
+     "NIV failure or contraindication",
+     "Obtunded, unable to protect airway, shock",
+     "Endotracheal intubation"
+    ],
+    [
+     "Purulent sputum plus more dyspnea or sputum volume",
+     "Bacterial trigger likely",
+     "Antibiotic for about 5 days"
+    ],
+    [
+     "Any hospitalized exacerbation",
+     "No contraindication",
+     "Prednisone 40 mg daily for 5 days plus short-acting bronchodilators"
+    ],
+    [
+     "Discharge",
+     "Recovered",
+     "Inhaler review, smoking cessation, vaccines, pulmonary rehab, follow-up"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 70-year-old with a COPD exacerbation is alert; ABG shows pH 7.30 and PaCO2 64 mm Hg after nebulizers. Next step?",
+    "a": "Noninvasive positive pressure ventilation, because acute hypercapnic acidosis in an alert patient is its main indication."
+   },
+   {
+    "q": "Paramedics bring a COPD patient on a nonrebreather; SpO2 is 100% and he is drowsy with a PaCO2 higher than baseline. What should you change first?",
+    "a": "Reduce oxygen to a target SpO2 of 88% to 92% and reassess for NIV, because excess oxygen worsens hypercapnia."
+   },
+   {
+    "q": "A patient admitted for an exacerbation improves on day 3 and asks how long to take prednisone. Answer?",
+    "a": "Five days in total, because longer courses add adverse effects without improving outcomes."
+   }
+  ],
+  "guidelines": [
+   "Global Initiative for Chronic Obstructive Lung Disease (GOLD), Global Strategy for the Prevention, Diagnosis and Management of COPD, 2025 Report",
+   "ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure, 2017",
+   "CDC/ACIP adult immunization schedule, current year",
+   "AMA Code of Medical Ethics, Opinions 5.2 (Advance Directives) and 5.4 (Orders Not to Attempt Resuscitation)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Worsening shortness of breath in a 67-year-old man",
+  "patient": {
+   "age": 67,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "10:00",
+  "chiefComplaint": "\"I can't catch my breath, and it's been getting worse for three days.\"",
+  "history": "A 67-year-old man has had 3 days of progressively worse dyspnea, increased cough and a larger volume of sputum that changed from white to yellow-green, starting after a cold that his grandson had. He now gets short of breath walking across a room. No chest pain, hemoptysis, leg swelling, orthopnea or calf pain. Past history: COPD diagnosed 9 years ago (last spirometry 1 year ago: post-bronchodilator FEV1/FVC 0.52, FEV1 41% of predicted); two exacerbations treated with oral prednisone and antibiotics in the past year, one requiring a hospital admission without intubation; hypertension. Medications: tiotropium-olodaterol inhaler once daily, albuterol inhaler as needed (using it every 1 to 2 hours since yesterday), lisinopril. Allergies: none known. Social: smokes about half a pack of cigarettes daily, 45 pack-years in total; drinks 2 beers on weekends; no drug use. Retired bus mechanic; lives with his wife. Did not receive this season's influenza vaccine. Family history: father died of lung cancer. He has told his primary care physician he would want all treatment including intubation if needed.",
+  "exam": {
+   "General": "Thin man sitting upright and leaning forward, speaking in 3- to 4-word phrases; alert and oriented.",
+   "HEENT": "Pursed-lip breathing. Mucous membranes moist. No cyanosis of the lips.",
+   "Neck": "Use of sternocleidomastoid and scalene muscles. Jugular venous pressure not visible above the clavicle during expiration. No stridor.",
+   "Chest/Lungs": "Increased anteroposterior diameter. Hyperresonant to percussion. Diffuse expiratory wheezes with a prolonged expiratory phase and poor air movement at both bases. No focal crackles. Trachea midline.",
+   "Cardiac": "Tachycardic, regular rhythm. Distant heart sounds. No murmurs, rubs or gallops.",
+   "Abdomen": "Soft, nontender, nondistended. Normal bowel sounds. Paradoxical inward movement of the abdomen on inspiration is absent.",
+   "Extremities": "No edema. Calves soft and nontender. No clubbing. Mild tar staining of the right fingers.",
+   "Neuro": "Alert and oriented to person, place and time. No asterixis. Moves all extremities; no focal deficits.",
+   "Skin": "Warm and slightly diaphoretic. No rash.",
+   "Genitourinary/Pelvic": "Deferred; no complaints.",
+   "Rectal": "Deferred; no complaints.",
+   "Psychiatric": "Anxious but cooperative; appropriate thought content."
+  },
+  "trueDiagnosis": "Acute exacerbation of COPD with acute-on-chronic hypercapnic respiratory failure, triggered by a viral respiratory infection with purulent sputum",
+  "states": {
+   "baseline": {
+    "label": "Dyspneic, alert",
+    "status": "He's working hard to breathe and can only get a few words out, but he's awake and answering questions.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 112,
+     "sbp": 156,
+     "dbp": 90,
+     "rr": 30,
+     "temp": 37.8,
+     "spo2": 85
+    }
+   },
+   "improved": {
+    "label": "Improving on NIV",
+    "status": "He's tolerating the BiPAP mask, breathing slower and looks much more comfortable.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Improved air movement; scattered expiratory wheezes. Less accessory muscle use.",
+     "General": "Resting on noninvasive ventilation, able to nod and answer questions; less distressed."
+    },
+    "vitals": {
+     "hr": 96,
+     "sbp": 142,
+     "dbp": 82,
+     "rr": 22,
+     "temp": 37.6,
+     "spo2": 91
+    }
+   },
+   "worse": {
+    "label": "Somnolent",
+    "status": "He's getting sleepy and it's harder to wake him; he's still breathing fast but shallow.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Somnolent but rouses to voice; mild asterixis.",
+     "General": "Drowsy, slumped, mumbling short answers."
+    },
+    "vitals": {
+     "hr": 122,
+     "sbp": 160,
+     "dbp": 92,
+     "rr": 32,
+     "temp": 37.8,
+     "spo2": 86
+    }
+   },
+   "critical": {
+    "label": "Obtunded",
+    "status": "He's barely responding, even to a sternal rub, and his breathing is slowing down.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Responds only to painful stimuli; not protecting his airway.",
+     "General": "Obtunded, with pooling secretions and shallow respirations."
+    },
+    "vitals": {
+     "hr": 132,
+     "sbp": 92,
+     "dbp": 54,
+     "rr": 10,
+     "temp": 37.8,
+     "spo2": 79
+    }
+   },
+   "ventilated": {
+    "label": "Intubated, stable",
+    "status": "He's intubated and sedated, and his numbers have settled on the ventilator.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Endotracheal tube in place; bilateral breath sounds with expiratory wheezes.",
+     "Neuro": "Sedated on the ventilator."
+    },
+    "vitals": {
+     "hr": 102,
+     "sbp": 124,
+     "dbp": 72,
+     "rr": 16,
+     "temp": 37.7,
+     "spo2": 93
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He's pulseless; we've called a code.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 60,
+    "unless": [
+     "niv",
+     "intubation"
+    ],
+    "toState": "worse",
+    "message": "The patient is getting drowsy and harder to wake. Should we do anything else for his breathing?"
+   },
+   {
+    "atMin": 120,
+    "unless": [
+     "niv",
+     "intubation"
+    ],
+    "toState": "critical",
+    "message": "He's now responding only to pain and his breathing is slow and shallow."
+   },
+   {
+    "atMin": 150,
+    "unless": [
+     "intubation"
+    ],
+    "toState": "arrest",
+    "message": "He has lost his pulse. A code has been called."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "niv"
+    ],
+    "delayMin": 60,
+    "toState": "improved",
+    "message": "After an hour on BiPAP he is more alert, breathing slower and more comfortable."
+   },
+   {
+    "after": [
+     "intubation"
+    ],
+    "delayMin": 20,
+    "toState": "ventilated",
+    "message": "Intubation was uncomplicated; he is now on the ventilator with improving oxygen saturation."
+   }
+  ],
+  "orders": [
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oxygen by nasal cannula titrated to a target SpO2 of 88% to 92%.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous pulse oximetry: SpO2 85% on room air.",
+    "stateResults": {
+     "improved": "SpO2 91% on noninvasive ventilation with FiO2 0.30.",
+     "critical": "SpO2 79% on supplemental oxygen."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Cardiac monitor: sinus tachycardia at 112/min without ectopy.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV placed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "albuterol",
+    "name": "Albuterol, nebulized",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Nebulized albuterol given; mild subjective improvement but persistent wheezing and tachypnea.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ipratropium",
+    "name": "Ipratropium, nebulized",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Nebulized ipratropium given with albuterol.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "methylpred",
+    "name": "Methylprednisolone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Intravenous methylprednisolone given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "prednisone",
+    "name": "Prednisone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Oral prednisone 40 mg given; plan for a 5-day course.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "ABG on 2 L/min nasal cannula: pH 7.27, PaCO2 68 mm Hg, PaO2 58 mm Hg, HCO3 30 mEq/L.",
+    "stateResults": {
+     "improved": "ABG on noninvasive ventilation: pH 7.34, PaCO2 57 mm Hg, PaO2 66 mm Hg, HCO3 30 mEq/L.",
+     "worse": "ABG: pH 7.20, PaCO2 84 mm Hg, PaO2 56 mm Hg, HCO3 31 mEq/L.",
+     "critical": "ABG: pH 7.11, PaCO2 101 mm Hg, PaO2 47 mm Hg, HCO3 31 mEq/L.",
+     "ventilated": "ABG on the ventilator: pH 7.31, PaCO2 62 mm Hg, PaO2 72 mm Hg, HCO3 30 mEq/L."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "vbg",
+    "name": "Venous blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "Venous blood gas: pH 7.25, PCO2 74 mm Hg, HCO3 31 mEq/L.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "niv",
+    "name": "Noninvasive positive pressure ventilation (BiPAP)",
+    "aliases": [
+     "bipap",
+     "nippv",
+     "noninvasive ventilation",
+     "bilevel positive airway pressure",
+     "nppv"
+    ],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "BiPAP started by full face mask with oxygen titrated to SpO2 88% to 92%; patient tolerating the mask.",
+    "stateResults": {
+     "critical": "BiPAP applied, but the patient is obtunded, not protecting his airway and has pooling secretions; noninvasive ventilation is contraindicated in this state."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Rapid sequence intubation performed; endotracheal tube confirmed by end-tidal CO2 and chest radiograph.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Portable chest radiograph: hyperinflated lungs with flattened diaphragms; no infiltrate, pneumothorax, effusion or pulmonary edema.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "ECG: sinus tachycardia at 112/min, right axis deviation, no ST-segment changes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Leukocytes 12,400/mm3, hemoglobin 15.8 g/dL, platelets 268,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 139, potassium 4.2, chloride 96, bicarbonate 31 mEq/L; BUN 18 mg/dL, creatinine 0.9 mg/dL, glucose 132 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin within the reference range.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "BNP within the reference range.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "resp_pcr",
+    "name": "Respiratory viral PCR (influenza/SARS-CoV-2)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Respiratory viral panel: rhinovirus/enterovirus detected; influenza and SARS-CoV-2 not detected.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "sputum_cx",
+    "name": "Sputum Gram stain and culture",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Sputum culture: normal respiratory flora with moderate Haemophilus influenzae.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Blood cultures: no growth at 48 hours.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "procalcitonin",
+    "name": "Procalcitonin",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Procalcitonin mildly elevated.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "doxycycline",
+    "name": "Doxycycline",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Doxycycline given; plan for a 5-day course.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "azithromycin",
+    "name": "Azithromycin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Azithromycin given; plan for a 5-day course.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Intravenous ceftriaxone given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer mildly elevated.",
+    "class": "unnecessary",
+    "why": "Nothing suggests PE (clear purulent-sputum trigger, no leg findings), and a nonspecific elevated D-dimer invites unneeded CT and contrast."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT pulmonary angiogram: no pulmonary embolism; centrilobular emphysema; no consolidation.",
+    "class": "unnecessary",
+    "why": "With an infectious trigger and low clinical suspicion for PE, CT angiography adds contrast and radiation without changing management."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT head without contrast: no acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "Any drowsiness is explained by hypercapnia; head imaging delays treatment of ventilatory failure."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase within the reference range.",
+    "class": "unnecessary",
+    "why": "He has no abdominal symptoms or signs."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "Transthoracic echocardiogram: normal left ventricular size and function; mildly dilated right ventricle with estimated pulmonary artery systolic pressure mildly elevated.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "nonrebreather",
+    "name": "Nonrebreather mask with high-flow oxygen",
+    "aliases": [
+     "non-rebreather",
+     "nrb",
+     "100% oxygen",
+     "high flow oxygen mask",
+     "15 L oxygen"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Nonrebreather mask at 15 L/min applied; SpO2 rises to 99%.",
+    "class": "harmful",
+    "why": "Uncontrolled high-concentration oxygen worsens hypercapnia and acidosis in COPD; oxygen should be titrated to SpO2 88% to 92%."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Intravenous lorazepam given; patient becomes drowsier.",
+    "class": "harmful",
+    "why": "Benzodiazepines depress ventilation and can precipitate hypercapnic respiratory arrest; his anxiety is due to dyspnea."
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Intravenous morphine given; respiratory rate falls and he becomes drowsier.",
+    "class": "harmful",
+    "why": "Opioids suppress ventilation in acute hypercapnic respiratory failure."
+   },
+   {
+    "key": "aminophylline",
+    "name": "Intravenous aminophylline or theophylline",
+    "aliases": [
+     "theophylline",
+     "aminophylline drip"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Aminophylline infusion started; heart rate rises to 128/min.",
+    "class": "unnecessary",
+    "why": "Methylxanthines are not recommended for COPD exacerbations because of side effects without added benefit."
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Intravenous furosemide given; brisk diuresis.",
+    "class": "unnecessary",
+    "why": "There is no volume overload or pulmonary edema, and diuresis can worsen metabolic alkalosis and hypercapnia."
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Influenza vaccine offered and scheduled before discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pneumo_vax",
+    "name": "Pneumococcal vaccine",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Pneumococcal vaccination status reviewed and vaccine offered per CDC schedule.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Smoking cessation counseling provided; patient interested in quitting.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "nicotine",
+    "name": "Nicotine replacement therapy",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Nicotine patch applied.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "varenicline",
+    "name": "Varenicline",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Varenicline discussed and prescribed to start before discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulm_rehab",
+    "name": "Pulmonary rehabilitation referral",
+    "aliases": [
+     "pulmonary rehab",
+     "rehab referral",
+     "pulmonary rehabilitation"
+    ],
+    "category": "consult",
+    "delayMin": 10,
+    "result": "Referral placed for pulmonary rehabilitation to begin within 4 weeks of discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Inhaler technique reviewed with teach-back; adherence to maintenance inhaler discussed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "advance_directive",
+    "name": "Discuss advance directives",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Goals of care confirmed: patient wants full treatment including intubation if needed; health care agent named as his wife.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_pulm",
+    "name": "Pulmonology consultation",
+    "aliases": [
+     "pulmonology",
+     "pulmonary consult",
+     "consult pulmonary"
+    ],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "Pulmonology agrees with noninvasive ventilation, systemic corticosteroids and antibiotics; will follow in the ICU.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "oxygen"
+    ],
+    "label": "Controlled oxygen to SpO2 88–92%",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "He is hypoxemic, and controlled oxygen corrects hypoxemia while limiting worsening hypercapnia."
+   },
+   {
+    "keys": [
+     "pulse_ox",
+     "monitor"
+    ],
+    "label": "Continuous monitoring",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "He is at risk of rapid respiratory deterioration."
+   },
+   {
+    "keys": [
+     "albuterol"
+    ],
+    "label": "Short-acting beta-agonist",
+    "deadlineMin": 20,
+    "points": 10,
+    "why": "Inhaled short-acting bronchodilators are the first treatment for an exacerbation."
+   },
+   {
+    "keys": [
+     "ipratropium"
+    ],
+    "label": "Short-acting antimuscarinic",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Adding a short-acting antimuscarinic to the beta-agonist is recommended in the acute setting."
+   },
+   {
+    "keys": [
+     "abg",
+     "vbg"
+    ],
+    "label": "Blood gas",
+    "deadlineMin": 30,
+    "points": 10,
+    "why": "A blood gas identifies acute hypercapnic acidosis, which determines the need for ventilatory support."
+   },
+   {
+    "keys": [
+     "niv"
+    ],
+    "label": "Noninvasive ventilation",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "Acute hypercapnic respiratory acidosis (pH 7.27, PaCO2 68) in an alert patient is the main indication for NIV, which lowers intubation and mortality."
+   },
+   {
+    "keys": [
+     "methylpred",
+     "prednisone"
+    ],
+    "label": "Systemic corticosteroid",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "A short course of systemic corticosteroids speeds recovery and reduces treatment failure."
+   },
+   {
+    "keys": [
+     "doxycycline",
+     "azithromycin",
+     "ceftriaxone"
+    ],
+    "label": "Antibiotic",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Increased dyspnea with increased sputum volume and purulence, plus need for ventilatory support, are indications for antibiotics."
+   },
+   {
+    "keys": [
+     "cxr"
+    ],
+    "label": "Chest radiograph",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Excludes pneumonia, pneumothorax and edema as alternative or complicating causes."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "nonrebreather"
+    ],
+    "penalty": 15,
+    "why": "High-flow uncontrolled oxygen worsens hypercapnic acidosis in COPD."
+   },
+   {
+    "keys": [
+     "lorazepam"
+    ],
+    "penalty": 15,
+    "why": "Benzodiazepine sedation in hypercapnic respiratory failure can precipitate respiratory arrest."
+   },
+   {
+    "keys": [
+     "morphine"
+    ],
+    "penalty": 10,
+    "why": "Opioids depress ventilation in acute hypercapnic respiratory failure."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking",
+     "nicotine",
+     "varenicline"
+    ],
+    "label": "Smoking cessation",
+    "points": 10,
+    "why": "Stopping smoking is the most effective intervention to slow COPD progression."
+   },
+   {
+    "keys": [
+     "flu_vax",
+     "pneumo_vax"
+    ],
+    "label": "Vaccination",
+    "points": 5,
+    "why": "Influenza and pneumococcal vaccination reduce exacerbations and lower respiratory infections in COPD."
+   },
+   {
+    "keys": [
+     "pulm_rehab"
+    ],
+    "label": "Pulmonary rehabilitation",
+    "points": 5,
+    "why": "Pulmonary rehabilitation started soon after a hospitalized exacerbation reduces readmissions and improves function."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Inhaler technique and adherence",
+    "points": 5,
+    "why": "Poor inhaler technique and adherence are common, correctable causes of uncontrolled COPD."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 240,
+   "points": 10,
+   "why": "A patient starting noninvasive ventilation for acute hypercapnic respiratory failure needs ICU or step-down monitoring for NIV failure."
+  },
+  "idealManagement": [
+   "0–5 min: continuous pulse oximetry and cardiac monitoring, IV access, and oxygen by nasal cannula titrated to SpO2 88–92%.",
+   "0–15 min: nebulized albuterol plus ipratropium, repeated as needed.",
+   "Within 15 min: arterial blood gas, ECG, and send CBC, basic metabolic panel and respiratory viral testing.",
+   "Within 30 min: systemic corticosteroid (oral prednisone 40 mg daily for 5 days, or IV if unable to take oral).",
+   "Within 30 min of the ABG (pH 7.27, PaCO2 68): start BiPAP by full face mask and repeat the ABG after 1 hour on NIV.",
+   "Within 30–60 min: portable chest radiograph to exclude pneumonia, pneumothorax and edema.",
+   "Within 1–2 h: antibiotic for purulent sputum and need for ventilatory support (e.g., doxycycline or azithromycin for 5 days).",
+   "Avoid sedatives, opioids and uncontrolled high-flow oxygen; intubate if he worsens on NIV, becomes obtunded or cannot protect his airway.",
+   "Confirm goals of care and health care agent early.",
+   "By 4 h: admit to the ICU or step-down unit for NIV monitoring.",
+   "Before discharge: smoking cessation counseling with pharmacotherapy, influenza and pneumococcal vaccination, inhaler technique review, pulmonary rehabilitation referral and follow-up within a few weeks."
+  ],
+  "maxSimMin": 360
+ }
+}

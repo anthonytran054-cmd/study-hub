@@ -144,5 +144,23 @@
    "Perform immediate synchronized cardioversion for atrial fibrillation with rapid ventricular response causing hemodynamic instability.",
    "Give an intravenous fluid bolus and avoid preload-reducing drugs for hypotension caused by right ventricular infarction complicating inferior STEMI."
   ]
+ },
+ {
+  "date": "2026-12-02",
+  "themeId": "pulm",
+  "themeName": "Pulmonary & critical care + Ethics",
+  "anchor": "COPD exacerbation",
+  "objectives": [
+   "When a patient without capacity has a valid POLST that refuses intubation, follow it over a health care agent's contrary request, because the agent must use substituted judgment.",
+   "Recognize that a DNR/DNI order applies only to CPR and intubation and does not limit other indicated treatments, such as fluid resuscitation and ICU care for sepsis.",
+   "Calculate the number needed to treat as 1 divided by the absolute risk reduction, rounding up, and distinguish it from the inverse of the relative risk reduction.",
+   "Explain that oxygen-associated hypercapnia in COPD results mainly from worsened ventilation-perfusion matching after release of hypoxic pulmonary vasoconstriction, not from loss of hypoxic drive.",
+   "Start noninvasive positive pressure ventilation for a COPD exacerbation with acute hypercapnic respiratory acidosis in an alert patient without contraindications.",
+   "In a pregnant patient with suspected PE and leg signs of DVT, obtain compression ultrasonography first, because a positive result confirms venous thromboembolism without radiation.",
+   "Diagnose ARDS using the Berlin criteria: timing within 1 week of an insult, bilateral opacities, a noncardiac cause and PaO2/FiO2 of 300 or less on PEEP of at least 5 cm H2O.",
+   "Recommend annual low-dose CT lung cancer screening for adults aged 50 to 80 with at least 20 pack-years who currently smoke or quit within 15 years.",
+   "Treat outpatient community-acquired pneumonia in a patient with comorbidities such as COPD or diabetes with a beta-lactam plus a macrolide, or a respiratory fluoroquinolone alone.",
+   "Add intravenous magnesium sulfate for a severe pediatric asthma exacerbation that persists after an hour of inhaled albuterol with ipratropium and systemic corticosteroids."
+  ]
  }
 ]
