@@ -1,0 +1,1382 @@
+{
+ "kind": "day",
+ "date": "2026-12-03",
+ "theme": {
+  "id": "endo",
+  "name": "Endocrinology + Patient safety"
+ },
+ "anchor": "type 2 diabetes management",
+ "source": "daily",
+ "createdAt": 1796278332013,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Disclosure of an insulin administration error",
+   "stem": "A 67-year-old woman with type 2 diabetes mellitus is hospitalized for cellulitis of the left leg. Her home regimen of insulin glargine 20 units nightly is continued. At 2:00 AM she is found diaphoretic and confused; fingerstick glucose is 41 mg/dL. She receives intravenous dextrose and is alert and oriented within 15 minutes. Review of the medication administration record shows that she received insulin glargine twice that evening: once by the evening nurse shortly before shift change and again by the night nurse, who did not see the first dose documented because the record was updated late. At 7:00 AM her temperature is 37.2°C (99°F), pulse is 84/min, respirations are 14/min, and blood pressure is 132/78 mm Hg. Fingerstick glucose is 128 mg/dL. She asks you why her blood sugar dropped overnight. The nurse manager has started an incident report, and the hospital's safety review is scheduled for next week.",
+   "leadIn": "Which of the following is the most appropriate response by the physician?",
+   "choices": [
+    {
+     "text": "Explain that she received an extra insulin dose in error, apologize, and describe the steps being taken",
+     "why": "Correct: prompt, honest disclosure of a harmful error with an apology and a plan is the ethical and recommended standard."
+    },
+    {
+     "text": "Ask the night nurse to explain to her what happened during the night shift",
+     "why": "Wrong: the attending physician should lead disclosure, ideally with team support, not delegate it to one involved staff member."
+    },
+    {
+     "text": "Inform her daughter, who is her emergency contact, and let the family decide what to share",
+     "why": "Wrong: the patient has capacity and is asking directly; disclosure is owed to her, not routed through family."
+    },
+    {
+     "text": "Wait to discuss the cause until the hospital safety review has finished next week",
+     "why": "Wrong: disclosure of the known facts should not be delayed for the review; further findings can be shared later as they emerge."
+    },
+    {
+     "text": "Tell her that low glucose levels are common during infection and that her levels are now normal",
+     "why": "Wrong: this is a misleading partial truth that conceals a known error and undermines trust."
+    },
+    {
+     "text": "Refer her question to the hospital risk management office to be answered in writing",
+     "why": "Wrong: risk management can support disclosure, but a direct, timely conversation with the treating physician is expected."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This patient experienced harm (symptomatic hypoglycemia to 41 mg/dL requiring IV dextrose) from a medication error: a duplicate dose of insulin glargine around a shift change. She has decision-making capacity and is asking directly what happened. Communication-and-resolution principles endorsed by AHRQ (CANDOR) and the AMA Code of Medical Ethics call for prompt disclosure of the known facts, an apology, an explanation of what is being done to care for her and prevent recurrence, and a commitment to share further findings from the review. Waiting for the safety review, giving a misleading explanation, routing information through family or delegating to an involved nurse or to a written risk-management response all fail the duty of honesty.",
+   "objective": "Disclose a harmful medication error to a patient with capacity promptly and directly, with an apology and a prevention plan, without waiting for the formal safety review.",
+   "source": "AHRQ Communication and Optimal Resolution (CANDOR) Toolkit, 2016; AMA Code of Medical Ethics Opinion 8.6, Promoting Patient Safety"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Root cause analysis of an IV-to-subcutaneous insulin transition failure",
+   "stem": "A 34-year-old man with type 1 diabetes mellitus is treated in the ICU for diabetic ketoacidosis with an intravenous insulin infusion. On hospital day 2 his anion gap closes, and he is transferred to the medical ward late in the evening. The ICU resident's verbal handoff mentions that he is \"off the drip and eating.\" The insulin infusion is stopped on arrival to the ward, but no subcutaneous basal insulin was ordered before or after the transfer. Eight hours later he has nausea and abdominal pain; serum glucose is 412 mg/dL, bicarbonate is 13 mEq/L, and the anion gap is 22 mEq/L. He is readmitted to the ICU and recovers. Interviews show that the electronic transfer order set does not prompt for basal insulin, that handoffs at this hospital are unstructured, and that ward nurses had not been taught to confirm basal insulin before stopping an infusion. The hospital patient safety committee meets to review the event.",
+   "leadIn": "Which of the following is the most appropriate approach for the committee to take?",
+   "choices": [
+    {
+     "text": "Close the case without further action because the patient recovered fully",
+     "why": "Wrong: a near-fatal recurrence of DKA requiring ICU readmission is a serious harm event that warrants analysis regardless of outcome."
+    },
+    {
+     "text": "Require the ward nurse who stopped the infusion to complete an insulin safety module",
+     "why": "Wrong: individual retraining alone is a weak intervention and does not address the order set or handoff process."
+    },
+    {
+     "text": "Conduct a multidisciplinary root cause analysis that focuses on the transfer process and its safeguards",
+     "why": "Correct: a serious harm event calls for a systems-focused root cause analysis leading to process fixes such as order-set forcing functions and structured handoffs."
+    },
+    {
+     "text": "Send an email reminding all staff to be more careful with insulin orders",
+     "why": "Wrong: exhortation to vigilance is among the weakest corrective actions and rarely prevents recurrence."
+    },
+    {
+     "text": "Suspend the ICU resident from clinical duties pending a review of his competence",
+     "why": "Wrong: punitive action against an individual ignores the latent system failures that made this error likely and discourages reporting."
+    },
+    {
+     "text": "Report the ICU resident to the state medical board for failing to order insulin",
+     "why": "Wrong: board reporting is for impairment or reckless conduct, not an honest error embedded in a faulty system."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Recurrent DKA after the insulin infusion was stopped without overlapping subcutaneous basal insulin is a serious, preventable harm event. The stem names several latent system failures: an order set with no basal-insulin prompt, unstructured handoffs (\"off the drip and eating\") and no nursing check before stopping the infusion. A root cause analysis, as described in Joint Commission sentinel-event policy and the National Patient Safety Foundation RCA2 guidance, uses an interdisciplinary team to identify such process causes and to choose strong corrective actions (forcing functions in the order set, standardized handoffs) instead of blaming individuals. The ADA hyperglycemic crises consensus also stresses giving basal insulin before the infusion is stopped, which supports building that step into the process.",
+   "objective": "Respond to a serious insulin-transition error with a systems-focused, multidisciplinary root cause analysis and strong process fixes rather than individual blame or reminders.",
+   "source": "National Patient Safety Foundation, RCA2: Improving Root Cause Analyses and Actions to Prevent Harm, 2015; Umpierrez GE et al., Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS), Diabetes Care 2024"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Odds ratio in a case-control study of hypoglycemia",
+   "stem": "Investigators conduct a case-control study of older adults with type 2 diabetes mellitus to examine whether glyburide use is associated with severe hypoglycemia. Cases are 200 patients who presented to an emergency department with severe hypoglycemia; controls are 400 patients with type 2 diabetes mellitus from the same health system who did not have severe hypoglycemia. Medication records show that 60 cases and 40 controls were taking glyburide at the time of the index date; the remaining 140 cases and 360 controls were not.",
+   "leadIn": "Which of the following is closest to the odds ratio for severe hypoglycemia associated with glyburide use?",
+   "choices": [
+    {
+     "text": "0.26",
+     "why": "Wrong: this is the inverse of the odds ratio (5,600/21,600), produced by placing unexposed subjects in the numerator."
+    },
+    {
+     "text": "6.0",
+     "why": "Wrong: this does not correspond to a valid measure from this table."
+    },
+    {
+     "text": "1.5",
+     "why": "Wrong: this is simply exposed cases divided by exposed controls (60/40), which ignores the unexposed groups."
+    },
+    {
+     "text": "2.6",
+     "why": "Wrong: this does not correspond to a valid measure from this table."
+    },
+    {
+     "text": "3.9",
+     "why": "Correct: OR = (60 × 360)/(140 × 40) = 21,600/5,600 ≈ 3.9."
+    },
+    {
+     "text": "3.0",
+     "why": "Wrong: this is the ratio of the proportion exposed among cases (0.30) to that among controls (0.10), not an odds ratio."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A case-control study samples by outcome, so incidence and relative risk cannot be calculated; the odds ratio is the correct measure. Using the 2×2 table (a = 60 exposed cases, b = 40 exposed controls, c = 140 unexposed cases, d = 360 unexposed controls), OR = ad/bc = (60 × 360)/(40 × 140) = 21,600/5,600 ≈ 3.86, or about 3.9. Equivalently, the odds of glyburide exposure are 60/140 among cases and 40/360 among controls, and (0.429)/(0.111) ≈ 3.9. Dividing the proportions exposed (0.30/0.10 = 3.0) is a common error.",
+   "objective": "Calculate an odds ratio from a case-control 2×2 table as (a × d)/(b × c) and recognize that relative risk cannot be computed from case-control sampling.",
+   "source": "Standard epidemiologic methods; Gordis Epidemiology, 6th edition, 2019"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Surgery",
+   "task": "Mechanism",
+   "topic": "Euglycemic DKA with SGLT2 inhibitor",
+   "stem": "A 58-year-old man with type 2 diabetes mellitus undergoes an elective laparoscopic colectomy. His medications are metformin and empagliflozin; both were taken until the morning before surgery, and he has had only clear liquids for 2 days since the operation. On postoperative day 2 he has nausea, vomiting and malaise. Temperature is 37.1°C (98.8°F), pulse is 108/min, respirations are 26/min and deep, and blood pressure is 118/72 mm Hg. Serum studies show glucose 182 mg/dL, sodium 138 mEq/L, chloride 102 mEq/L, bicarbonate 11 mEq/L, creatinine 1.0 mg/dL and beta-hydroxybutyrate markedly elevated. Lactate is 1.4 mmol/L. Urinalysis shows 4+ glucose and large ketones.",
+   "leadIn": "Which of the following best explains this patient's metabolic disturbance?",
+   "choices": [
+    {
+     "text": "Autoimmune destruction of pancreatic beta cells causes absolute insulin deficiency",
+     "why": "Wrong: new type 1 diabetes would typically present with marked hyperglycemia and has no link to the surgical setting here."
+    },
+    {
+     "text": "Release of counterregulatory cortisol from surgery causes resistance to insulin in muscle",
+     "why": "Wrong: surgical stress contributes but does not explain ketoacidosis with near-normal glucose and heavy glucosuria."
+    },
+    {
+     "text": "Glucosuria lowers plasma glucose and insulin secretion while glucagon rises, promoting ketogenesis",
+     "why": "Correct: SGLT2 inhibition causes glucose loss in urine, which lowers insulin and raises glucagon, and with fasting and surgical stress drives ketogenesis at near-normal glucose."
+    },
+    {
+     "text": "Inhibition of hepatic mitochondrial respiration causes accumulation of lactic acid",
+     "why": "Wrong: this describes metformin-associated lactic acidosis; the lactate here is normal and ketones are large."
+    },
+    {
+     "text": "Prolonged starvation increases fatty acid oxidation despite normal insulin action",
+     "why": "Wrong: starvation ketosis rarely lowers bicarbonate this much; the SGLT2 inhibitor is the key contributor."
+    },
+    {
+     "text": "Impaired renal ammonium excretion causes retention of nonvolatile acids",
+     "why": "Wrong: renal tubular acidosis causes a normal anion gap acidosis; this patient's anion gap is 25 mEq/L with ketonemia."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "This patient has euglycemic diabetic ketoacidosis: anion gap of 25 mEq/L (138 − 102 − 11), bicarbonate 11 mEq/L, markedly elevated beta-hydroxybutyrate and large urine ketones with glucose only 182 mg/dL and normal lactate. Key clues are empagliflozin continued until the day before surgery, reduced oral intake and surgical stress, and 4+ glucosuria. SGLT2 inhibitors block proximal tubular glucose reabsorption; the resulting glucosuria lowers plasma glucose, which reduces insulin secretion and raises the glucagon-to-insulin ratio, favoring lipolysis and hepatic ketogenesis. Because glucose stays modest, the diagnosis is easily missed. For this reason the FDA label changes and the ADA Standards of Care advise stopping SGLT2 inhibitors several days before scheduled surgery.",
+   "objective": "Explain that SGLT2 inhibitors can cause euglycemic DKA because glucosuria lowers insulin and raises glucagon, especially with fasting or surgery, and that they should be held before elective surgery.",
+   "source": "ADA Standards of Care in Diabetes—2025, Section 16: Diabetes Care in the Hospital; US FDA Drug Safety Communication on SGLT2 inhibitors, 2020"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "DKA with hypokalemia before insulin",
+   "stem": "A 24-year-old woman with type 1 diabetes mellitus is brought to the emergency department because of 2 days of vomiting, abdominal pain and increasing thirst. She ran out of insulin 4 days ago. Temperature is 37.0°C (98.6°F), pulse is 118/min, respirations are 28/min and deep, blood pressure is 102/64 mm Hg, and SpO2 is 99% on room air. Mucous membranes are dry, and the abdomen is diffusely tender without guarding. Serum studies show sodium 132 mEq/L, potassium 3.1 mEq/L, chloride 96 mEq/L, bicarbonate 9 mEq/L, BUN 28 mg/dL, creatinine 1.3 mg/dL and glucose 486 mg/dL. Venous pH is 7.14, and serum beta-hydroxybutyrate is elevated. ECG shows sinus tachycardia with flattened T waves. She is receiving her first liter of 0.9% saline, and urine output is adequate.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous potassium chloride, deferring insulin until potassium rises",
+     "why": "Correct: when potassium is below 3.5 mEq/L, insulin is held and potassium replaced first, because insulin shifts potassium into cells and can cause life-threatening hypokalemia."
+    },
+    {
+     "text": "Subcutaneous rapid-acting insulin every two hours",
+     "why": "Wrong: subcutaneous protocols can be used for mild to moderate DKA, but any insulin should wait until potassium is replaced."
+    },
+    {
+     "text": "Intravenous potassium phosphate as the sole electrolyte",
+     "why": "Wrong: routine phosphate replacement is not indicated; potassium chloride is the standard replacement here."
+    },
+    {
+     "text": "Intravenous sodium bicarbonate infusion over one hour",
+     "why": "Wrong: bicarbonate is not recommended at pH 7.14 and would further lower serum potassium."
+    },
+    {
+     "text": "Intravenous regular insulin as a continuous infusion started now",
+     "why": "Wrong: this is standard DKA therapy once potassium is at least 3.5 mEq/L, but starting it now risks arrhythmia from worsening hypokalemia."
+    },
+    {
+     "text": "Intravenous regular insulin bolus followed by an infusion",
+     "why": "Wrong: a bolus drives potassium into cells even faster and is unsafe with a potassium of 3.1 mEq/L."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This patient has DKA (glucose 486 mg/dL, venous pH 7.14, bicarbonate 9 mEq/L, anion gap 27 mEq/L, elevated beta-hydroxybutyrate) with a measured potassium of 3.1 mEq/L despite acidemia, which signals a large total-body potassium deficit. The flattened T waves support hypokalemia. Fluids are already running and urine output is adequate. The ADA/EASD/JBDS/AACE/DTS consensus advises holding insulin when potassium is below 3.5 mEq/L and giving IV potassium first, because insulin will drive potassium into cells and can precipitate arrhythmias. Insulin is started once potassium reaches the safe range, with ongoing potassium added to fluids.",
+   "objective": "In DKA with serum potassium below 3.5 mEq/L, give IV potassium and hold insulin until potassium rises, because insulin will worsen hypokalemia.",
+   "source": "Umpierrez GE et al., Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (ADA/EASD/JBDS/AACE/DTS), Diabetes Care 2024"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Type 2 diabetes with heart failure and CKD",
+   "stem": "A 64-year-old man with type 2 diabetes mellitus comes to the office for a follow-up visit. He has heart failure with reduced ejection fraction (most recent ejection fraction 35%) and chronic kidney disease. He takes metformin 1000 mg twice daily, sacubitril-valsartan, metoprolol succinate, spironolactone and atorvastatin, and he tolerates them well. He walks a mile daily without dyspnea. Temperature is 36.8°C (98.2°F), pulse is 68/min, respirations are 14/min, and blood pressure is 124/76 mm Hg. BMI is 31 kg/m2. There is no jugular venous distention or edema. Hemoglobin A1c is 7.9%. Serum creatinine is 1.6 mg/dL with an estimated glomerular filtration rate of 46 mL/min/1.73 m2, and potassium is 4.6 mEq/L. Urine albumin-to-creatinine ratio is 320 mg/g.",
+   "leadIn": "Which of the following is the most appropriate addition to his regimen?",
+   "choices": [
+    {
+     "text": "Pioglitazone",
+     "why": "Wrong: thiazolidinediones cause fluid retention and are avoided in symptomatic or reduced-EF heart failure."
+    },
+    {
+     "text": "Acarbose",
+     "why": "Wrong: modest glucose lowering with gastrointestinal side effects and no cardiorenal benefit."
+    },
+    {
+     "text": "Insulin glargine",
+     "why": "Wrong: basal insulin would be considered for marked hyperglycemia, but it lacks organ protection and adds hypoglycemia and weight gain."
+    },
+    {
+     "text": "Empagliflozin",
+     "why": "Correct: an SGLT2 inhibitor reduces heart failure hospitalization and CKD progression and is recommended for type 2 diabetes with HFrEF or CKD regardless of A1c."
+    },
+    {
+     "text": "Saxagliptin",
+     "why": "Wrong: saxagliptin was associated with increased heart failure hospitalization and is avoided in heart failure."
+    },
+    {
+     "text": "Glipizide",
+     "why": "Wrong: lowers A1c but offers no heart or kidney benefit and adds hypoglycemia risk."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The ADA Standards of Care recommend an SGLT2 inhibitor with proven benefit for adults with type 2 diabetes and heart failure or chronic kidney disease, independent of A1c and in addition to metformin. This patient has HFrEF (EF 35%), an eGFR of 46 and albuminuria (UACR 320 mg/g), so empagliflozin addresses glycemia, heart failure outcomes and kidney protection together. Pioglitazone and saxagliptin are specifically avoided in heart failure, and sulfonylureas, basal insulin and acarbose do not provide cardiorenal benefit.",
+   "objective": "Add an SGLT2 inhibitor for a patient with type 2 diabetes and HFrEF or albuminuric CKD, independent of A1c, and avoid pioglitazone and saxagliptin in heart failure.",
+   "source": "American Diabetes Association, Standards of Care in Diabetes—2025, Sections 9 and 10; KDIGO 2022 Clinical Practice Guideline for Diabetes Management in CKD"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Hypercalcemia with low urinary calcium",
+   "stem": "A 41-year-old woman comes to the office to follow up on an elevated calcium level found on routine laboratory testing. She feels well and has no history of kidney stones, fractures, abdominal pain or depression. She takes no medications or supplements. Her mother was told she had \"high calcium\" and had neck surgery that did not change her calcium level. Temperature is 36.7°C (98.1°F), pulse is 72/min, and blood pressure is 118/74 mm Hg. Examination is normal. Serum calcium is 10.9 mg/dL (repeat 10.8 mg/dL), albumin 4.2 g/dL, phosphorus 2.7 mg/dL, magnesium 2.5 mg/dL, intact PTH 58 pg/mL (reference 10–65), 25-hydroxyvitamin D 34 ng/mL and creatinine 0.8 mg/dL. A 24-hour urine collection shows calcium 62 mg, and the calcium-to-creatinine clearance ratio is 0.006.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Multiple endocrine neoplasia type 1",
+     "why": "Wrong: MEN1 causes multigland hyperparathyroidism with typical urinary calcium and often pituitary or pancreatic tumors."
+    },
+    {
+     "text": "Humoral hypercalcemia of malignancy",
+     "why": "Wrong: PTHrP-mediated hypercalcemia suppresses intact PTH and usually causes symptomatic, higher calcium levels."
+    },
+    {
+     "text": "Vitamin D intoxication",
+     "why": "Wrong: excess vitamin D suppresses PTH and raises urinary calcium; her 25-hydroxyvitamin D is normal."
+    },
+    {
+     "text": "Milk-alkali syndrome",
+     "why": "Wrong: requires heavy calcium and alkali intake and is associated with suppressed PTH, alkalosis and kidney injury."
+    },
+    {
+     "text": "Granulomatous disease such as sarcoidosis",
+     "why": "Wrong: calcitriol excess from granulomas suppresses PTH and causes hypercalciuria."
+    },
+    {
+     "text": "Primary hyperparathyroidism from an adenoma",
+     "why": "Wrong: PTH-dependent hypercalcemia from an adenoma usually has normal or high urinary calcium, with a clearance ratio generally above 0.02."
+    },
+    {
+     "text": "Familial hypocalciuric hypercalcemia",
+     "why": "Correct: lifelong mild hypercalcemia with normal or mildly elevated PTH, a calcium-to-creatinine clearance ratio below 0.01 and a relative with failed parathyroid surgery point to an inactivating CASR variant."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "Hypercalcemia with an inappropriately normal PTH (58 pg/mL) is PTH-mediated. The key distinguishing clue is the very low urinary calcium: 62 mg per 24 hours and a calcium-to-creatinine clearance ratio of 0.006, below the 0.01 threshold that suggests familial hypocalciuric hypercalcemia. A mother whose calcium did not change after neck surgery fits this autosomal dominant condition. Vitamin D is replete, which removes deficiency as a cause of low urinary calcium. FHH is benign and parathyroidectomy does not help, so the diagnosis prevents unnecessary surgery; CASR genetic testing can confirm it.",
+   "objective": "Distinguish familial hypocalciuric hypercalcemia from primary hyperparathyroidism by a calcium-to-creatinine clearance ratio below 0.01 with replete vitamin D, and avoid parathyroidectomy.",
+   "source": "Bilezikian JP et al., Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop, J Bone Miner Res 2022; American Association of Endocrine Surgeons Guidelines for Management of Primary Hyperparathyroidism, 2016"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Screening/Prevention",
+   "topic": "Gestational diabetes screening",
+   "stem": "A 27-year-old woman, gravida 2, para 1, comes to the office for a routine prenatal visit at 26 weeks' gestation. Her pregnancy has been uncomplicated, and fetal growth has been appropriate. Her first pregnancy ended in an uncomplicated term vaginal delivery of a 3,300-g (7.3-lb) infant. Her prepregnancy BMI was 23 kg/m2. She has no personal history of glucose intolerance, and no first-degree relatives have diabetes. Temperature is 36.8°C (98.2°F), pulse is 84/min, and blood pressure is 112/68 mm Hg. Fundal height is 26 cm, and fetal heart rate is 144/min. Urine dipstick is negative for protein and glucose.",
+   "leadIn": "Which of the following is the most appropriate screening test at this visit?",
+   "choices": [
+    {
+     "text": "Hemoglobin A1c measurement",
+     "why": "Wrong: A1c is insensitive for gestational diabetes; it is used early in pregnancy to detect preexisting diabetes in high-risk women."
+    },
+    {
+     "text": "Random plasma glucose measurement",
+     "why": "Wrong: a random glucose is not a validated screening test for gestational diabetes."
+    },
+    {
+     "text": "No testing, given her lack of risk factors",
+     "why": "Wrong: screening for gestational diabetes at 24 weeks or later applies to all pregnant patients, not only those with risk factors."
+    },
+    {
+     "text": "Serum fructosamine measurement",
+     "why": "Wrong: fructosamine is not a validated screening test for gestational diabetes."
+    },
+    {
+     "text": "50-g one-hour oral glucose challenge test",
+     "why": "Correct: universal screening for gestational diabetes at 24 weeks or later is recommended; the 50-g challenge is the standard first step of the two-step approach."
+    },
+    {
+     "text": "Repeat urine glucose testing at each visit",
+     "why": "Wrong: glucosuria is common in normal pregnancy and is neither sensitive nor specific."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The USPSTF recommends screening all asymptomatic pregnant patients for gestational diabetes at 24 weeks of gestation or after, and ACOG recommends screening at 24 to 28 weeks. This patient is at 26 weeks, so she is due regardless of her low-risk profile (normal BMI, no prior gestational diabetes, no family history). In the commonly used two-step approach, the first step is a nonfasting 50-g one-hour glucose challenge, followed by a diagnostic 100-g three-hour oral glucose tolerance test if it is abnormal. A negative urine dipstick does not exclude gestational diabetes.",
+   "objective": "Screen every pregnant patient for gestational diabetes at 24 weeks or later, for example with a 50-g one-hour glucose challenge, even without risk factors.",
+   "source": "US Preventive Services Task Force, Screening for Gestational Diabetes, 2021; ACOG Practice Bulletin No. 190, Gestational Diabetes Mellitus, 2018"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Cerebral edema during pediatric DKA treatment",
+   "stem": "An 8-year-old boy with newly diagnosed type 1 diabetes mellitus is being treated for diabetic ketoacidosis in the pediatric ICU. On arrival his venous pH was 6.98, bicarbonate 4 mEq/L, glucose 612 mg/dL and BUN 34 mg/dL. He has received isotonic fluid boluses followed by maintenance-plus-deficit fluids and a continuous intravenous insulin infusion. Five hours into treatment he reports a severe headache, then becomes difficult to arouse and vomits. Temperature is 37.0°C (98.6°F), pulse is 54/min, respirations are 12/min and irregular, blood pressure is 138/88 mm Hg, and SpO2 is 98% on room air. He opens his eyes to pain only and withdraws from painful stimuli. Pupils are equal and sluggishly reactive. Point-of-care glucose is 286 mg/dL, and serum sodium is 134 mEq/L.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Discontinuation of the insulin infusion",
+     "why": "Wrong: stopping insulin worsens ketoacidosis and does not treat raised intracranial pressure."
+    },
+    {
+     "text": "Intravenous mannitol",
+     "why": "Correct: suspected cerebral edema in DKA is treated immediately with hyperosmolar therapy, without waiting for imaging."
+    },
+    {
+     "text": "Intravenous dexamethasone",
+     "why": "Wrong: corticosteroids have no role in DKA-related cerebral edema and would worsen hyperglycemia."
+    },
+    {
+     "text": "Increase in intravenous fluid rate",
+     "why": "Wrong: fluids should be reduced, not increased, when cerebral edema is suspected."
+    },
+    {
+     "text": "Intravenous sodium bicarbonate",
+     "why": "Wrong: bicarbonate is not recommended in pediatric DKA and has been associated with cerebral edema."
+    },
+    {
+     "text": "Noncontrast CT of the head",
+     "why": "Wrong: imaging may follow stabilization, but treatment should not be delayed to obtain it."
+    },
+    {
+     "text": "Lumbar puncture",
+     "why": "Wrong: lumbar puncture is contraindicated with signs of raised intracranial pressure because of herniation risk."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This child has the classic risk factors for DKA-related cerebral edema (new-onset diabetes, young age, severe acidosis with pH 6.98 and high BUN) and develops headache, vomiting and declining consciousness several hours into treatment. The Cushing-type findings (bradycardia to 54/min, hypertension to 138/88 mm Hg and irregular respirations) indicate raised intracranial pressure. ISPAD guidelines advise treating as soon as cerebral edema is suspected, before imaging, with mannitol or hypertonic saline, while elevating the head of the bed and reducing the fluid rate. A head CT can be obtained after hyperosmolar therapy to look for other causes.",
+   "objective": "Treat suspected cerebral edema during pediatric DKA immediately with mannitol or hypertonic saline before obtaining head imaging.",
+   "source": "Glaser N et al., ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State, Pediatric Diabetes 2022"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Postoperative adrenal crisis on chronic glucocorticoids",
+   "stem": "A 66-year-old woman is on the orthopedic ward on postoperative day 1 after an elective right total knee arthroplasty. She has polymyalgia rheumatica treated with prednisone 15 mg daily for the past 14 months. Her prednisone was omitted on the morning of surgery and has not been reordered because she has been nauseated. Over the past 6 hours she has become weak and lightheaded. She has received 2 L of lactated Ringer solution without improvement. Temperature is 37.8°C (100°F), pulse is 116/min, respirations are 20/min, blood pressure is 78/46 mm Hg, and SpO2 is 96% on room air. She is drowsy but oriented. The surgical dressing is dry, the calf is soft, and the abdomen is mildly tender without rigidity. Hemoglobin is 11.2 g/dL (preoperative 12.4 g/dL). Serum sodium is 130 mEq/L, potassium 4.8 mEq/L, glucose 66 mg/dL and creatinine 1.1 mg/dL. ECG shows sinus tachycardia, and troponin is normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Oral prednisone at her usual daily dose",
+     "why": "Wrong: her usual oral dose is inadequate for crisis, and nausea may prevent absorption."
+    },
+    {
+     "text": "Oral fludrocortisone each morning",
+     "why": "Wrong: mineralocorticoid replacement is unnecessary in glucocorticoid-induced adrenal insufficiency, and high-dose hydrocortisone provides mineralocorticoid effect."
+    },
+    {
+     "text": "Transfusion of packed red cells",
+     "why": "Wrong: the modest postoperative drop in hemoglobin does not explain her shock or require transfusion."
+    },
+    {
+     "text": "CT angiography of the chest",
+     "why": "Wrong: nothing in the stem points to pulmonary embolism; her oxygenation is normal and the calf is soft."
+    },
+    {
+     "text": "Intravenous hydrocortisone 100 mg",
+     "why": "Correct: suspected adrenal crisis is treated at once with parenteral hydrocortisone, together with fluids."
+    },
+    {
+     "text": "Cosyntropin stimulation test before any steroid",
+     "why": "Wrong: diagnostic testing must not delay treatment of suspected adrenal crisis; this patient's cause is already evident."
+    },
+    {
+     "text": "Norepinephrine infusion via central line",
+     "why": "Wrong: vasopressors may be needed later, but shock from adrenal crisis responds to glucocorticoid replacement."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Prolonged prednisone at 15 mg daily for over a year suppresses the hypothalamic-pituitary-adrenal axis. Omitting it around surgery, a major physiologic stress, has precipitated adrenal crisis: hypotension (78/46 mm Hg) refractory to 2 L of crystalloid, tachycardia, nausea, low-grade fever, drowsiness, hyponatremia (130 mEq/L) and hypoglycemia (66 mg/dL). The stable hemoglobin, dry dressing, soft calf, normal ECG and troponin make bleeding, DVT/PE and myocardial ischemia unlikely. Endocrine Society and ESE guidance call for immediate parenteral hydrocortisone with fluid resuscitation without waiting for tests, then a taper to the usual dose as she recovers. This event also illustrates a safety gap: chronic glucocorticoids should be reconciled and continued, with stress dosing as needed, around surgery.",
+   "objective": "Give immediate IV hydrocortisone for suspected adrenal crisis in a patient on chronic glucocorticoids who has refractory postoperative hypotension, without delaying for testing.",
+   "source": "Beuschlein F et al., European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency, J Clin Endocrinol Metab 2024; Bornstein SR et al., Endocrine Society Clinical Practice Guideline: Diagnosis and Treatment of Primary Adrenal Insufficiency, 2016"
+  }
+ ],
+ "article": {
+  "title": "Type 2 Diabetes Management: From Diagnosis to Organ Protection",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Most adults with type 2 diabetes are diagnosed on screening, not because of symptoms. The USPSTF recommends screening adults aged 35 to 70 who have overweight or obesity, and the ADA recommends broader risk-based screening, including all adults from age 35.\n\nWhen symptoms occur, they reflect hyperglycemia: polyuria, polydipsia, fatigue, blurred vision and recurrent genital candidiasis. **Unintentional weight loss suggests catabolism** and insulin deficiency, which changes the first-line plan. Look for clues of insulin resistance (central obesity, acanthosis nigricans, hypertension, dyslipidemia, polycystic ovary syndrome, prior gestational diabetes).\n\nSome patients present with a complication first: a foot ulcer, retinopathy on an eye exam, albuminuria, a myocardial infarction or a hyperosmolar hyperglycemic state."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Confirm the diagnosis.** Any one of: A1c of 6.5% or higher, fasting plasma glucose of 126 mg/dL or higher, 2-hour glucose of 200 mg/dL or higher on a 75-g OGTT, or random glucose of 200 mg/dL or higher with classic symptoms. Without symptoms, confirm with a second abnormal result (the same test repeated or two different tests from the same sample).\n2. **Screen for acute danger.** If glucose is very high, the patient is vomiting or appears ill, check a basic metabolic panel, serum ketones and serum osmolality to exclude DKA or a hyperosmolar state.\n3. **Question the type.** Consider type 1 or latent autoimmune diabetes in a lean patient, rapid weight loss, ketosis or a personal or family history of autoimmunity; check islet autoantibodies.\n4. **Baseline complications and risk.** Obtain a lipid panel, creatinine with eGFR, urine albumin-to-creatinine ratio, liver enzymes (screen for steatotic liver disease), a dilated or retinal-photo eye exam and a comprehensive foot exam with monofilament testing.\n5. **Estimate cardiovascular and kidney risk.** Document ASCVD, heart failure and CKD now, because they decide the first add-on drug."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Lifestyle is therapy.** Refer to diabetes self-management education and medical nutrition therapy. Aim for meaningful weight loss in patients with overweight or obesity, regular aerobic and resistance exercise, and smoking cessation.\n\n**Choose drugs by comorbidity first, then by glucose.**\n\n- **ASCVD or high cardiovascular risk:** a GLP-1 receptor agonist or SGLT2 inhibitor with proven cardiovascular benefit, regardless of A1c or metformin use.\n- **Heart failure:** an SGLT2 inhibitor. Avoid pioglitazone and saxagliptin.\n- **CKD with eGFR of 20 or higher:** an SGLT2 inhibitor to slow progression; a GLP-1 receptor agonist if more glucose lowering or cardiovascular protection is needed.\n- **Obesity:** a GLP-1 receptor agonist or dual GIP/GLP-1 agonist for weight and glucose.\n- **No compelling comorbidity:** metformin remains an inexpensive, effective foundation; add agents to reach the individualized goal.\n\n**Glycemic targets are individualized.** An A1c below 7% suits many nonpregnant adults; a less stringent goal fits older adults with limited life expectancy, frequent hypoglycemia or major comorbidity.\n\n**When to start insulin early:** symptomatic catabolism (weight loss, ketosis), A1c above 10% or glucose of 300 mg/dL or higher. Start with basal insulin, keep metformin, and titrate by fasting glucose. A GLP-1 receptor agonist can reduce insulin needs.\n\n**Protect organs beyond glucose.** Use a statin for adults aged 40 to 75 (high intensity with ASCVD), control blood pressure, and use an ACE inhibitor or ARB for albuminuria. Consider finerenone for persistent albuminuria in type 2 diabetes. Keep vaccinations current (influenza, pneumococcal, hepatitis B, COVID-19).\n\n**Monitor:** A1c every 3 months until at goal, then at least twice yearly; UACR and eGFR at least yearly; eye exams every 1 to 2 years if no retinopathy; foot inspection at every visit. Check vitamin B12 periodically on long-term metformin."
+   },
+   {
+    "heading": "Safety: hypoglycemia and insulin errors",
+    "markdown": "Insulin and sulfonylureas cause most drug-induced hypoglycemia, and insulin is a high-alert medication. Common error patterns on Step 3 include the abbreviation \"U\" misread as a zero, look-alike insulin names, duplicate doses at shift change, and basal insulin omitted when an IV infusion stops.\n\nSystem fixes work better than vigilance: standardized order sets that prompt for basal insulin, barcode administration, writing out \"units,\" and structured handoffs. In older adults with recurrent hypoglycemia, **deintensify** the regimen and prefer agents with low hypoglycemia risk. Teach every insulin or sulfonylurea user the rule of 15 (15 g of fast carbohydrate, recheck in 15 minutes) and prescribe glucagon for those at high risk."
+   }
+  ],
+  "traps": [
+   "An asymptomatic patient with a single A1c of 6.8% needs a confirmatory test before the diagnosis is made.",
+   "A patient with type 2 diabetes and established ASCVD should receive a GLP-1 receptor agonist or SGLT2 inhibitor with proven benefit even if the A1c is already at goal.",
+   "Pioglitazone and saxagliptin are wrong answers in a patient with heart failure.",
+   "Weight loss, ketosis, an A1c above 10% or glucose of 300 mg/dL or higher points to insulin, not another oral agent.",
+   "SGLT2 inhibitors should be held before scheduled surgery because they can cause euglycemic DKA.",
+   "A1c is unreliable in hemolysis, recent transfusion, pregnancy and some hemoglobin variants; use glucose-based tests instead.",
+   "Recurrent hypoglycemia in an older adult calls for loosening the A1c target and stopping the sulfonylurea, not adding carbohydrate snacks.",
+   "When an IV insulin infusion is stopped, subcutaneous basal insulin must already be on board to prevent rebound hyperglycemia or DKA."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Clinical situation",
+    "Preferred agent",
+    "Avoid or use with care"
+   ],
+   "rows": [
+    [
+     "Established ASCVD",
+     "GLP-1 RA or SGLT2 inhibitor with proven CV benefit",
+     "Relying on A1c alone to decide"
+    ],
+    [
+     "Heart failure",
+     "SGLT2 inhibitor",
+     "Pioglitazone, saxagliptin"
+    ],
+    [
+     "CKD with albuminuria",
+     "SGLT2 inhibitor plus ACE inhibitor or ARB",
+     "Metformin dose reduction at eGFR 30–45; stop below 30"
+    ],
+    [
+     "Obesity",
+     "GLP-1 RA or GIP/GLP-1 dual agonist",
+     "Sulfonylureas, insulin (weight gain)"
+    ],
+    [
+     "Symptomatic catabolism or A1c above 10%",
+     "Basal insulin plus metformin",
+     "Delaying insulin with more oral agents"
+    ],
+    [
+     "Older adult with hypoglycemia",
+     "Deintensify; low-risk agents",
+     "Sulfonylureas, especially glyburide"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 59-year-old man with type 2 diabetes had a myocardial infarction last year. A1c is 6.9% on metformin. Should anything be added?",
+    "a": "Yes: add a GLP-1 receptor agonist or SGLT2 inhibitor with proven cardiovascular benefit, because ASCVD drives the choice independent of A1c."
+   },
+   {
+    "q": "A 45-year-old woman has polyuria, a 6-kg weight loss, A1c 11.2% and glucose 340 mg/dL without acidosis. What is the best initial therapy?",
+    "a": "Basal insulin with metformin, because symptomatic catabolic hyperglycemia warrants insulin."
+   },
+   {
+    "q": "An 82-year-old man on glyburide has two episodes of hypoglycemia and an A1c of 6.4%. What should you do?",
+    "a": "Stop glyburide and relax his A1c goal, because overtreatment and sulfonylureas cause dangerous hypoglycemia in older adults."
+   }
+  ],
+  "guidelines": [
+   "American Diabetes Association, Standards of Care in Diabetes—2025",
+   "US Preventive Services Task Force, Screening for Prediabetes and Type 2 Diabetes, 2021",
+   "KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease",
+   "Institute for Safe Medication Practices, List of High-Alert Medications in Acute Care Settings, 2024",
+   "The Joint Commission, Official \"Do Not Use\" List of Abbreviations"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Fatigue and frequent urination in a 58-year-old man",
+  "patient": {
+   "age": 58,
+   "sex": "M"
+  },
+  "setting": "Office",
+  "startClock": "09:00",
+  "chiefComplaint": "\"I'm tired all the time and I'm up all night going to the bathroom.\"",
+  "history": "A 58-year-old man reports 5 weeks of fatigue, thirst, urinating every 1 to 2 hours including 3 to 4 times nightly, and intermittent blurred vision. He has lost about 5 kg (11 lb) without trying. He denies nausea, vomiting, abdominal pain, fever, chest pain, dyspnea, dysuria or confusion. He has not seen a physician in 2 years. Past history: hypertension; hyperlipidemia; inferior myocardial infarction 3 years ago treated with a drug-eluting stent to the right coronary artery. No known diabetes; a fasting glucose of 118 mg/dL was noted 4 years ago. Medications: aspirin 81 mg daily, atorvastatin 40 mg daily, lisinopril 20 mg daily, metoprolol succinate 50 mg daily. Allergies: none known. Social: works as a bus dispatcher; smokes half a pack of cigarettes daily (30 pack-years); drinks 2 beers on weekends; no drug use; sedentary; diet high in sweetened beverages. Family history: mother with type 2 diabetes and kidney failure; father died of a myocardial infarction at age 61. Immunizations: last influenza vaccine 3 years ago; no pneumococcal or hepatitis B vaccines on record.",
+  "exam": {
+   "General": "Overweight man in no distress. Height 178 cm, weight 104 kg, BMI 33 kg/m2.",
+   "HEENT": "Mildly dry oral mucosa. Fundoscopy limited through undilated pupils; no obvious hemorrhages seen.",
+   "Neck": "Supple; no thyromegaly or lymphadenopathy. Acanthosis nigricans at the posterior neck.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Regular rate and rhythm; normal S1 and S2; no murmurs or gallops.",
+   "Abdomen": "Obese, soft, nontender; no hepatosplenomegaly appreciated.",
+   "Extremities": "No edema. Dorsalis pedis and posterior tibial pulses 2+ bilaterally. Feet without ulcers or calluses.",
+   "Neuro": "Alert and oriented. Strength and reflexes normal. Vibration sense mildly reduced at both great toes.",
+   "Skin": "Acanthosis nigricans of the neck and axillae. Skin turgor mildly reduced.",
+   "Genitourinary/Pelvic": "Normal male genitalia; mild erythema of the glans consistent with candidal balanitis.",
+   "Rectal": "Deferred; no indication.",
+   "Psychiatric": "Normal mood and affect; good insight."
+  },
+  "trueDiagnosis": "Newly diagnosed type 2 diabetes mellitus with symptomatic catabolic hyperglycemia in a patient with established atherosclerotic cardiovascular disease and moderately increased albuminuria",
+  "states": {
+   "baseline": {
+    "label": "Symptomatic hyperglycemia",
+    "status": "He is tired and thirsty but alert and comfortable.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 82,
+     "sbp": 138,
+     "dbp": 84,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 98
+    }
+   },
+   "improved": {
+    "label": "Glucose improving",
+    "status": "He says he is sleeping through the night and his thirst is much better.",
+    "terminal": false,
+    "exam": {
+     "HEENT": "Moist oral mucosa.",
+     "Skin": "Acanthosis nigricans of the neck and axillae. Normal skin turgor."
+    },
+    "vitals": {
+     "hr": 74,
+     "sbp": 128,
+     "dbp": 78,
+     "rr": 14,
+     "temp": 36.7,
+     "spo2": 98
+    }
+   },
+   "hypoglycemia": {
+    "label": "Hypoglycemia",
+    "status": "He is sweaty, shaky and says his heart is racing.",
+    "terminal": false,
+    "exam": {
+     "General": "Diaphoretic and tremulous but oriented.",
+     "Neuro": "Alert, oriented, mildly anxious; no focal deficits."
+    },
+    "vitals": {
+     "hr": 104,
+     "sbp": 146,
+     "dbp": 88,
+     "rr": 18,
+     "temp": 36.6,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Worsening hyperglycemia",
+    "status": "He calls to say he is more thirsty, weaker and lightheaded when he stands.",
+    "terminal": false,
+    "exam": {
+     "HEENT": "Dry oral mucosa.",
+     "Skin": "Poor skin turgor."
+    },
+    "vitals": {
+     "hr": 98,
+     "sbp": 122,
+     "dbp": 74,
+     "rr": 16,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   },
+   "critical": {
+    "label": "Hyperosmolar hyperglycemic state",
+    "status": "His wife brings him in; he is confused and can barely stand.",
+    "terminal": false,
+    "exam": {
+     "General": "Lethargic, ill-appearing man.",
+     "HEENT": "Very dry mucous membranes.",
+     "Neuro": "Somnolent, oriented to person only; no focal deficits.",
+     "Skin": "Tenting skin turgor."
+    },
+    "vitals": {
+     "hr": 122,
+     "sbp": 94,
+     "dbp": 56,
+     "rr": 20,
+     "temp": 37.3,
+     "spo2": 96
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He was found unresponsive at home without a pulse.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 10080,
+    "unless": [
+     "insulin_sc"
+    ],
+    "toState": "worse",
+    "message": "One week later: he calls saying he is more thirsty, weaker and lightheaded on standing; his home meter reads \"HI.\""
+   },
+   {
+    "atMin": 20160,
+    "unless": [
+     "insulin_sc"
+    ],
+    "toState": "critical",
+    "message": "Two weeks later: his wife brings him in because he is confused and too weak to stand."
+   },
+   {
+    "atMin": 25920,
+    "unless": [
+     "insulin_sc"
+    ],
+    "toState": "arrest",
+    "message": "He was found unresponsive at home after a period of untreated severe hyperglycemia and dehydration."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "insulin_sc"
+    ],
+    "delayMin": 4320,
+    "toState": "improved",
+    "message": "At the 3-day phone check, his fasting fingerstick readings have fallen into the 150s and his polyuria has eased."
+   },
+   {
+    "after": [
+     "insulin_iv"
+    ],
+    "delayMin": 60,
+    "toState": "hypoglycemia",
+    "message": "An hour after the IV insulin he becomes diaphoretic and shaky; fingerstick glucose is 52 mg/dL."
+   },
+   {
+    "after": [
+     "dextrose"
+    ],
+    "delayMin": 15,
+    "toState": "baseline",
+    "message": "After oral glucose his symptoms resolve; fingerstick glucose is 118 mg/dL."
+   }
+  ],
+  "orders": [
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Fingerstick glucose 342 mg/dL.",
+    "stateResults": {
+     "improved": "Fingerstick glucose 152 mg/dL.",
+     "hypoglycemia": "Fingerstick glucose 52 mg/dL.",
+     "worse": "Fingerstick glucose: meter reads HI (above 600 mg/dL).",
+     "critical": "Fingerstick glucose: meter reads HI (above 600 mg/dL)."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "a1c",
+    "name": "Hemoglobin A1c",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Hemoglobin A1c 10.8%.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 135 mEq/L, K 4.6 mEq/L, Cl 99 mEq/L, HCO3 24 mEq/L, BUN 22 mg/dL, creatinine 1.0 mg/dL, eGFR 84 mL/min/1.73 m2, glucose 338 mg/dL. Anion gap 12.",
+    "stateResults": {
+     "critical": "Na 141 mEq/L, K 5.2 mEq/L, Cl 104 mEq/L, HCO3 22 mEq/L, BUN 58 mg/dL, creatinine 2.1 mg/dL, glucose 912 mg/dL. Anion gap 15.",
+     "improved": "Na 138 mEq/L, K 4.5 mEq/L, Cl 102 mEq/L, HCO3 25 mEq/L, BUN 16 mg/dL, creatinine 0.9 mg/dL, glucose 158 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 135 mEq/L, K 4.6 mEq/L, Cl 99 mEq/L, HCO3 24 mEq/L, BUN 22 mg/dL, creatinine 1.0 mg/dL, glucose 338 mg/dL, calcium 9.4 mg/dL, albumin 4.1 g/dL, total protein 7.2 g/dL, AST 38 U/L, ALT 52 U/L, alkaline phosphatase 88 U/L, total bilirubin 0.6 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Specific gravity 1.030, glucose 4+, ketones negative, protein trace, blood negative, leukocyte esterase negative, nitrite negative.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bhb",
+    "name": "Beta-hydroxybutyrate",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum beta-hydroxybutyrate 0.3 mmol/L (normal).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uacr",
+    "name": "Urine albumin-to-creatinine ratio",
+    "aliases": [
+     "urine albumin",
+     "microalbumin",
+     "UACR",
+     "urine microalbumin",
+     "albumin creatinine ratio"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Urine albumin-to-creatinine ratio 86 mg/g (moderately increased).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "lipid",
+    "name": "Lipid panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Total cholesterol 178 mg/dL, LDL 94 mg/dL, HDL 36 mg/dL, triglycerides 240 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "WBC 7,800/mm3, hemoglobin 14.6 g/dL, platelets 246,000/mm3.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "TSH 2.1 μU/mL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "osm",
+    "name": "Osmolality, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum osmolality 295 mOsm/kg.",
+    "stateResults": {
+     "critical": "Serum osmolality 348 mOsm/kg."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "islet_ab",
+    "name": "Islet autoantibodies (GAD65)",
+    "aliases": [
+     "GAD antibodies",
+     "anti-GAD",
+     "GAD65",
+     "islet antibodies",
+     "autoantibodies diabetes"
+    ],
+    "category": "lab",
+    "delayMin": 4320,
+    "result": "GAD65, IA-2 and ZnT8 antibodies negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 10,
+    "result": "Sinus rhythm at 80/min; Q waves in II, III and aVF; no acute ST or T-wave changes; unchanged from prior tracing.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin T below the 99th percentile.",
+    "class": "unnecessary",
+    "why": "He has no chest pain or ischemic symptoms, so troponin testing adds nothing."
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "pH 7.40, PaCO2 40 mm Hg, PaO2 92 mm Hg, HCO3 24 mEq/L.",
+    "class": "unnecessary",
+    "why": "His bicarbonate, anion gap and ketones are normal, so an arterial puncture is not needed."
+   },
+   {
+    "key": "cortisol",
+    "name": "Cortisol, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Morning cortisol 14 μg/dL.",
+    "class": "unnecessary",
+    "why": "There are no features of Cushing syndrome or adrenal insufficiency to justify cortisol testing."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "Diffuse hepatic steatosis; normal pancreas; no masses.",
+    "class": "unnecessary",
+    "why": "Abdominal CT is not part of the evaluation of new type 2 diabetes and adds radiation and cost."
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "Blurred vision from hyperglycemia-related lens changes does not warrant brain imaging."
+   },
+   {
+    "key": "insulin_sc",
+    "name": "Insulin, subcutaneous",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Basal insulin glargine started at a weight-based once-daily dose with a fasting glucose titration plan; patient taught injection technique.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "metformin",
+    "name": "Metformin",
+    "aliases": [
+     "metformin",
+     "glucophage",
+     "metformin er",
+     "metformin extended release"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Metformin started at a low dose with weekly up-titration as tolerated.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "glp1_ra",
+    "name": "GLP-1 receptor agonist (semaglutide or liraglutide)",
+    "aliases": [
+     "semaglutide",
+     "liraglutide",
+     "dulaglutide",
+     "glp-1",
+     "glp1",
+     "ozempic",
+     "victoza",
+     "trulicity",
+     "glp-1 agonist"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "GLP-1 receptor agonist with proven cardiovascular benefit started at the initiation dose.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "sglt2",
+    "name": "SGLT2 inhibitor",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "SGLT2 inhibitor with proven cardiovascular benefit started once daily.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "atorvastatin",
+    "name": "Atorvastatin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Atorvastatin increased to 80 mg daily (high intensity).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "glipizide",
+    "name": "Glipizide (sulfonylurea)",
+    "aliases": [
+     "glipizide",
+     "glyburide",
+     "glimepiride",
+     "sulfonylurea"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Sulfonylurea started.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "insulin_iv",
+    "name": "Insulin, IV infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "IV regular insulin given in the office.",
+    "class": "harmful",
+    "why": "IV insulin is for DKA or HHS with monitoring; in a stable outpatient it causes hypoglycemia and hypokalemia."
+   },
+   {
+    "key": "potassium",
+    "name": "Potassium chloride",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Oral potassium chloride prescribed.",
+    "class": "harmful",
+    "why": "Potassium is 4.6 mEq/L on lisinopril; supplementation risks hyperkalemia."
+   },
+   {
+    "key": "pioglitazone",
+    "name": "Pioglitazone",
+    "aliases": [
+     "pioglitazone",
+     "actos",
+     "thiazolidinedione",
+     "tzd"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Pioglitazone started.",
+    "class": "unnecessary",
+    "why": "Pioglitazone causes weight gain and fluid retention and is not preferred when agents with cardiovascular benefit are available."
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "1 L 0.9% saline infused in the office.",
+    "class": "unnecessary",
+    "why": "He is mildly dry but hemodynamically stable and can rehydrate orally."
+   },
+   {
+    "key": "dextrose",
+    "name": "Dextrose 50% IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "15 g of oral glucose given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "foot_exam",
+    "name": "Comprehensive foot exam with monofilament",
+    "aliases": [
+     "monofilament",
+     "foot exam",
+     "diabetic foot exam",
+     "monofilament test"
+    ],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Intact skin; pedal pulses 2+; 10-g monofilament sensation reduced at 2 of 10 sites on each foot; vibration reduced at the great toes.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "eye_exam",
+    "name": "Dilated retinal exam (ophthalmology referral)",
+    "aliases": [
+     "ophthalmology",
+     "dilated eye exam",
+     "retinal exam",
+     "eye exam",
+     "retinal photography",
+     "optometry"
+    ],
+    "category": "consult",
+    "delayMin": 20160,
+    "result": "Mild nonproliferative diabetic retinopathy in both eyes without macular edema; repeat exam in 1 year.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "dsmes",
+    "name": "Diabetes self-management education and nutrition referral",
+    "aliases": [
+     "diabetes education",
+     "dsmes",
+     "diabetes educator",
+     "nutritionist",
+     "dietitian",
+     "medical nutrition therapy"
+    ],
+    "category": "consult",
+    "delayMin": 10080,
+    "result": "Enrolled in a diabetes education program with medical nutrition therapy; glucose meter teaching completed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_endo",
+    "name": "Endocrinology consultation",
+    "aliases": [
+     "endocrinology",
+     "endocrine consult",
+     "endocrinologist"
+    ],
+    "category": "consult",
+    "delayMin": 20160,
+    "result": "Endocrinology agrees with the current plan.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Influenza vaccine given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pneumo_vax",
+    "name": "Pneumococcal vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Pneumococcal conjugate vaccine given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hepb_vax",
+    "name": "Hepatitis B vaccine",
+    "aliases": [
+     "hepatitis b vaccine",
+     "hep b vaccine",
+     "heplisav",
+     "engerix"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Hepatitis B vaccine series started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "varenicline",
+    "name": "Varenicline",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Varenicline prescribed with a quit date.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "nicotine",
+    "name": "Nicotine replacement therapy",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Nicotine patch and lozenges prescribed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to stop sweetened beverages and follow a carbohydrate-consistent diet.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_exercise",
+    "name": "Counsel: exercise",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on regular aerobic and resistance exercise.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_weight",
+    "name": "Counsel: weight loss",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on a weight-loss goal.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to quit smoking; he agrees to set a quit date.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Taught insulin technique, home glucose monitoring, hypoglycemia symptoms and the 15-g carbohydrate rule.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Told to call for glucose readings persistently above 300 mg/dL, vomiting, confusion or lows below 70 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "glucose_poc"
+    ],
+    "label": "Check fingerstick glucose",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Immediate glucose measurement confirms severe hyperglycemia."
+   },
+   {
+    "keys": [
+     "a1c"
+    ],
+    "label": "Measure hemoglobin A1c",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "A1c with symptomatic hyperglycemia establishes the diagnosis and guides therapy intensity."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Check electrolytes, renal function and anion gap",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Excludes DKA or HHS and establishes kidney function before metformin and SGLT2 inhibitor use."
+   },
+   {
+    "keys": [
+     "ua",
+     "bhb"
+    ],
+    "label": "Assess for ketosis",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Weight loss with marked hyperglycemia requires excluding ketosis or DKA."
+   },
+   {
+    "keys": [
+     "insulin_sc"
+    ],
+    "label": "Start basal insulin",
+    "deadlineMin": 1440,
+    "points": 20,
+    "why": "ADA advises insulin for symptomatic catabolic hyperglycemia, A1c above 10% or glucose of 300 mg/dL or higher."
+   },
+   {
+    "keys": [
+     "metformin"
+    ],
+    "label": "Start metformin",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "Metformin is an effective, low-cost foundation and is appropriate with an eGFR of 84."
+   },
+   {
+    "keys": [
+     "glp1_ra",
+     "sglt2"
+    ],
+    "label": "Add a GLP-1 RA or SGLT2 inhibitor with CV benefit",
+    "deadlineMin": 20160,
+    "points": 15,
+    "why": "Established ASCVD (prior MI) warrants an agent with proven cardiovascular benefit regardless of A1c."
+   },
+   {
+    "keys": [
+     "uacr"
+    ],
+    "label": "Screen for albuminuria",
+    "deadlineMin": 20160,
+    "points": 5,
+    "why": "Urine albumin-to-creatinine ratio at diagnosis detects diabetic kidney disease."
+   },
+   {
+    "keys": [
+     "foot_exam"
+    ],
+    "label": "Comprehensive foot exam",
+    "deadlineMin": 20160,
+    "points": 5,
+    "why": "Monofilament testing at diagnosis identifies neuropathy and ulcer risk."
+   },
+   {
+    "keys": [
+     "eye_exam"
+    ],
+    "label": "Dilated retinal exam",
+    "deadlineMin": 43200,
+    "points": 5,
+    "why": "Type 2 diabetes requires a retinal exam at diagnosis because retinopathy may already be present."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "insulin_iv"
+    ],
+    "penalty": 15,
+    "why": "IV insulin in a stable outpatient without DKA or HHS causes hypoglycemia and hypokalemia."
+   },
+   {
+    "keys": [
+     "potassium"
+    ],
+    "penalty": 10,
+    "why": "Potassium supplementation with a normal potassium on an ACE inhibitor risks hyperkalemia."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking",
+     "varenicline",
+     "nicotine"
+    ],
+    "label": "Smoking cessation",
+    "points": 10,
+    "why": "Smoking sharply increases cardiovascular and microvascular risk in diabetes with known coronary disease."
+   },
+   {
+    "keys": [
+     "counsel_diet",
+     "counsel_weight",
+     "counsel_exercise",
+     "dsmes"
+    ],
+    "label": "Lifestyle and diabetes education",
+    "points": 10,
+    "why": "Nutrition therapy, activity and weight loss are core treatment for type 2 diabetes."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Insulin safety and hypoglycemia teaching",
+    "points": 10,
+    "why": "Every new insulin user needs injection, monitoring and hypoglycemia-treatment teaching."
+   }
+  ],
+  "disposition": {
+   "location": "Home",
+   "byMin": 240,
+   "points": 10,
+   "why": "He has no ketoacidosis or hyperosmolar state, is hemodynamically stable and can start treatment as an outpatient with close follow-up."
+  },
+  "idealManagement": [
+   "0–30 min: check fingerstick glucose and obtain urinalysis to look for ketones.",
+   "0–60 min: send A1c, basic metabolic panel, beta-hydroxybutyrate and lipid panel; confirm no DKA or HHS.",
+   "Same visit: perform a comprehensive foot exam with monofilament testing.",
+   "Same visit: start basal insulin with a fasting glucose titration plan because of weight loss, A1c 10.8% and glucose above 300 mg/dL.",
+   "Same visit: start metformin with gradual up-titration.",
+   "Same visit or at early follow-up: add a GLP-1 receptor agonist or SGLT2 inhibitor with proven cardiovascular benefit for his prior MI.",
+   "Same visit: intensify atorvastatin to 80 mg for ASCVD.",
+   "Same visit: teach insulin technique, glucose monitoring and hypoglycemia treatment; counsel on smoking cessation, diet, exercise and weight; refer to diabetes education.",
+   "Same visit: give influenza, pneumococcal and hepatitis B vaccines.",
+   "Within 2 weeks: obtain urine albumin-to-creatinine ratio and refer for a dilated retinal exam.",
+   "Discharge home with a phone check in 3 days and an office visit in 1 to 2 weeks; plan to taper insulin as glucose improves."
+  ],
+  "maxSimMin": 43200
+ }
+}

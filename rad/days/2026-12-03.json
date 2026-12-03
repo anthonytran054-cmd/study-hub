@@ -1,0 +1,530 @@
+{
+ "kind": "day",
+ "date": "2026-12-03",
+ "theme": {
+  "id": "seg",
+  "name": "Segmentation and detection: Dice, IoU, Hausdorff and FROC",
+  "short": "Segmentation"
+ },
+ "anchor": "what segmentation is and how overlap is measured",
+ "source": "daily",
+ "createdAt": 1796278480390,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Dice coefficient from voxel counts",
+   "stem": "On your radiology elective, a resident shows you an AI tool that outlines liver lesions on contrast-enhanced CT. A segmentation is a mask that labels each voxel (a small 3D pixel) as lesion or not lesion. For one lesion, the AI mask is compared voxel by voxel with a radiologist's reference outline. The counts are shown in the figure: true positives are voxels both call lesion, false positives are voxels only the AI calls lesion, and false negatives are voxels only the radiologist calls lesion.",
+   "figure": {
+    "type": "confusion",
+    "tp": 800,
+    "fp": 100,
+    "fn": 200,
+    "tn": 98900,
+    "caption": "Voxel counts for one liver lesion: AI mask versus radiologist reference (positive = lesion)."
+   },
+   "leadIn": "What is the Dice similarity coefficient for this lesion?",
+   "choices": [
+    {
+     "text": "0.99",
+     "why": "Wrong: this is pixel accuracy, inflated by the 98,900 easy background voxels."
+    },
+    {
+     "text": "0.84",
+     "why": "Correct: Dice = 2 × 800/(2 × 800 + 100 + 200) = 1,600/1,900 ≈ 0.84."
+    },
+    {
+     "text": "0.89",
+     "why": "Wrong: this is precision (800/900), which ignores the voxels the AI missed."
+    },
+    {
+     "text": "0.80",
+     "why": "Wrong: this is sensitivity (800/1,000), which ignores the AI's false positive voxels."
+    },
+    {
+     "text": "0.73",
+     "why": "Wrong: this is the IoU (Jaccard index), 800/(800 + 100 + 200) = 800/1,100."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Dice = 2 × overlap/(size of AI mask + size of reference mask). The AI mask has 800 + 100 = 900 voxels and the reference has 800 + 200 = 1,000 voxels, so Dice = (2 × 800)/(900 + 1,000) = 1,600/1,900 ≈ 0.84. Equivalently, Dice = 2TP/(2TP + FP + FN). True negatives do not appear in the formula, which is why Dice is not fooled by the huge amount of background, unlike accuracy ((800 + 98,900)/100,000 ≈ 0.997).",
+   "objective": "Calculate the Dice coefficient as 2TP/(2TP + FP + FN) and distinguish it from IoU, sensitivity, precision and accuracy.",
+   "source": "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging 2015; Maier-Hein L et al. Metrics Reloaded. Nature Methods 2024",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Converting Dice to IoU",
+   "stem": "A vendor's brochure for a prostate MRI segmentation tool reports a mean Dice coefficient of 0.80 on its test set. A competing product reports only intersection over union (IoU, also called the Jaccard index), defined as the overlap divided by the combined area of both outlines. Your radiology department's AI committee wants to compare the two on the same scale. For a single case, Dice (D) and IoU (J) are linked by J = D/(2 − D).",
+   "figure": null,
+   "leadIn": "For a case with a Dice coefficient of 0.80, what is the IoU?",
+   "choices": [
+    {
+     "text": "0.67",
+     "why": "Correct: J = 0.80/(2 − 0.80) = 0.80/1.20 ≈ 0.67."
+    },
+    {
+     "text": "0.64",
+     "why": "Wrong: this squares Dice (0.80²), which is not the relationship between the metrics."
+    },
+    {
+     "text": "0.89",
+     "why": "Wrong: this applies the formula in reverse, 2 × 0.80/(1 + 0.80), converting IoU to Dice."
+    },
+    {
+     "text": "0.80",
+     "why": "Wrong: Dice and IoU are equal only at 0 and 1; otherwise IoU is lower."
+    },
+    {
+     "text": "0.60",
+     "why": "Wrong: this subtracts 0.20 twice; the relationship is not a fixed offset."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "J = D/(2 − D) = 0.80/(2 − 0.80) = 0.80/1.20 ≈ 0.67. IoU is always less than or equal to Dice for the same segmentation, because Dice counts the overlap twice. So an IoU of 0.67 and a Dice of 0.80 describe the same quality of agreement; comparing a Dice from one vendor with an IoU from another without converting makes the IoU product look worse than it is. Note that the formula is exact per case; averages across a test set convert only approximately.",
+   "objective": "Convert between Dice and IoU using J = D/(2 − D) and recognize that IoU is always lower except at 0 and 1.",
+   "source": "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging 2015",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Dice penalizes small structures",
+   "stem": "An AI team in your hospital tests one segmentation model on abdominal CT. Its outlines of the whole liver and of small liver metastases are both, on average, about one voxel off at the edge. The results are shown in the table. The team lead says the model \"clearly segments metastases badly\" and proposes retraining only for metastases.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Structure",
+     "Typical volume",
+     "Mean Dice",
+     "Mean surface distance"
+    ],
+    "rows": [
+     [
+      "Whole liver",
+      "about 1,500 mL",
+      "0.96",
+      "1.1 mm"
+     ],
+     [
+      "Metastases under 1 cm",
+      "under 0.5 mL",
+      "0.58",
+      "1.0 mm"
+     ]
+    ],
+    "caption": "Same model, same CT scans: overlap and boundary-distance results by structure."
+   },
+   "leadIn": "Which interpretation of these results is most accurate?",
+   "choices": [
+    {
+     "text": "Dice is invalid for liver work and should be replaced by pixel accuracy",
+     "why": "Wrong: accuracy is dominated by background and would hide errors; Dice remains useful when read with a boundary metric."
+    },
+    {
+     "text": "The metastasis Dice is low because the CT window setting was too narrow",
+     "why": "Wrong: window settings change how the image is displayed, not the stored voxel values the model and metric use."
+    },
+    {
+     "text": "Edge error is similar; one voxel is a big share of a tiny lesion",
+     "why": "Correct: mean surface distance is about 1 mm for both, and Dice drops for small lesions because the edge makes up most of their volume."
+    },
+    {
+     "text": "The model is much less accurate at the edges of metastases than of the liver",
+     "why": "Wrong: the mean surface distance is nearly identical (1.0 versus 1.1 mm), so edge accuracy is similar."
+    },
+    {
+     "text": "The liver Dice of 0.96 proves the metastasis outlines are clinically usable",
+     "why": "Wrong: good performance on a large organ says nothing about whether small-lesion outlines are adequate."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The table shows almost the same boundary error for both structures (mean surface distance 1.1 mm versus 1.0 mm), yet Dice is 0.96 for the liver and 0.58 for metastases. For a very small lesion, a one-voxel rim is a large fraction of its volume, so the same edge error removes much more of the overlap. This is a known small-structure pitfall: Dice alone can make a model look much worse on tiny targets. Reporting a boundary metric alongside Dice, and judging small-lesion tasks by detection as well as overlap, gives a fairer picture.",
+   "objective": "Recognize that Dice falls sharply for small structures even when boundary error is unchanged, and pair it with a boundary-distance metric.",
+   "source": "Maier-Hein L et al. Metrics Reloaded: recommendations for image analysis validation. Nature Methods 2024",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q4",
+   "skill": "Concept",
+   "topic": "Hausdorff distance detects outlying errors",
+   "stem": "A kidney segmentation model for CT urography outlines the left kidney with a Dice coefficient of 0.94 compared with the radiologist's reference. When you scroll through the images in PACS (the picture archiving and communication system where images are viewed), you notice that the model also labeled a small cluster of voxels in the spleen, about 9 cm away, as left kidney. The stray cluster is only a few dozen voxels, so it barely changes the overlap.",
+   "figure": null,
+   "leadIn": "Which metric would most clearly reveal this error?",
+   "choices": [
+    {
+     "text": "Recall of kidney voxels",
+     "why": "Wrong: recall counts missed kidney voxels and ignores false positive voxels entirely."
+    },
+    {
+     "text": "Total volume difference",
+     "why": "Wrong: a tiny extra volume can be offset by small misses elsewhere and gives no spatial information."
+    },
+    {
+     "text": "Voxel-level accuracy",
+     "why": "Wrong: accuracy is dominated by millions of correctly labeled background voxels."
+    },
+    {
+     "text": "Hausdorff distance",
+     "why": "Correct: it reports the largest distance from any boundary point of one mask to the nearest point of the other, so a distant stray cluster produces a large value."
+    },
+    {
+     "text": "Intersection over union",
+     "why": "Wrong: like Dice, IoU is an overlap ratio, and a few dozen extra voxels barely change it."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Overlap metrics such as Dice and IoU measure how much the masks share, so a small far-away island hardly moves them (Dice is still 0.94 here). The Hausdorff distance is the worst-case distance between the two outlines; a stray cluster 9 cm away makes it roughly 90 mm, which flags the problem immediately. Because a single outlier dominates it, many studies report the 95th-percentile Hausdorff distance (HD95) to reduce sensitivity to tiny noise while still capturing gross boundary errors.",
+   "objective": "Use the Hausdorff distance (or HD95) to detect distant, outlying segmentation errors that overlap metrics miss.",
+   "source": "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging 2015; Maier-Hein L et al. Metrics Reloaded. Nature Methods 2024",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "IoU threshold for counting a detection",
+   "stem": "A detection model for chest radiographs draws a rectangular box around each suspected pneumothorax. In the study evaluating it, a predicted box counts as a correct detection (true positive) only if its IoU with a radiologist-drawn box is at least 0.5. On one radiograph there is a single pneumothorax. The model draws one box over it, but the box is shifted so that its IoU with the reference box is 0.4. There are no other boxes on the image.",
+   "figure": null,
+   "leadIn": "How is this radiograph scored under the study's rule?",
+   "choices": [
+    {
+     "text": "One true positive, because the box overlaps the lesion",
+     "why": "Wrong: partial overlap is not enough; the IoU of 0.4 is below the required 0.5."
+    },
+    {
+     "text": "One false positive only, with no false negative",
+     "why": "Wrong: the pneumothorax was not matched by any qualifying box, so it is also missed."
+    },
+    {
+     "text": "Excluded from scoring as an indeterminate case",
+     "why": "Wrong: boxes below the threshold are scored, not excluded, under standard detection rules."
+    },
+    {
+     "text": "One false negative only, with no false positive",
+     "why": "Wrong: the unmatched predicted box is still counted as a false positive."
+    },
+    {
+     "text": "One false positive and one false negative",
+     "why": "Correct: the box fails the 0.5 threshold, so it is a false positive, and the real pneumothorax goes unmatched, a false negative."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Detection studies first match predicted boxes to reference boxes using an IoU threshold, here 0.5. A box with IoU 0.4 fails the match, so it is a false positive. The pneumothorax then has no matching prediction, so it is also a false negative. One poorly placed box therefore costs the model twice. The chosen threshold matters: the same model can look better at IoU 0.3 and worse at 0.7, so a study must state its threshold. Metrics such as mean average precision (mAP) are reported at a stated IoU threshold or averaged over several.",
+   "objective": "Score detections by an IoU matching threshold and recognize that a mislocalized box counts as both a false positive and a false negative.",
+   "source": "Everingham M et al. The PASCAL Visual Object Classes (VOC) Challenge. International Journal of Computer Vision 2010; Maier-Hein L et al. Metrics Reloaded. Nature Methods 2024",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q6",
+   "skill": "Interpretation",
+   "topic": "Reading an FROC curve",
+   "stem": "Your hospital is choosing between two lung nodule detection models for chest CT. Each model marks suspected nodules, and many marks are false alarms. A free-response receiver operating characteristic (FROC) curve plots sensitivity (the fraction of true nodules found) against the average number of false positive marks per CT scan as the model's threshold changes. The chest radiologists say they will tolerate about 1 false positive mark per scan. The curves are shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "False positive marks per scan",
+    "yLabel": "Sensitivity",
+    "series": [
+     {
+      "label": "Model A",
+      "points": [
+       [
+        0.125,
+        0.55
+       ],
+       [
+        0.25,
+        0.68
+       ],
+       [
+        0.5,
+        0.78
+       ],
+       [
+        1,
+        0.85
+       ],
+       [
+        2,
+        0.9
+       ],
+       [
+        4,
+        0.93
+       ]
+      ]
+     },
+     {
+      "label": "Model B",
+      "points": [
+       [
+        0.125,
+        0.4
+       ],
+       [
+        0.25,
+        0.52
+       ],
+       [
+        0.5,
+        0.68
+       ],
+       [
+        1,
+        0.8
+       ],
+       [
+        2,
+        0.92
+       ],
+       [
+        4,
+        0.96
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 1,
+      "y": 0.85,
+      "label": "A at 1 FP"
+     },
+     {
+      "x": 1,
+      "y": 0.8,
+      "label": "B at 1 FP"
+     }
+    ],
+    "caption": "FROC curves for two lung nodule detection models on the same CT test set."
+   },
+   "leadIn": "Which conclusion best fits the radiologists' operating point?",
+   "choices": [
+    {
+     "text": "Neither can be judged without the area under an ROC curve",
+     "why": "Wrong: FROC is the standard way to compare detection tasks with multiple lesions per scan."
+    },
+    {
+     "text": "Model A is better because it has fewer false positives overall",
+     "why": "Wrong: both models can be run at any false positive rate; the comparison is sensitivity at a chosen rate."
+    },
+    {
+     "text": "Model B is better because it reaches the highest sensitivity",
+     "why": "Wrong: Model B is higher only at 2 or more false positives per scan, beyond the tolerated level."
+    },
+    {
+     "text": "The models are equivalent because their curves cross",
+     "why": "Wrong: crossing curves mean the better model depends on the operating point, which is set here."
+    },
+    {
+     "text": "Model A finds more nodules at 1 false positive per scan",
+     "why": "Correct: at 1 FP per scan, Model A's sensitivity is 0.85 versus 0.80 for Model B."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "An FROC curve is used for detection tasks where a scan can hold several lesions and a model can place several marks; the x-axis is false positives per scan rather than a false positive rate. At the radiologists' tolerance of 1 false positive per scan, Model A reaches 0.85 sensitivity and Model B 0.80. Model B overtakes only at 2 or more false positives per scan (0.92 versus 0.90), which the radiologists would not accept. Choosing between detectors therefore means reading the curves at the clinically acceptable false positive level.",
+   "objective": "Interpret an FROC curve by comparing sensitivity at the clinically acceptable number of false positives per image.",
+   "source": "Chakraborty DP. Observer Performance Methods for Diagnostic Imaging: Foundations, Modeling, and Applications with R-Based Examples. CRC Press 2017",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Building a reference standard with reader variability",
+   "stem": "A radiology department is creating a labeled dataset to train and test a pancreatic tumor segmentation model on CT. Pancreatic tumor edges are often hard to see. In a pilot, two experienced abdominal radiologists outlined the same 20 tumors independently, and their outlines agreed with each other at a mean Dice of 0.74. The project manager proposes having one radiologist outline all 600 cases to save time and treating those outlines as exact truth.",
+   "figure": null,
+   "leadIn": "What is the best plan for the test-set reference standard?",
+   "choices": [
+    {
+     "text": "Have several experts outline each test case and merge them",
+     "why": "Correct: combining multiple readers reduces individual bias, and their agreement shows how high a model's Dice can reasonably be."
+    },
+    {
+     "text": "Let the model outline the cases and have a student correct them",
+     "why": "Wrong: model-drafted labels bias the reference toward the model and need expert, not trainee, review."
+    },
+    {
+     "text": "Replace outlines with a yes-or-no tumor label for each scan",
+     "why": "Wrong: an image-level label cannot test a segmentation model, which must be judged on outlines."
+    },
+    {
+     "text": "Use the single radiologist's outlines and expect a model Dice above 0.95",
+     "why": "Wrong: with expert agreement of 0.74, one reader is not exact truth and a Dice above 0.95 is unrealistic."
+    },
+    {
+     "text": "Drop cases where the two pilot radiologists disagreed most",
+     "why": "Wrong: removing hard cases inflates performance and makes the test set unrepresentative."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The pilot shows substantial inter-observer variability (Dice 0.74 between two experts), so no single reader's outline is exact truth. A stronger reference standard uses several expert readers per test case, combined by consensus review or a statistical method such as STAPLE, and the reader-to-reader agreement gives a realistic ceiling: a model whose Dice against the consensus is near the experts' own agreement is performing at about human level. Reporting checklists such as CLAIM ask authors to describe how the reference standard was made and how reader variability was handled.",
+   "objective": "Build a segmentation reference standard from multiple expert readers and use inter-observer agreement as a realistic ceiling for model performance.",
+   "source": "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence 2020; Warfield SK, Zou KH, Wells WM. Simultaneous truth and performance level estimation (STAPLE). IEEE Transactions on Medical Imaging 2004",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "What nnU-Net automates",
+   "stem": "A radiology resident wants to build a segmentation model for a new task: outlining the spleen on MRI. She has 120 labeled scans but no experience tuning neural networks. A data scientist recommends nnU-Net, an open-source framework built on the U-Net design, a network that shrinks an image to learn features and then expands it back to a full-size mask.",
+   "figure": null,
+   "leadIn": "What is the main reason nnU-Net suits her situation?",
+   "choices": [
+    {
+     "text": "It is a cleared medical device ready for clinical use",
+     "why": "Wrong: nnU-Net is a research framework; any clinical product needs its own validation and regulatory review."
+    },
+    {
+     "text": "It replaces the U-Net design with a transformer model",
+     "why": "Wrong: nnU-Net is built on U-Net-style convolutional networks."
+    },
+    {
+     "text": "It guarantees a Dice above 0.95 on any organ",
+     "why": "Wrong: performance depends on the task, labels and data; no framework guarantees a level."
+    },
+    {
+     "text": "It configures its own pipeline from the dataset",
+     "why": "Correct: nnU-Net reads properties such as voxel spacing and image size and configures the pipeline automatically."
+    },
+    {
+     "text": "It needs no labeled scans because it learns without supervision",
+     "why": "Wrong: nnU-Net is supervised and requires labeled masks for training."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "nnU-Net (\"no new U-Net\") showed that careful, automatic configuration matters as much as new network designs. It inspects the dataset, including voxel spacing, image sizes and intensity distribution, and then chooses resampling, normalization, patch size, network depth and training settings using fixed rules, without manual tuning. That lets someone without deep learning experience get a strong baseline quickly. It still needs good labeled data, and it is a research tool rather than a regulated clinical product.",
+   "objective": "Explain that nnU-Net is a self-configuring U-Net framework that adapts preprocessing, architecture and training to each dataset.",
+   "source": "Isensee F, Jaeger PF, Kohl SAA, Petersen J, Maier-Hein KH. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature Methods 2021",
+   "domain": "Segmentation"
+  }
+ ],
+ "article": {
+  "title": "Drawing the Line: What Segmentation Is and How Overlap Is Measured",
+  "dek": "When an AI tool outlines a tumor or an organ, Dice and IoU are the numbers that say how well it drew the line, and knowing their blind spots keeps you from trusting the wrong figure.",
+  "sections": [
+   {
+    "heading": "Why outlines matter",
+    "markdown": "On a radiology rotation you will hear a radiologist say \"the lesion measures 2.1 cm\" or \"liver volume is enlarged.\" Behind many of those numbers is **segmentation**: drawing the exact boundary of a structure on an image. On CT or MRI, the image is a stack of slices made of **voxels** (3D pixels, each a tiny cube of tissue with one brightness value). A segmentation is a **mask**: a matching stack in which each voxel is labeled 1 (part of the structure) or 0 (not part of it).\n\nOutlines are used to plan radiation therapy, measure tumor response to chemotherapy, calculate liver volume before surgery and track brain lesions in multiple sclerosis. Drawing them by hand is slow, so AI tools increasingly draft them. That raises a practical question for any department buying or building such a tool: how close is the AI's outline to an expert's?",
+    "figure": null
+   },
+   {
+    "heading": "Overlap as a 2×2 table",
+    "markdown": "To compare two masks, line them up voxel by voxel. Each voxel falls into one of four boxes, exactly like a diagnostic test 2×2 table:\n\n- **True positive (TP):** both the AI and the expert say \"structure.\"\n- **False positive (FP):** only the AI says \"structure.\"\n- **False negative (FN):** only the expert says \"structure.\"\n- **True negative (TN):** both say \"background.\"\n\nThe catch is the true negatives. A CT scan has millions of background voxels, so **accuracy** ((TP + TN)/all voxels) is almost always above 99% and tells you nothing. Overlap metrics simply leave TN out.\n\nThe **Dice similarity coefficient** is twice the overlap divided by the total size of both masks: `Dice = 2TP / (2TP + FP + FN)`. It runs from 0 (no overlap) to 1 (perfect match).\n\n**Intersection over union (IoU)**, also called the Jaccard index, is the overlap divided by everything either mask covers: `IoU = TP / (TP + FP + FN)`.",
+    "figure": {
+     "type": "confusion",
+     "tp": 800,
+     "fp": 100,
+     "fn": 200,
+     "tn": 98900,
+     "caption": "Figure 1. Voxel counts comparing an AI liver-lesion mask with a radiologist's reference outline."
+    }
+   },
+   {
+    "heading": "A worked example",
+    "markdown": "Figure 1 shows one liver lesion on CT. The AI labeled 900 voxels (800 TP + 100 FP); the radiologist labeled 1,000 (800 TP + 200 FN).\n\n1. Dice = 2 × 800 / (2 × 800 + 100 + 200) = 1,600 / 1,900 ≈ **0.84**.\n2. IoU = 800 / (800 + 100 + 200) = 800 / 1,100 ≈ **0.73**.\n3. Accuracy = (800 + 98,900) / 100,000 ≈ 0.997, which looks superb and is misleading.\n\nDice and IoU describe the same agreement on different scales. For a single case, `IoU = Dice / (2 − Dice)` and `Dice = 2 × IoU / (1 + IoU)`. Check it: 0.84 / (2 − 0.84) ≈ 0.73. IoU is always lower than Dice except at 0 and 1, so when a vendor reports IoU and a competitor reports Dice, convert before you compare. Note that Dice is the same formula as the F1 score you may know from statistics: the harmonic mean of sensitivity (800/1,000 = 0.80) and precision (800/900 ≈ 0.89).",
+    "figure": null
+   },
+   {
+    "heading": "Where overlap metrics mislead",
+    "markdown": "**Small structures.** A one-voxel error around the edge of the liver is trivial compared with its volume, but around a 5-mm metastasis that rim may be half the lesion. In Figure 2, the same model makes edges equally accurate for both, yet Dice drops sharply for small lesions. A low Dice on tiny targets does not always mean worse boundaries.\n\n**Distant errors.** If the model labels a stray cluster in the spleen as kidney, the few extra voxels barely change Dice. The **Hausdorff distance** catches this: it is the largest distance from any point on one outline to the closest point on the other. A cluster 9 cm away produces a Hausdorff distance near 90 mm. Because one outlier dominates it, many papers report the 95th-percentile version (**HD95**). A related measure, the **mean surface distance**, averages edge-to-edge distances.\n\n**Imperfect ground truth.** The expert outline (the **reference standard**, often called ground truth) is itself a judgment. Two radiologists outlining the same pancreatic tumor may agree at a Dice of only 0.7 to 0.8, because the edge is genuinely uncertain. That **inter-observer variability** sets a realistic ceiling: a model that matches experts about as well as they match each other is performing at a human level. Stronger reference standards combine several readers, by consensus or statistical methods such as STAPLE.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Whole liver",
+      "Kidney",
+      "Lesion 2 cm",
+      "Lesion 0.5 cm"
+     ],
+     "series": [
+      {
+       "label": "Same 1-mm mean edge error",
+       "values": [
+        0.96,
+        0.93,
+        0.82,
+        0.55
+       ]
+      }
+     ],
+     "yLabel": "Mean Dice",
+     "caption": "Figure 2. Illustrative Dice values for structures of decreasing size when the boundary error is the same."
+    }
+   },
+   {
+    "heading": "From outlines to detection",
+    "markdown": "Some AI tools do not outline anything; they draw boxes or place marks to say \"look here,\" such as a lung nodule detector. Here IoU is used differently: a predicted box counts as a correct detection only if its IoU with the reference box passes a stated threshold, commonly 0.5. A box placed slightly off target can therefore count as both a false positive and a missed lesion.\n\nBecause one scan can hold several nodules and several false alarms, detectors are compared with a **free-response ROC (FROC) curve**: sensitivity plotted against the average number of false positive marks per scan. Radiologists pick the false-alarm level they can tolerate, and the better model is the one with higher sensitivity at that point. You may also meet **mean average precision (mAP)**, a summary from computer vision that averages precision across recall levels at a stated IoU threshold.\n\nOn rotation, when someone shows you a model's results, ask three questions: which metric (Dice, IoU or a distance), compared with whose outlines, and how small were the structures?",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Segmentation labels every voxel as part of a structure or not, producing a mask that can be compared voxel by voxel with an expert outline.",
+   "Dice = 2TP/(2TP + FP + FN) and IoU = TP/(TP + FP + FN); both ignore the huge number of background voxels that make accuracy misleading.",
+   "IoU = Dice/(2 − Dice), so IoU is always lower except at 0 and 1; convert before comparing reports.",
+   "Dice falls sharply for small structures even when the boundary error is the same, so pair it with a boundary metric.",
+   "Hausdorff distance (or HD95) reveals distant stray errors that overlap metrics barely notice.",
+   "Expert outlines vary; agreement between experts sets a realistic ceiling for any model.",
+   "Detection tasks use an IoU threshold to decide a hit and FROC curves to compare sensitivity at a tolerable false positive rate."
+  ],
+  "glossary": [
+   {
+    "term": "Voxel",
+    "definition": "A 3D pixel: the smallest volume element of a CT or MRI scan, holding one brightness value."
+   },
+   {
+    "term": "Mask",
+    "definition": "A map the same size as the image in which each voxel is labeled as belonging to a structure or not."
+   },
+   {
+    "term": "Dice similarity coefficient",
+    "definition": "Twice the overlap of two masks divided by their combined size, from 0 to 1."
+   },
+   {
+    "term": "Intersection over union (IoU)",
+    "definition": "The overlap of two masks or boxes divided by the total area they cover together; also called the Jaccard index."
+   },
+   {
+    "term": "Hausdorff distance",
+    "definition": "The largest distance from a point on one outline to the nearest point on the other, a worst-case boundary error."
+   },
+   {
+    "term": "Reference standard",
+    "definition": "The outlines or labels treated as correct for evaluation, usually drawn by experts and often called ground truth."
+   },
+   {
+    "term": "FROC curve",
+    "definition": "A plot of detection sensitivity against the average number of false positive marks per image."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "An AI prostate mask has 450 voxels; the reference has 550; they share 400. What is the Dice coefficient?",
+    "a": "Dice = 2 × 400/(450 + 550) = 800/1,000 = 0.80, because Dice is twice the overlap over the combined size."
+   },
+   {
+    "q": "A paper reports a mean IoU of 0.50 for a tumor model. Is that the same as a Dice of 0.50?",
+    "a": "No: an IoU of 0.50 corresponds to a Dice of 2 × 0.5/1.5 ≈ 0.67, because IoU is always lower than Dice."
+   },
+   {
+    "q": "A model's kidney Dice is 0.95, but its Hausdorff distance is 85 mm. What should you look for in PACS?",
+    "a": "A stray labeled region far from the kidney, because a large Hausdorff distance with high Dice signals a distant outlier."
+   }
+  ],
+  "furtherReading": [
+   "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging, 2015.",
+   "Maier-Hein L, Reinke A, et al. Metrics Reloaded: recommendations for image analysis validation. Nature Methods, 2024.",
+   "Isensee F, Jaeger PF, Kohl SAA, Petersen J, Maier-Hein KH. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature Methods, 2021.",
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence, 2020."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "seg",
+  "seed": 340212943
+ }
+}

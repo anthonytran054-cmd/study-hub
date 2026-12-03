@@ -124,5 +124,22 @@
    "Explain that residual (skip) connections add a block's input to its output, easing gradient flow and the optimization of very deep networks.",
    "Calculate a gradient descent update as the old weight minus the learning rate times the gradient, moving opposite the gradient."
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "themeId": "seg",
+  "themeName": "Segmentation and detection: Dice, IoU, Hausdorff and FROC",
+  "anchor": "what segmentation is and how overlap is measured",
+  "level": "ms4",
+  "objectives": [
+   "Calculate the Dice coefficient as 2TP/(2TP + FP + FN) and distinguish it from IoU, sensitivity, precision and accuracy.",
+   "Convert between Dice and IoU using J = D/(2 − D) and recognize that IoU is always lower except at 0 and 1.",
+   "Recognize that Dice falls sharply for small structures even when boundary error is unchanged, and pair it with a boundary-distance metric.",
+   "Use the Hausdorff distance (or HD95) to detect distant, outlying segmentation errors that overlap metrics miss.",
+   "Score detections by an IoU matching threshold and recognize that a mislocalized box counts as both a false positive and a false negative.",
+   "Interpret an FROC curve by comparing sensitivity at the clinically acceptable number of false positives per image.",
+   "Build a segmentation reference standard from multiple expert readers and use inter-observer agreement as a realistic ceiling for model performance.",
+   "Explain that nnU-Net is a self-configuring U-Net framework that adapts preprocessing, architecture and training to each dataset."
+  ]
  }
 ]

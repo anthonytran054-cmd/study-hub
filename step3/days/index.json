@@ -162,5 +162,23 @@
    "Treat outpatient community-acquired pneumonia in a patient with comorbidities such as COPD or diabetes with a beta-lactam plus a macrolide, or a respiratory fluoroquinolone alone.",
    "Add intravenous magnesium sulfate for a severe pediatric asthma exacerbation that persists after an hour of inhaled albuterol with ipratropium and systemic corticosteroids."
   ]
+ },
+ {
+  "date": "2026-12-03",
+  "themeId": "endo",
+  "themeName": "Endocrinology + Patient safety",
+  "anchor": "type 2 diabetes management",
+  "objectives": [
+   "Disclose a harmful medication error to a patient with capacity promptly and directly, with an apology and a prevention plan, without waiting for the formal safety review.",
+   "Respond to a serious insulin-transition error with a systems-focused, multidisciplinary root cause analysis and strong process fixes rather than individual blame or reminders.",
+   "Calculate an odds ratio from a case-control 2×2 table as (a × d)/(b × c) and recognize that relative risk cannot be computed from case-control sampling.",
+   "Explain that SGLT2 inhibitors can cause euglycemic DKA because glucosuria lowers insulin and raises glucagon, especially with fasting or surgery, and that they should be held before elective surgery.",
+   "In DKA with serum potassium below 3.5 mEq/L, give IV potassium and hold insulin until potassium rises, because insulin will worsen hypokalemia.",
+   "Add an SGLT2 inhibitor for a patient with type 2 diabetes and HFrEF or albuminuric CKD, independent of A1c, and avoid pioglitazone and saxagliptin in heart failure.",
+   "Distinguish familial hypocalciuric hypercalcemia from primary hyperparathyroidism by a calcium-to-creatinine clearance ratio below 0.01 with replete vitamin D, and avoid parathyroidectomy.",
+   "Screen every pregnant patient for gestational diabetes at 24 weeks or later, for example with a 50-g one-hour glucose challenge, even without risk factors.",
+   "Treat suspected cerebral edema during pediatric DKA immediately with mannitol or hypertonic saline before obtaining head imaging.",
+   "Give immediate IV hydrocortisone for suspected adrenal crisis in a patient on chronic glucocorticoids who has refractory postoperative hypotension, without delaying for testing."
+  ]
  }
 ]
