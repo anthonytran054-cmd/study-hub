@@ -1,0 +1,1207 @@
+{
+ "kind": "day",
+ "date": "2026-12-04",
+ "theme": {
+  "id": "peds",
+  "name": "Pediatrics + Epidemiology"
+ },
+ "anchor": "well-child care and vaccines",
+ "source": "daily",
+ "createdAt": 1796364759892,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Recall bias in a vaccine case-control study",
+   "stem": "Investigators conduct a case-control study of whether measles-mumps-rubella (MMR) vaccination is associated with autism spectrum disorder. They enroll 300 children aged 3 to 6 years with a confirmed diagnosis of autism spectrum disorder from a developmental clinic and 600 control children without the disorder from the same pediatric practices, matched by age and sex. Trained staff interview each child's parent with a structured questionnaire about whether the parent noticed a change in the child's behavior within the 2 months after the MMR vaccine. Parents of children with autism spectrum disorder report such a change substantially more often than parents of control children. However, when the investigators review the practices' electronic vaccination records, the age at MMR vaccination and the proportion of children vaccinated do not differ between the two groups.",
+   "leadIn": "Which of the following most likely explains the difference between the questionnaire results and the record review?",
+   "choices": [
+    {
+     "text": "Confounding by age",
+     "why": "Cases and controls were matched by age, and confounding would affect the record-based comparison as well, not only the interview data."
+    },
+    {
+     "text": "Hawthorne effect",
+     "why": "The Hawthorne effect is a change in participants' behavior because they know they are being observed; it does not explain differential reporting of past events."
+    },
+    {
+     "text": "Berkson bias",
+     "why": "Berkson bias arises when cases and controls are both drawn from hospitalized patients with different admission rates; controls here come from the same community practices."
+    },
+    {
+     "text": "Length-time bias",
+     "why": "Length-time bias arises when screening preferentially detects slowly progressive disease; no screening program is being evaluated here."
+    },
+    {
+     "text": "Recall bias",
+     "why": "Correct: parents of affected children search their memories more intensively and link symptoms to a salient event, so self-reported exposure differs by outcome status even though recorded exposure does not."
+    },
+    {
+     "text": "Lead-time bias",
+     "why": "Lead-time bias applies to screening studies, where earlier detection makes survival appear longer without changing the course of disease."
+    },
+    {
+     "text": "Attrition bias",
+     "why": "Attrition bias results from differential loss to follow-up in prospective studies; this retrospective study has no follow-up period."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This is a case-control study in which exposure (a behavioral change after MMR) is measured by parental interview. Parents of children with autism spectrum disorder have strong reasons to reflect on, and attribute meaning to, events that preceded the diagnosis, so they report the exposure more often. The key clue is that the objective electronic vaccination records show no difference in MMR timing or coverage between cases and controls; only the self-reported measure differs. Differential accuracy of recalled exposure between cases and controls is recall bias, a form of differential misclassification. Using records collected before the outcome was known (as the investigators did) is the main way to prevent it.",
+   "objective": "Recognize recall bias when self-reported exposure differs between cases and controls but objective, prospectively recorded exposure does not.",
+   "source": "CDC, Vaccine Safety: Autism and Vaccines (current web guidance); Institute of Medicine, Adverse Effects of Vaccines: Evidence and Causality, 2012"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Healthy-vaccinee confounding with a negative control outcome",
+   "stem": "Researchers use insurance claims to perform a retrospective cohort study of 40,000 children aged 6 to 59 months during one influenza season. They compare children who received influenza vaccine with children who did not. After adjustment for age and sex, vaccinated children have a lower rate of hospitalization for laboratory-confirmed influenza. Vaccinated children also have a lower rate of emergency department visits for accidental injuries such as falls and burns, and a lower rate of hospitalization for any respiratory illness during the 2 months before influenza began circulating in the community. Vaccinated children were more likely to have attended all recommended well-child visits during the previous year.",
+   "leadIn": "Which of the following best explains the lower injury and pre-season respiratory hospitalization rates among vaccinated children?",
+   "choices": [
+    {
+     "text": "Lead-time bias",
+     "why": "Lead-time bias concerns survival measured from an earlier diagnosis made by screening; it does not apply to injury or hospitalization rates."
+    },
+    {
+     "text": "Hawthorne effect",
+     "why": "Families in a retrospective claims analysis are unaware they are being studied, so their behavior cannot change because of observation."
+    },
+    {
+     "text": "Confounding",
+     "why": "Correct: families who vaccinate differ systematically (health-seeking behavior, supervision, socioeconomic factors) from those who do not, and these factors also lower injury and illness rates."
+    },
+    {
+     "text": "Nondifferential misclassification",
+     "why": "Random misclassification of exposure or outcome usually biases results toward the null, not toward a protective association."
+    },
+    {
+     "text": "Recall bias",
+     "why": "Recall bias requires self-reported exposure; exposure and outcomes here come from claims data, not participant memory."
+    },
+    {
+     "text": "Regression to the mean",
+     "why": "Regression to the mean affects groups selected for extreme baseline values on repeated measurement, which is not how these cohorts were formed."
+    },
+    {
+     "text": "Effect modification",
+     "why": "Effect modification means the vaccine's effect differs across strata of a third variable; it would not create an apparent effect on outcomes the vaccine cannot cause."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Influenza vaccine cannot plausibly prevent falls and burns, and it cannot prevent respiratory hospitalizations before influenza is circulating. These are negative control outcomes: an apparent protective effect on them signals that vaccinated and unvaccinated children differ in other ways. The stem names one such difference (vaccinated children attended all recommended well-child visits), reflecting family health-seeking behavior, supervision and access to care, which also lower injury and illness rates. This healthy-vaccinee effect is confounding and also inflates the estimated benefit against influenza hospitalization. Randomized trials or designs such as the test-negative design reduce it.",
+   "objective": "Identify healthy-vaccinee confounding when an observational vaccine study shows benefit on negative control outcomes the vaccine cannot affect.",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice (Lesson 3), 2012; CDC, Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book), current edition"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Parental vaccine hesitancy at the 2-month visit",
+   "stem": "A 2-month-old boy is brought to the office by his parents for a health supervision visit. He was born at term after an uncomplicated pregnancy and is breastfeeding well. Temperature is 37.0°C (98.6°F), pulse is 140/min, and respirations are 38/min. Weight is at the 50th percentile, and examination shows no abnormalities. When the physician recommends the vaccines due at this visit, the parents say they want to skip all vaccines for now because they read online that giving several vaccines at once can overload a baby's immune system. They say they trust the physician and want to keep bringing their son to this practice.",
+   "leadIn": "Which of the following is the most appropriate initial response by the physician?",
+   "choices": [
+    {
+     "text": "Agree to skip vaccines without further discussion",
+     "why": "Accepting refusal without discussion fails the physician's duty to inform; the family's stated trust is an opportunity to address their concern."
+    },
+    {
+     "text": "Dismiss the family from the practice today",
+     "why": "Dismissal is at most a last resort after repeated good-faith efforts, and it would leave an unvaccinated infant without a medical home."
+    },
+    {
+     "text": "Seek a court order to vaccinate the infant",
+     "why": "Court involvement is reserved for situations of imminent, serious harm, such as refusal of treatment for a life-threatening condition."
+    },
+    {
+     "text": "Report the parents to child protective services",
+     "why": "Declining vaccines for a healthy infant does not by itself meet the threshold for medical neglect; reporting would damage trust without benefit."
+    },
+    {
+     "text": "Request an ethics committee consultation",
+     "why": "Ethics consultation is not needed for a common, outpatient disagreement that is best handled first by direct discussion."
+    },
+    {
+     "text": "Ask about their specific worries and address each one",
+     "why": "Correct: a respectful, nonjudgmental conversation that elicits and addresses specific concerns is the recommended first step and often leads to acceptance."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The parents raise a specific, addressable concern (immune 'overload' from multiple vaccines) and explicitly say they trust the physician and want to stay with the practice. The AAP recommends that pediatricians listen respectfully, identify the specific concerns, and give clear information, for example that infants respond to vast numbers of antigens every day and that the combined schedule has been studied for safety. If the parents still decline, the physician documents the discussion (a refusal-to-vaccinate form can be used), continues to care for the child and revisits the topic at later visits. Reporting, court orders and dismissal are not appropriate first responses to hesitancy about routine vaccines in a healthy infant.",
+   "objective": "Respond to parental vaccine refusal by eliciting and addressing specific concerns, documenting the discussion and continuing care rather than reporting or dismissing the family.",
+   "source": "AAP Clinical Report, Countering Vaccine Hesitancy (Edwards and Hackell), Pediatrics, 2016; AAP Clinical Report, Responding to Parental Refusals of Immunization of Children (Diekema), Pediatrics, 2005"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Pediatrics",
+   "task": "Mechanism",
+   "topic": "Why conjugate vaccines work in infants",
+   "stem": "A 2-month-old girl is brought to the office for a health supervision visit. She is healthy and developing normally. Temperature is 36.9°C (98.4°F), pulse is 138/min, and respirations are 36/min; examination shows no abnormalities. The physician recommends a pneumococcal conjugate vaccine. The infant's grandfather, who recently received a pneumococcal vaccine himself, asks why infants receive a vaccine in which the capsular polysaccharides are chemically linked to a protein. The physician explains that children younger than 2 years make poor, short-lived antibody responses to unconjugated capsular polysaccharides.",
+   "leadIn": "Which of the following mechanisms best explains the stronger response of infants to the conjugate vaccine?",
+   "choices": [
+    {
+     "text": "The conjugate activates complement without antibody",
+     "why": "Direct complement activation does not generate a durable, specific antibody response or immunologic memory."
+    },
+    {
+     "text": "Marginal zone B cells take up the conjugate antigen",
+     "why": "Splenic marginal zone B cells mediate T-independent polysaccharide responses and are immature in children younger than 2 years."
+    },
+    {
+     "text": "Carrier peptides on MHC class II recruit helper T cells",
+     "why": "Correct: B cells that bind the polysaccharide internalize the attached protein and present its peptides to CD4 T cells, which drive class switching, affinity maturation and memory."
+    },
+    {
+     "text": "Polysaccharide on MHC class I activates CD8 T cells",
+     "why": "Polysaccharides are not processed and presented on MHC molecules, and CD8 T cells do not help B cells make antibody."
+    },
+    {
+     "text": "The carrier protein neutralizes maternal antibody",
+     "why": "Carrier proteins do not neutralize maternal IgG; maternal antibody interference is a separate issue mainly for some live vaccines."
+    },
+    {
+     "text": "The carrier protein cross-links more B-cell receptors",
+     "why": "Extensive receptor cross-linking is how pure polysaccharides stimulate T-independent responses, which are weak in infants."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Pure capsular polysaccharides are T-independent antigens: they activate B cells by cross-linking surface immunoglobulin, producing mainly IgM, little class switching and no memory, and this pathway is poorly developed before about age 2 years. Linking the polysaccharide to a protein carrier lets a polysaccharide-specific B cell internalize the conjugate and present carrier peptides on MHC class II to carrier-specific CD4 helper T cells. T-cell help (CD40 ligand and cytokines) produces germinal-center reactions with IgG class switching, affinity maturation and memory B cells, so infants respond and later doses boost the response. This is why conjugate vaccines (Hib, pneumococcal, meningococcal) are used in infancy.",
+   "objective": "Explain that conjugation converts a T-independent polysaccharide antigen into a T-dependent one, allowing infants to make class-switched, boostable antibody responses.",
+   "source": "CDC, Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book), Principles of Vaccination chapter, current edition; CDC/ACIP pneumococcal vaccine recommendations"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Well-appearing febrile infant aged 8 to 21 days",
+   "stem": "A 15-day-old boy is brought to the emergency department because his mother measured a rectal temperature of 38.4°C (101.1°F) at home 2 hours ago. He has been feeding every 3 hours, has had 6 wet diapers today and has had no cough, vomiting or diarrhea. He was born at 39 weeks' gestation by uncomplicated vaginal delivery; the mother's group B streptococcal screen was negative, and the newborn course was normal. His 3-year-old sister has a runny nose. Temperature is 38.3°C (100.9°F) rectally, pulse is 168/min, respirations are 44/min, and SpO2 is 99% on room air. He is alert, consolable and well perfused, with capillary refill under 2 seconds. The anterior fontanelle is soft and flat. Heart, lung, abdominal and skin examinations show no abnormalities, and there is no apparent source of fever.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Obtain blood and urine cultures and observe without antibiotics",
+     "why": "Observing without lumbar puncture or antibiotics may be considered only for low-risk infants older than 21 days, and never without CSF evaluation at this age."
+    },
+    {
+     "text": "Obtain a urinalysis and arrange an office recheck in 24 hours",
+     "why": "Outpatient observation is never appropriate at 8 to 21 days because the risk of bacteremia and meningitis is too high to stratify reliably."
+    },
+    {
+     "text": "Obtain blood, urine, and CSF cultures; start IV antibiotics",
+     "why": "Correct: well-appearing febrile infants aged 8 to 21 days need urinalysis, blood culture and lumbar puncture, then parenteral antibiotics and hospital admission."
+    },
+    {
+     "text": "Measure inflammatory markers before deciding on lumbar puncture",
+     "why": "Using inflammatory markers to decide about lumbar puncture applies to infants aged 22 to 60 days, not to those 8 to 21 days old."
+    },
+    {
+     "text": "Obtain a respiratory viral panel and treat only if it is negative",
+     "why": "A positive viral test does not exclude serious bacterial infection in infants this young, and the sibling's cold does not explain the fever."
+    },
+    {
+     "text": "Give intramuscular ceftriaxone and arrange a recheck tomorrow",
+     "why": "Antibiotics before cultures, especially CSF, obscure the diagnosis, and outpatient management is inappropriate at this age."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "This infant is 15 days old with a documented rectal temperature of at least 38.0°C and appears well with no source. Under the AAP guideline for well-appearing febrile infants aged 8 to 60 days, infants 8 to 21 days old have the highest risk of invasive bacterial infection (bacteremia, bacterial meningitis), and clinical appearance and inflammatory markers do not reliably exclude it. Therefore all such infants should have a urinalysis with urine culture by catheterization, a blood culture and a lumbar puncture, followed by parenteral antibiotics and hospital admission for observation while cultures are pending. A sick sibling does not change this approach. Inflammatory-marker-based decisions about lumbar puncture and possible home observation apply only to infants older than 21 days.",
+   "objective": "For a well-appearing febrile infant aged 8 to 21 days, obtain urine, blood and CSF studies, start parenteral antibiotics and admit, regardless of appearance or inflammatory markers.",
+   "source": "AAP Clinical Practice Guideline, Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old (Pantell et al.), Pediatrics, 2021"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Inpatient bronchiolitis management",
+   "stem": "A 4-month-old boy was admitted to the pediatric ward yesterday with bronchiolitis after 3 days of rhinorrhea, cough and decreased feeding. He was born at term and has no medical problems. This morning he is taking his usual bottle feeds after his nostrils are suctioned, and he has had 5 wet diapers in the past 24 hours. Temperature is 37.9°C (100.2°F), pulse is 150/min, respirations are 50/min, and SpO2 is 93% on room air while awake and 92% while asleep. He has copious clear nasal secretions, mild subcostal retractions, and scattered crackles and expiratory wheezes bilaterally. He is alert and well perfused. A nasal swab is positive for respiratory syncytial virus.",
+   "leadIn": "Which of the following is the most appropriate management at this time?",
+   "choices": [
+    {
+     "text": "Scheduled nebulized albuterol every 4 hours",
+     "why": "Bronchodilators do not improve meaningful outcomes in bronchiolitis and are not recommended, even with wheezing."
+    },
+    {
+     "text": "Supplemental oxygen to keep SpO2 above 95%",
+     "why": "Clinicians may choose not to give oxygen when SpO2 is at least 90% in an otherwise healthy infant, and chasing higher targets prolongs hospitalization."
+    },
+    {
+     "text": "Nebulized racemic epinephrine as needed",
+     "why": "Epinephrine is not recommended for infants hospitalized with bronchiolitis; it is used for croup with stridor at rest."
+    },
+    {
+     "text": "Empiric oral azithromycin for 5 days",
+     "why": "Antibiotics are indicated only for a documented coexisting bacterial infection, which this infant does not have."
+    },
+    {
+     "text": "Nasal suctioning and continued oral feeding",
+     "why": "Correct: supportive care with superficial nasal suctioning and maintenance of hydration is the mainstay of bronchiolitis treatment."
+    },
+    {
+     "text": "Oral dexamethasone once daily for several days",
+     "why": "Systemic glucocorticoids do not shorten illness or hospital stay in bronchiolitis and are not recommended."
+    },
+    {
+     "text": "Chest physiotherapy with postural drainage",
+     "why": "Chest physiotherapy does not improve outcomes in bronchiolitis and causes distress."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This previously healthy term infant has typical RSV bronchiolitis (rhinorrhea followed by cough, crackles and wheezes). He is feeding adequately after nasal suctioning, has adequate urine output and has SpO2 of 92% to 93%, which is above the threshold of 90% at which the AAP guideline allows clinicians to withhold supplemental oxygen. The AAP recommends supportive care only: nasal suctioning, hydration (oral, or nasogastric or IV if needed) and oxygen if SpO2 is persistently below 90%. It recommends against albuterol, epinephrine, systemic corticosteroids, chest physiotherapy and antibiotics without a specific bacterial indication.",
+   "objective": "Manage bronchiolitis in a healthy infant with supportive care (suctioning and hydration), tolerating SpO2 of 90% or higher, and avoid bronchodilators, steroids and chest physiotherapy.",
+   "source": "AAP Clinical Practice Guideline, The Diagnosis, Management, and Prevention of Bronchiolitis (Ralston et al.), Pediatrics, 2014"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Emergency medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Moderate croup with stridor at rest",
+   "stem": "A 2-year-old girl is brought to the emergency department at 2:00 AM because of a loud cough and noisy breathing that began suddenly tonight. She has had 2 days of rhinorrhea and a low-grade fever. She is up to date on vaccinations and has no medical problems. Temperature is 38.0°C (100.4°F), pulse is 145/min, respirations are 38/min, and SpO2 is 97% on room air. She sits in her mother's lap, is alert and interactive, and has a barking cough and a hoarse cry. Inspiratory stridor is audible at rest, with moderate suprasternal and intercostal retractions. She is not drooling, and air entry is mildly decreased bilaterally without wheezing.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "text": "Nebulized budesonide and cool humidified air",
+     "why": "Humidified air does not improve croup, and an inhaled steroid alone does not give the rapid relief needed for stridor at rest."
+    },
+    {
+     "text": "Nebulized epinephrine alone",
+     "why": "Epinephrine's effect wears off within about 2 hours; without a corticosteroid, symptoms often return."
+    },
+    {
+     "text": "IV vancomycin and ceftriaxone",
+     "why": "Antibiotics would be indicated for bacterial tracheitis or epiglottitis, which present with toxic appearance, high fever or drooling."
+    },
+    {
+     "text": "Oral dexamethasone alone",
+     "why": "A single dose of dexamethasone alone is appropriate for mild croup with barky cough but no stridor or retractions at rest."
+    },
+    {
+     "text": "Oral dexamethasone and nebulized epinephrine",
+     "why": "Correct: stridor at rest with retractions indicates moderate croup, which needs a corticosteroid for sustained benefit plus nebulized epinephrine for rapid relief."
+    },
+    {
+     "text": "Nebulized albuterol and oral prednisolone",
+     "why": "Croup is subglottic edema, not bronchospasm; albuterol does not help, and there is no wheezing."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The viral prodrome, sudden barking cough, hoarseness and inspiratory stridor in a 2-year-old are classic for viral croup (laryngotracheitis). Stridor at rest with suprasternal and intercostal retractions while the child remains alert, nontoxic and well oxygenated indicates moderate croup. All children with croup should receive a corticosteroid (a single dose of oral dexamethasone is preferred), and those with stridor at rest or moderate-to-severe distress should also receive nebulized epinephrine. Because epinephrine's effect lasts about 2 hours, she should be observed for several hours afterward for rebound before discharge. The absence of drooling, toxic appearance and high fever makes epiglottitis and bacterial tracheitis unlikely.",
+   "objective": "Treat croup with stridor at rest using both a corticosteroid (dexamethasone) and nebulized epinephrine, followed by a period of observation.",
+   "source": "Alberta Medical Association Toward Optimized Practice, Guideline for the Diagnosis and Management of Croup, 2008 update; Cochrane Review, Glucocorticoids for croup in children (Gates et al.), 2018"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Pediatrics",
+   "task": "Screening/Prevention",
+   "topic": "Live vaccines for household contacts of immunocompromised people",
+   "stem": "A 12-month-old girl is brought to the office for a health supervision visit. She is healthy, walks holding on to furniture and says 2 words. She received all recommended vaccines through her 6-month visit. Her 5-year-old brother is receiving maintenance chemotherapy for acute lymphoblastic leukemia, and her mother is 20 weeks pregnant; both live in the same home. The mother has heard that some vaccines due today contain live viruses and asks whether her daughter should wait. Temperature is 36.8°C (98.2°F), pulse is 120/min, and respirations are 28/min. Examination shows no abnormalities.",
+   "leadIn": "Which of the following is the most appropriate recommendation regarding measles-mumps-rubella (MMR) and varicella vaccination for this child?",
+   "choices": [
+    {
+     "text": "Delay both vaccines until after the mother gives birth",
+     "why": "Pregnancy of a household member is not a contraindication to giving MMR or varicella vaccine to a child."
+    },
+    {
+     "text": "Delay both vaccines until the brother completes chemotherapy",
+     "why": "Delay leaves the child, and therefore her brother, unprotected; MMR viruses are not transmitted from vaccinees, and varicella vaccine transmission is rare."
+    },
+    {
+     "text": "Check measles and varicella antibody titers before vaccinating",
+     "why": "Serologic testing before routine vaccination of a 12-month-old is unnecessary and only delays protection."
+    },
+    {
+     "text": "Give immune globulin to the brother instead of vaccinating her",
+     "why": "Immune globulin is postexposure prophylaxis for a susceptible immunocompromised person after an actual exposure, not a substitute for vaccinating contacts."
+    },
+    {
+     "text": "Give MMR now and delay varicella until chemotherapy ends",
+     "why": "Varicella vaccine is also recommended for household contacts; precautions apply only if a vaccine rash develops."
+    },
+    {
+     "text": "Give MMR and varicella vaccines at this visit",
+     "why": "Correct: household contacts of immunocompromised people and of pregnant women should receive MMR and varicella vaccines on schedule, which protects the vulnerable contacts."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Live vaccines are contraindicated in severely immunocompromised people and in pregnancy, but not in their healthy household contacts. ACIP specifically recommends that household contacts of immunocompromised people receive MMR and varicella vaccines, because the vaccinated child is the brother's most likely source of wild-type measles or varicella. Vaccine-strain measles, mumps and rubella viruses are not transmitted from vaccine recipients, and transmission of varicella vaccine virus is rare and occurs only if the vaccinee develops a rash. If a rash develops after varicella vaccination, the child should avoid contact with her brother until the lesions crust. The mother's pregnancy is likewise not a reason to delay her daughter's vaccines.",
+   "objective": "Give MMR and varicella vaccines on schedule to healthy household contacts of immunocompromised or pregnant people, separating the child from the immunocompromised contact only if a vaccine rash appears.",
+   "source": "CDC/ACIP, General Best Practice Guidelines for Immunization: Altered Immunocompetence, current revision; CDC Pink Book, Varicella and Measles chapters"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Imaging for suspected physical abuse in a toddler",
+   "stem": "A 13-month-old boy is brought to the emergency department by his father, who noticed bruises while bathing him. The father says the child rolled off a couch onto a carpeted floor 2 days ago. The boy pulls to stand and cruises but does not walk independently. He has no history of bleeding, and there is no family history of a bleeding disorder. Temperature is 36.9°C (98.4°F), pulse is 118/min, respirations are 26/min, and blood pressure is 92/58 mm Hg. He is alert and interactive. There are multiple bruises of different colors on the back, abdomen and buttocks and a loop-shaped bruise on the left thigh. There is no bruising or swelling of the head or face, the anterior fontanelle is soft and flat, and the neurologic examination shows no abnormalities. The abdomen is soft and nontender. Complete blood count, prothrombin time, partial thromboplastin time, von Willebrand panel, AST, ALT and lipase are within normal limits, and urinalysis shows no blood. The physician has filed a report with child protective services.",
+   "leadIn": "Which of the following is the most appropriate next step in evaluation?",
+   "choices": [
+    {
+     "text": "Radionuclide bone scan",
+     "why": "Bone scintigraphy is an adjunct when the skeletal survey is negative but suspicion remains; it misses some skull and metaphyseal fractures."
+    },
+    {
+     "text": "CT of the abdomen with contrast",
+     "why": "Abdominal CT is indicated when transaminases or lipase are elevated, there is hematuria or abdominal findings, none of which are present."
+    },
+    {
+     "text": "Ultrasonography of the abdomen",
+     "why": "Ultrasonography is not sensitive enough to exclude abdominal injury, and there is no laboratory or clinical sign of abdominal trauma."
+    },
+    {
+     "text": "Radiographs of the bruised areas only",
+     "why": "Occult fractures in abuse often occur away from visible bruises, so limited films are insufficient."
+    },
+    {
+     "text": "Single whole-body radiograph",
+     "why": "A single 'babygram' film has inadequate resolution and positioning and misses subtle fractures."
+    },
+    {
+     "text": "Skeletal survey",
+     "why": "Correct: a full radiographic skeletal survey is indicated for every child younger than 2 years with suspected physical abuse to detect occult fractures."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Multiple bruises of different ages on the torso and buttocks and a patterned (loop-shaped) bruise in a child who is not yet walking, with a history (a short fall onto carpet) that does not explain them, strongly suggest physical abuse. A bleeding disorder has been excluded with a normal blood count and coagulation studies, and normal AST, ALT, lipase and urinalysis argue against occult abdominal injury. The AAP and ACR recommend a complete skeletal survey for all children younger than 2 years with suspected physical abuse, because occult fractures (classic metaphyseal lesions, rib fractures) are common and often unsuspected; a follow-up survey about 2 weeks later increases yield. Neuroimaging is added for neurologic findings, head or facial injury, or very young infants, none of which apply here.",
+   "objective": "Obtain a full skeletal survey in every child younger than 2 years with suspected physical abuse, after excluding a bleeding disorder with appropriate laboratory tests.",
+   "source": "AAP Clinical Report, The Evaluation of Suspected Child Physical Abuse (Christian), Pediatrics, 2015; ACR Appropriateness Criteria, Suspected Physical Abuse—Child"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Pediatrics",
+   "task": "Diagnosis",
+   "topic": "Conjugated hyperbilirubinemia in a 5-week-old",
+   "stem": "A 5-week-old girl is brought to the office because her yellow skin has not faded. Her parents first noticed jaundice at 2 weeks of age. For the past 2 weeks her stools have been pale gray, and her urine has stained her diapers dark yellow. She was born at term and is exclusively breastfed, feeding well, and has gained weight appropriately. Temperature is 37.0°C (98.6°F), pulse is 145/min, and respirations are 40/min. She is alert and active, with jaundiced skin and scleral icterus. The liver edge is firm and palpable 3 cm below the right costal margin; no abdominal mass is felt. Total bilirubin is 7.8 mg/dL, and direct (conjugated) bilirubin is 5.4 mg/dL. ALT is mildly elevated, and gamma-glutamyl transferase is markedly elevated. Newborn screening results, including thyroid screening, were normal. Abdominal ultrasonography shows a small, irregular gallbladder, no dilation of the bile ducts, no cystic lesion and a triangular echogenic area at the porta hepatis.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Choledochal cyst",
+     "why": "A choledochal cyst also causes cholestasis but appears on ultrasonography as a cystic dilation of the bile duct, which is absent here."
+    },
+    {
+     "text": "Congenital hypothyroidism",
+     "why": "Hypothyroidism can prolong unconjugated jaundice, but thyroid newborn screening was normal and it does not cause acholic stools."
+    },
+    {
+     "text": "Breast milk jaundice",
+     "why": "Breast milk jaundice causes unconjugated hyperbilirubinemia with normal stools in a thriving infant."
+    },
+    {
+     "text": "Crigler-Najjar syndrome type I",
+     "why": "Crigler-Najjar syndrome causes severe unconjugated hyperbilirubinemia from absent UGT1A1 activity, with normal stool color."
+    },
+    {
+     "text": "Gilbert syndrome",
+     "why": "Gilbert syndrome causes mild unconjugated hyperbilirubinemia, usually recognized after puberty during fasting or illness."
+    },
+    {
+     "text": "Physiologic jaundice",
+     "why": "Physiologic jaundice is unconjugated, peaks in the first week and resolves by about 2 weeks in term infants."
+    },
+    {
+     "text": "Biliary atresia",
+     "why": "Correct: conjugated hyperbilirubinemia, acholic stools, a firm liver, an abnormal gallbladder and the triangular cord sign without ductal dilation indicate biliary atresia."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "Any infant still jaundiced at 2 to 3 weeks of age needs a fractionated bilirubin, and a direct (conjugated) bilirubin above 1.0 mg/dL is abnormal and requires urgent evaluation. This infant has conjugated hyperbilirubinemia, pale (acholic) stools, dark urine, a firm enlarged liver and a markedly elevated GGT, which indicate obstructive cholestasis. Ultrasonography shows a small irregular gallbladder, no ductal dilation or cyst (excluding a choledochal cyst) and the triangular cord sign, a fibrous remnant at the porta hepatis that is highly specific for biliary atresia. The diagnosis is confirmed by intraoperative cholangiography, and early referral matters because outcomes of the Kasai portoenterostomy are better when it is done early in infancy.",
+   "objective": "Recognize biliary atresia in an infant with persistent conjugated hyperbilirubinemia, acholic stools, hepatomegaly and an abnormal gallbladder with the triangular cord sign, and refer urgently.",
+   "source": "NASPGHAN/ESPGHAN, Guideline for the Evaluation of Cholestatic Jaundice in Infants (Fawaz et al.), Journal of Pediatric Gastroenterology and Nutrition, 2017"
+  }
+ ],
+ "article": {
+  "title": "Well-child care and vaccines: what Step 3 expects you to do at every visit",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Most well-child items look like routine visits: a healthy child, a parent with a question, and a hidden decision. The exam rewards you for doing three things every time: **screen** on the schedule, **vaccinate** without inventing contraindications, and **counsel** for the most common causes of harm at that age.\n\nThe AAP Bright Futures periodicity schedule sets the screening calendar. The high-yield anchors are:\n\n- **Developmental screening** with a validated tool at 9, 18 and 30 months, and **autism screening** at 18 and 24 months, with surveillance at every other visit.\n- **Maternal depression screening** at the 1-, 2-, 4- and 6-month visits.\n- **Hemoglobin** at 12 months, and **lead** testing at 12 and 24 months for children enrolled in Medicaid or with risk factors such as an older home.\n- **Fluoride varnish** in primary care from the eruption of the first tooth (USPSTF grade B).\n- **Depression screening** from age 12 years, a **lipid panel** once between 9 and 11 years and again between 17 and 21 years, and **HIV screening** at least once in adolescence.\n\nThe vignette often hides a problem inside the visit: a toddler drinking large amounts of cow's milk with pallor (iron deficiency), a parent declining vaccines, or a sibling on chemotherapy that makes a parent fear live vaccines."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "Use the same sequence at every visit.\n\n1. **Confirm the age and what is due**: screening tests from the periodicity schedule and vaccines from the current immunization schedule. Recommendations have changed in recent years and the AAP and CDC schedules have differed on some vaccines, so check the version your practice follows.\n2. **Review the vaccine record and catch up**. A delayed series is continued, never restarted, no matter how long the gap. Use the catch-up schedule's minimum ages and intervals.\n3. **Screen for true contraindications and precautions**. True contraindications are rare: a severe allergic reaction (anaphylaxis) to a previous dose or a vaccine component; for live vaccines, severe immunodeficiency or pregnancy; for pertussis-containing vaccines, encephalopathy within 7 days of a previous dose without another cause; for rotavirus, severe combined immunodeficiency or a history of intussusception.\n4. **Identify the precautions**: moderate or severe acute illness (with or without fever), and recent receipt of antibody-containing blood products before measles- or varicella-containing vaccines.\n5. **Discard false contraindications**: mild illness or low-grade fever, current antibiotics, prematurity (vaccinate by chronologic age), breastfeeding, a pregnant or immunocompromised household member, egg allergy, and a family history of adverse events.\n6. **Time live vaccines**: two injected live vaccines are given on the same day or at least 28 days apart. Inactivated vaccines can be given with anything at any interval.\n7. **Act on screening results** before the child leaves: for example, a low hemoglobin with microcytosis and a diet high in cow's milk calls for an iron trial and a recheck."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Vaccine hesitancy.** Listen to the specific concern, answer it with clear information, and recommend vaccines presumptively (\"Today she is due for...\"). If parents still decline, document the discussion, keep caring for the child, and revisit at every visit. Reporting to child protective services or dismissing the family is not the first response to hesitancy about routine vaccines.\n\n**Household contacts.** Healthy siblings of immunocompromised children, and children of pregnant mothers, should receive MMR, varicella and rotavirus vaccines on schedule; they are the vulnerable person's best protection. If a vaccine-associated varicella rash appears, the child avoids contact with the immunocompromised person until the lesions crust. Good hand hygiene with diapers after rotavirus vaccination is enough.\n\n**First MMR and varicella doses.** For the first dose at 12 to 47 months, separate MMR and varicella vaccines are preferred over combined MMRV because MMRV carries a higher risk of febrile seizures in that age group.\n\n**Iron deficiency at 12 months.** Classic setup: large volumes of cow's milk, picky eating, pallor and a microcytic anemia. Treat with oral iron, limit cow's milk, and recheck the hemoglobin in about 4 weeks; a rise of at least 1 g/dL confirms the diagnosis. Hemoglobin electrophoresis and transfusion are not the first steps in a stable child.\n\n**Anticipatory guidance** that Step 3 likes: back-to-sleep on a firm, empty, separate surface for infants; rear-facing car seats as long as the seat allows; water heater and poison safety; firearm storage (locked, unloaded, ammunition separate); and limited screen time for toddlers.\n\n**Epidemiology link.** Vaccine safety questions often hinge on study design. A parent's recollection that symptoms followed a vaccine is subject to **recall bias**, and passive reports to VAERS cannot establish causation because there is no denominator or comparison group. Observational studies that show vaccine \"benefit\" on outcomes a vaccine cannot affect (injuries, illness before the season) reveal **healthy-vaccinee confounding**."
+   }
+  ],
+  "traps": [
+   "A 15-day-old with fever who looks well still needs blood, urine and CSF studies, IV antibiotics and admission; appearance does not reassure in the first 3 weeks.",
+   "An interrupted vaccine series is continued from where it stopped, not restarted.",
+   "A sibling receiving chemotherapy or a pregnant mother is a reason to vaccinate the child, not to delay MMR or varicella.",
+   "Mild illness with low-grade fever, current antibiotics and egg allergy are not contraindications to vaccination.",
+   "Premature infants are vaccinated by chronologic age, not corrected age.",
+   "Two injected live vaccines not given on the same day must be separated by at least 28 days; otherwise repeat the second one.",
+   "Autism-specific screening is at 18 and 24 months; general developmental screening is at 9, 18 and 30 months.",
+   "For a stable toddler with iron deficiency anemia, treat with oral iron and dietary change, not transfusion or a hematology referral."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Vaccinate today?",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Cold with temperature 38.0°C",
+     "Yes",
+     "Mild illness is not a contraindication"
+    ],
+    [
+     "Anaphylaxis to a previous dose",
+     "No (that vaccine)",
+     "True contraindication"
+    ],
+    [
+     "Encephalopathy within 7 days of DTaP",
+     "No pertussis component",
+     "Give DT instead and continue other vaccines"
+    ],
+    [
+     "Sibling on chemotherapy",
+     "Yes, including MMR and varicella",
+     "Avoid contact only if a vaccine rash appears"
+    ],
+    [
+     "Child with severe combined immunodeficiency",
+     "No live vaccines",
+     "Includes rotavirus, MMR and varicella"
+    ],
+    [
+     "History of intussusception",
+     "No rotavirus",
+     "Other vaccines as scheduled"
+    ],
+    [
+     "Recent IVIG or blood transfusion",
+     "Defer MMR and varicella",
+     "Antibody blunts live-vaccine response; inactivated vaccines can proceed"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 4-month-old missed her 2-month vaccines and arrives 10 weeks late with a runny nose and a temperature of 37.9°C. What do you do?",
+    "a": "Give the first doses of the due vaccines today and continue the series; mild illness is not a contraindication and series are never restarted."
+   },
+   {
+    "q": "A 12-month-old's mother is pregnant and his grandmother, who lives with them, takes high-dose prednisone. The mother asks to postpone MMR. What do you recommend?",
+    "a": "Give MMR (and varicella) today, because healthy household contacts should be vaccinated to protect pregnant and immunocompromised family members."
+   },
+   {
+    "q": "A 12-month-old drinks large amounts of whole milk daily and has hemoglobin 9.0 g/dL with a low MCV. What is the next step?",
+    "a": "Start oral iron, reduce cow's milk intake and recheck hemoglobin in about 4 weeks; a rise of at least 1 g/dL confirms iron deficiency."
+   }
+  ],
+  "guidelines": [
+   "AAP Bright Futures/AAP Recommendations for Preventive Pediatric Health Care (Periodicity Schedule), current edition",
+   "CDC/ACIP, General Best Practice Guidelines for Immunization, current revision",
+   "AAP and CDC Child and Adolescent Immunization Schedules, current editions",
+   "USPSTF, Prevention of Dental Caries in Children Younger Than 5 Years: Screening and Interventions, 2021",
+   "AAP Clinical Report, Diagnosis and Prevention of Iron Deficiency and Iron-Deficiency Anemia in Infants and Young Children (Baker and Greer), Pediatrics, 2010",
+   "AAP Clinical Report, Countering Vaccine Hesitancy (Edwards and Hackell), Pediatrics, 2016",
+   "CDC, Use of Combination Measles, Mumps, Rubella, and Varicella Vaccine: ACIP recommendations, MMWR, 2010"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Health supervision visit for a 12-month-old girl",
+  "patient": {
+   "age": 1,
+   "sex": "F"
+  },
+  "setting": "Office",
+  "startClock": "09:00",
+  "chiefComplaint": "12-month well-child visit; mother says she is a picky eater",
+  "history": "A 12-month-old girl is brought by her mother for a scheduled health supervision visit. The mother has no major concerns but says her daughter is a picky eater who refuses most meats and vegetables. Since about 10 months of age she has been drinking whole cow's milk from a bottle, roughly 6 to 7 bottles a day, including bottles at naps and overnight. She has seemed a little more tired and fussy over the past month. No fever, cough, vomiting, diarrhea, black or bloody stools, or bruising. Birth history: born at 39 weeks by vaginal delivery, birth weight 3.3 kg, normal newborn course and normal newborn screening. Development: pulls to stand, cruises, has a pincer grasp, says 'mama' and 'dada' specifically, waves bye-bye. Immunizations: all recommended vaccines received through the 6-month visit; none since. No influenza vaccine this season. Medications: none. Allergies: none known. Social history: lives with her mother, father and 4-year-old brother in a rented house built in the 1940s that has peeling paint on the window sills; the family moved there 3 months ago. Family is enrolled in Medicaid. No smokers at home. Uses a forward-facing car seat since last month. Family history: no anemia, thalassemia or bleeding disorders; parents are of Northern European ancestry.",
+  "exam": {
+   "General": "Alert, interactive, mildly pale toddler in no distress. Weight 9.6 kg (about 60th percentile), length about 50th percentile, head circumference about 50th percentile; growth parallels prior curves.",
+   "HEENT": "Mildly pale conjunctivae. Anterior fontanelle small, soft and flat. Red reflex present bilaterally; no strabismus on cover test. Tympanic membranes normal. Six erupted primary teeth without visible caries or white spot lesions.",
+   "Neck": "Supple, no lymphadenopathy.",
+   "Chest/Lungs": "Clear to auscultation bilaterally, no retractions.",
+   "Cardiac": "Regular rhythm; soft grade 1/6 systolic ejection murmur at the left sternal border; normal femoral pulses; capillary refill under 2 seconds.",
+   "Abdomen": "Soft, nontender, no hepatosplenomegaly, no masses.",
+   "Extremities": "Warm, well perfused, full range of motion of hips; no bruising.",
+   "Neuro": "Normal tone and strength; pulls to stand and cruises; pincer grasp present.",
+   "Skin": "Mild pallor of skin and palmar creases; no petechiae, bruises or rashes.",
+   "Genitourinary/Pelvic": "Normal external female genitalia.",
+   "Rectal": "Deferred; normal-appearing anus.",
+   "Psychiatric": "Appropriate stranger awareness; consoles easily with mother."
+  },
+  "trueDiagnosis": "Iron deficiency anemia due to excessive cow's milk intake in a 12-month-old due for routine screening and vaccines",
+  "states": {
+   "baseline": {
+    "label": "Well visit, mild anemia",
+    "status": "She is playing on the exam table and seems comfortable.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 128,
+     "sbp": 92,
+     "dbp": 56,
+     "rr": 28,
+     "temp": 36.8,
+     "spo2": 99
+    }
+   },
+   "improved": {
+    "label": "Anemia responding",
+    "status": "Mom says she is more energetic, eating more solids and drinking less milk.",
+    "terminal": false,
+    "exam": {
+     "General": "Active, playful toddler; color improved.",
+     "HEENT": "Pink conjunctivae.",
+     "Skin": "No pallor."
+    },
+    "vitals": {
+     "hr": 118,
+     "sbp": 94,
+     "dbp": 58,
+     "rr": 26,
+     "temp": 36.7,
+     "spo2": 99
+    }
+   },
+   "worse": {
+    "label": "Worsening anemia",
+    "status": "Mom says she is pale, sleeping more and very irritable; she still drinks many bottles of milk.",
+    "terminal": false,
+    "exam": {
+     "General": "Pale, irritable but consolable toddler.",
+     "HEENT": "Pale conjunctivae.",
+     "Cardiac": "Regular tachycardia; grade 2/6 systolic flow murmur.",
+     "Skin": "Marked pallor."
+    },
+    "vitals": {
+     "hr": 142,
+     "sbp": 90,
+     "dbp": 54,
+     "rr": 30,
+     "temp": 36.8,
+     "spo2": 99
+    }
+   },
+   "severe": {
+    "label": "Severe symptomatic anemia",
+    "status": "Mom brought her in because she is listless, breathing fast and not interested in playing.",
+    "terminal": false,
+    "exam": {
+     "General": "Listless, very pale toddler.",
+     "HEENT": "Very pale conjunctivae.",
+     "Cardiac": "Tachycardia; grade 2/6 systolic flow murmur; gallop rhythm.",
+     "Abdomen": "Liver edge 2 cm below the right costal margin.",
+     "Skin": "Marked pallor."
+    },
+    "vitals": {
+     "hr": 168,
+     "sbp": 86,
+     "dbp": 50,
+     "rr": 38,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 43200,
+    "unless": [
+     "ferrous_sulfate"
+    ],
+    "toState": "worse",
+    "message": "Mom calls at the 4-week mark: her daughter is paler, sleeping more and very irritable."
+   },
+   {
+    "atMin": 86400,
+    "unless": [
+     "ferrous_sulfate"
+    ],
+    "toState": "severe",
+    "message": "The child is brought in listless, very pale and breathing fast."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ferrous_sulfate"
+    ],
+    "delayMin": 40320,
+    "toState": "improved",
+    "message": "At the 4-week follow-up, the child is more active and the mother reports she is drinking less milk and eating more solids."
+   }
+  ],
+  "orders": [
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Hemoglobin 9.2 g/dL, hematocrit 28%, MCV 64 fL, RDW 17.8% (high), WBC 9,800/mm3 with normal differential, platelets 455,000/mm3. Smear: microcytic, hypochromic red cells with anisocytosis; no target cells or basophilic stippling.",
+    "stateResults": {
+     "improved": "Hemoglobin 10.8 g/dL, MCV 69 fL, RDW 16.5%, WBC 9,200/mm3, platelets 380,000/mm3.",
+     "worse": "Hemoglobin 8.0 g/dL, MCV 61 fL, RDW 19.0%, WBC 9,600/mm3, platelets 470,000/mm3.",
+     "severe": "Hemoglobin 5.8 g/dL, MCV 57 fL, RDW 20.5%, WBC 10,100/mm3, platelets 490,000/mm3."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "lead_level",
+    "name": "Blood lead level (venous)",
+    "aliases": [
+     "lead",
+     "blood lead",
+     "lead level",
+     "pb level",
+     "lead screen"
+    ],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Venous blood lead level 2 µg/dL (below the CDC blood lead reference value of 3.5 µg/dL).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iron_studies",
+    "name": "Iron studies (iron, TIBC, ferritin)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Ferritin 5 ng/mL (low), serum iron 20 µg/dL (low), total iron-binding capacity 460 µg/dL (high), transferrin saturation 4% (low).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "retic",
+    "name": "Reticulocyte count",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Reticulocyte count 0.8% (inappropriately low for the degree of anemia).",
+    "stateResults": {
+     "improved": "Reticulocyte count 1.5%."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "crp",
+    "name": "C-reactive protein",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "C-reactive protein 0.2 mg/dL (normal).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "stool_occult",
+    "name": "Stool guaiac (fecal occult blood)",
+    "aliases": [
+     "stool guaiac",
+     "fecal occult blood",
+     "guaiac",
+     "hemoccult",
+     "fobt"
+    ],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Negative for occult blood.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "hb_electrophoresis",
+    "name": "Hemoglobin electrophoresis",
+    "aliases": [
+     "hemoglobin electrophoresis",
+     "hb electrophoresis",
+     "thalassemia screen"
+    ],
+    "category": "lab",
+    "delayMin": 4320,
+    "result": "Hemoglobin A 97.6%, A2 2.4%, F under 1%; no variant hemoglobins.",
+    "class": "unnecessary",
+    "why": "With a dietary history pointing to iron deficiency, a therapeutic iron trial comes first; electrophoresis is for anemia that does not respond."
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "TSH 2.1 µU/mL (normal).",
+    "class": "unnecessary",
+    "why": "There are no signs of hypothyroidism, growth is normal and newborn screening was normal."
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Sodium 138 mEq/L, potassium 4.4 mEq/L, chloride 104 mEq/L, bicarbonate 22 mEq/L, BUN 8 mg/dL, creatinine 0.3 mg/dL, glucose 88 mg/dL, calcium 9.8 mg/dL, albumin 4.2 g/dL, AST 34 U/L, ALT 22 U/L, total bilirubin 0.3 mg/dL.",
+    "class": "unnecessary",
+    "why": "A metabolic panel adds nothing to the evaluation of a well toddler with microcytic anemia."
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Clear yellow urine; specific gravity 1.010; negative for blood, protein, leukocyte esterase and nitrites.",
+    "class": "unnecessary",
+    "why": "Routine urinalysis is not part of the 12-month visit and is not indicated by symptoms."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Normal heart size and clear lungs.",
+    "class": "unnecessary",
+    "why": "A soft flow murmur with anemia in a well child does not require chest radiography."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 1440,
+    "result": "Structurally normal heart with normal function.",
+    "stateResults": {
+     "severe": "Structurally normal heart; mildly dilated left ventricle with hyperdynamic function consistent with high-output state."
+    },
+    "class": "unnecessary",
+    "why": "A soft systolic flow murmur in an anemic, otherwise well child is expected and does not need echocardiography."
+   },
+   {
+    "key": "mmr_vax",
+    "name": "MMR vaccine",
+    "aliases": [
+     "mmr",
+     "measles mumps rubella vaccine",
+     "measles vaccine"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "MMR vaccine given subcutaneously; no immediate reaction.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "varicella_vax",
+    "name": "Varicella vaccine",
+    "aliases": [
+     "varicella",
+     "varivax",
+     "chickenpox vaccine"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Varicella vaccine given subcutaneously; no immediate reaction.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "mmrv_vax",
+    "name": "MMRV vaccine (combined)",
+    "aliases": [
+     "mmrv",
+     "proquad",
+     "measles mumps rubella varicella vaccine"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "MMRV vaccine given; no immediate reaction.",
+    "class": "unnecessary",
+    "why": "For the first dose at 12 to 47 months, separate MMR and varicella vaccines are preferred because combined MMRV carries a higher risk of febrile seizures."
+   },
+   {
+    "key": "hepa_vax",
+    "name": "Hepatitis A vaccine",
+    "aliases": [
+     "hep a vaccine",
+     "hepatitis a vaccine",
+     "havrix",
+     "vaqta"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Hepatitis A vaccine given intramuscularly; no immediate reaction.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pcv_vax",
+    "name": "Pneumococcal conjugate vaccine",
+    "aliases": [
+     "pcv",
+     "pcv15",
+     "pcv20",
+     "prevnar",
+     "pneumococcal conjugate"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Pneumococcal conjugate vaccine booster given intramuscularly; no immediate reaction.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hib_vax",
+    "name": "Hib vaccine",
+    "aliases": [
+     "hib",
+     "haemophilus influenzae type b vaccine"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Hib booster given intramuscularly; no immediate reaction.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Inactivated influenza vaccine given intramuscularly; no immediate reaction.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen given orally.",
+    "class": "unnecessary",
+    "why": "Routine antipyretic prophylaxis before vaccination is not recommended and may blunt the antibody response; treat fever or pain only if it occurs."
+   },
+   {
+    "key": "ferrous_sulfate",
+    "name": "Oral iron (ferrous sulfate drops)",
+    "aliases": [
+     "iron",
+     "oral iron",
+     "ferrous sulfate",
+     "iron drops",
+     "iron supplement",
+     "fer-in-sol"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Oral ferrous sulfate drops prescribed at about 3 mg/kg/day of elemental iron, given between meals; mother taught dosing and told stools may darken.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "fluoride_varnish",
+    "name": "Fluoride varnish application",
+    "aliases": [
+     "fluoride varnish",
+     "fluoride",
+     "varnish",
+     "apply fluoride"
+    ],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Fluoride varnish applied to all erupted primary teeth; tolerated well.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "dev_screen",
+    "name": "Developmental surveillance",
+    "aliases": [
+     "developmental screen",
+     "developmental surveillance",
+     "milestones",
+     "asq",
+     "development"
+    ],
+    "category": "other",
+    "delayMin": 15,
+    "result": "Milestones appropriate for 12 months: pulls to stand, cruises, pincer grasp, waves, says 'mama' and 'dada' specifically, responds to name. No parental concerns.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "vision_screen",
+    "name": "Vision assessment (red reflex and cover test)",
+    "aliases": [
+     "vision screen",
+     "vision",
+     "red reflex"
+    ],
+    "category": "other",
+    "delayMin": 10,
+    "result": "Red reflexes present and symmetric; no strabismus.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "transfusion",
+    "name": "Transfuse packed red blood cells",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 240,
+    "result": "Packed red blood cells transfused.",
+    "class": "harmful",
+    "why": "A hemodynamically stable child with chronic iron deficiency anemia needs oral iron, not transfusion, which carries infectious, immunologic and volume risks."
+   },
+   {
+    "key": "succimer",
+    "name": "Succimer (chelation therapy)",
+    "aliases": [
+     "succimer",
+     "chelation",
+     "dmsa",
+     "chemet",
+     "edta"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Oral succimer started.",
+    "class": "harmful",
+    "why": "Chelation is reserved for markedly elevated blood lead levels; this child's lead level is below the reference value, so chelation only adds toxicity."
+   },
+   {
+    "key": "iron_iv",
+    "name": "Intravenous iron",
+    "aliases": [
+     "iv iron",
+     "iron sucrose",
+     "ferric carboxymaltose",
+     "parenteral iron"
+    ],
+    "category": "med",
+    "delayMin": 120,
+    "result": "Intravenous iron infused.",
+    "class": "unnecessary",
+    "why": "Parenteral iron is for intolerance or malabsorption of oral iron; oral iron is effective and safer as first-line therapy."
+   },
+   {
+    "key": "consult_hematology",
+    "name": "Pediatric hematology consultation",
+    "aliases": [
+     "hematology consult",
+     "heme consult",
+     "consult hematology"
+    ],
+    "category": "consult",
+    "delayMin": 10080,
+    "result": "Hematology agrees with a trial of oral iron and dietary changes; recommends rechecking hemoglobin in 4 weeks.",
+    "class": "unnecessary",
+    "why": "Uncomplicated nutritional iron deficiency is managed in primary care; refer only if anemia fails to respond to iron."
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 1440,
+    "result": "Social worker confirms WIC enrollment and connects the family with the local health department about lead-safe housing.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled to limit cow's milk to about 16 to 24 oz per day, serve it in a cup, stop bottles in bed, and offer iron-rich foods (meats, beans, iron-fortified cereals) with vitamin C-containing foods.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "counsel_car_seat",
+    "name": "Counsel: car seat safety",
+    "aliases": [
+     "car seat",
+     "car seat counseling",
+     "rear facing",
+     "car safety"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to return to a rear-facing car seat and keep her rear-facing as long as the seat's height and weight limits allow.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_home_safety",
+    "name": "Counsel: home safety (poisoning, burns, drowning, lead hazards)",
+    "aliases": [
+     "home safety",
+     "poison prevention",
+     "childproofing",
+     "injury prevention",
+     "lead safety"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled about locking up medicines and cleaners, poison control number, water heater temperature, constant supervision near water, and wet-cleaning peeling paint dust while asking the landlord to repair it.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Mother told to return in 4 weeks for a hemoglobin recheck and sooner for fever after vaccines lasting more than 2 days, lethargy, pallor that worsens or fast breathing.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Hemoglobin screening (CBC)",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Hemoglobin screening is due at 12 months, and this child has pallor and heavy cow's milk intake."
+   },
+   {
+    "keys": [
+     "lead_level"
+    ],
+    "label": "Blood lead test",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Lead testing is required at 12 months for Medicaid-enrolled children, and she lives in an older home with peeling paint."
+   },
+   {
+    "keys": [
+     "mmr_vax",
+     "mmrv_vax"
+    ],
+    "label": "MMR vaccine",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "The first MMR dose is due at 12 to 15 months."
+   },
+   {
+    "keys": [
+     "varicella_vax",
+     "mmrv_vax"
+    ],
+    "label": "Varicella vaccine",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "The first varicella dose is due at 12 to 15 months."
+   },
+   {
+    "keys": [
+     "ferrous_sulfate"
+    ],
+    "label": "Start oral iron",
+    "deadlineMin": 1440,
+    "points": 15,
+    "why": "Microcytic anemia with a diet high in cow's milk is treated with an oral iron trial."
+   },
+   {
+    "keys": [
+     "fluoride_varnish"
+    ],
+    "label": "Fluoride varnish",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "USPSTF recommends that primary care clinicians apply fluoride varnish to the primary teeth of all children from tooth eruption."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "transfusion"
+    ],
+    "penalty": 15,
+    "why": "Transfusion is not indicated for stable chronic iron deficiency anemia."
+   },
+   {
+    "keys": [
+     "succimer"
+    ],
+    "penalty": 15,
+    "why": "Chelation is toxic and not indicated with a blood lead level below the reference value."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_diet"
+    ],
+    "label": "Limit cow's milk and add iron-rich foods",
+    "points": 10,
+    "why": "Excess cow's milk displaces iron-rich foods and is the cause of her iron deficiency."
+   },
+   {
+    "keys": [
+     "counsel_car_seat"
+    ],
+    "label": "Rear-facing car seat",
+    "points": 5,
+    "why": "Toddlers should ride rear-facing as long as the seat allows; she was switched forward-facing too early."
+   },
+   {
+    "keys": [
+     "counsel_home_safety"
+    ],
+    "label": "Home safety and lead hazards",
+    "points": 5,
+    "why": "Poisonings, burns and drownings are leading injury risks at this age, and the home has peeling paint."
+   }
+  ],
+  "disposition": {
+   "location": "Home",
+   "byMin": 180,
+   "points": 10,
+   "why": "She is well and stable and can be managed as an outpatient with a hemoglobin recheck in about 4 weeks."
+  },
+  "idealManagement": [
+   "Take a diet history (cow's milk volume, bottle use, solids) and a lead exposure history (home age, peeling paint, Medicaid status) at the start of the visit.",
+   "Order a CBC (hemoglobin screening) and a venous blood lead level during the visit.",
+   "Give the first doses of MMR and varicella vaccines as separate injections, plus other vaccines due (hepatitis A, PCV and Hib boosters, seasonal influenza).",
+   "Apply fluoride varnish to the erupted teeth.",
+   "When the CBC shows microcytic anemia, start oral iron (about 3 mg/kg/day of elemental iron) the same day; optional iron studies support the diagnosis.",
+   "Counsel to limit cow's milk to 16 to 24 oz per day from a cup, wean bottles and add iron-rich foods.",
+   "Give anticipatory guidance: rear-facing car seat, poison and burn prevention, water safety, lead-safe cleaning.",
+   "Send home and recheck hemoglobin in about 4 weeks; a rise of at least 1 g/dL confirms iron deficiency, then continue iron for about 2 more months to replete stores.",
+   "Avoid transfusion, chelation, hemoglobin electrophoresis and hematology referral unless the anemia fails to respond."
+  ],
+  "maxSimMin": 100800
+ }
+}

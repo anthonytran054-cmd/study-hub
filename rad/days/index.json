@@ -141,5 +141,22 @@
    "Build a segmentation reference standard from multiple expert readers and use inter-observer agreement as a realistic ceiling for model performance.",
    "Explain that nnU-Net is a self-configuring U-Net framework that adapts preprocessing, architecture and training to each dataset."
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "themeId": "calib",
+  "themeName": "Calibration, uncertainty and explainability",
+  "anchor": "what a model's probability means and when to trust it",
+  "level": "ms4",
+  "objectives": [
+   "Calculate the Brier score as the mean squared difference between predicted probabilities and 0/1 outcomes.",
+   "Calculate expected calibration error as the scan-weighted average of absolute gaps between mean predicted probability and observed frequency in each bin.",
+   "Read a reliability diagram to convert a model score into an observed frequency and recognize overconfidence when the curve lies below the diagonal.",
+   "Recognize that a saliency map highlighting a treatment device suggests shortcut learning, and test performance in the subgroup without the device.",
+   "Explain that temperature scaling adjusts probabilities without changing the ranking of cases, so it changes calibration but not AUC.",
+   "Recognize that a prevalence shift can leave AUC intact but miscalibrate probabilities, and fix it by recalibrating on local labeled data.",
+   "Explain that a model's output confidence does not detect out-of-distribution inputs and that deployments need separate input checks.",
+   "Calculate net benefit as TP/N − FP/N × pt/(1 − pt) and compare it with the treat-all and treat-none strategies."
+  ]
  }
 ]

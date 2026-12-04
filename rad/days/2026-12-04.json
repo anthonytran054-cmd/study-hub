@@ -1,0 +1,556 @@
+{
+ "kind": "day",
+ "date": "2026-12-04",
+ "theme": {
+  "id": "calib",
+  "name": "Calibration, uncertainty and explainability",
+  "short": "Calibration"
+ },
+ "anchor": "what a model's probability means and when to trust it",
+ "source": "daily",
+ "createdAt": 1796364960485,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Brier score",
+   "stem": "Your radiology department is piloting an AI tool that reads noncontrast head CT scans and displays a 'probability of intracranial hemorrhage' between 0 and 1. A quality team checks four scans against the final neuroradiology reads (1 = hemorrhage present, 0 = absent). Scan 1: model output 0.9, hemorrhage present. Scan 2: model output 0.2, hemorrhage absent. Scan 3: model output 0.6, hemorrhage absent. Scan 4: model output 0.3, hemorrhage present. The Brier score is the average, across scans, of the squared difference between the predicted probability and the actual outcome (0 or 1); lower is better.",
+   "figure": null,
+   "leadIn": "What is the Brier score for these four scans?",
+   "choices": [
+    {
+     "text": "0.900",
+     "why": "This is the sum of the squared errors without dividing by the number of scans."
+    },
+    {
+     "text": "0.775",
+     "why": "This is 1 minus the Brier score; the Brier score itself is an error, so lower is better."
+    },
+    {
+     "text": "0.500",
+     "why": "This is the accuracy at a 0.5 cutoff (scans 1 and 2 correct, 3 and 4 wrong), which ignores how far each probability was from the truth."
+    },
+    {
+     "text": "0.225",
+     "why": "Correct: squared errors are 0.01, 0.04, 0.36 and 0.49; their sum of 0.90 divided by 4 is 0.225."
+    },
+    {
+     "text": "0.400",
+     "why": "This is the mean absolute error (0.1 + 0.2 + 0.6 + 0.7 = 1.6, divided by 4); the Brier score squares each error."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "For each scan, subtract the outcome from the predicted probability and square it: scan 1 (0.9 − 1)² = 0.01; scan 2 (0.2 − 0)² = 0.04; scan 3 (0.6 − 0)² = 0.36; scan 4 (0.3 − 1)² = 0.49. The sum is 0.90, and the mean over 4 scans is 0.225. The Brier score rewards probabilities that are both well ranked and well calibrated: confident wrong answers (scan 4) cost the most because the error is squared. A perfect model scores 0; always predicting 0.5 scores 0.25 regardless of the outcomes.",
+   "objective": "Calculate the Brier score as the mean squared difference between predicted probabilities and 0/1 outcomes.",
+   "source": "Brier GW. Verification of forecasts expressed in terms of probability. Monthly Weather Review, 1950",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Expected calibration error",
+   "stem": "An AI project team evaluates a lung nodule malignancy model on 100 chest CT scans with known biopsy or follow-up outcomes. To check calibration, they sort the scans into two bins by the model's predicted probability of malignancy and compare, in each bin, the average predicted probability with the fraction of nodules that were actually malignant, as shown in the table. Expected calibration error (ECE) is the average gap between predicted and observed values across bins, with each bin weighted by its share of the scans.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Predicted probability bin",
+     "Number of scans",
+     "Mean predicted probability",
+     "Observed fraction malignant"
+    ],
+    "rows": [
+     [
+      "0.0 to 0.5",
+      "60",
+      "0.20",
+      "0.30"
+     ],
+     [
+      "0.5 to 1.0",
+      "40",
+      "0.80",
+      "0.60"
+     ]
+    ],
+    "caption": "Calibration of a nodule malignancy model on 100 CT scans, grouped into two probability bins."
+   },
+   "leadIn": "What is the expected calibration error of this model?",
+   "choices": [
+    {
+     "text": "0.20",
+     "why": "This is the largest single-bin gap, called the maximum calibration error, not the expected calibration error."
+    },
+    {
+     "text": "0.15",
+     "why": "This is the unweighted average of the two gaps (0.10 and 0.20); ECE weights each bin by its number of scans."
+    },
+    {
+     "text": "0.02",
+     "why": "This comes from using signed differences, so under- and overprediction cancel; ECE uses absolute gaps."
+    },
+    {
+     "text": "0.14",
+     "why": "Correct: (60/100 × |0.20 − 0.30|) + (40/100 × |0.80 − 0.60|) = 0.06 + 0.08 = 0.14."
+    },
+    {
+     "text": "0.30",
+     "why": "This is the sum of the two gaps without weighting or averaging."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "In the low bin the model predicted 0.20 on average but 0.30 of the nodules were malignant, a gap of 0.10 across 60 of 100 scans: 0.6 × 0.10 = 0.06. In the high bin the model predicted 0.80 but only 0.60 were malignant, a gap of 0.20 across 40 of 100 scans: 0.4 × 0.20 = 0.08. ECE = 0.06 + 0.08 = 0.14. The pattern also shows that the model underestimates risk at low scores and overestimates it at high scores. ECE depends on how many bins are used, so reports should state the binning.",
+   "objective": "Calculate expected calibration error as the scan-weighted average of absolute gaps between mean predicted probability and observed frequency in each bin.",
+   "source": "Naeini MP, Cooper GF, Hauskrecht M. Obtaining well calibrated probabilities using Bayesian binning. AAAI, 2015; Guo C et al. On calibration of modern neural networks. ICML, 2017",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Reading a reliability diagram",
+   "stem": "On your radiology elective, the AI committee reviews a validation report for a tool that flags pneumothorax (air between the lung and the chest wall) on chest radiographs and shows a 'pneumothorax probability' next to each study in PACS. The report includes the reliability diagram shown: validation radiographs are grouped by the model's predicted probability, and for each group the fraction that truly had a pneumothorax on the final radiologist read is plotted. The diagonal line shows perfect calibration. A radiograph from the emergency department this morning received a score of 0.7.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Mean predicted probability",
+    "yLabel": "Observed fraction with pneumothorax",
+    "series": [
+     {
+      "label": "Perfect calibration",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "label": "AI model",
+      "points": [
+       [
+        0.1,
+        0.08
+       ],
+       [
+        0.3,
+        0.25
+       ],
+       [
+        0.5,
+        0.38
+       ],
+       [
+        0.7,
+        0.5
+       ],
+       [
+        0.9,
+        0.62
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.7,
+      "y": 0.5,
+      "label": "score 0.7"
+     }
+    ],
+    "caption": "Reliability diagram for a pneumothorax model on a validation set; the model curve falls below the diagonal as scores rise."
+   },
+   "leadIn": "Based on the figure, which statement about radiographs scored 0.7 is best supported?",
+   "choices": [
+    {
+     "text": "The model is underconfident at scores above 0.5 in the diagram",
+     "why": "Points below the diagonal mean the observed rate is lower than predicted, which is overconfidence."
+    },
+    {
+     "text": "The model's sensitivity at a 0.7 cutoff is about 70 percent",
+     "why": "Sensitivity is the fraction of all positive cases above a cutoff, which a reliability diagram does not show."
+    },
+    {
+     "text": "About 70 percent of these patients have a large pneumothorax",
+     "why": "The score does not estimate pneumothorax size, and the observed rate at this score is about 50 percent."
+    },
+    {
+     "text": "About 70 percent of radiographs scored 0.7 truly have a pneumothorax",
+     "why": "This would be true only for a perfectly calibrated model; the curve lies below the diagonal at 0.7."
+    },
+    {
+     "text": "About 50 percent of radiographs scored 0.7 have a pneumothorax",
+     "why": "Correct: reading the model curve at a predicted 0.7 gives an observed fraction of 0.5."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A reliability (calibration) diagram compares what the model predicted with what actually happened. At x = 0.7 the model curve is at y = 0.5, so among validation radiographs scored about 0.7, roughly half truly had a pneumothorax. Because the curve falls further below the diagonal as scores rise (0.9 predicted, about 0.62 observed), the model is overconfident at higher scores. The model may still rank radiographs well, but its displayed numbers should not be read as literal probabilities unless it is recalibrated, and the diagram applies only to patient populations similar to the validation set.",
+   "objective": "Read a reliability diagram to convert a model score into an observed frequency and recognize overconfidence when the curve lies below the diagonal.",
+   "source": "Van Calster B et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine, 2019",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Saliency maps and shortcut learning",
+   "stem": "An AI project team tests a pneumothorax classifier on 1,000 chest radiographs from their hospital and finds a high area under the ROC curve. To see what the model 'looks at,' they generate Grad-CAM heat maps, a saliency method that colors the image regions that most influenced the model's output. In most true-positive radiographs, the hottest region is a chest tube (a drain placed through the chest wall to treat pneumothorax), not the edge of the collapsed lung. Chart review shows that most positive radiographs in the test set were taken after a chest tube had already been placed.",
+   "figure": null,
+   "leadIn": "Which conclusion is best supported by these findings?",
+   "choices": [
+    {
+     "text": "The model may be relying on chest tubes instead of lung findings",
+     "why": "Correct: the heat maps and the case mix suggest a shortcut, so performance may drop on untreated pneumothoraces, which matter most."
+    },
+    {
+     "text": "The model has accurately localized the edge of each collapsed lung",
+     "why": "The heat maps highlight the tube, not the pleural line, so they do not support accurate localization."
+    },
+    {
+     "text": "The model must be well calibrated because its AUC is high",
+     "why": "AUC measures ranking, not calibration; a model can rank well and still give misleading probabilities."
+    },
+    {
+     "text": "The heat maps prove that the model's reasoning is clinically valid",
+     "why": "Saliency maps are approximate and cannot prove reasoning; here they raise, rather than resolve, concern."
+    },
+    {
+     "text": "The high AUC shows that the model will work well in triage",
+     "why": "The AUC was measured mostly on treated cases; it may not hold for the untreated pneumothoraces that triage aims to find."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Two clues point to shortcut learning: the saliency maps concentrate on chest tubes, and most positive test radiographs already had a tube. A model can reach a high AUC by detecting the treatment device rather than the disease. The clinically important group, untreated pneumothoraces in which a tube has not yet been placed, may be detected much less well. The appropriate next step is to evaluate performance separately in radiographs without chest tubes (stratified testing). Saliency maps are useful for raising such questions, but they are imprecise and should not be treated as proof that a model is right or wrong.",
+   "objective": "Recognize that a saliency map highlighting a treatment device suggests shortcut learning, and test performance in the subgroup without the device.",
+   "source": "Oakden-Rayner L et al. Hidden stratification causes clinically meaningful failures in machine learning for medical imaging. ACM CHIL, 2020; Selvaraju RR et al. Grad-CAM. ICCV, 2017",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Temperature scaling",
+   "stem": "A team finds that its fracture-detection model for wrist radiographs is overconfident: scans scored 0.95 are fractured far less often than 95% of the time. They apply temperature scaling, which divides the model's raw output score (the logit, the number before it is converted to a probability) by a single constant T, chosen on a separate validation set, before converting it to a probability. The fitted value is T = 2, which pulls extreme probabilities toward 0.5. The model's weights are not retrained.",
+   "figure": null,
+   "leadIn": "Which of the following performance measures will be unchanged by this temperature scaling?",
+   "choices": [
+    {
+     "text": "Brier score",
+     "why": "The Brier score depends on the probability values themselves, so it changes (usually improving) after recalibration."
+    },
+    {
+     "text": "Expected calibration error",
+     "why": "Reducing the calibration gap is the purpose of temperature scaling, so ECE changes."
+    },
+    {
+     "text": "Area under the ROC curve",
+     "why": "Correct: dividing every logit by the same positive number preserves the ranking of scans, and AUC depends only on ranking."
+    },
+    {
+     "text": "Negative log-likelihood",
+     "why": "T is chosen to minimize negative log-likelihood on validation data, so this measure changes."
+    },
+    {
+     "text": "The probability shown for each radiograph",
+     "why": "Each displayed probability moves toward 0.5, which is the point of the method."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Temperature scaling applies the same monotonic transformation to every scan: a larger logit stays larger after division by T = 2. Because the order of the scans by score is unchanged, any measure that depends only on ranking, such as the area under the ROC curve, is unchanged, and for a binary model a 0.5 cutoff still classifies the same scans as positive. The probability values change, so calibration measures (ECE, Brier score, negative log-likelihood) change. This is why calibration and discrimination are reported separately.",
+   "objective": "Explain that temperature scaling adjusts probabilities without changing the ranking of cases, so it changes calibration but not AUC.",
+   "source": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On calibration of modern neural networks. ICML, 2017",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Recalibrating after a prevalence shift",
+   "stem": "Your hospital licenses an AI tool that reads CT pulmonary angiograms (CT scans with contrast timed to fill the lung arteries) and displays a 'PE probability.' According to the vendor, it was developed on data in which about 30% of scans showed pulmonary embolism (PE); at your hospital about 10% do. Residents have started treating scores above 0.5 as 'probably PE.' A quality review of 500 local scans with final radiologist reads finds that the model ranks positive scans above negative ones about as well as the vendor reported, but among scans scored 0.6 to 0.7 only about 25% had PE.",
+   "figure": null,
+   "leadIn": "Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Retrain the entire model from scratch using only local scans",
+     "why": "Discrimination is preserved, so full retraining is unnecessary and would need far more local data and new validation."
+    },
+    {
+     "text": "Hide the scores and show residents only the raw image overlays",
+     "why": "This discards useful information instead of correcting it, and overlays alone do not convey likelihood."
+    },
+    {
+     "text": "Recalibrate scores on local labeled scans with the vendor",
+     "why": "Correct: ranking is preserved but probabilities are too high for the local prevalence, which is what recalibration (for example Platt scaling) fixes."
+    },
+    {
+     "text": "Stop using the model because its local discrimination is poor",
+     "why": "The review found ranking performance similar to the vendor's report; the problem is calibration, not discrimination."
+    },
+    {
+     "text": "Teach residents to read each score as the true chance of PE",
+     "why": "That is exactly the error causing the problem: the displayed numbers overstate the local probability of PE."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Two findings point to a calibration problem rather than a discrimination problem: the model still ranks positive above negative scans as well as reported, but scans scored 0.6 to 0.7 are positive only about 25% of the time. The likely cause is the drop in prevalence from about 30% in development data to about 10% locally, which makes uncorrected scores too high. Fitting a simple recalibration on a labeled local sample (Platt scaling, which fits a logistic regression of the true outcome on the model's score, or an intercept update) restores the meaning of the numbers; it should be repeated as case mix changes. Because the tool is a regulated product, changes are best made with the vendor and documented, and how this is done varies by product and contract.",
+   "objective": "Recognize that a prevalence shift can leave AUC intact but miscalibrate probabilities, and fix it by recalibrating on local labeled data.",
+   "source": "Van Calster B et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine, 2019; Platt J. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods, 1999",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Out-of-distribution inputs",
+   "stem": "A hospital deploys an AI model trained only on frontal chest radiographs of adults. One night the PACS (picture archiving and communication system, the server and viewer that store and display images) routes two unusual studies to the model: a radiograph of a 3-year-old child and an abdominal radiograph that was mislabeled as a chest study. For both, the model reports 'no acute finding' with a confidence of 0.97, its highest category of confidence.",
+   "figure": null,
+   "leadIn": "Which statement best explains why these confidence values should not be trusted?",
+   "choices": [
+    {
+     "text": "The images must have been corrupted when PACS sent them to the model",
+     "why": "Nothing suggests corruption; the problem is that the image types differ from the training data."
+    },
+    {
+     "text": "High confidence shows the images were within the training distribution",
+     "why": "Confidence does not test whether an input is in distribution; out-of-distribution images often receive confident outputs."
+    },
+    {
+     "text": "Softmax confidence can be high for images unlike the training data",
+     "why": "Correct: a network's output confidence measures how strongly it prefers one class, not whether the image resembles what it learned from."
+    },
+    {
+     "text": "A confidence of 0.97 means the model was 97 percent accurate here",
+     "why": "A confidence score is not an accuracy, and it is unreliable for inputs outside the training population."
+    },
+    {
+     "text": "Pediatric and abdominal images always produce low model confidence",
+     "why": "The opposite is the danger: unfamiliar images can produce high confidence."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Classification networks usually end in a softmax (or sigmoid) layer that turns scores into numbers between 0 and 1. These numbers show how strongly the network favors one answer among the ones it knows, but the network has no category for 'this is not an adult chest radiograph,' so a child's radiograph or an abdominal film can still receive a confident output. Safe deployments add out-of-distribution checks: rules based on DICOM metadata such as patient age, body part and view (whose reliability varies by site and modality), an image-type classifier, or an uncertainty or OOD-detection method, and they route rejected studies to the radiologist without an AI result.",
+   "objective": "Explain that a model's output confidence does not detect out-of-distribution inputs and that deployments need separate input checks.",
+   "source": "Hendrycks D, Gimpel K. A baseline for detecting misclassified and out-of-distribution examples in neural networks. ICLR, 2017; DICOM PS3.3 (Information Object Definitions)",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q8",
+   "skill": "Calculation",
+   "topic": "Net benefit in decision curve analysis",
+   "stem": "A team evaluates whether an AI score should trigger an urgent radiologist read of chest CT scans for a time-sensitive finding. The clinical leads decide that missing one true case is about as bad as performing 4 unnecessary urgent reads, which corresponds to a threshold probability of 20% (odds of 0.2/0.8 = 0.25). On a validation set of 1,000 scans, 100 of which contain the finding, using the model at that threshold flags 280 scans: 80 true positives and 200 false positives. Decision curve analysis computes net benefit = (true positives/N) − (false positives/N) × (threshold odds).",
+   "figure": null,
+   "leadIn": "What is the model's net benefit at this threshold?",
+   "choices": [
+    {
+     "text": "0.040",
+     "why": "This uses the threshold probability (0.20) instead of the threshold odds (0.25) to weight false positives."
+    },
+    {
+     "text": "−0.720",
+     "why": "This inverts the odds (0.8/0.2 = 4), which wrongly makes each false positive four times as harmful as a missed case is beneficial."
+    },
+    {
+     "text": "0.030",
+     "why": "Correct: 80/1,000 − (200/1,000 × 0.25) = 0.080 − 0.050 = 0.030."
+    },
+    {
+     "text": "0.080",
+     "why": "This is the true-positive rate per scan without subtracting the penalty for false positives."
+    },
+    {
+     "text": "−0.125",
+     "why": "This is the net benefit of reading every scan urgently: 0.100 − (0.900 × 0.25)."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Net benefit counts true positives as a gain and false positives as a loss, with each false positive weighted by the threshold odds that express how much a false alarm costs relative to a missed case. Here: true positives per scan = 80/1,000 = 0.080; false positives per scan = 200/1,000 = 0.200; weighted penalty = 0.200 × 0.25 = 0.050; net benefit = 0.080 − 0.050 = 0.030. Comparing strategies: reading every scan urgently gives 0.100 − 0.900 × 0.25 = −0.125, and reading none gives 0. The model is the best of the three at this threshold, the equivalent of 30 true cases found per 1,000 scans with no unnecessary urgent reads.",
+   "objective": "Calculate net benefit as TP/N − FP/N × pt/(1 − pt) and compare it with the treat-all and treat-none strategies.",
+   "source": "Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. Medical Decision Making, 2006",
+   "domain": "Calibration"
+  }
+ ],
+ "article": {
+  "title": "What does 'probability 0.8' mean? Calibration, uncertainty and explanations for imaging AI",
+  "dek": "An AI score on a radiology worklist is only useful if you know whether the number means what it says, and when the model is out of its depth.",
+  "sections": [
+   {
+    "heading": "Why the number matters",
+    "markdown": "On a radiology rotation you will see AI results appear beside images in **PACS** (the picture archiving and communication system: the server and viewer where radiology images are stored and read). A head CT may be bumped to the top of the worklist with a flag such as \"hemorrhage suspected, 0.86.\" Clinicians are tempted to read that number as \"86% chance of bleed.\"\n\nWhether that reading is fair depends on two different properties of a model:\n\n- **Discrimination**: does the model give higher scores to scans with disease than to scans without it? This is what the area under the ROC curve (AUC) measures.\n- **Calibration**: when the model says 0.8, is the disease present in about 80% of such scans?\n\nA model can be excellent at one and poor at the other. A model that ranks perfectly but outputs 0.99 for every positive and 0.98 for every negative has a perfect AUC and useless probabilities. If people make decisions from the number itself (\"above 0.5, call the surgeon\"), calibration is what matters.",
+    "figure": null
+   },
+   {
+    "heading": "Seeing calibration",
+    "markdown": "The standard picture is a **reliability diagram** (Figure 1). Take a validation set (cases with known answers that the model did not train on), group the scans by score, and for each group plot the average score against the fraction that truly had the finding. A perfectly calibrated model falls on the diagonal.\n\nWorked example: suppose 200 validation radiographs scored around 0.8 for pneumothorax, and the final radiologist reads show that 120 of them had one. The observed rate is 120/200 = 0.6, so at this score the model is **overconfident**: it says 0.8 when the truth is 0.6. Points below the diagonal mean overconfidence; points above it mean underconfidence.\n\nModern deep neural networks are often overconfident out of the box, especially when trained long enough to fit the training data very closely.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Mean predicted probability",
+     "yLabel": "Observed fraction positive",
+     "series": [
+      {
+       "label": "Perfect calibration",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      },
+      {
+       "label": "Overconfident model",
+       "points": [
+        [
+         0.1,
+         0.07
+        ],
+        [
+         0.3,
+         0.24
+        ],
+        [
+         0.5,
+         0.38
+        ],
+        [
+         0.7,
+         0.5
+        ],
+        [
+         0.8,
+         0.6
+        ],
+        [
+         0.9,
+         0.66
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 0.8,
+       "y": 0.6,
+       "label": "says 0.8, true 0.6"
+      }
+     ],
+     "caption": "Figure 1. Reliability diagram: the model's curve falls below the diagonal, so high scores overstate the true frequency."
+    }
+   },
+   {
+    "heading": "Putting a number on it",
+    "markdown": "Two summary measures are common.\n\n**Expected calibration error (ECE)** averages the gap between predicted and observed values across score bins, weighting each bin by how many scans it holds. Using the three bins in Figure 2:\n\n1. Low bin: gap |0.10 − 0.08| = 0.02, weight 500/1,000 = 0.5, contribution 0.010.\n2. Middle bin: gap |0.50 − 0.40| = 0.10, weight 0.3, contribution 0.030.\n3. High bin: gap |0.85 − 0.65| = 0.20, weight 0.2, contribution 0.040.\n4. ECE = 0.010 + 0.030 + 0.040 = **0.08**.\n\nECE changes with the number of bins chosen, so a report should state its binning.\n\nThe **Brier score** is the mean of (predicted probability − outcome)², where the outcome is 1 or 0. A scan scored 0.9 that is positive contributes (0.9 − 1)² = 0.01; a scan scored 0.9 that is negative contributes 0.81. Lower is better, and it rewards both good ranking and honest probabilities.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Score bin",
+      "Scans",
+      "Mean predicted",
+      "Observed fraction positive"
+     ],
+     "rows": [
+      [
+       "0.00 to 0.33",
+       "500",
+       "0.10",
+       "0.08"
+      ],
+      [
+       "0.33 to 0.67",
+       "300",
+       "0.50",
+       "0.40"
+      ],
+      [
+       "0.67 to 1.00",
+       "200",
+       "0.85",
+       "0.65"
+      ]
+     ],
+     "caption": "Figure 2. Binned calibration results for 1,000 validation scans, used to compute expected calibration error."
+    }
+   },
+   {
+    "heading": "Why calibration breaks and how it is fixed",
+    "markdown": "Calibration is fragile because it depends on the population. A model developed where 30% of CT pulmonary angiograms show pulmonary embolism will tend to overestimate risk at a hospital where 10% do, even if it ranks scans just as well. New scanners, new reconstruction settings (the software that turns raw scanner data into images) or a new patient mix can do the same.\n\nThe usual fix is **recalibration** on a labeled local sample, without retraining the network:\n\n- **Platt scaling** fits a small logistic regression that maps the model's score to the observed outcome.\n- **Temperature scaling** divides the model's raw output (the logit) by one constant chosen on validation data, softening overconfident outputs.\n\nBoth keep the order of the scans unchanged, so the AUC does not change; only the meaning of the numbers improves. For a commercial product, whether and how a site can recalibrate depends on the vendor and the product's regulatory status.",
+    "figure": null
+   },
+   {
+    "heading": "Uncertainty, out-of-distribution scans and heat maps",
+    "markdown": "A calibrated score is still only trustworthy for scans that resemble the training data. A chest radiograph model trained on adults has no answer for \"this is a child\" or \"this is actually an abdomen,\" and it may still output 0.97. That is the **out-of-distribution (OOD)** problem: inputs unlike the training data. Deployments reduce it with input checks, such as DICOM header fields for age, body part and view (DICOM is the standard file and network format for medical images; how reliably these fields are filled varies by site and modality), an image-type classifier, or uncertainty estimates such as the disagreement among several independently trained models (an ensemble).\n\nIt helps to separate two kinds of uncertainty. **Aleatoric** uncertainty is noise in the case itself, such as a subtle finding on a motion-degraded scan, and more data will not remove it. **Epistemic** uncertainty is the model's lack of knowledge, highest for unfamiliar inputs, and more relevant data does reduce it.\n\nFinally, **saliency maps** such as Grad-CAM color the image regions that most influenced the output. They are useful for spotting shortcuts, for example a pneumothorax model that lights up on chest tubes because most positive training images were taken after treatment. They are approximate, though, and a plausible-looking heat map does not prove that a model reasons correctly.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Discrimination (ranking, measured by AUC) and calibration (whether a score of 0.8 means about 80%) are separate properties, and both must be checked.",
+   "A reliability diagram plots predicted against observed frequency; points below the diagonal mean the model is overconfident.",
+   "Expected calibration error is the bin-size-weighted average gap between predicted and observed values; the Brier score is the mean squared error of the probabilities.",
+   "A change in prevalence, scanner or patient mix can break calibration while leaving AUC intact.",
+   "Platt and temperature scaling recalibrate scores on local labeled data without changing case ranking or AUC.",
+   "High model confidence does not mean an image is like the training data; out-of-distribution inputs need separate checks.",
+   "Saliency maps can reveal shortcuts such as chest tubes but cannot prove that a model's reasoning is correct."
+  ],
+  "glossary": [
+   {
+    "term": "Calibration",
+    "definition": "Agreement between a model's predicted probabilities and how often the outcome actually occurs."
+   },
+   {
+    "term": "Reliability diagram",
+    "definition": "A plot of mean predicted probability against observed frequency for groups of cases, with the diagonal showing perfect calibration."
+   },
+   {
+    "term": "Expected calibration error (ECE)",
+    "definition": "The average absolute gap between predicted and observed frequency across score bins, weighted by the number of cases in each bin."
+   },
+   {
+    "term": "Brier score",
+    "definition": "The mean squared difference between predicted probabilities and actual 0/1 outcomes; lower is better."
+   },
+   {
+    "term": "Temperature scaling",
+    "definition": "A recalibration method that divides a network's logits by one fitted constant to soften or sharpen its probabilities."
+   },
+   {
+    "term": "Out-of-distribution (OOD) input",
+    "definition": "An image that differs meaningfully from the data the model was trained on, such as a pediatric film sent to an adult model."
+   },
+   {
+    "term": "Grad-CAM",
+    "definition": "A saliency method that produces a heat map of the image regions that most influenced a convolutional network's output."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "Among 100 head CTs that an AI tool scored about 0.9 for hemorrhage, 70 had a bleed. Is the tool over- or underconfident at that score?",
+    "a": "Overconfident: it predicts 0.9, but the observed rate is 70/100 = 0.7."
+   },
+   {
+    "q": "After temperature scaling, a team reports that the model's AUC improved. Why should you be suspicious?",
+    "a": "Temperature scaling preserves the ranking of cases, so the AUC should be unchanged; only calibration measures should change."
+   },
+   {
+    "q": "A hand-fracture model gives a confident 'normal' result on a foot radiograph routed to it by mistake. What safeguard would have helped?",
+    "a": "An out-of-distribution check, such as screening DICOM body-part fields or an image-type classifier, to keep studies the model was not built for from reaching it."
+   }
+  ],
+  "furtherReading": [
+   "Guo C, Pleiss G, Sun Y, Weinberger KQ. On calibration of modern neural networks. ICML, 2017",
+   "Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Medicine, 2019",
+   "Vickers AJ, Elkin EB. Decision curve analysis: a novel method for evaluating prediction models. Medical Decision Making, 2006",
+   "Selvaraju RR et al. Grad-CAM: visual explanations from deep networks via gradient-based localization. ICCV, 2017",
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence, 2020"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "calib",
+  "seed": 3651766633
+ }
+}

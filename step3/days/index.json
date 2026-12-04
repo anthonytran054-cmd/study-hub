@@ -180,5 +180,23 @@
    "Treat suspected cerebral edema during pediatric DKA immediately with mannitol or hypertonic saline before obtaining head imaging.",
    "Give immediate IV hydrocortisone for suspected adrenal crisis in a patient on chronic glucocorticoids who has refractory postoperative hypotension, without delaying for testing."
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "themeId": "peds",
+  "themeName": "Pediatrics + Epidemiology",
+  "anchor": "well-child care and vaccines",
+  "objectives": [
+   "Recognize recall bias when self-reported exposure differs between cases and controls but objective, prospectively recorded exposure does not.",
+   "Identify healthy-vaccinee confounding when an observational vaccine study shows benefit on negative control outcomes the vaccine cannot affect.",
+   "Respond to parental vaccine refusal by eliciting and addressing specific concerns, documenting the discussion and continuing care rather than reporting or dismissing the family.",
+   "Explain that conjugation converts a T-independent polysaccharide antigen into a T-dependent one, allowing infants to make class-switched, boostable antibody responses.",
+   "For a well-appearing febrile infant aged 8 to 21 days, obtain urine, blood and CSF studies, start parenteral antibiotics and admit, regardless of appearance or inflammatory markers.",
+   "Manage bronchiolitis in a healthy infant with supportive care (suctioning and hydration), tolerating SpO2 of 90% or higher, and avoid bronchodilators, steroids and chest physiotherapy.",
+   "Treat croup with stridor at rest using both a corticosteroid (dexamethasone) and nebulized epinephrine, followed by a period of observation.",
+   "Give MMR and varicella vaccines on schedule to healthy household contacts of immunocompromised or pregnant people, separating the child from the immunocompromised contact only if a vaccine rash appears.",
+   "Obtain a full skeletal survey in every child younger than 2 years with suspected physical abuse, after excluding a bleeding disorder with appropriate laboratory tests.",
+   "Recognize biliary atresia in an infant with persistent conjugated hyperbilirubinemia, acholic stools, hepatomegaly and an abnormal gallbladder with the triangular cord sign, and refer urgently."
+  ]
  }
 ]
