@@ -1,0 +1,728 @@
+{
+ "kind": "day",
+ "date": "2026-12-05",
+ "theme": {
+  "id": "quality",
+  "name": "Quality, safety and analytics",
+  "short": "Quality & analytics"
+ },
+ "anchor": "measuring radiology performance: turnaround time, critical results and dashboards",
+ "source": "daily",
+ "createdAt": 1796451356366,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Median versus mean turnaround time",
+   "stem": "On your emergency radiology rotation, the section chief asks you to summarize report turnaround time (TAT) for head CTs from one evening shift. Here TAT means the minutes from exam completion (the technologist marks the scan done in the RIS, the radiology information system that tracks orders and exam status) to the final signed report. The seven exams are shown in the table. Exam E was dictated promptly but not signed until the radiologist returned from a long procedure.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Exam",
+     "Exam completed",
+     "Report finalized",
+     "TAT (min)"
+    ],
+    "rows": [
+     [
+      "A",
+      "18:02",
+      "18:24",
+      "22"
+     ],
+     [
+      "B",
+      "18:40",
+      "19:11",
+      "31"
+     ],
+     [
+      "C",
+      "19:05",
+      "19:30",
+      "25"
+     ],
+     [
+      "D",
+      "19:20",
+      "19:48",
+      "28"
+     ],
+     [
+      "E",
+      "19:55",
+      "23:05",
+      "190"
+     ],
+     [
+      "F",
+      "20:30",
+      "21:10",
+      "40"
+     ],
+     [
+      "G",
+      "21:15",
+      "21:50",
+      "35"
+     ]
+    ],
+    "caption": "Head CT turnaround times, exam completion to final report, one evening shift."
+   },
+   "leadIn": "What is the median TAT for these seven exams?",
+   "choices": [
+    {
+     "text": "53 minutes",
+     "why": "This is the mean (371 ÷ 7), which the single 190-minute outlier pulls upward."
+    },
+    {
+     "text": "190 minutes",
+     "why": "This is the middle row of the unsorted table; the values must be sorted first."
+    },
+    {
+     "text": "31 minutes",
+     "why": "Sorted TATs are 22, 25, 28, 31, 35, 40, 190; the fourth (middle) value is 31."
+    },
+    {
+     "text": "29.5 minutes",
+     "why": "This is the median after discarding exam E; outliers stay in the data even if you report them separately."
+    },
+    {
+     "text": "168 minutes",
+     "why": "This is the range (190 − 22), a measure of spread, not of the typical value."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Sort the TATs: 22, 25, 28, 31, 35, 40, 190. With seven values the median is the 4th, 31 minutes. The mean is (22 + 25 + 28 + 31 + 35 + 40 + 190) ÷ 7 = 371 ÷ 7 = 53 minutes, inflated by exam E. TAT distributions are right-skewed (a few very long delays), so departments usually report the median for the typical experience plus a high percentile (such as the 90th) or the share of exams meeting a target to show the long tail, rather than the mean alone.",
+   "objective": "Calculate a median turnaround time and explain why skewed TAT data are summarized with a median and a high percentile rather than the mean.",
+   "source": "Standard descriptive statistics; Provost LP, Murray SK, The Health Care Data Guide: Learning from Data for Improvement (2011)",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Incidental-finding follow-up completion rate",
+   "stem": "A hospital's incidental-findings program tracks radiology reports that recommend follow-up imaging, such as a repeat chest CT for a lung nodule found by chance on a trauma scan. The program's written metric definition is: completed follow-ups divided by eligible recommendations, where patients who died or were referred to another health system before the due date are excluded. Last quarter, 200 reports contained a follow-up recommendation. Twenty of these met an exclusion. Of the remaining recommendations, 126 had the recommended imaging completed within the due window.",
+   "figure": null,
+   "leadIn": "What is the follow-up completion rate according to the program's definition?",
+   "choices": [
+    {
+     "text": "63%",
+     "why": "This divides by all 200 recommendations and ignores the defined exclusions."
+    },
+    {
+     "text": "90%",
+     "why": "This is the share of recommendations that were eligible (180 ÷ 200), not the completion rate."
+    },
+    {
+     "text": "70%",
+     "why": "126 completed ÷ 180 eligible (200 − 20 excluded) = 0.70."
+    },
+    {
+     "text": "73%",
+     "why": "This counts the 20 excluded patients as completed ((126 + 20) ÷ 200)."
+    },
+    {
+     "text": "30%",
+     "why": "This is the share of eligible recommendations not completed (54 ÷ 180), the complement of the answer."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Apply the stated definition. Eligible recommendations = 200 − 20 excluded = 180. Completion rate = 126 ÷ 180 = 0.70, or 70%. Dividing by 200 gives 63%, a different number from the same data; this is why a dashboard metric needs a written definition of its numerator, denominator and exclusions, and why two sites that define the denominator differently cannot be compared directly.",
+   "objective": "Calculate a follow-up completion rate using the metric's defined denominator and exclusions, and recognize how the definition changes the number.",
+   "source": "ACR Incidental Findings Committee white papers (Journal of the American College of Radiology); general quality-measure specification practice",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Reading a control chart",
+   "stem": "The emergency department imaging dashboard shows a control chart of weekly median turnaround time (exam completion to final report) for ED CT over 14 weeks. A control chart plots a measure over time with a center line (the average) and upper and lower control limits calculated from the process's own past variation, typically about 3 standard deviations from the center. The chart is shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Week",
+    "yLabel": "Median TAT (min)",
+    "series": [
+     {
+      "label": "Weekly median TAT",
+      "points": [
+       [
+        1,
+        38
+       ],
+       [
+        2,
+        42
+       ],
+       [
+        3,
+        41
+       ],
+       [
+        4,
+        36
+       ],
+       [
+        5,
+        44
+       ],
+       [
+        6,
+        39
+       ],
+       [
+        7,
+        43
+       ],
+       [
+        8,
+        37
+       ],
+       [
+        9,
+        62
+       ],
+       [
+        10,
+        40
+       ],
+       [
+        11,
+        38
+       ],
+       [
+        12,
+        41
+       ],
+       [
+        13,
+        39
+       ],
+       [
+        14,
+        42
+       ]
+      ]
+     },
+     {
+      "label": "Center line",
+      "points": [
+       [
+        1,
+        40
+       ],
+       [
+        14,
+        40
+       ]
+      ]
+     },
+     {
+      "label": "Upper control limit",
+      "points": [
+       [
+        1,
+        55
+       ],
+       [
+        14,
+        55
+       ]
+      ]
+     },
+     {
+      "label": "Lower control limit",
+      "points": [
+       [
+        1,
+        25
+       ],
+       [
+        14,
+        25
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 9,
+      "y": 62,
+      "label": "Week 9"
+     }
+    ],
+    "caption": "Control chart of weekly median ED CT turnaround time; center line 40 min, control limits 25 and 55 min."
+   },
+   "leadIn": "Which is the best interpretation of this chart?",
+   "choices": [
+    {
+     "text": "Every week-to-week change needs its own root cause",
+     "why": "Weeks 1–8 and 10–14 vary between 36 and 44 minutes within the limits; that is common-cause noise, and chasing it (tampering) adds variation."
+    },
+    {
+     "text": "The chart shows a sustained improvement after week 9",
+     "why": "Weeks 10–14 return to the same range as before; there is no shift in level."
+    },
+    {
+     "text": "The process is stable, so week 9 needs no follow-up",
+     "why": "A point beyond a control limit is exactly the signal a control chart is designed to flag."
+    },
+    {
+     "text": "The limits should be widened to include week 9",
+     "why": "Limits come from the process's own data; a known special cause is investigated and usually excluded when limits are recalculated, not used to widen them."
+    },
+    {
+     "text": "Week 9 is special-cause variation worth investigating",
+     "why": "A single point outside the control limits signals a specific, assignable cause, such as a staffing gap or a PACS outage that week."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Thirteen of the fourteen weekly values fall between 36 and 44 minutes, inside the limits of 25 and 55 minutes, and show no trend: that is common-cause variation, the normal noise of a stable process. Week 9 (62 minutes) lies above the upper control limit, which signals special-cause variation, something unusual that happened that week and is worth investigating. The response to common-cause variation is to improve the whole process; the response to a special cause is to find and address that specific event.",
+   "objective": "Distinguish common-cause from special-cause variation on a control chart and respond to a point outside the control limits by investigating its cause.",
+   "source": "Provost LP, Murray SK, The Health Care Data Guide: Learning from Data for Improvement (2011)",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Pareto chart of report delays",
+   "stem": "An MRI section reviews 100 outpatient reports that missed the department's turnaround target last month and records the main reason for each delay. A Pareto chart, which sorts causes from most to least frequent, is shown in the figure. \"Outside priors\" means the radiologist waited for comparison images from another hospital to be loaded into PACS, the picture archiving and communication system that stores and displays images.",
+   "figure": {
+    "type": "bars",
+    "labels": [
+     "Outside priors not in PACS",
+     "Protocol question for ordering team",
+     "Dictated, not signed",
+     "Speech-recognition re-edit",
+     "PACS downtime",
+     "Other"
+    ],
+    "series": [
+     {
+      "label": "Delayed MRI reports",
+      "values": [
+       46,
+       28,
+       12,
+       8,
+       4,
+       2
+      ]
+     }
+    ],
+    "yLabel": "Delayed reports (n)",
+    "caption": "Main cause of 100 delayed outpatient MRI reports in one month, sorted by frequency."
+   },
+   "leadIn": "Which conclusion is best supported by the chart?",
+   "choices": [
+    {
+     "text": "PACS downtime is the main driver of late MRI reports",
+     "why": "PACS downtime explains only 4 of 100 delayed reports."
+    },
+    {
+     "text": "Unsigned dictations are the most common reason for delay",
+     "why": "Unsigned dictations rank third, with 12 of 100 delays."
+    },
+    {
+     "text": "Delays are spread evenly, so no cause should be prioritized",
+     "why": "The distribution is highly uneven; that is the point of sorting causes in a Pareto chart."
+    },
+    {
+     "text": "Reports with outside priors take longer to dictate than others",
+     "why": "The chart counts the main cause of delays; it does not measure dictation time or compare reports with and without outside priors."
+    },
+    {
+     "text": "The two largest causes account for about three-quarters of delays",
+     "why": "46 + 28 = 74 of 100 delays, so a project focused on outside priors and protocol questions targets most of the problem."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Reading the bars: outside priors 46, protocol questions 28, unsigned dictations 12, speech-recognition re-edits 8, PACS downtime 4, other 2 (total 100). The top two causes account for 74 of 100 delays, about three-quarters. This is the Pareto principle in action: a few causes usually explain most of a problem, so an improvement team gets the most benefit by starting with them, for example by requesting outside images when the exam is scheduled. The chart is a count of attributed causes; it cannot show how much each cause lengthens a report.",
+   "objective": "Read a Pareto chart to identify the few causes that account for most delays and choose where to focus an improvement project.",
+   "source": "Langley GJ et al., The Improvement Guide, 2nd ed. (2009); general Lean and Six Sigma quality tools",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Critical result communication",
+   "stem": "At 02:00, a radiology resident reading overnight sees a new large left pneumothorax with shift of the mediastinum to the right on a portable chest radiograph of a postoperative patient on the surgical ward. The resident pages the ordering intern twice over 10 minutes with no answer. The hospital's policy classifies this finding as a critical result. The report has not yet been finalized.",
+   "figure": null,
+   "leadIn": "What is the most appropriate action by the resident?",
+   "choices": [
+    {
+     "text": "Email the attending surgeon so it is seen at morning rounds",
+     "why": "A pneumothorax with mediastinal shift may be tension physiology and needs action within minutes, not hours."
+    },
+    {
+     "text": "Mark the report as critical in the RIS and wait for the intern to read it",
+     "why": "A flag in the radiology information system does not ensure that a clinician receives and acts on the finding; passive notification is not enough for a critical result."
+    },
+    {
+     "text": "Send a secure text to the intern and finalize the report",
+     "why": "An unacknowledged message does not close the loop; the policy requires confirmed receipt by a responsible clinician."
+    },
+    {
+     "text": "Phone another responsible clinician now and document who and when",
+     "why": "An urgent finding needs direct, closed-loop communication with a clinician who can act, using the escalation chain when the orderer is unreachable, and documentation in the report."
+    },
+    {
+     "text": "Add the case to the morning incidental-findings worklist",
+     "why": "Incidental-finding programs track nonurgent follow-up; this is an emergency."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A large pneumothorax with mediastinal shift can be a tension pneumothorax, which is immediately life-threatening. Critical results require timely, direct communication to a clinician who can act, with confirmation of receipt (a \"closed loop\"). When the ordering clinician does not respond, the resident follows the escalation pathway, such as the covering resident, the ward charge nurse or rapid response team, or the attending surgeon, by phone or in person, and documents in the report the name of the person notified, the date and time, and the method. Exact escalation steps and target times are set by each institution's policy.",
+   "objective": "Communicate a critical imaging result directly to a responsible clinician, escalating when the orderer is unreachable, and document who was told and when.",
+   "source": "ACR Practice Parameter for Communication of Diagnostic Imaging Findings; The Joint Commission National Patient Safety Goal NPSG.02.03.01",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Imaging appropriateness and the Medicare AUC program",
+   "stem": "On an outpatient medicine rotation you order a lumbar spine MRI for a patient with 2 weeks of low back pain and no red flags. A clinical decision support (CDS) pop-up in the electronic health record, built on the ACR Appropriateness Criteria, rates the order as usually not appropriate. A resident tells you that under the federal Appropriate Use Criteria (AUC) program created by the Protecting Access to Medicare Act of 2014, Medicare will deny payment for any advanced imaging order placed without consulting a qualified CDS tool.",
+   "figure": null,
+   "leadIn": "Which statement best describes the current status of that federal requirement?",
+   "choices": [
+    {
+     "text": "It applies to commercial insurers but not to Medicare",
+     "why": "The AUC program was a Medicare program; commercial payer requirements are separate and vary by plan."
+    },
+    {
+     "text": "Medicare replaced it with prior authorization for all imaging",
+     "why": "CMS did not replace the AUC program with universal imaging prior authorization; some private payers use their own prior authorization programs."
+    },
+    {
+     "text": "Medicare has denied such claims since the program began in 2020",
+     "why": "2020 through 2023 was an educational and operations testing period without payment penalties, and denials never began."
+    },
+    {
+     "text": "CMS paused the program and rescinded its regulations in 2024",
+     "why": "In the calendar year 2024 Physician Fee Schedule final rule, CMS paused AUC program implementation for reevaluation and rescinded the program's regulations, so no claims are denied under it."
+    },
+    {
+     "text": "The requirement applies only to emergency department imaging",
+     "why": "Emergency imaging was one of the exceptions; the program targeted outpatient advanced imaging."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "PAMA 2014 directed CMS to require that ordering clinicians consult appropriate use criteria through a qualified CDS mechanism for outpatient advanced imaging (CT, MRI, nuclear medicine, PET) paid by Medicare. CMS ran an educational and operations testing period starting in 2020, but could not build a workable claims-processing approach, and in the CY 2024 Physician Fee Schedule final rule it paused implementation and rescinded the program regulations. CDS tools based on the ACR Appropriateness Criteria remain in use at many sites as local decision aids, and some payers apply their own prior authorization rules, which vary by plan.",
+   "objective": "Recognize that CMS paused the Medicare AUC program and rescinded its regulations in 2024, while CDS based on appropriateness criteria remains a local tool.",
+   "source": "CMS, Calendar Year 2024 Medicare Physician Fee Schedule Final Rule (AUC program provisions); ACR Appropriateness Criteria",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Peer learning versus score-based peer review",
+   "stem": "A radiology department has used score-based peer review for years: each radiologist reads a random sample of colleagues' prior studies, assigns each a discrepancy score on a numbered scale, and the scores are compiled into each radiologist's performance file. Radiologists rarely submit meaningful cases, and many say the process feels punitive. The department decides to replace it with a peer-learning program.",
+   "figure": null,
+   "leadIn": "Which feature best distinguishes peer learning from the old score-based program?",
+   "choices": [
+    {
+     "text": "Each discrepancy is scored to rank radiologists by their error rates",
+     "why": "Ranking individuals by discrepancy scores is the score-based model that discourages honest case submission."
+    },
+    {
+     "text": "Reviews are randomly assigned to reach a fixed percentage of cases",
+     "why": "Random sampling to a quota is a feature of score-based review; peer learning favors cases chosen for their learning value."
+    },
+    {
+     "text": "Cases are shared for group learning, apart from performance evaluation",
+     "why": "Peer learning separates learning from judgment, so radiologists feel safe submitting misses and good catches that are discussed in nonpunitive conferences."
+    },
+    {
+     "text": "Every disagreement is reported to the state licensing board",
+     "why": "Routine discrepancies are not reported to licensing boards; doing so would make the program punitive."
+    },
+    {
+     "text": "Only cases that resulted in a malpractice claim are reviewed",
+     "why": "Peer learning draws on everyday discrepancies and good catches, not only litigated cases."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Score-based peer review focuses on assigning error scores to individuals, which tends to produce few meaningful cases and a culture of fear. Peer learning, promoted in radiology after the National Academies' 2015 report on diagnostic error, collects learning opportunities (misses, near misses and great calls), gives confidential feedback to the individual, and discusses de-identified cases in group conferences, keeping this activity separate from performance evaluation. The aim is to improve the whole group's diagnostic performance and systems rather than to rank radiologists.",
+   "objective": "Explain that peer learning separates case-based learning from individual performance evaluation to encourage reporting and system improvement.",
+   "source": "Larson DB et al., Peer Feedback, Learning, and Improvement: Answering the Call of the Institute of Medicine Report on Diagnostic Error, Radiology (2017); ACR peer learning resources",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "PDSA cycles",
+   "stem": "An outpatient imaging center has many missed MRI appointments (no-shows), which leave expensive scanner time empty. The quality lead plans to use the Model for Improvement, which asks what the team is trying to accomplish, how it will know a change is an improvement, and what changes to try, and then tests changes with Plan-Do-Study-Act (PDSA) cycles. The team's idea is a text-message reminder 2 days before each appointment.",
+   "figure": null,
+   "leadIn": "Which approach best follows the PDSA method?",
+   "choices": [
+    {
+     "text": "Collect a full year of baseline data before testing any change",
+     "why": "A brief baseline is useful, but PDSA favors rapid, iterative tests rather than long delays before acting."
+    },
+    {
+     "text": "Buy a new scheduling system before measuring the current no-show rate",
+     "why": "Without a baseline measure, the team cannot tell whether any change is an improvement."
+    },
+    {
+     "text": "Launch reminders at every site at once after one planning meeting",
+     "why": "Skipping small-scale testing risks spreading a change that fails or has side effects; PDSA tests small first, then scales."
+    },
+    {
+     "text": "Test reminders on one scanner for 2 weeks and compare no-show rates",
+     "why": "A small, quick test with a prediction and a measure lets the team learn and adapt before spreading the change."
+    },
+    {
+     "text": "Survey staff once and close the project if most approve the idea",
+     "why": "Opinion is not a measure of outcome; the Study step compares results with the prediction."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "In a PDSA cycle the team plans a test and predicts its result (Plan), runs it on a small scale (Do), compares the data with the prediction (Study), and then adopts, adapts or abandons the change (Act). Trying text reminders on one scanner's schedule for 2 weeks while tracking the no-show rate is a small, fast, measurable test. Successful changes are then tested under more conditions (other scanners, other sites) before full implementation.",
+   "objective": "Apply PDSA by running a small, measured test of change with a prediction before scaling it up.",
+   "source": "Langley GJ et al., The Improvement Guide: A Practical Approach to Enhancing Organizational Performance, 2nd ed. (2009); Institute for Healthcare Improvement Model for Improvement",
+   "domain": "Quality & analytics"
+  }
+ ],
+ "article": {
+  "title": "Measuring Radiology Performance: Turnaround Time, Critical Results and Dashboards",
+  "dek": "The numbers on a radiology dashboard decide where staff, scanners and attention go, so knowing how they are built tells you when to trust them.",
+  "sections": [
+   {
+    "heading": "Why departments measure",
+    "markdown": "When you order a CT from the emergency department and keep refreshing the chart for the report, you are experiencing **turnaround time** (TAT): how long a step in the imaging process takes. Radiology departments track TAT closely because a slow report delays treatment, admission decisions and discharges.\n\nThey also track **critical result communication** (was an urgent finding, such as a pneumothorax or intracranial bleed, delivered to a clinician who could act?) and **follow-up of incidental findings** (did the patient with a lung nodule found by chance actually get the recommended repeat CT?). These measures connect directly to patient harm.\n\nOn a rotation you will see these numbers on screens in reading rooms and in monthly quality meetings. The goal of this article is to help you understand where they come from, how they are summarized, and how to tell a real change from noise.",
+    "figure": null
+   },
+   {
+    "heading": "Where the timestamps come from",
+    "markdown": "TAT is the difference between two **timestamps**, recorded times when something happened. Most come from the **RIS** (radiology information system, which manages orders, scheduling and exam status) and the reporting system. When a clinician places an order in the electronic health record, a message travels to the RIS; when the technologist marks the scan complete and the radiologist signs the report, more events are recorded. Many hospitals pass these events between systems as **HL7 v2** messages, a common text format for clinical data exchange, though the exact messages and fields vary by vendor and site.\n\nFigure 1 shows the main milestones for one exam. Each pair of milestones defines a different TAT. \"Order to final report\" reflects the patient's whole wait. \"Exam complete to final report\" isolates the radiologist's part and is the one most often called report TAT.\n\nTimestamps are only as good as the workflow that produces them. If a technologist marks an exam complete 20 minutes late, or a radiologist signs reports in batches, the data will say so, even if that is not the true clinical delay. That is why every metric needs a written definition: which two milestones, which exams, which exclusions.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Order placed",
+       "sub": "EHR to RIS"
+      },
+      {
+       "label": "Protocoled",
+       "sub": "radiologist chooses technique"
+      },
+      {
+       "label": "Exam started",
+       "sub": "patient on scanner"
+      },
+      {
+       "label": "Exam complete",
+       "sub": "technologist marks done"
+      },
+      {
+       "label": "Preliminary report",
+       "sub": "if used, e.g. overnight"
+      },
+      {
+       "label": "Final report",
+       "sub": "radiologist signs"
+      }
+     ],
+     "caption": "Figure 1. Milestones in the life of an imaging exam. Each pair defines a different turnaround time."
+    }
+   },
+   {
+    "heading": "Summarizing TAT: a worked example",
+    "markdown": "Suppose an evening shift has 10 head CTs with these exam-complete-to-final-report times, in minutes, already sorted:\n\n`18, 20, 22, 24, 25, 27, 30, 33, 45, 160`\n\n1. **Mean:** the sum is 404, so the mean is 404 ÷ 10 = 40.4 minutes.\n2. **Median:** with 10 values, average the 5th and 6th: (25 + 27) ÷ 2 = 26 minutes.\n3. **Share meeting a 45-minute target:** 9 of 10, or 90%.\n4. **90th percentile:** by the simple nearest-rank method, the 9th value, 45 minutes. Software packages use slightly different percentile formulas, so state which one you use.\n\nThe single 160-minute exam pulls the mean far above what a typical patient experienced. TAT data are **right-skewed**: most exams are quick and a few are very slow. Good dashboards therefore show the **median** for the typical case and a **high percentile** or the **percentage meeting target** to expose the slow tail, which is where harm tends to happen.",
+    "figure": null
+   },
+   {
+    "heading": "Critical results and follow-up",
+    "markdown": "The ACR Practice Parameter for Communication of Diagnostic Imaging Findings expects urgent or unexpected findings to be communicated in a way that ensures receipt, and the Joint Commission's National Patient Safety Goals require hospitals to report critical results to the responsible clinician on time. Many departments sort critical findings into urgency tiers with target times; the categories and targets are set locally.\n\nTypical metrics are the percentage of critical results communicated within the target time and the percentage with documentation of who was told and when. For incidental findings, the metric is the percentage of follow-up recommendations completed by the due date. Watch the **denominator**: if 200 recommendations were made, 20 patients died or left the health system, and 126 completed follow-up, the rate is 126 ÷ 180 = 70% under a definition that excludes them, but 63% if they are kept in. Both are \"true\"; only one matches the definition.",
+    "figure": null
+   },
+   {
+    "heading": "Signal or noise: control charts",
+    "markdown": "Every process varies a little from week to week. **Common-cause variation** is that normal background noise. **Special-cause variation** is a signal that something specific changed, such as a PACS outage (PACS is the picture archiving and communication system that stores and displays images) or a new staffing model.\n\nA **control chart** separates the two. It plots the measure over time with a center line and upper and lower control limits calculated from the process's own data, typically about 3 standard deviations from the center. Control limits are not targets; they describe what the process actually does.\n\nIn Figure 2, weekly median CT TAT wanders between 26 and 34 minutes, which is common-cause variation. Week 7, at 51 minutes, lies above the upper limit of 42 minutes, a special cause that week (here, a PACS outage). The right response is to investigate week 7 and to improve the whole process for the rest, not to hold a meeting about every small rise. Other rules, such as a long run of consecutive points on one side of the center line, detect smaller sustained shifts; the exact run length used varies by reference.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Week",
+     "yLabel": "Median TAT (min)",
+     "series": [
+      {
+       "label": "Weekly median CT TAT",
+       "points": [
+        [
+         1,
+         30
+        ],
+        [
+         2,
+         28
+        ],
+        [
+         3,
+         33
+        ],
+        [
+         4,
+         29
+        ],
+        [
+         5,
+         31
+        ],
+        [
+         6,
+         27
+        ],
+        [
+         7,
+         51
+        ],
+        [
+         8,
+         32
+        ],
+        [
+         9,
+         30
+        ],
+        [
+         10,
+         26
+        ],
+        [
+         11,
+         34
+        ],
+        [
+         12,
+         29
+        ]
+       ]
+      },
+      {
+       "label": "Center line",
+       "points": [
+        [
+         1,
+         30
+        ],
+        [
+         12,
+         30
+        ]
+       ]
+      },
+      {
+       "label": "Upper control limit",
+       "points": [
+        [
+         1,
+         42
+        ],
+        [
+         12,
+         42
+        ]
+       ]
+      },
+      {
+       "label": "Lower control limit",
+       "points": [
+        [
+         1,
+         18
+        ],
+        [
+         12,
+         18
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 7,
+       "y": 51,
+       "label": "PACS outage"
+      }
+     ],
+     "caption": "Figure 2. Control chart of weekly median CT turnaround time. Only week 7 falls outside the control limits."
+    }
+   },
+   {
+    "heading": "Dashboards done well",
+    "markdown": "A **dashboard** is a screen that shows key metrics, often refreshed daily or in near real time. Behind it there is usually a **data warehouse**, a database that copies data from the RIS, PACS, EHR and reporting system so they can be combined and queried without slowing the clinical systems.\n\nGood dashboards define each metric in writing, show trends over time rather than a single number, display medians and percentiles for skewed measures, and let users drill down to individual exams to check the data. Beware of measures that can be gamed: if radiologists are judged only on TAT, they may read easy cases first and leave complex ones waiting. Pair speed measures with quality measures, such as peer-learning participation or critical-result compliance.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Turnaround time is the interval between two defined timestamps, and each pair of milestones answers a different question.",
+   "Timestamps come from clinical systems such as the RIS and reflect workflow habits as well as real delays.",
+   "Because TAT is right-skewed, report the median plus a high percentile or the percentage meeting target, not only the mean.",
+   "Critical results need closed-loop communication with documentation of who was told and when.",
+   "A metric's denominator and exclusions must be written down, because they can change the result substantially.",
+   "Control charts separate common-cause noise from special-cause signals, and control limits are not targets.",
+   "Pair speed metrics with quality metrics so that improving one does not quietly worsen the other."
+  ],
+  "glossary": [
+   {
+    "term": "Turnaround time (TAT)",
+    "definition": "The elapsed time between two defined milestones in the imaging process, such as exam completion and final report."
+   },
+   {
+    "term": "RIS",
+    "definition": "The radiology information system, which manages imaging orders, scheduling and exam status."
+   },
+   {
+    "term": "PACS",
+    "definition": "The picture archiving and communication system, which stores, retrieves and displays medical images."
+   },
+   {
+    "term": "HL7 v2",
+    "definition": "A widely used text-based standard for exchanging clinical messages, such as orders and results, between hospital systems."
+   },
+   {
+    "term": "Critical result",
+    "definition": "An imaging finding that needs urgent communication to a clinician because delay could harm the patient."
+   },
+   {
+    "term": "Control chart",
+    "definition": "A time-series chart with a center line and statistically derived limits used to tell common-cause from special-cause variation."
+   },
+   {
+    "term": "Data warehouse",
+    "definition": "A database that combines copies of data from several clinical systems for reporting and analysis."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "Five MRI report TATs are 20, 25, 30, 35 and 140 minutes. What are the mean and the median?",
+    "a": "Mean 50 minutes (250 ÷ 5) and median 30 minutes; the outlier inflates the mean, so the median better reflects the typical exam."
+   },
+   {
+    "q": "A control chart of weekly TAT shows all points inside the limits, but this week is the highest in 3 months. Should the team launch a root-cause analysis for this week?",
+    "a": "No; a point inside the limits without a run pattern is common-cause variation, so the team should improve the overall process rather than investigate one week."
+   },
+   {
+    "q": "A radiologist leaves a voicemail about a new pulmonary embolism for the ordering clinician and signs the report. Has the critical result been communicated?",
+    "a": "Not adequately; critical results need confirmed receipt by a responsible clinician, with documentation of who was told and when."
+   }
+  ],
+  "furtherReading": [
+   "ACR Practice Parameter for Communication of Diagnostic Imaging Findings (American College of Radiology)",
+   "The Joint Commission, National Patient Safety Goals, NPSG.02.03.01 (reporting critical results of tests and diagnostic procedures)",
+   "Provost LP, Murray SK. The Health Care Data Guide: Learning from Data for Improvement. Jossey-Bass, 2011.",
+   "Langley GJ et al. The Improvement Guide: A Practical Approach to Enhancing Organizational Performance, 2nd ed. Jossey-Bass, 2009.",
+   "IHE Radiology Technical Framework, Scheduled Workflow (SWF) profile"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "drift",
+  "seed": 2486294621
+ }
+}

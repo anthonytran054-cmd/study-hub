@@ -158,5 +158,22 @@
    "Explain that a model's output confidence does not detect out-of-distribution inputs and that deployments need separate input checks.",
    "Calculate net benefit as TP/N − FP/N × pt/(1 − pt) and compare it with the treat-all and treat-none strategies."
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "themeId": "quality",
+  "themeName": "Quality, safety and analytics",
+  "anchor": "measuring radiology performance: turnaround time, critical results and dashboards",
+  "level": "ms4",
+  "objectives": [
+   "Calculate a median turnaround time and explain why skewed TAT data are summarized with a median and a high percentile rather than the mean.",
+   "Calculate a follow-up completion rate using the metric's defined denominator and exclusions, and recognize how the definition changes the number.",
+   "Distinguish common-cause from special-cause variation on a control chart and respond to a point outside the control limits by investigating its cause.",
+   "Read a Pareto chart to identify the few causes that account for most delays and choose where to focus an improvement project.",
+   "Communicate a critical imaging result directly to a responsible clinician, escalating when the orderer is unreachable, and document who was told and when.",
+   "Recognize that CMS paused the Medicare AUC program and rescinded its regulations in 2024, while CDS based on appropriateness criteria remains a local tool.",
+   "Explain that peer learning separates case-based learning from individual performance evaluation to encourage reporting and system improvement.",
+   "Apply PDSA by running a small, measured test of change with a prediction before scaling it up."
+  ]
  }
 ]

@@ -198,5 +198,23 @@
    "Obtain a full skeletal survey in every child younger than 2 years with suspected physical abuse, after excluding a bleeding disorder with appropriate laboratory tests.",
    "Recognize biliary atresia in an infant with persistent conjugated hyperbilirubinemia, acholic stools, hepatomegaly and an abnormal gallbladder with the triangular cord sign, and refer urgently."
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "themeId": "obgyn",
+  "themeName": "OB/GYN + Ethics",
+  "anchor": "bleeding in pregnancy",
+  "objectives": [
+   "Respect the informed refusal of transfusion by a pregnant patient with decision-making capacity, even over a family member's objection, and plan blood-conservation care.",
+   "Provide confidential contraceptive counseling and same-day contraception to a minor who may legally consent, without requiring parental consent or a pelvic examination.",
+   "Calculate positive predictive value from sensitivity, specificity and prevalence with a 2×2 table, and recognize that low prevalence lowers PPV.",
+   "Avoid methylergonovine in postpartum hemorrhage when the patient has hypertension or preeclampsia, because ergot-mediated α-adrenergic and serotonergic vasoconstriction can cause severe hypertension.",
+   "Diagnose placental abruption from painful third-trimester bleeding, a tender hypertonic uterus, fetal compromise and coagulopathy, especially with cocaine use or hypertension.",
+   "In third-trimester bleeding with unknown placental location, obtain ultrasonography before any digital cervical examination to exclude placenta previa.",
+   "Treat a hemodynamically stable, unruptured tubal ectopic pregnancy with methotrexate when laboratory tests are normal, follow-up is reliable and the patient prefers medical management.",
+   "Treat acute-onset severe hypertension in pregnancy within 30 to 60 minutes with IV hydralazine, IV labetalol or immediate-release oral nifedipine, avoiding labetalol in patients with asthma.",
+   "Recommend low-dose aspirin after 12 weeks' gestation for pregnant patients with a high-risk factor for preeclampsia, such as chronic hypertension.",
+   "Perform colposcopy for HSIL cytology during pregnancy, biopsying suspicious lesions and avoiding endocervical curettage and excisional treatment unless cancer is suspected."
+  ]
  }
 ]

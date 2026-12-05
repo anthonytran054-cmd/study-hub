@@ -1,0 +1,1292 @@
+{
+ "kind": "day",
+ "date": "2026-12-05",
+ "theme": {
+  "id": "obgyn",
+  "name": "OB/GYN + Ethics"
+ },
+ "anchor": "bleeding in pregnancy",
+ "source": "daily",
+ "createdAt": 1796451355945,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Informed refusal of transfusion in pregnancy",
+   "stem": "A 29-year-old woman, gravida 3 para 2, at 34 weeks' gestation is evaluated on the labor and delivery unit for painless vaginal bleeding that began 1 hour ago. Ultrasonography at 20 weeks showed a complete placenta previa. She is a Jehovah's Witness. Temperature is 37.0°C (98.6°F), pulse is 104/min, respirations are 18/min, blood pressure is 102/64 mm Hg, and SpO2 is 99% on room air. Bright red blood is soaking her perineal pad. The fetal heart rate tracing is category I. Hemoglobin is 9.4 g/dL. The obstetrician recommends cesarean delivery and explains that transfusion may become necessary to save her life. The patient is alert and oriented, restates the risks of her choice including death, and says she accepts surgery but refuses transfusion of red cells, plasma and platelets under any circumstances. She shows the team an advance directive she signed last year stating the same. Her husband, who does not share her faith, asks the team to transfuse her if she loses consciousness during surgery.",
+   "leadIn": "Which of the following is the most appropriate action by the physician?",
+   "choices": [
+    {
+     "text": "Transfer her care to a hospital with a bloodless medicine program",
+     "why": "Transferring an actively bleeding patient with a previa at 34 weeks is unsafe; transfer is considered only in a stable patient before an emergency develops."
+    },
+    {
+     "text": "Transfuse only if her hemoglobin falls below a preset threshold",
+     "why": "A transfusion threshold does not override her refusal; transfusing against her stated wishes would be battery."
+    },
+    {
+     "text": "Honor her refusal and plan blood-conservation strategies for surgery",
+     "why": "A pregnant patient with decision-making capacity may refuse transfusion; the team respects the informed refusal and prepares alternatives (for example cell salvage if acceptable to her, uterotonics and early surgical control)."
+    },
+    {
+     "text": "Seek an emergency court order to permit transfusion for fetal benefit",
+     "why": "ACOG advises against court-ordered interventions to override a pregnant patient's informed refusal; her autonomy is not reduced by pregnancy."
+    },
+    {
+     "text": "Follow the husband's request if she loses consciousness in surgery",
+     "why": "A surrogate decides only when the patient's wishes are unknown; her clearly stated, contemporaneous refusal and written directive remain binding if she loses capacity."
+    },
+    {
+     "text": "Delay delivery until a psychiatrist evaluates her decision-making capacity",
+     "why": "Any physician can assess capacity, and she clearly demonstrates it; a psychiatry consult would be reasonable only if capacity were genuinely in doubt, and delaying care for it would be harmful."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "This patient is alert, oriented and able to restate the risks of refusal, including death, so she has decision-making capacity. Her refusal is consistent with her long-held values and a written advance directive. A competent pregnant patient's informed refusal of a recommended treatment must be respected; pregnancy does not diminish her right to refuse, and ACOG discourages seeking court orders to compel treatment. The husband's request does not override her own clearly expressed wishes, which still guide care if she later loses consciousness. The physician should document the discussion, confirm exactly which products and techniques she will and will not accept (some patients accept cell salvage or certain fractions), and plan blood conservation and prompt surgical hemostasis.",
+   "objective": "Respect the informed refusal of transfusion by a pregnant patient with decision-making capacity, even over a family member's objection, and plan blood-conservation care.",
+   "source": "ACOG Committee Opinion No. 664, Refusal of Medically Recommended Treatment During Pregnancy (2016); ACOG Committee Opinion No. 819, Informed Consent and Shared Decision Making in Obstetrics and Gynecology (2021)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Confidential contraception for an adolescent",
+   "stem": "A 16-year-old girl comes to the office for a sports physical examination. When her mother steps out to the waiting room, the patient says she has been sexually active with one boyfriend, who is 17 years old, for 3 months. The relationship is consensual, and she denies coercion or abuse. They use condoms inconsistently. She asks for a reliable method of contraception and requests that her parents not be told. In this state, minors may consent to contraceptive services without parental involvement. Her last menstrual period was 2 weeks ago. She has no history of migraine, venous thromboembolism or other medical problems and takes no medications. Temperature is 36.8°C (98.2°F), pulse is 72/min, respirations are 14/min, and blood pressure is 112/70 mm Hg. Examination shows no abnormalities. A urine pregnancy test is negative.",
+   "leadIn": "Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Prescribe contraception only after a pelvic examination and Pap test",
+     "why": "A pelvic examination is not needed to start most methods, and cervical cytology screening does not begin until age 21."
+    },
+    {
+     "text": "Report the sexual activity to child protective services",
+     "why": "Consensual activity between peers of similar age with no signs of coercion or abuse does not by itself require a report; reporting would be required for suspected abuse."
+    },
+    {
+     "text": "Provide confidential contraceptive counseling and a method today",
+     "why": "She may consent to contraception in this state; confidential counseling (including LARC as a first-line option) and same-day initiation reduce the risk of unintended pregnancy."
+    },
+    {
+     "text": "Obtain her mother's written consent before prescribing contraception",
+     "why": "Parental consent is not legally required here, and requiring it deters adolescents from seeking care; it would apply only where state law requires parental consent."
+    },
+    {
+     "text": "Advise abstinence and defer contraception until she is 18",
+     "why": "Withholding contraception from a sexually active adolescent increases the risk of pregnancy and is contrary to ACOG and AAP guidance."
+    },
+    {
+     "text": "Invite her mother into the room to discuss the request together",
+     "why": "Encouraging parental involvement is good practice, but only with the adolescent's permission; doing so over her objection breaches confidentiality."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The patient is a sexually active 16-year-old who asks for contraception and confidentiality, and the stem states that minors in this state may consent to contraceptive services. ACOG and AAP support confidential contraceptive care for adolescents, with long-acting reversible contraception (implant or IUD) offered as a first-line choice, quick-start initiation after a negative pregnancy test, and continued condom use to prevent sexually transmitted infections. A pelvic examination is not required before starting contraception, and cervical cancer screening begins at 21. The physician can encourage her to involve a trusted adult but should not make care conditional on it. Because insurance explanation-of-benefits statements can disclose services, it is also reasonable to discuss how billing may affect confidentiality.",
+   "objective": "Provide confidential contraceptive counseling and same-day contraception to a minor who may legally consent, without requiring parental consent or a pelvic examination.",
+   "source": "ACOG Committee Opinion No. 710, Counseling Adolescents About Contraception (2017); ACOG Committee Opinion No. 803, Confidentiality in Adolescent Health Care (2020)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Positive predictive value of a prenatal screening test",
+   "stem": "A hypothetical first-trimester blood test is proposed to identify patients who will later develop preterm preeclampsia. In a validation study, the test has a sensitivity of 80% and a specificity of 90%. A prenatal clinic plans to offer the test to a population of 1,000 pregnant patients in which 5% are expected to develop preterm preeclampsia. A 30-year-old woman in this population at 12 weeks' gestation has a positive result.",
+   "leadIn": "Which of the following is the closest estimate of the probability that this patient will develop preterm preeclampsia?",
+   "choices": [
+    {
+     "text": "80%",
+     "why": "This is the sensitivity, the probability of a positive test in patients who develop the disease, not the reverse."
+    },
+    {
+     "text": "99%",
+     "why": "This is the negative predictive value (855/865), which applies to a negative result."
+    },
+    {
+     "text": "14%",
+     "why": "This is the proportion of all tested patients who test positive (135 of 1,000), not the probability of disease given a positive test."
+    },
+    {
+     "text": "30%",
+     "why": "Positive predictive value = TP/(TP + FP) = 40/135, or about 30%."
+    },
+    {
+     "text": "5%",
+     "why": "This is the pretest probability (prevalence), which ignores the positive result."
+    },
+    {
+     "text": "90%",
+     "why": "This is the specificity, the probability of a negative test in patients who do not develop the disease."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Build a 2×2 table for 1,000 patients. Disease present: 5% × 1,000 = 50. True positives = 80% × 50 = 40; false negatives = 10. Disease absent: 950. True negatives = 90% × 950 = 855; false positives = 95. Total positives = 40 + 95 = 135. Positive predictive value = 40/135 ≈ 0.296, or about 30%. Even with good sensitivity and specificity, a low prevalence (5%) means most positive results are false positives; this is why a positive screening result usually prompts closer surveillance or prevention rather than a diagnosis.",
+   "objective": "Calculate positive predictive value from sensitivity, specificity and prevalence with a 2×2 table, and recognize that low prevalence lowers PPV.",
+   "source": "Standard epidemiologic definitions of sensitivity, specificity and predictive values (for example, Gordis Epidemiology, 6th ed., 2019)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Mechanism",
+   "topic": "Uterotonic pharmacology in postpartum hemorrhage",
+   "stem": "A 31-year-old woman, gravida 1 para 1, delivered vaginally at 38 weeks' gestation 20 minutes ago. Preeclampsia with severe features was diagnosed 2 days ago, and she is receiving a magnesium sulfate infusion. Since delivery of the placenta, which appeared intact, she has had heavy vaginal bleeding with an estimated blood loss of 1,200 mL. Temperature is 37.2°C (99.0°F), pulse is 112/min, respirations are 20/min, blood pressure is 158/104 mm Hg, and SpO2 is 98% on room air. The fundus is soft and boggy above the umbilicus; it firms with bimanual massage but relaxes again. Inspection shows no lacerations. An oxytocin infusion is running. She has no history of asthma. The team considers a second uterotonic agent, but one commonly used agent should be avoided in this patient.",
+   "leadIn": "Which of the following best describes the mechanism of the adverse effect that makes the avoided agent unsafe for this patient?",
+   "choices": [
+    {
+     "text": "Bronchoconstriction from prostaglandin F2α receptor agonism",
+     "why": "This is the adverse effect of carboprost, which is contraindicated in asthma; she has no asthma."
+    },
+    {
+     "text": "Water retention from cross-activation of vasopressin V2 receptors",
+     "why": "High-dose oxytocin can cause water intoxication, but oxytocin is first-line and already running; this is not a reason to avoid it."
+    },
+    {
+     "text": "Thrombosis risk from inhibition of plasminogen activation",
+     "why": "This is the theoretical concern with tranexamic acid, an antifibrinolytic that is recommended as an adjunct in postpartum hemorrhage, not a uterotonic to avoid here."
+    },
+    {
+     "text": "Fever and shivering from prostaglandin E1 receptor agonism",
+     "why": "These are common, self-limited effects of misoprostol and do not contraindicate it in preeclampsia."
+    },
+    {
+     "text": "Vasoconstriction from α-adrenergic and serotonin receptor agonism",
+     "why": "Methylergonovine, an ergot alkaloid, acts on α-adrenergic and serotonin receptors and can cause severe hypertension, so it is avoided in hypertension and preeclampsia."
+    },
+    {
+     "text": "Tachycardia from β2-adrenergic receptor stimulation",
+     "why": "β2 agonists such as terbutaline relax the uterus (tocolysis) and are not uterotonics."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The soft, boggy fundus that relaxes after massage identifies uterine atony as the cause of this postpartum hemorrhage. Oxytocin is first-line, and second-line uterotonics include methylergonovine, carboprost (15-methyl PGF2α) and misoprostol (PGE1). Methylergonovine is an ergot alkaloid that agonizes vascular α-adrenergic and serotonin receptors, causing vasoconstriction and potentially dangerous blood pressure elevation; it is contraindicated in hypertension and preeclampsia, which this patient has (blood pressure 158/104 mm Hg, preeclampsia with severe features). Carboprost is avoided in asthma because PGF2α causes bronchoconstriction, but she has no asthma.",
+   "objective": "Avoid methylergonovine in postpartum hemorrhage when the patient has hypertension or preeclampsia, because ergot-mediated α-adrenergic and serotonergic vasoconstriction can cause severe hypertension.",
+   "source": "ACOG Practice Bulletin No. 183, Postpartum Hemorrhage (2017)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Emergency medicine",
+   "task": "Diagnosis",
+   "topic": "Third-trimester bleeding with a tender uterus",
+   "stem": "A 27-year-old woman, gravida 2 para 1, at 33 weeks' gestation is brought to the emergency department 1 hour after the sudden onset of constant abdominal pain and vaginal bleeding. She used cocaine about 2 hours before the pain began. Ultrasonography at 20 weeks showed a fundal placenta. Her previous child was delivered vaginally, and she has had no uterine surgery. Temperature is 37.1°C (98.8°F), pulse is 118/min, respirations are 22/min, blood pressure is 150/96 mm Hg, and SpO2 is 98% on room air. The uterus is firm and diffusely tender between contractions, which occur every 2 minutes. Dark red blood is present in the vaginal vault, and the membranes are intact. The fetal heart rate tracing shows minimal variability with recurrent late decelerations. Hemoglobin is 10.1 g/dL, platelet count is 128,000/mm3, and fibrinogen is 180 mg/dL.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Placental abruption",
+     "why": "Painful bleeding, a firm tender uterus with frequent contractions, cocaine use, fetal compromise and low fibrinogen indicate premature placental separation."
+    },
+    {
+     "text": "Bloody show from preterm labor",
+     "why": "Bloody show is scant mucus mixed with blood and does not cause a constantly tender, firm uterus or consumptive coagulopathy."
+    },
+    {
+     "text": "Uterine rupture",
+     "why": "Rupture typically occurs in labor after prior uterine surgery and causes loss of fetal station and contractions; she has an unscarred uterus."
+    },
+    {
+     "text": "Placenta previa",
+     "why": "Previa causes painless bleeding with a soft, nontender uterus; her placenta was fundal at 20 weeks."
+    },
+    {
+     "text": "Acute chorioamnionitis",
+     "why": "Chorioamnionitis presents with maternal fever and uterine tenderness, usually after membrane rupture, rather than sudden hemorrhage."
+    },
+    {
+     "text": "Vasa previa",
+     "why": "Vasa previa bleeds at membrane rupture and is fetal blood, causing fetal bradycardia without maternal pain; her membranes are intact."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The key clues are sudden, constant abdominal pain with dark vaginal bleeding, a firm (hypertonic) and tender uterus between frequent contractions, cocaine use (vasoconstriction and acute hypertension are major risk factors), an abnormal fetal tracing (minimal variability, recurrent late decelerations) and early consumptive coagulopathy (low fibrinogen, falling platelets). A previously documented fundal placenta argues against previa, and the unscarred uterus and intact membranes make rupture and vasa previa unlikely. Abruption is a clinical diagnosis; ultrasonography misses many abruptions, so a normal scan does not exclude it.",
+   "objective": "Diagnose placental abruption from painful third-trimester bleeding, a tender hypertonic uterus, fetal compromise and coagulopathy, especially with cocaine use or hypertension.",
+   "source": "Williams Obstetrics, 26th ed. (2022), Obstetrical Hemorrhage chapter"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Painless third-trimester bleeding",
+   "stem": "A 31-year-old woman, gravida 3 para 2, at 30 weeks' gestation comes to the hospital's obstetric triage unit because of painless bright red vaginal bleeding that began 2 hours ago and soaked one pad; the bleeding has since slowed. She moved to the area recently and has had no prenatal care during this pregnancy. Both previous children were delivered by cesarean. Temperature is 36.9°C (98.4°F), pulse is 92/min, respirations are 16/min, blood pressure is 118/72 mm Hg, and SpO2 is 99% on room air. The abdomen is soft and the uterus is nontender. Tocodynamometry shows no contractions. The fetal heart rate is 145/min with moderate variability and accelerations. A small amount of bright red blood is on the perineum. Blood type is O, Rh positive. Hemoglobin is 11.2 g/dL. Intravenous access has been established and blood has been sent for type and crossmatch.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Immediate cesarean delivery under general anesthesia",
+     "why": "Emergency delivery is for uncontrolled hemorrhage or maternal or fetal instability; she and the fetus are stable and bleeding has slowed."
+    },
+    {
+     "text": "Magnesium sulfate infusion for fetal neuroprotection",
+     "why": "Magnesium for neuroprotection is given before 32 weeks only when preterm delivery is anticipated imminently, which is not yet the case."
+    },
+    {
+     "text": "Digital examination to assess cervical dilation and effacement",
+     "why": "A digital examination can provoke catastrophic hemorrhage if a previa is present; it is done only after ultrasonography excludes previa."
+    },
+    {
+     "text": "Ultrasonography to determine placental location",
+     "why": "Painless bleeding with no known placental location requires ultrasound before any digital examination to exclude placenta previa."
+    },
+    {
+     "text": "Amniocentesis to assess fetal lung maturity",
+     "why": "Fetal lung maturity testing does not guide management of antepartum bleeding and is not used to time delivery."
+    },
+    {
+     "text": "Kleihauer-Betke test to quantify fetomaternal hemorrhage",
+     "why": "Quantification guides the dose of anti-D immune globulin in Rh-negative patients; she is Rh positive."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Painless bright red bleeding in the third trimester with a soft, nontender uterus and no contractions is placenta previa until proved otherwise, and she has no prenatal ultrasound to show where the placenta is. Ultrasonography (transabdominal first, followed by transvaginal ultrasonography, which is safe and more accurate for previa) must precede any digital cervical examination. Her two prior cesarean deliveries also raise concern for placenta accreta spectrum if a previa is found, which ultrasonography can assess. Both patient and fetus are stable, so emergency delivery is not indicated now.",
+   "objective": "In third-trimester bleeding with unknown placental location, obtain ultrasonography before any digital cervical examination to exclude placenta previa.",
+   "source": "Williams Obstetrics, 26th ed. (2022); ACOG/SMFM Obstetric Care Consensus No. 7, Placenta Accreta Spectrum (2018)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Unruptured tubal ectopic pregnancy",
+   "stem": "A 26-year-old woman, gravida 1, comes to the emergency department because of 2 days of light vaginal spotting and mild left lower abdominal cramping. Her last menstrual period was 7 weeks ago. Temperature is 36.8°C (98.2°F), pulse is 78/min, respirations are 14/min, blood pressure is 118/76 mm Hg, and SpO2 is 99% on room air. The abdomen is soft with mild left lower quadrant tenderness and no guarding or rebound. Pelvic examination shows scant dark blood, a closed cervical os and mild left adnexal tenderness. Serum β-hCG concentration is 2,400 mIU/mL. Transvaginal ultrasonography shows no intrauterine gestational sac, a 2.2-cm left adnexal mass separate from the ovary with no cardiac activity, and no free fluid. Hemoglobin is 12.8 g/dL, platelet count is 245,000/mm3, creatinine is 0.7 mg/dL, AST is 22 U/L and ALT is 18 U/L. Blood type is A, Rh positive. She is not breastfeeding, lives 10 minutes from the hospital, can return for follow-up, and prefers to avoid surgery if possible.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Dilation and curettage to look for chorionic villi in the uterus",
+     "why": "Uterine aspiration can clarify a pregnancy of unknown location, but the ectopic pregnancy is already visualized."
+    },
+    {
+     "text": "Discharge with return precautions and no follow-up",
+     "why": "An untreated, unmonitored ectopic pregnancy can rupture; expectant management requires low, declining β-hCG with close follow-up."
+    },
+    {
+     "text": "Oral mifepristone followed by buccal misoprostol",
+     "why": "This regimen treats early intrauterine pregnancy or miscarriage and is ineffective for tubal ectopic pregnancy."
+    },
+    {
+     "text": "Repeat β-hCG measurement in 48 hours before any treatment",
+     "why": "Serial β-hCG helps a pregnancy of unknown location; here ultrasonography already shows an extrauterine mass and an empty uterus, so treatment should not be delayed."
+    },
+    {
+     "text": "Intramuscular methotrexate with serial β-hCG measurement",
+     "why": "She is stable with an unruptured ectopic, normal renal, hepatic and hematologic tests, reliable follow-up and a preference to avoid surgery."
+    },
+    {
+     "text": "Laparoscopic salpingectomy today",
+     "why": "Surgery is preferred for hemodynamic instability, rupture, contraindications to methotrexate or patient preference; this stable patient prefers medical therapy."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "An empty uterus with a β-hCG of 2,400 mIU/mL and an adnexal mass separate from the ovary establish a tubal ectopic pregnancy. She is hemodynamically stable (pulse 78/min, blood pressure 118/76 mm Hg) with no free fluid and no peritoneal signs, so the ectopic is unruptured. Normal blood counts, creatinine and transaminases, no breastfeeding, and reliable follow-up make her a good candidate for intramuscular methotrexate, followed by serial β-hCG measurements until undetectable. Methotrexate and laparoscopic surgery are both reasonable in stable patients; her informed preference to avoid surgery makes methotrexate the best choice. She is Rh positive, so anti-D immune globulin is not needed.",
+   "objective": "Treat a hemodynamically stable, unruptured tubal ectopic pregnancy with methotrexate when laboratory tests are normal, follow-up is reliable and the patient prefers medical management.",
+   "source": "ACOG Practice Bulletin No. 193, Tubal Ectopic Pregnancy (2018)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Pharmacotherapy",
+   "topic": "Acute severe hypertension in preeclampsia with asthma",
+   "stem": "A 24-year-old primigravida at 36 weeks' gestation is admitted to the labor and delivery unit from the office because of a blood pressure of 164/108 mm Hg and a headache that did not improve with acetaminophen. Fifteen minutes after admission, blood pressure is 166/112 mm Hg. She has moderate persistent asthma treated with an inhaled corticosteroid, and she used her albuterol inhaler twice this week for wheezing. Temperature is 36.8°C (98.2°F), pulse is 88/min, respirations are 16/min, and SpO2 is 98% on room air. Lungs are clear. There is mild bilateral leg edema. Deep tendon reflexes are 2+ without clonus. Urine protein-to-creatinine ratio is 0.6, platelet count is 156,000/mm3, AST is 31 U/L and creatinine is 0.8 mg/dL. Fetal heart rate tracing is category I. Magnesium sulfate is started.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to lower her blood pressure?",
+   "choices": [
+    {
+     "text": "Oral methyldopa",
+     "why": "Methyldopa acts too slowly for severe-range hypertension, which should be treated within 30 to 60 minutes."
+    },
+    {
+     "text": "Intravenous labetalol",
+     "why": "Labetalol is first-line for most patients but should be avoided in asthma because of its nonselective β-blockade."
+    },
+    {
+     "text": "Intravenous sodium nitroprusside",
+     "why": "Nitroprusside is reserved for refractory hypertensive emergencies because of potential fetal cyanide toxicity."
+    },
+    {
+     "text": "Intravenous hydralazine",
+     "why": "IV hydralazine is a first-line agent for acute-onset severe hypertension in pregnancy and is suitable in a patient with asthma."
+    },
+    {
+     "text": "Oral lisinopril",
+     "why": "ACE inhibitors are contraindicated during pregnancy because of fetal renal toxicity."
+    },
+    {
+     "text": "Intravenous furosemide",
+     "why": "Patients with preeclampsia are usually intravascularly depleted; diuretics are reserved for pulmonary edema."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "She has preeclampsia with severe features (persistent blood pressure of 160/110 mm Hg or higher 15 minutes apart and a persistent headache). Acute-onset severe hypertension should be treated promptly, ideally within 30 to 60 minutes, with IV labetalol, IV hydralazine or immediate-release oral nifedipine, while magnesium sulfate is given for seizure prophylaxis. Her moderate persistent asthma with recent albuterol use makes labetalol, a nonselective β-blocker, a poor choice, so IV hydralazine is the most appropriate agent among the options.",
+   "objective": "Treat acute-onset severe hypertension in pregnancy within 30 to 60 minutes with IV hydralazine, IV labetalol or immediate-release oral nifedipine, avoiding labetalol in patients with asthma.",
+   "source": "ACOG Committee Opinion No. 767, Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period (2019); ACOG Practice Bulletin No. 222, Gestational Hypertension and Preeclampsia (2020)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Screening/Prevention",
+   "topic": "Preeclampsia prevention in chronic hypertension",
+   "stem": "A 33-year-old woman, gravida 2 para 1, comes to the office for her first prenatal visit at 10 weeks' gestation. She has had chronic hypertension for 3 years; her lisinopril was changed to extended-release nifedipine before conception. Her previous pregnancy ended in an uncomplicated vaginal delivery at term. She does not smoke. BMI is 27 kg/m2. Temperature is 36.7°C (98.1°F), pulse is 76/min, respirations are 14/min, and blood pressure is 128/80 mm Hg. Examination shows a uterus appropriate for gestational age. Urine dipstick is negative for protein. Baseline serum creatinine, liver enzymes, platelet count and urine protein-to-creatinine ratio are ordered.",
+   "leadIn": "Which of the following is the most appropriate recommendation to reduce her risk of preeclampsia?",
+   "choices": [
+    {
+     "text": "Daily low-dose aspirin beginning after 12 weeks' gestation",
+     "why": "Chronic hypertension is a high-risk factor, so USPSTF and ACOG recommend low-dose aspirin (81 mg) after 12 weeks, ideally before 16 weeks, until delivery."
+    },
+    {
+     "text": "Activity restriction beginning in the third trimester",
+     "why": "Bed rest or activity restriction does not prevent preeclampsia and carries risks such as deconditioning and thrombosis."
+    },
+    {
+     "text": "Strict dietary sodium restriction for the rest of pregnancy",
+     "why": "Salt restriction does not prevent preeclampsia and is not recommended for that purpose."
+    },
+    {
+     "text": "Prophylactic low-molecular-weight heparin injections",
+     "why": "Heparin is not recommended for preeclampsia prevention; it is used for specific thrombotic indications."
+    },
+    {
+     "text": "Vitamin C and vitamin E supplementation daily",
+     "why": "Antioxidant vitamins did not reduce preeclampsia in randomized trials and are not recommended."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Chronic hypertension is one of the high-risk factors for preeclampsia, along with prior preeclampsia, multifetal gestation, pregestational diabetes, renal disease and autoimmune disease. USPSTF recommends low-dose aspirin (81 mg/day) after 12 weeks' gestation for people at high risk, and ACOG recommends starting between 12 and 28 weeks (optimally before 16 weeks) and continuing until delivery. She is at 10 weeks, so aspirin should begin after 12 weeks. Her nifedipine should be continued; ACE inhibitors are appropriately avoided in pregnancy.",
+   "objective": "Recommend low-dose aspirin after 12 weeks' gestation for pregnant patients with a high-risk factor for preeclampsia, such as chronic hypertension.",
+   "source": "USPSTF, Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: Preventive Medication (2021); ACOG Committee Opinion No. 743, Low-Dose Aspirin Use During Pregnancy (2018)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Abnormal cervical cytology in pregnancy",
+   "stem": "A 28-year-old woman, gravida 1, at 14 weeks' gestation comes to the office to discuss the result of cervical cytology obtained at her first prenatal visit 2 weeks ago. Cytology shows a high-grade squamous intraepithelial lesion (HSIL). Her previous screening 5 years ago was normal. She has no vaginal bleeding or discharge. Temperature is 36.8°C (98.2°F), pulse is 80/min, respirations are 14/min, and blood pressure is 112/68 mm Hg. Speculum examination shows a normal-appearing cervix without a visible mass. Fetal heart tones are 152/min.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Colposcopy now, with biopsy of suspicious lesions",
+     "why": "Colposcopy is recommended for HSIL during pregnancy to exclude invasive cancer, with biopsy of lesions suspicious for CIN 2+ or cancer."
+    },
+    {
+     "text": "Repeat cytology and HPV testing 6 weeks postpartum",
+     "why": "Deferring evaluation to postpartum is not appropriate for HSIL because invasive cancer must be excluded during pregnancy."
+    },
+    {
+     "text": "Reflex HPV genotyping to decide whether colposcopy is needed",
+     "why": "HSIL warrants colposcopy regardless of HPV result, so HPV testing would not change the next step."
+    },
+    {
+     "text": "Cold-knife conization after the first trimester",
+     "why": "Diagnostic excision in pregnancy is reserved for suspected invasive cancer and carries risks of hemorrhage and pregnancy loss."
+    },
+    {
+     "text": "Loop electrosurgical excision procedure",
+     "why": "Excisional treatment during pregnancy is unacceptable unless invasive cancer is suspected; expedited treatment is an option only outside pregnancy."
+    },
+    {
+     "text": "Colposcopy with endocervical curettage",
+     "why": "Endocervical curettage is unacceptable during pregnancy."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "HSIL cytology carries a high immediate risk of CIN 3 or worse, so colposcopy is recommended regardless of HPV result, and pregnancy does not change that recommendation. The goal during pregnancy is to exclude invasive cancer: an experienced colposcopist examines the cervix and biopsies lesions suspicious for CIN 2+ or cancer. Endocervical curettage, endometrial sampling and treatment without biopsy are unacceptable in pregnancy, and treatment of CIN 2 or 3 is deferred until after delivery unless cancer is found.",
+   "objective": "Perform colposcopy for HSIL cytology during pregnancy, biopsying suspicious lesions and avoiding endocervical curettage and excisional treatment unless cancer is suspected.",
+   "source": "ASCCP 2019 Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors (Perkins RB et al., J Low Genit Tract Dis, 2020)"
+  }
+ ],
+ "article": {
+  "title": "Bleeding in Pregnancy: From the First Trimester to Postpartum",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Vaginal bleeding in pregnancy is common, and most of it is benign, but a few causes kill quickly. The fastest way to sort them is by **gestational age** and **pain**.\n\n- **First trimester (before 14 weeks):** threatened, inevitable, incomplete or complete miscarriage; ectopic pregnancy; subchorionic hemorrhage; cervical causes. Ectopic pregnancy classically presents with amenorrhea, spotting and unilateral pelvic pain; rupture adds peritoneal signs, shoulder pain from diaphragmatic irritation, and hypotension.\n- **Second half of pregnancy:** placenta previa (painless, bright red, soft uterus), placental abruption (painful, firm tender uterus, frequent contractions, sometimes concealed bleeding), vasa previa (bleeding at membrane rupture with sudden fetal bradycardia), uterine rupture (prior uterine scar, pain, loss of fetal station, abnormal tracing) and bloody show of labor.\n- **Postpartum:** uterine atony causes most hemorrhage; also consider retained tissue, genital tract trauma and coagulopathy (the \"four Ts\": tone, trauma, tissue, thrombin).\n\nRisk factors help. Abruption follows hypertension, cocaine, smoking, abdominal trauma and preterm rupture of membranes. Previa is more likely after prior cesarean delivery or uterine surgery and with multiparity. Ectopic pregnancy follows prior ectopic, tubal surgery or pelvic inflammatory disease, smoking and assisted reproduction."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Assess stability first.** Pulse, blood pressure, mental status and perfusion. Young, healthy patients compensate well, so tachycardia may be the only early sign of large blood loss. If unstable, place two large-bore IV lines and start resuscitation while you proceed.\n2. **Confirm pregnancy** with a urine or serum hCG in any patient of reproductive age with bleeding or abdominal pain.\n3. **Send labs:** CBC, blood type and Rh(D) status with antibody screen (crossmatch if bleeding is heavy), and coagulation studies including fibrinogen when abruption or massive hemorrhage is suspected.\n4. **First trimester:** transvaginal ultrasonography plus quantitative β-hCG. An intrauterine pregnancy essentially rules out ectopic pregnancy except in the rare heterotopic case. An empty uterus with an adnexal mass separate from the ovary is an ectopic pregnancy. With no pregnancy seen in either location (pregnancy of unknown location), repeat β-hCG in 48 hours and repeat ultrasonography rather than acting on a single value.\n5. **After 20 weeks:** **no digital cervical examination until ultrasonography has excluded placenta previa.** Start transabdominal, then transvaginal ultrasonography, which is safe and more accurate for placental location. Begin continuous fetal heart rate monitoring once the fetus is viable.\n6. **Remember that abruption is a clinical diagnosis.** Ultrasonography misses many abruptions, so a normal scan does not exclude it when the history and examination fit."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Unstable patient with suspected ruptured ectopic pregnancy:** resuscitate, transfuse and take her to surgery; bedside FAST or transvaginal ultrasonography showing free fluid is enough. Do not send her to CT.\n\n**Stable, unruptured ectopic pregnancy:** methotrexate is an option when the patient is hemodynamically stable, has normal blood counts, renal and hepatic function, is not breastfeeding and can return for serial β-hCG measurements. Laparoscopic salpingectomy or salpingostomy is chosen for instability, rupture, contraindications to methotrexate, or patient preference.\n\n**Placenta previa:** stable patients are admitted for observation, given antenatal corticosteroids if delivery before 34 weeks is likely, and delivered by cesarean. Uncomplicated previa is typically delivered at 36 0/7 to 37 6/7 weeks. A previa over a prior cesarean scar raises concern for **placenta accreta spectrum**, which needs planned delivery at a center with appropriate surgical and blood bank resources.\n\n**Placental abruption:** with maternal instability or a nonreassuring fetal tracing, deliver promptly, usually by cesarean unless vaginal delivery is imminent. Watch for disseminated intravascular coagulation and replace blood products early, including fibrinogen. A small, stable abruption remote from term may be managed expectantly with close monitoring.\n\n**Postpartum hemorrhage from atony:** bimanual massage and oxytocin first, then additional uterotonics. Avoid methylergonovine in hypertension or preeclampsia and carboprost in asthma. Give tranexamic acid early as an adjunct.\n\n**Rh(D)-negative patients** with bleeding in the second or third trimester should receive anti-D immune globulin; a Kleihauer-Betke test quantifies larger fetomaternal hemorrhage to guide the dose."
+   },
+   {
+    "heading": "Special populations and ethics",
+    "markdown": "A pregnant patient with decision-making capacity may refuse transfusion, for example a Jehovah's Witness with a bleeding previa. Confirm capacity, document the informed refusal, ask exactly which products and techniques she will accept (some accept cell salvage or certain fractions), and plan blood conservation early. Do not seek a court order to override her refusal, and do not let a family member's request replace her own stated wishes.\n\nAdolescents with early pregnancy bleeding often ask that parents not be told. Many states allow minors to consent to pregnancy-related care; know your state's law, provide care confidentially when permitted, and encourage, but do not require, involvement of a trusted adult."
+   }
+  ],
+  "traps": [
+   "Performing a digital cervical examination before ultrasonography has excluded placenta previa.",
+   "Sending a hypotensive patient with a positive pregnancy test and free fluid to CT instead of the operating room.",
+   "Giving methotrexate to a patient with a ruptured or hemodynamically unstable ectopic pregnancy.",
+   "Ruling out abruption because the ultrasound is normal despite a tender, firm uterus and abnormal fetal tracing.",
+   "Giving methylergonovine for atony to a patient with preeclampsia or chronic hypertension.",
+   "Forgetting anti-D immune globulin for an Rh(D)-negative patient with second- or third-trimester bleeding.",
+   "Overriding a capacitated pregnant patient's refusal of transfusion at a family member's request."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Cause",
+    "Key clues",
+    "Key test",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Ectopic pregnancy",
+     "Spotting, unilateral pain, empty uterus",
+     "TVUS with quantitative β-hCG",
+     "Unstable: surgery; stable: methotrexate or surgery"
+    ],
+    [
+     "Threatened miscarriage",
+     "Bleeding with a closed os, intrauterine pregnancy",
+     "TVUS showing intrauterine pregnancy",
+     "Reassurance and follow-up"
+    ],
+    [
+     "Placenta previa",
+     "Painless bright red bleeding, soft uterus",
+     "Transabdominal then transvaginal ultrasound",
+     "No digital exam; admit; cesarean delivery"
+    ],
+    [
+     "Placental abruption",
+     "Painful bleeding, tender hypertonic uterus",
+     "Clinical diagnosis; coagulation studies",
+     "Deliver if unstable or fetal compromise"
+    ],
+    [
+     "Vasa previa",
+     "Bleeding at membrane rupture, fetal bradycardia",
+     "Prenatal color Doppler ultrasound",
+     "Emergency cesarean delivery"
+    ],
+    [
+     "Uterine rupture",
+     "Prior uterine scar, loss of station",
+     "Clinical; abnormal fetal tracing",
+     "Emergency laparotomy and delivery"
+    ],
+    [
+     "Postpartum atony",
+     "Boggy uterus after delivery",
+     "Bimanual examination",
+     "Massage, oxytocin, then other uterotonics"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A woman at 29 weeks with no prenatal care has painless bright red bleeding and a soft uterus. The resident reaches for gloves to check her cervix. What should happen first?",
+    "a": "Ultrasonography to locate the placenta, because a digital examination can cause severe hemorrhage if previa is present."
+   },
+   {
+    "q": "A 24-year-old with a positive pregnancy test has blood pressure 80/50 mm Hg, peritoneal signs and free fluid on FAST. What is the next step after starting resuscitation?",
+    "a": "Emergency surgery (laparoscopy or laparotomy), because a ruptured ectopic pregnancy with instability needs surgical control of bleeding."
+   },
+   {
+    "q": "A patient with preeclampsia has postpartum hemorrhage from atony despite oxytocin. Which second-line uterotonic should be avoided?",
+    "a": "Methylergonovine, because its vasoconstrictive effect can cause severe hypertension."
+   }
+  ],
+  "guidelines": [
+   "ACOG Practice Bulletin No. 193, Tubal Ectopic Pregnancy (2018)",
+   "ACOG Practice Bulletin No. 183, Postpartum Hemorrhage (2017)",
+   "ACOG/SMFM Obstetric Care Consensus No. 7, Placenta Accreta Spectrum (2018)",
+   "ACOG Committee Opinion No. 831, Medically Indicated Late-Preterm and Early-Term Deliveries (2021)",
+   "ACOG Committee Opinion No. 664, Refusal of Medically Recommended Treatment During Pregnancy (2016)",
+   "Williams Obstetrics, 26th ed. (2022)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Abdominal pain and lightheadedness in a 27-year-old woman",
+  "patient": {
+   "age": 27,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "14:10",
+  "chiefComplaint": "Lower abdominal pain and feeling faint for 3 hours",
+  "history": "A 27-year-old woman, gravida 2 para 1, comes to the emergency department because of left lower abdominal pain that began 3 hours ago and became severe and diffuse over the last hour. She felt lightheaded when standing and nearly fainted in the waiting room. She has right shoulder discomfort. Her last menstrual period was about 7 weeks ago; she has had light, dark vaginal spotting for 4 days. She has not had a pregnancy test. Past history: chlamydial cervicitis treated at age 22; one uncomplicated vaginal delivery 4 years ago. No surgeries. Medications: none; she stopped combined oral contraceptives 5 months ago. Allergies: none known. Social: smokes half a pack of cigarettes daily; drinks alcohol socially; no drug use; lives with her partner and 4-year-old son. Family history: noncontributory.",
+  "exam": {
+   "General": "Pale, anxious, lying still on the stretcher; mildly diaphoretic.",
+   "HEENT": "Conjunctival pallor. Dry mucous membranes.",
+   "Neck": "Supple; flat neck veins.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Tachycardic, regular rhythm, no murmurs.",
+   "Abdomen": "Mildly distended; diffuse tenderness, worst in the left lower quadrant, with voluntary guarding and rebound tenderness. Hypoactive bowel sounds.",
+   "Extremities": "Cool hands and feet; capillary refill 3 seconds. No edema.",
+   "Neuro": "Alert and oriented; no focal deficits.",
+   "Skin": "Pale, cool and clammy; no rash.",
+   "Genitourinary/Pelvic": "Small amount of dark blood in the vaginal vault; cervical os closed. Marked cervical motion tenderness and left adnexal tenderness; adnexa difficult to assess because of guarding. Uterus slightly enlarged.",
+   "Rectal": "Normal tone; brown stool, guaiac negative; tenderness anteriorly.",
+   "Psychiatric": "Anxious but cooperative; appropriate affect."
+  },
+  "trueDiagnosis": "Ruptured left tubal ectopic pregnancy with hemoperitoneum and hemorrhagic shock",
+  "states": {
+   "baseline": {
+    "label": "Compensated hemorrhage",
+    "status": "She is pale and anxious and says the pain is getting worse.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 118,
+     "sbp": 94,
+     "dbp": 60,
+     "rr": 22,
+     "temp": 36.8,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Worsening shock",
+    "status": "She is diaphoretic, confused and her blood pressure is dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Diaphoretic, restless and intermittently confused.",
+     "Abdomen": "More distended, diffusely rigid and tender with rebound."
+    },
+    "vitals": {
+     "hr": 136,
+     "sbp": 78,
+     "dbp": 46,
+     "rr": 26,
+     "temp": 36.5,
+     "spo2": 96
+    }
+   },
+   "critical": {
+    "label": "Profound hemorrhagic shock",
+    "status": "She is barely responsive with a thready pulse.",
+    "terminal": false,
+    "exam": {
+     "General": "Responds only to pain; mottled skin.",
+     "Neuro": "Obtunded."
+    },
+    "vitals": {
+     "hr": 152,
+     "sbp": 62,
+     "dbp": 34,
+     "rr": 30,
+     "temp": 36.1,
+     "spo2": 92
+    }
+   },
+   "resuscitated": {
+    "label": "Transiently improved",
+    "status": "Her blood pressure is a little better after the volume, but she still has severe pain.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 106,
+     "sbp": 102,
+     "dbp": 64,
+     "rr": 20,
+     "temp": 36.7,
+     "spo2": 98
+    }
+   },
+   "postop": {
+    "label": "Stable after surgery",
+    "status": "She is back from the operating room, comfortable and talking.",
+    "terminal": false,
+    "exam": {
+     "General": "Comfortable, conversant; color improved.",
+     "Abdomen": "Laparoscopy port sites clean and dry; appropriately tender; soft."
+    },
+    "vitals": {
+     "hr": 92,
+     "sbp": 112,
+     "dbp": 70,
+     "rr": 16,
+     "temp": 36.9,
+     "spo2": 99
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She has no pulse; pulseless electrical activity on the monitor.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 30,
+    "unless": [
+     "ns_bolus",
+     "transfusion",
+     "salpingectomy"
+    ],
+    "toState": "worse",
+    "message": "Nurse: she is more confused and diaphoretic. Blood pressure is 78/46."
+   },
+   {
+    "atMin": 75,
+    "unless": [
+     "salpingectomy"
+    ],
+    "toState": "critical",
+    "message": "Nurse: she is barely responsive. Blood pressure 62/34 and heart rate 150s despite what we have given."
+   },
+   {
+    "atMin": 115,
+    "unless": [
+     "salpingectomy"
+    ],
+    "toState": "arrest",
+    "message": "Code blue: she has lost her pulse. The monitor shows pulseless electrical activity."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ns_bolus"
+    ],
+    "delayMin": 10,
+    "toState": "resuscitated",
+    "message": "Nurse: after the fluid bolus her pressure is 102/64, but she is still pale and in pain."
+   },
+   {
+    "after": [
+     "transfusion"
+    ],
+    "delayMin": 15,
+    "toState": "resuscitated",
+    "message": "Nurse: the blood is in and her pressure has come up to about 100 systolic."
+   },
+   {
+    "after": [
+     "salpingectomy"
+    ],
+    "delayMin": 45,
+    "toState": "postop",
+    "message": "Gynecology: laparoscopy found about 1.5 L of hemoperitoneum from a ruptured left ampullary ectopic pregnancy. Left salpingectomy performed; the right tube appeared normal. Bleeding is controlled and she is going to recovery, then the gynecology ward."
+   }
+  ],
+  "orders": [
+   {
+    "key": "upt",
+    "name": "Pregnancy test (hCG)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Urine hCG: positive.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bhcg_quant",
+    "name": "Serum quantitative beta-hCG",
+    "aliases": [
+     "beta hcg",
+     "quantitative hcg",
+     "serum hcg",
+     "b-hcg",
+     "bhcg"
+    ],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum beta-hCG: 4,850 mIU/mL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Hemoglobin 9.0 g/dL, hematocrit 27%, WBC 11,800/mm3, platelets 228,000/mm3.",
+    "stateResults": {
+     "worse": "Hemoglobin 7.4 g/dL, hematocrit 22%, WBC 13,100/mm3, platelets 196,000/mm3.",
+     "critical": "Hemoglobin 5.9 g/dL, hematocrit 18%, WBC 14,000/mm3, platelets 150,000/mm3.",
+     "postop": "Hemoglobin 9.2 g/dL, hematocrit 28%, WBC 10,400/mm3, platelets 205,000/mm3."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Blood type O, Rh(D) positive; antibody screen negative. 4 units of red cells crossmatched.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 25,
+    "result": "PT 12.8 s, INR 1.0, aPTT 29 s.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "fibrinogen",
+    "name": "Fibrinogen",
+    "aliases": [
+     "fibrinogen level",
+     "fib"
+    ],
+    "category": "lab",
+    "delayMin": 25,
+    "result": "Fibrinogen 310 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 25,
+    "result": "Na 138 mEq/L, K 3.9 mEq/L, Cl 105 mEq/L, HCO3 20 mEq/L, BUN 14 mg/dL, creatinine 0.8 mg/dL, glucose 112 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 3.4 mmol/L.",
+    "stateResults": {
+     "worse": "Lactate 5.1 mmol/L.",
+     "critical": "Lactate 7.8 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Urinalysis: specific gravity 1.025; negative for nitrite and leukocyte esterase; trace blood (contaminated with vaginal blood); no protein.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "gc_ct",
+    "name": "Gonorrhea/chlamydia NAAT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Neisseria gonorrhoeae and Chlamydia trachomatis NAAT: negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "hiv",
+    "name": "HIV-1/2 antigen/antibody test",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "HIV-1/2 antigen/antibody: nonreactive.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Two large-bore (16-gauge) peripheral IV lines placed in the antecubital veins.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Continuous cardiac monitoring: sinus tachycardia.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Continuous pulse oximetry in place.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Oxygen by nasal cannula started.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "1 L of isotonic crystalloid infused.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "transfusion",
+    "name": "Transfuse packed red blood cells",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 20,
+    "result": "2 units of red cells transfused (emergency-release O-negative first, then crossmatched units).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "fast",
+    "name": "FAST ultrasound",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 10,
+    "result": "Bedside FAST: free fluid in the hepatorenal space (Morison pouch) and in the pelvis.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "us_pelvis",
+    "name": "Ultrasound, pelvic/transvaginal",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 20,
+    "result": "Transvaginal ultrasonography: no intrauterine gestational sac; thickened endometrium. 3.1-cm complex left adnexal mass separate from the ovary. Large amount of echogenic free fluid in the pelvis extending into the upper abdomen, consistent with hemoperitoneum.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_obgyn",
+    "name": "Obstetrics/gynecology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 15,
+    "result": "Gynecology: agrees with likely ruptured ectopic pregnancy with hemoperitoneum and instability; will take her to the operating room for laparoscopy now.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "salpingectomy",
+    "name": "Emergency laparoscopy with salpingectomy",
+    "aliases": [
+     "laparoscopy",
+     "surgery",
+     "exploratory laparoscopy",
+     "salpingectomy",
+     "salpingostomy",
+     "operating room",
+     "or",
+     "laparotomy",
+     "diagnostic laparoscopy"
+    ],
+    "category": "procedure",
+    "delayMin": 20,
+    "result": "Patient taken to the operating room for laparoscopy; source of bleeding controlled.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Foley catheter placed; 30 mL of concentrated urine.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "fentanyl",
+    "name": "Fentanyl, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Fentanyl given intravenously in a small titrated dose; pain improved.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Ondansetron given intravenously.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "ECG: sinus tachycardia at 118/min; normal intervals; no ST changes.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "rhogam",
+    "name": "Rh(D) immune globulin",
+    "aliases": [
+     "rhogam",
+     "anti-d",
+     "rh immune globulin",
+     "rhig",
+     "winrho"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Rh(D) immune globulin given.",
+    "class": "unnecessary",
+    "why": "She is Rh(D) positive, so anti-D immune globulin has no benefit."
+   },
+   {
+    "key": "methotrexate",
+    "name": "Methotrexate",
+    "aliases": [
+     "mtx",
+     "methotrexate im"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Methotrexate given intramuscularly.",
+    "class": "harmful",
+    "why": "Methotrexate is contraindicated with hemodynamic instability and rupture; it does not stop active intraperitoneal bleeding."
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Ketorolac given intravenously.",
+    "class": "harmful",
+    "why": "An NSAID impairs platelet function in a patient with active hemorrhage."
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Enoxaparin given subcutaneously.",
+    "class": "harmful",
+    "why": "Anticoagulation during active intra-abdominal hemorrhage worsens bleeding."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT abdomen and pelvis: large-volume hemoperitoneum; complex left adnexal mass.",
+    "class": "unnecessary",
+    "why": "CT delays definitive surgery and moves an unstable patient out of the resuscitation area; ultrasonography already answers the question."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "D-dimer: elevated.",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecific in pregnancy and hemorrhage and does not change management."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lipase 32 U/L.",
+    "class": "unnecessary",
+    "why": "Pancreatitis is not suggested, and the result does not change management of a ruptured ectopic pregnancy."
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "High-sensitivity troponin: below the 99th percentile.",
+    "class": "unnecessary",
+    "why": "Her tachycardia reflects hypovolemia; there is no suspicion of myocardial injury."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Chest radiograph: clear lungs; no free air under the diaphragm.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_contraception",
+    "name": "Counsel: contraception",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Contraceptive options and timing of future pregnancy discussed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Smoking cessation counseling provided; she agrees to a quit plan.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Advised that a future pregnancy needs an early ultrasound because of increased ectopic risk; reviewed warning signs.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_safe_sex",
+    "name": "Counsel: safe sex",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Condom use and STI prevention discussed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "Social work: offered support and arranged childcare while she is in hospital.",
+    "class": "neutral",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "Two large-bore IV lines",
+    "deadlineMin": 10,
+    "points": 10,
+    "why": "Hemorrhagic shock requires immediate large-bore access for volume and blood."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "An unstable patient needs continuous monitoring."
+   },
+   {
+    "keys": [
+     "upt"
+    ],
+    "label": "Pregnancy test",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "Every woman of reproductive age with abdominal pain and instability needs a pregnancy test first."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Complete blood count",
+    "deadlineMin": 20,
+    "points": 5,
+    "why": "Establishes the degree of blood loss and a baseline for transfusion decisions."
+   },
+   {
+    "keys": [
+     "type_screen"
+    ],
+    "label": "Type and crossmatch",
+    "deadlineMin": 20,
+    "points": 10,
+    "why": "Blood must be available for ongoing hemorrhage, and Rh status determines the need for anti-D."
+   },
+   {
+    "keys": [
+     "ns_bolus",
+     "transfusion"
+    ],
+    "label": "Volume resuscitation",
+    "deadlineMin": 20,
+    "points": 10,
+    "why": "Hypotension and tachycardia from hemorrhage require immediate volume, transitioning to blood."
+   },
+   {
+    "keys": [
+     "transfusion"
+    ],
+    "label": "Red cell transfusion",
+    "deadlineMin": 45,
+    "points": 10,
+    "why": "Ongoing hemorrhage with shock needs blood products rather than crystalloid alone."
+   },
+   {
+    "keys": [
+     "us_pelvis",
+     "fast"
+    ],
+    "label": "Bedside ultrasonography",
+    "deadlineMin": 30,
+    "points": 10,
+    "why": "Ultrasonography confirms hemoperitoneum and the absence of an intrauterine pregnancy without moving the patient."
+   },
+   {
+    "keys": [
+     "consult_obgyn"
+    ],
+    "label": "Emergency gynecology consult",
+    "deadlineMin": 30,
+    "points": 15,
+    "why": "A ruptured ectopic pregnancy with instability needs a surgeon immediately."
+   },
+   {
+    "keys": [
+     "salpingectomy"
+    ],
+    "label": "Emergency surgery",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "Surgical control of bleeding is the definitive treatment for a ruptured ectopic pregnancy with hemodynamic instability."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "methotrexate"
+    ],
+    "penalty": 20,
+    "why": "Medical therapy is contraindicated in a ruptured ectopic pregnancy with instability and delays surgery."
+   },
+   {
+    "keys": [
+     "ketorolac"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs impair platelet function during active hemorrhage."
+   },
+   {
+    "keys": [
+     "enoxaparin"
+    ],
+    "penalty": 15,
+    "why": "Anticoagulation worsens active bleeding."
+   },
+   {
+    "keys": [
+     "ct_abd"
+    ],
+    "penalty": 10,
+    "why": "Sending an unstable patient to CT delays definitive surgery."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking is a risk factor for ectopic pregnancy and harms future pregnancies."
+   },
+   {
+    "keys": [
+     "counsel_contraception"
+    ],
+    "label": "Contraception and pregnancy planning",
+    "points": 5,
+    "why": "She needs effective contraception during recovery and a plan for future pregnancy."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Early ultrasound in future pregnancy",
+    "points": 5,
+    "why": "A prior ectopic pregnancy raises the risk of recurrence, so future pregnancies need early location confirmation."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 240,
+   "points": 10,
+   "why": "After salpingectomy and stabilization she recovers on the gynecology ward with serial hemoglobin checks."
+  },
+  "idealManagement": [
+   "Minute 0–5: cardiac monitor, pulse oximetry and two large-bore IV lines; draw CBC, type and crossmatch, coagulation studies and urine or serum hCG.",
+   "Minute 0–10: start a crystalloid bolus while emergency-release blood is requested.",
+   "Minute 5–10: positive pregnancy test with shock and peritoneal signs means ruptured ectopic pregnancy until proved otherwise.",
+   "Minute 5–15: bedside FAST or transvaginal ultrasonography showing hemoperitoneum and no intrauterine pregnancy, without leaving the resuscitation bay.",
+   "Minute 10: call gynecology immediately for emergency surgery.",
+   "Minute 10–30: transfuse red cells; continue resuscitation toward the operating room.",
+   "Minute 20–40: emergency laparoscopy (or laparotomy) with salpingectomy to control bleeding.",
+   "Avoid methotrexate, NSAIDs, anticoagulants and CT in this unstable patient.",
+   "Confirm Rh(D) status; she is Rh positive, so anti-D immune globulin is not needed.",
+   "After surgery: admit to the ward, repeat hemoglobin, and counsel on smoking cessation, contraception and early ultrasound in future pregnancies."
+  ],
+  "maxSimMin": 360
+ }
+}
