@@ -216,5 +216,23 @@
    "Recommend low-dose aspirin after 12 weeks' gestation for pregnant patients with a high-risk factor for preeclampsia, such as chronic hypertension.",
    "Perform colposcopy for HSIL cytology during pregnancy, biopsying suspicious lesions and avoiding endocervical curettage and excisional treatment unless cancer is suspected."
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "themeId": "psych",
+  "themeName": "Psychiatry + Patient safety",
+  "anchor": "major depression and suicide risk",
+  "objectives": [
+   "After a handoff-related safety event with no reckless conduct, fix the system with a standardized, structured handoff that includes safety orders, rather than blaming the individual.",
+   "Sequence the Plan-Do-Study-Act cycle: after a small-scale test (Do), study the data against the prediction before deciding to adopt, adapt or abandon the change.",
+   "Calculate the number needed to treat as the reciprocal of the absolute risk reduction, not the relative risk reduction.",
+   "Explain that thiazides raise lithium levels by causing volume contraction and increased proximal tubular reabsorption of sodium and lithium.",
+   "Measure a serum acetaminophen concentration in every intentional or unknown ingestion, even when the patient is asymptomatic.",
+   "Recognize hypoactive delirium (acute onset, inattention, fluctuating arousal) in an older postoperative patient and distinguish it from depression and dementia.",
+   "Screen all adults, including those 65 and older, for depression, while recognizing that USPSTF finds insufficient evidence for routine suicide-risk screening in asymptomatic adults.",
+   "Start buprenorphine in the emergency department for a patient with opioid use disorder who is in objective opioid withdrawal, and pair it with naloxone and linkage to care.",
+   "Treat alcohol withdrawal delirium with rapidly titrated intravenous benzodiazepines, not with antipsychotics or restraints alone.",
+   "Recognize postpartum psychosis as a psychiatric emergency and admit the patient for inpatient psychiatric care to protect mother and infant."
+  ]
  }
 ]

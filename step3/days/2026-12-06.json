@@ -1,0 +1,1325 @@
+{
+ "kind": "day",
+ "date": "2026-12-06",
+ "theme": {
+  "id": "psych",
+  "name": "Psychiatry + Patient safety"
+ },
+ "anchor": "major depression and suicide risk",
+ "source": "daily",
+ "createdAt": 1796537436976,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Handoff communication of suicide risk",
+   "stem": "A 41-year-old man is admitted to the medical ward after an intentional overdose of his own sertraline and alprazolam. The overnight emergency physician documented in a free-text note that the patient \"has a rope in his car and said he would finish the job,\" and ordered continuous 1:1 observation. At the 7 AM shift change the emergency nurse gives a brief verbal report to the ward nurse while both are answering pages; the report covers vital signs and diet but not the observation order or the statement about the rope. The 1:1 sitter is not assigned. Two hours later the patient is found in the bathroom attempting to tie a bedsheet to a door hinge; staff intervene and he is uninjured. A root cause analysis is convened. The team finds no single person acted recklessly, and staffing that morning met unit standards.",
+   "leadIn": "Which of the following interventions is most likely to prevent a similar event?",
+   "choices": [
+    {
+     "text": "Remove free-text notes from the emergency department record",
+     "why": "Clinical narrative is still needed; the problem was that critical information was not transmitted at handoff."
+    },
+    {
+     "text": "Require all patients admitted after overdose to be placed in restraints",
+     "why": "Restraints are not a substitute for observation, carry their own harms, and are not indicated without imminent danger that less restrictive measures cannot manage."
+    },
+    {
+     "text": "Add a reminder about suicide risk to the hospital newsletter",
+     "why": "Education and reminders are weak interventions that rely on memory; they do not change the handoff process itself."
+    },
+    {
+     "text": "Adopt a standardized, structured handoff with read-back of safety orders",
+     "why": "Correct: the root cause was an unstructured verbal handoff that dropped the observation order and the suicide-risk details."
+    },
+    {
+     "text": "Issue a written warning to the emergency department nurse",
+     "why": "Blaming an individual does not fix a system failure and discourages future event reporting; this was not reckless conduct."
+    },
+    {
+     "text": "Transfer every patient with suicidal ideation directly to a psychiatric unit",
+     "why": "Medically unstable patients after overdose need medical care first; the failure was communication, not the admitting unit."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The event arose from a communication failure at a transition of care: a rushed, interrupted verbal report omitted the 1:1 observation order and the patient's stated plan. The root cause analysis found no reckless behavior and adequate staffing, pointing to a process (system) problem. A standardized handoff tool (for example I-PASS or SBAR) that always includes active safety orders and risk level, done face to face without interruption and with read-back, directly addresses that failure. Punishing an individual, newsletters and reminders are weak or counterproductive; restraints and blanket transfer policies add harm without fixing the communication gap.",
+   "objective": "After a handoff-related safety event with no reckless conduct, fix the system with a standardized, structured handoff that includes safety orders, rather than blaming the individual.",
+   "source": "The Joint Commission, Sentinel Event Alert 58: Inadequate hand-off communication (2017); The Joint Commission National Patient Safety Goal NPSG.15.01.01 (suicide risk reduction)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "PDSA cycle for suicide risk screening",
+   "stem": "An emergency department quality team wants to increase the proportion of adult patients who are screened for suicide risk with a validated tool at triage. Baseline audit shows that about half of eligible patients are screened. The team predicts that adding a hard-stop screening field to the electronic triage form will raise screening to most patients. They try the new form on one triage pod for 2 weeks while the other pods continue the old form, and a data analyst has just finished collecting the screening rates and nurse comments from the 2-week test.",
+   "leadIn": "Which of the following is the most appropriate next step for the team?",
+   "choices": [
+    {
+     "text": "Repeat the baseline audit of the old triage form",
+     "why": "Baseline data were already collected during planning; repeating it does not evaluate the change."
+    },
+    {
+     "text": "Abandon the form because nurses may resist hard stops",
+     "why": "The decision to adopt, adapt or abandon depends on studying the data and comments, which has not happened yet."
+    },
+    {
+     "text": "Write a new aim statement for a different safety problem",
+     "why": "The current cycle is not finished; the team has not yet learned whether the change worked."
+    },
+    {
+     "text": "Run a randomized controlled trial across several hospitals",
+     "why": "PDSA uses small, rapid tests of change; a multicenter trial is not the next step in a QI cycle."
+    },
+    {
+     "text": "Compare the test results with the prediction",
+     "why": "Correct: this is the Study phase, which follows Do and precedes Act."
+    },
+    {
+     "text": "Roll out the new form to every pod in the department immediately",
+     "why": "Spreading the change is an Act decision that should come only after the test results are studied."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The team set an aim and predicted an effect (Plan), then tested the hard-stop field on one pod for 2 weeks and collected data (Do). The next phase is Study: analyze the screening rates and nurse feedback, compare them with the prediction, and note unintended consequences. Only then does the team Act by adopting, adapting or abandoning the change and planning the next cycle. Immediate department-wide rollout skips Study.",
+   "objective": "Sequence the Plan-Do-Study-Act cycle: after a small-scale test (Do), study the data against the prediction before deciding to adopt, adapt or abandon the change.",
+   "source": "Institute for Healthcare Improvement, Model for Improvement and PDSA worksheet; The Joint Commission NPSG.15.01.01 (screening for suicide risk)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat",
+   "stem": "Investigators conduct a randomized controlled trial of a brief emergency department safety-planning intervention with structured telephone follow-up for adults discharged after presenting with suicidal ideation. Of 600 patients assigned to the intervention, 30 make a suicide attempt within 6 months. Of 600 patients assigned to usual care, 45 make a suicide attempt within 6 months. Follow-up is complete in both groups.",
+   "leadIn": "How many patients must receive the intervention to prevent one suicide attempt over 6 months?",
+   "choices": [
+    {
+     "text": "15",
+     "why": "This is the raw difference in the number of attempts (45 − 30), not a rate-based measure."
+    },
+    {
+     "text": "13",
+     "why": "This uses the event rate in the usual-care group alone (1 ÷ 0.075)."
+    },
+    {
+     "text": "3",
+     "why": "This is 1 divided by the relative risk reduction (one-third), which is not the NNT."
+    },
+    {
+     "text": "400",
+     "why": "This is a decimal error, treating the 2.5% absolute risk reduction as 0.25%."
+    },
+    {
+     "text": "40",
+     "why": "Correct: NNT = 1 ÷ ARR = 1 ÷ (0.075 − 0.05) = 1 ÷ 0.025 = 40."
+    },
+    {
+     "text": "20",
+     "why": "This uses the event rate in the intervention group alone (1 ÷ 0.05)."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Event rate with usual care = 45/600 = 7.5%; with the intervention = 30/600 = 5.0%. Absolute risk reduction = 7.5% − 5.0% = 2.5% (0.025). Number needed to treat = 1/ARR = 1/0.025 = 40. The relative risk reduction is 2.5/7.5 = 33%, and its reciprocal (3) is a common distractor.",
+   "objective": "Calculate the number needed to treat as the reciprocal of the absolute risk reduction, not the relative risk reduction.",
+   "source": "Standard epidemiologic definitions (absolute risk reduction and number needed to treat); trial data in the stem are hypothetical"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Psychiatry",
+   "task": "Mechanism",
+   "topic": "Lithium toxicity with a thiazide",
+   "stem": "A 58-year-old woman with bipolar I disorder has been stable for 6 years on lithium, with serum levels in the therapeutic range on every check. Three weeks ago her primary care physician started hydrochlorothiazide for hypertension. She now has 3 days of nausea, diarrhea, coarse hand tremor, unsteady gait and slurred speech. Temperature is 37.0°C (98.6°F), pulse 64/min, respirations 14/min, blood pressure 118/72 mm Hg. She has dry mucous membranes, coarse tremor of both hands and ataxia. Serum lithium level is above the therapeutic range, serum creatinine has risen from her baseline, and serum sodium is 136 mEq/L.",
+   "leadIn": "Which of the following is the most likely mechanism of the elevated lithium level?",
+   "choices": [
+    {
+     "text": "Displacement of lithium from plasma protein binding",
+     "why": "Lithium is not protein bound, so displacement interactions do not occur."
+    },
+    {
+     "text": "Increased proximal tubular reabsorption of lithium",
+     "why": "Correct: thiazide-induced sodium and volume loss triggers compensatory proximal reabsorption of sodium, and lithium follows."
+    },
+    {
+     "text": "Decreased renal prostaglandin synthesis",
+     "why": "This is how NSAIDs raise lithium levels, not thiazides."
+    },
+    {
+     "text": "Inhibition of hepatic cytochrome P450 metabolism",
+     "why": "Lithium is not metabolized by the liver; it is cleared almost entirely by the kidneys."
+    },
+    {
+     "text": "Increased intestinal absorption of lithium",
+     "why": "Thiazides do not change gastrointestinal absorption of lithium."
+    },
+    {
+     "text": "Inhibition of the distal tubular Na+/K+-ATPase",
+     "why": "Thiazides block the distal convoluted tubule Na+-Cl− cotransporter, and lithium handling is mainly proximal."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Lithium is filtered freely and reabsorbed mostly in the proximal tubule in parallel with sodium. A thiazide blocks the Na+-Cl− cotransporter in the distal convoluted tubule, causing natriuresis and mild volume contraction; the kidney responds by increasing proximal sodium reabsorption, which carries lithium with it and lowers lithium clearance. The timing (new hydrochlorothiazide 3 weeks earlier), dry mucous membranes, rising creatinine and classic toxicity (GI symptoms, coarse tremor, ataxia, dysarthria) fit. Lithium is not hepatically metabolized or protein bound; reduced prostaglandin synthesis is the NSAID mechanism.",
+   "objective": "Explain that thiazides raise lithium levels by causing volume contraction and increased proximal tubular reabsorption of sodium and lithium.",
+   "source": "US FDA prescribing information for lithium carbonate (drug interactions: diuretics); American Psychiatric Association Practice Guideline for the Treatment of Patients With Bipolar Disorder (2002)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Intentional ingestion: acetaminophen level",
+   "stem": "A 19-year-old woman is brought to the emergency department by her roommate 5 hours after she swallowed \"a handful of pills\" from the medicine cabinet after a breakup. She does not know what the pills were; the cabinet held several over-the-counter and prescription bottles. She has nausea but no other symptoms and says she regrets the ingestion. She has a history of depression and takes no regular medications. Temperature is 37.0°C (98.6°F), pulse 96/min, respirations 16/min, blood pressure 118/74 mm Hg and SpO2 99% on room air. She is alert and oriented, pupils are 4 mm and reactive, skin is dry and warm, and the abdomen is soft and nontender. Neurologic examination is normal. A bedside glucose is 104 mg/dL.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Measure the serum acetaminophen concentration",
+     "why": "Correct: every intentional or unknown ingestion needs an acetaminophen level because early poisoning is often asymptomatic and treatable."
+    },
+    {
+     "text": "Give activated charcoal by mouth",
+     "why": "Five hours after ingestion with an alert patient and unknown agents, charcoal is unlikely to help and the level is still needed to guide antidote therapy."
+    },
+    {
+     "text": "Give intravenous naloxone",
+     "why": "She has no respiratory depression, miosis or decreased consciousness to suggest opioid toxicity."
+    },
+    {
+     "text": "Order a urine drug screen and treat according to the result",
+     "why": "Standard urine immunoassays do not detect acetaminophen and rarely change management."
+    },
+    {
+     "text": "Perform whole-bowel irrigation",
+     "why": "Reserved for selected ingestions such as iron, lithium or sustained-release products or drug packets, not an unknown ingestion in a stable patient."
+    },
+    {
+     "text": "Obtain psychiatric evaluation and discharge if cleared",
+     "why": "Psychiatric assessment is essential but follows medical evaluation; discharge without excluding acetaminophen toxicity is unsafe."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This is an intentional ingestion of unknown pills in a patient with depression. Acetaminophen is widely available, commonly co-ingested and often causes few or no symptoms in the first day, while hepatotoxicity is preventable with timely acetylcysteine. A serum acetaminophen concentration (drawn 4 or more hours after ingestion, as here at 5 hours) should be measured in every intentional or unknown ingestion and plotted on the treatment nomogram when the ingestion time is known. Her vital signs and examination are reassuring, so there is no indication for naloxone; charcoal is of limited value this late. Psychiatric evaluation with suicide precautions follows medical clearance.",
+   "objective": "Measure a serum acetaminophen concentration in every intentional or unknown ingestion, even when the patient is asymptomatic.",
+   "source": "Dart RC et al., Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement, JAMA Network Open (2023)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Hypoactive delirium mistaken for depression",
+   "stem": "A 79-year-old woman is on the surgical ward on postoperative day 3 after hemiarthroplasty for a femoral neck fracture. Her daughter says her mother \"seems depressed\" because she has been lying quietly with her eyes closed, eating little and answering in single words since the second postoperative day. Before the fall she lived alone, managed her own finances and was socially active. She is receiving scheduled oxycodone and has a urinary catheter. Temperature is 37.6°C (99.7°F), pulse 92/min, respirations 18/min, blood pressure 128/70 mm Hg and SpO2 95% on room air. She opens her eyes to voice but drifts off during the interview. She cannot name the days of the week backward and loses track of the conversation, and the nurse notes she was briefly more alert and conversant this morning than she is now. She does not express guilt or hopelessness. There is no focal neurologic deficit.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Hypoactive delirium",
+     "why": "Correct: acute onset, inattention, fluctuating course and reduced alertness after surgery with opioids and a catheter."
+    },
+    {
+     "text": "Catatonia",
+     "why": "Catatonia features mutism, posturing, negativism or waxy flexibility rather than drowsiness with inattention."
+    },
+    {
+     "text": "Major depressive disorder",
+     "why": "Depression does not cause acute inattention, fluctuating arousal or drowsiness; she voices no guilt or hopelessness and symptoms began 2 days ago."
+    },
+    {
+     "text": "Dementia with Lewy bodies",
+     "why": "Fluctuation occurs, but this is a chronic progressive dementia with parkinsonism and hallucinations, not an acute postoperative change in a previously independent patient."
+    },
+    {
+     "text": "Adjustment disorder with depressed mood",
+     "why": "This requires an emotional response to a stressor with intact cognition and alertness."
+    },
+    {
+     "text": "Alzheimer disease",
+     "why": "Dementia is gradual in onset with preserved attention early; she was fully independent before admission."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Delirium is an acute disturbance of attention and awareness that fluctuates over the day and is caused by a medical condition or drug. Here the onset is abrupt (postoperative day 2), she is inattentive (cannot recite days backward, loses track), her arousal is reduced and fluctuates (more alert in the morning), and she has several precipitants: recent surgery, opioids, a urinary catheter and a low-grade temperature. The hypoactive subtype is the most often missed and is commonly mislabeled as depression. Her baseline independence argues against dementia, and she has no depressive cognitions.",
+   "objective": "Recognize hypoactive delirium (acute onset, inattention, fluctuating arousal) in an older postoperative patient and distinguish it from depression and dementia.",
+   "source": "American Geriatrics Society, Clinical Practice Guideline for Postoperative Delirium in Older Adults (2015); American Psychiatric Association, DSM-5-TR (2022)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Depression screening in older adults",
+   "stem": "A 68-year-old man comes to the office for a routine health maintenance visit. He retired 2 years ago and spends time with his grandchildren and volunteering. He has hypertension controlled with amlodipine. He has never smoked and drinks one glass of wine with dinner on weekends. He has no memory concerns, and his wife has noticed no change in his thinking or function. He has no history of psychiatric illness. Temperature is 36.8°C (98.2°F), pulse 70/min, blood pressure 128/78 mm Hg and BMI 26 kg/m2. Examination is normal. He received the recommended adult vaccines last year and had a normal colonoscopy 4 years ago.",
+   "leadIn": "Which of the following screening measures is most appropriate at this visit?",
+   "choices": [
+    {
+     "text": "Depression questionnaire",
+     "why": "Correct: the USPSTF recommends screening all adults, including older adults, for depression (grade B)."
+    },
+    {
+     "text": "Anxiety disorder questionnaire",
+     "why": "USPSTF recommends anxiety screening for adults 64 years or younger; evidence is insufficient (I statement) for adults 65 or older."
+    },
+    {
+     "text": "Serum thyroid-stimulating hormone level",
+     "why": "USPSTF finds insufficient evidence (I statement) to screen asymptomatic adults for thyroid dysfunction."
+    },
+    {
+     "text": "Abdominal aortic ultrasonography",
+     "why": "One-time screening is recommended (grade B) for men 65–75 who have ever smoked; in never-smokers it is a selective (grade C) offer, not routine."
+    },
+    {
+     "text": "Suicide risk questionnaire",
+     "why": "USPSTF finds insufficient evidence (I statement) to screen asymptomatic adults in primary care for suicide risk."
+    },
+    {
+     "text": "Cognitive impairment test",
+     "why": "USPSTF finds insufficient evidence (I statement) to screen asymptomatic older adults for cognitive impairment."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The USPSTF (2023) recommends screening all adults 18 years and older for depression, including older adults and pregnant and postpartum persons, with adequate systems for diagnosis, treatment and follow-up. The same review found insufficient evidence to screen asymptomatic adults for suicide risk. Anxiety screening is recommended only through age 64. This man is 68, has never smoked and has no cognitive concerns, so cognitive, thyroid and routine aortic screening are not indicated.",
+   "objective": "Screen all adults, including those 65 and older, for depression, while recognizing that USPSTF finds insufficient evidence for routine suicide-risk screening in asymptomatic adults.",
+   "source": "US Preventive Services Task Force, Screening for Depression and Suicide Risk in Adults (2023); USPSTF, Screening for Anxiety Disorders in Adults (2023)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Emergency medicine",
+   "task": "Pharmacotherapy",
+   "topic": "ED buprenorphine initiation for opioid use disorder",
+   "stem": "A 31-year-old man is in the emergency department 6 hours after paramedics reversed a heroin overdose with intranasal naloxone. He has used heroin daily for 2 years, last used about 14 hours ago, and says he wants to stop using and start treatment today. He is restless, yawning and sweating, with rhinorrhea, piloerection, dilated pupils and abdominal cramps; his clinical opioid withdrawal score is in the moderate range. Temperature is 37.2°C (99.0°F), pulse 104/min, respirations 18/min, blood pressure 138/86 mm Hg and SpO2 98% on room air. He has no other medical conditions and takes no medications. He has stable housing and a clinic appointment can be arranged.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to begin now?",
+   "choices": [
+    {
+     "text": "Oral clonidine alone",
+     "why": "Clonidine eases some withdrawal symptoms but does not treat opioid use disorder or lower overdose risk."
+    },
+    {
+     "text": "Sublingual buprenorphine",
+     "why": "Correct: he is in objective moderate withdrawal, so buprenorphine can be started now without precipitating withdrawal."
+    },
+    {
+     "text": "Extended-release injectable naltrexone",
+     "why": "Naltrexone requires several days without opioids; given now it would precipitate severe withdrawal."
+    },
+    {
+     "text": "Oral oxycodone taper",
+     "why": "A full-agonist taper is not treatment for opioid use disorder and adds diversion and overdose risk."
+    },
+    {
+     "text": "Oral tramadol taper",
+     "why": "Tramadol is not an evidence-based treatment for opioid use disorder."
+    },
+    {
+     "text": "Oral lorazepam as needed",
+     "why": "Benzodiazepines do not treat opioid use disorder and add respiratory depression risk with opioids."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Medication for opioid use disorder started in the emergency department improves engagement in treatment and reduces opioid use. Buprenorphine, a high-affinity partial agonist, should be started when the patient shows objective withdrawal (as here: yawning, rhinorrhea, piloerection, mydriasis, moderate withdrawal score, 14 hours since heroin) so that it does not displace a full agonist abruptly. He should also leave with a naloxone kit and a prompt referral for continued treatment. Naltrexone requires an opioid-free interval; clonidine, tapers of other opioids and benzodiazepines do not treat the disorder.",
+   "objective": "Start buprenorphine in the emergency department for a patient with opioid use disorder who is in objective opioid withdrawal, and pair it with naloxone and linkage to care.",
+   "source": "American Society of Addiction Medicine, National Practice Guideline for the Treatment of Opioid Use Disorder: 2020 Focused Update; American College of Emergency Physicians policy on ED-initiated buprenorphine"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Alcohol withdrawal delirium after surgery",
+   "stem": "A 54-year-old man is on the surgical ward on postoperative day 3 after open reduction and internal fixation of a tibial plateau fracture sustained in a fall. Tonight he is pulling at his IV line, sees insects on the walls and does not know where he is. His wife says he drinks about a pint of vodka daily; this was not recorded on admission. Temperature is 38.2°C (100.8°F), pulse 132/min, respirations 24/min, blood pressure 168/98 mm Hg and SpO2 96% on room air. He is diaphoretic and tremulous, with a coarse tremor of the outstretched hands. He is too agitated to swallow pills safely. The wound is clean, and the lungs are clear. Bedside glucose is 112 mg/dL. Serum electrolytes are pending.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Physical restraints and close observation alone",
+     "why": "Restraints without treatment leave the withdrawal untreated and increase risk of injury and death."
+    },
+    {
+     "text": "Intravenous dexmedetomidine as the only agent",
+     "why": "Dexmedetomidine may be an adjunct for autonomic symptoms but does not prevent seizures or treat the underlying withdrawal."
+    },
+    {
+     "text": "Intravenous diazepam in escalating doses",
+     "why": "Correct: benzodiazepines are first-line for alcohol withdrawal delirium, given IV because he cannot take oral medication."
+    },
+    {
+     "text": "Intravenous haloperidol as the only agent",
+     "why": "Antipsychotics alone do not treat withdrawal, lower the seizure threshold and may worsen outcomes; they are only adjuncts."
+    },
+    {
+     "text": "Noncontrast CT scan of the head before any sedation",
+     "why": "Imaging may be considered if there is head trauma or focal findings, but it should not delay treatment of severe withdrawal."
+    },
+    {
+     "text": "Oral chlordiazepoxide on a fixed schedule",
+     "why": "A long-acting oral benzodiazepine is reasonable for milder withdrawal but he cannot swallow safely, and severe withdrawal needs rapid IV titration."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "He has alcohol withdrawal delirium (delirium tremens): heavy daily drinking stopped abruptly on admission, onset around day 3, global confusion, visual hallucinations, fever, tachycardia, hypertension, diaphoresis and tremor. Benzodiazepines are the cornerstone of treatment; in severe withdrawal they should be given IV in front-loaded, repeated doses until he is calm but rousable, with transfer to a monitored setting, thiamine before glucose-containing fluids, and correction of electrolytes. Antipsychotics or dexmedetomidine alone and restraints alone are inadequate.",
+   "objective": "Treat alcohol withdrawal delirium with rapidly titrated intravenous benzodiazepines, not with antipsychotics or restraints alone.",
+   "source": "American Society of Addiction Medicine, Clinical Practice Guideline on Alcohol Withdrawal Management (2020)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Postpartum psychosis",
+   "stem": "A 29-year-old woman is brought to the emergency department by her husband 10 days after an uncomplicated vaginal delivery of her first child. For 3 days she has slept little, paced at night and talked rapidly. Today she told him the baby \"is not really ours\" and that she hears a voice saying the baby must be \"set free.\" She has no psychiatric history, but her mother had bipolar disorder. She is breastfeeding and takes a prenatal vitamin. Temperature is 37.0°C (98.6°F), pulse 98/min, respirations 16/min, blood pressure 122/78 mm Hg and SpO2 99% on room air. She is distractible, with pressured speech and labile affect, and is oriented only to person and place. The uterus is firm and nontender; lochia is normal. Complete blood count, metabolic panel, TSH and urinalysis are normal, and the urine drug screen is negative. The husband says he can stay home with her.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Start sertraline and arrange follow-up next week",
+     "why": "This is appropriate for postpartum depression without psychosis; an SSRI alone may also worsen a manic episode."
+    },
+    {
+     "text": "Discharge home with her husband supervising",
+     "why": "Family supervision cannot provide the safety and treatment needed for psychosis with command hallucinations about the infant."
+    },
+    {
+     "text": "Reassure the couple that these are postpartum blues",
+     "why": "Postpartum blues are mild, self-limited mood changes without psychosis, confusion or loss of sleep this severe."
+    },
+    {
+     "text": "Prescribe zolpidem at bedtime and reassess in 3 days",
+     "why": "Treating insomnia alone ignores psychosis and leaves mother and infant at risk."
+    },
+    {
+     "text": "Obtain MRI of the brain before further action",
+     "why": "Imaging may be part of the evaluation, but it should not delay securing her and the infant's safety."
+    },
+    {
+     "text": "Admit her to an inpatient psychiatric unit",
+     "why": "Correct: postpartum psychosis is a psychiatric emergency with risk of suicide and infanticide and needs inpatient care."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Abrupt onset within the first weeks after delivery of insomnia, agitation, pressured speech, confusion and delusions or command hallucinations involving the infant is postpartum psychosis, usually a presentation of bipolar disorder (note the family history). It carries a high risk of suicide and infanticide, so the patient requires psychiatric hospitalization (involuntary if needed), with the infant kept safe, a medical workup for organic causes, and treatment typically with an antipsychotic and mood stabilizer, or electroconvulsive therapy. Outpatient SSRI therapy, home supervision or reassurance are unsafe.",
+   "objective": "Recognize postpartum psychosis as a psychiatric emergency and admit the patient for inpatient psychiatric care to protect mother and infant.",
+   "source": "American College of Obstetricians and Gynecologists, Clinical Practice Guideline No. 5: Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum (2023)"
+  }
+ ],
+ "article": {
+  "title": "Major depression and suicide risk: from screening to a safe disposition",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Major depressive disorder (MDD) requires at least 2 weeks of depressed mood or loss of interest (anhedonia), plus enough of the other core symptoms (sleep or appetite change, low energy, guilt or worthlessness, poor concentration, psychomotor change, thoughts of death or suicide) to total five, with impaired function.\n\nIn primary care, depression often presents as fatigue, insomnia, chronic pain or repeated visits rather than sadness. Older adults may describe memory complaints or loss of interest more than low mood.\n\nSuicide risk rises with a prior attempt (the strongest predictor), a current plan and intent, access to firearms, recent loss (job, relationship, health), substance use, hopelessness, chronic pain or serious illness, living alone, and a family history of suicide. Asking directly about suicidal thoughts does not increase risk and is expected of every clinician who diagnoses depression."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Screen** adults with a validated tool such as the PHQ-2 followed by the PHQ-9 when positive (USPSTF 2023: screen all adults, including pregnant and postpartum patients and older adults; adolescents 12–18 are also screened).\n2. **Confirm the diagnosis** with a clinical interview using DSM-5-TR criteria; a screening score is not a diagnosis.\n3. **Ask about suicide every time depression is found**: thoughts, plan, intent, preparation, prior attempts and access to lethal means, especially firearms and stockpiled medications. A structured tool (for example the Columbia Suicide Severity Rating Scale) helps document this.\n4. **Exclude mimics and contributors**: TSH, complete blood count and metabolic panel when clinically suggested; medication review (for example corticosteroids, interferon, isotretinoin); substance use; delirium in hospitalized or older patients.\n5. **Screen for bipolar disorder** before starting an antidepressant: ask about prior episodes of decreased need for sleep, grandiosity or pressured speech, and family history.\n6. **Stratify and decide disposition**: active intent or plan, a recent attempt, psychosis or inability to engage in safety planning points to emergency evaluation and usually hospitalization, involuntarily if the patient refuses and is at imminent risk."
+   },
+   {
+    "heading": "Management",
+    "markdown": "- **Mild to moderate MDD**: psychotherapy (for example cognitive behavioral therapy) or an antidepressant are both reasonable first-line options; the combination is preferred for more severe depression.\n- **First-line drugs**: an SSRI, SNRI, bupropion or mirtazapine, chosen by side-effect profile, comorbidity, prior response and overdose safety. Allow an adequate trial at a therapeutic dose before judging response, then continue treatment for months after remission to prevent relapse.\n- **Overdose lethality matters**: tricyclic antidepressants and MAO inhibitors are dangerous in overdose; when prescribing for a patient at risk, choose safer agents and limit the quantity dispensed.\n- **Boxed warning**: antidepressants carry an FDA warning about increased suicidal thinking in children, adolescents and young adults; monitor closely early in treatment rather than withholding therapy.\n- **Severe, psychotic or catatonic depression or refractory illness**: consider electroconvulsive therapy; psychotic depression is treated with an antidepressant plus an antipsychotic.\n- **Suicide prevention steps for every at-risk patient**: a written collaborative safety plan, lethal-means counseling (remove or lock firearms, limit medications), the 988 Suicide & Crisis Lifeline, and a prompt follow-up contact.\n\n**Patient safety link**: suicide risk information is often lost at transitions of care. During a handoff, state the risk level and active safety orders (1:1 observation, ligature-safe room, belongings search) explicitly in a structured format such as I-PASS, with read-back. The Joint Commission requires hospitals to screen, assess and monitor patients at risk of suicide."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy and postpartum**: screen during pregnancy and after delivery. Postpartum depression is treated with psychotherapy and/or an SSRI, which is generally compatible with breastfeeding. Postpartum psychosis is an emergency requiring hospitalization.\n- **Older adults**: hypoactive delirium is often mistaken for depression; look for inattention and fluctuating arousal. Start antidepressants at low doses and watch for hyponatremia and falls.\n- **Adolescents**: screen annually; involve family; combine fluoxetine or escitalopram with therapy and monitor for emerging suicidality."
+   }
+  ],
+  "traps": [
+   "A patient with suicidal ideation and a plan who refuses admission should be held involuntarily, not discharged with a 'no-harm contract.'",
+   "Every intentional overdose needs an acetaminophen level, even if the patient denies taking it and is asymptomatic.",
+   "Before starting an antidepressant, screen for bipolar disorder; an SSRI alone can precipitate mania.",
+   "USPSTF recommends depression screening for all adults but finds insufficient evidence for routine suicide-risk screening of asymptomatic adults.",
+   "Hypoactive delirium in a hospitalized older patient is often mislabeled as depression; test attention.",
+   "A tricyclic overdose with QRS widening is treated with IV sodium bicarbonate, not physostigmine.",
+   "Asking directly about suicide does not plant the idea or increase risk.",
+   "After a handoff error, the best fix is a standardized handoff process, not discipline of an individual."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Key finding",
+    "Best next step"
+   ],
+   "rows": [
+    [
+     "Positive PHQ-2 in clinic",
+     "Screen positive, no diagnosis yet",
+     "PHQ-9 and clinical interview; ask about suicide"
+    ],
+    [
+     "MDD, passive death wishes, no plan",
+     "No intent, protective factors, engaged",
+     "Outpatient treatment, safety plan, lethal-means counseling, close follow-up"
+    ],
+    [
+     "MDD with plan, intent or recent attempt",
+     "Imminent risk",
+     "Emergency psychiatric hospitalization (involuntary if refusing)"
+    ],
+    [
+     "Intentional ingestion of unknown pills",
+     "Often asymptomatic early",
+     "Acetaminophen level, ECG, poison center, 1:1 observation"
+    ],
+    [
+     "Depressed patient with past manic symptoms",
+     "Bipolar depression",
+     "Avoid antidepressant monotherapy; mood stabilizer or approved antipsychotic"
+    ],
+    [
+     "Postpartum confusion, insomnia, delusions",
+     "Postpartum psychosis",
+     "Inpatient psychiatric admission; ensure infant safety"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 52-year-old man with new MDD says he has thought about shooting himself and owns a rifle, but he has no intent and wants outpatient care. What intervention besides treatment should you deliver today?",
+    "a": "Lethal-means counseling (remove or lock away the firearm, ideally storing it outside the home) plus a written safety plan, because firearm access greatly raises suicide lethality."
+   },
+   {
+    "q": "A 24-year-old woman starts sertraline for depression and 3 weeks later has not slept for 3 nights, is talking rapidly and spending heavily. What is the most likely diagnosis?",
+    "a": "Bipolar disorder unmasked by the antidepressant; stop the SSRI and treat the manic episode."
+   },
+   {
+    "q": "A 70-year-old woman at a routine visit has no complaints. Which mental health screening is recommended?",
+    "a": "Depression screening (USPSTF grade B for all adults); anxiety screening is not recommended at 65 and older (insufficient evidence)."
+   }
+  ],
+  "guidelines": [
+   "US Preventive Services Task Force, Screening for Depression and Suicide Risk in Adults (2023)",
+   "US Preventive Services Task Force, Screening for Depression and Suicidal Risk in Children and Adolescents (2022)",
+   "American Psychiatric Association, Practice Guideline for the Assessment and Treatment of Patients With Suicidal Behaviors (2003)",
+   "American Psychological Association, Clinical Practice Guideline for the Treatment of Depression Across Three Age Cohorts (2019)",
+   "The Joint Commission, National Patient Safety Goal NPSG.15.01.01 (2019)",
+   "American College of Obstetricians and Gynecologists, Clinical Practice Guideline No. 4 and No. 5 on perinatal mental health (2023)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Drowsiness and palpitations in a 46-year-old woman",
+  "patient": {
+   "age": 46,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "22:40",
+  "chiefComplaint": "Found drowsy at home by her sister; says she 'took all her pills'",
+  "history": "A 46-year-old woman is brought by ambulance after her sister found her drowsy on the couch next to an empty bottle of amitriptyline and a note. The patient says she swallowed the whole bottle about 1 hour ago because she 'can't do this anymore.' The bottle was a recent 30-day supply. She has major depressive disorder diagnosed 8 months ago; amitriptyline was started 6 weeks ago for depression and insomnia after sertraline was stopped for sexual side effects. Over the past month she lost her job and separated from her husband, has been sleeping poorly and has stopped seeing friends. She made no prior suicide attempts. Past history: migraine. Medications: amitriptyline nightly; ibuprofen as needed. Allergies: none known. Social: lives alone; drinks 2-3 glasses of wine on weekends; no tobacco or drug use; a handgun is kept in the bedroom closet. Family history: father died by suicide when she was 20.",
+  "exam": {
+   "General": "Drowsy but rousable to voice; mumbles answers. Flushed.",
+   "HEENT": "Pupils 6 mm, sluggishly reactive. Dry mucous membranes. Gag reflex present.",
+   "Neck": "Supple; no jugular venous distention.",
+   "Chest/Lungs": "Clear to auscultation bilaterally; shallow respirations.",
+   "Cardiac": "Tachycardic, regular rhythm; no murmurs.",
+   "Abdomen": "Soft, nontender; hypoactive bowel sounds; bladder mildly distended.",
+   "Extremities": "Warm; no edema; no track marks or wrist lacerations.",
+   "Neuro": "Drowsy, oriented to person only; moves all extremities; reflexes brisk and symmetric; no clonus.",
+   "Skin": "Warm, flushed and dry; no rash.",
+   "Genitourinary/Pelvic": "Not examined; mildly distended bladder palpable.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Flat affect; states she wanted to die; cannot engage in further assessment because of drowsiness."
+  },
+  "trueDiagnosis": "Intentional tricyclic antidepressant (amitriptyline) overdose with sodium-channel cardiotoxicity, in a suicide attempt complicating major depressive disorder",
+  "states": {
+   "baseline": {
+    "label": "Early TCA toxicity",
+    "status": "She is drowsy and her heart rate is fast; the monitor shows a slightly wide QRS.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 124,
+     "sbp": 104,
+     "dbp": 66,
+     "rr": 14,
+     "temp": 37.4,
+     "spo2": 96
+    }
+   },
+   "worse": {
+    "label": "Worsening cardiotoxicity",
+    "status": "She is barely responsive, her pressure is falling and the QRS looks wider.",
+    "terminal": false,
+    "exam": {
+     "General": "Responds only to painful stimulus.",
+     "Neuro": "Responds to pain only; no gag reflex."
+    },
+    "vitals": {
+     "hr": 138,
+     "sbp": 82,
+     "dbp": 48,
+     "rr": 10,
+     "temp": 37.6,
+     "spo2": 92
+    }
+   },
+   "critical": {
+    "label": "Seizure and wide-complex tachycardia",
+    "status": "She just had a generalized seizure and the monitor shows a wide-complex tachycardia with a weak pulse.",
+    "terminal": false,
+    "exam": {
+     "General": "Unresponsive, postictal.",
+     "Neuro": "Unresponsive; no gag reflex."
+    },
+    "vitals": {
+     "hr": 164,
+     "sbp": 64,
+     "dbp": 34,
+     "rr": 8,
+     "temp": 37.9,
+     "spo2": 86
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She is pulseless; the rhythm is ventricular fibrillation.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37.9,
+     "spo2": 0
+    }
+   },
+   "improved": {
+    "label": "QRS narrowing on alkalinization",
+    "status": "Her blood pressure is coming up and the QRS is narrower after the bicarbonate.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 108,
+     "sbp": 112,
+     "dbp": 70,
+     "rr": 14,
+     "temp": 37.3,
+     "spo2": 97
+    }
+   },
+   "stable": {
+    "label": "Stabilized, monitored",
+    "status": "She is more awake, hemodynamically stable, and the QRS is back to normal; the sitter is at the bedside.",
+    "terminal": false,
+    "exam": {
+     "General": "Awake and conversant; tearful.",
+     "Neuro": "Alert and oriented; no focal deficits.",
+     "Psychiatric": "Depressed mood, tearful; acknowledges intent to die; future-oriented thoughts are limited."
+    },
+    "vitals": {
+     "hr": 96,
+     "sbp": 118,
+     "dbp": 74,
+     "rr": 14,
+     "temp": 37.1,
+     "spo2": 98
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 45,
+    "unless": [
+     "sodium_bicarbonate"
+    ],
+    "toState": "worse",
+    "message": "She is now responding only to pain. BP 82/48. The QRS is wider on the monitor."
+   },
+   {
+    "atMin": 90,
+    "unless": [
+     "sodium_bicarbonate"
+    ],
+    "toState": "critical",
+    "message": "She is having a generalized tonic-clonic seizure, and the monitor now shows a wide-complex tachycardia."
+   },
+   {
+    "atMin": 120,
+    "unless": [
+     "sodium_bicarbonate"
+    ],
+    "toState": "arrest",
+    "message": "No pulse! The rhythm is ventricular fibrillation."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "sodium_bicarbonate"
+    ],
+    "delayMin": 15,
+    "toState": "improved",
+    "message": "After the bicarbonate bolus the QRS has narrowed and her blood pressure is improving."
+   },
+   {
+    "after": [
+     "sodium_bicarbonate",
+     "ns_bolus",
+     "monitor"
+    ],
+    "delayMin": 90,
+    "toState": "stable",
+    "message": "Repeat ECG shows a narrow QRS. She is waking up and asking where she is."
+   }
+  ],
+  "orders": [
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Sinus tachycardia 124/min with intermittently wide QRS complexes.",
+    "stateResults": {
+     "critical": "Wide-complex tachycardia at 164/min.",
+     "stable": "Sinus rhythm 96/min, narrow QRS."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "SpO2 96% on room air.",
+    "stateResults": {
+     "worse": "SpO2 92% on room air.",
+     "critical": "SpO2 86%."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 3,
+    "result": "Two large-bore peripheral IV lines placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Sinus tachycardia 124/min. QRS duration 118 ms. QTc 490 ms. Terminal R wave in aVR of 4 mm with a deep S wave in leads I and aVL (rightward terminal 40-ms axis). No ST elevation.",
+    "stateResults": {
+     "worse": "Sinus tachycardia 138/min. QRS 146 ms. Prominent terminal R wave in aVR.",
+     "improved": "Sinus tachycardia 108/min. QRS 104 ms. Smaller terminal R wave in aVR.",
+     "stable": "Sinus rhythm 96/min. QRS 92 ms. QTc 460 ms."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "sodium_bicarbonate",
+    "name": "Sodium bicarbonate IV bolus",
+    "aliases": [
+     "bicarb",
+     "sodium bicarbonate",
+     "nahco3",
+     "bicarbonate"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Hypertonic sodium bicarbonate given IV push, with a bicarbonate infusion started to maintain mild serum alkalemia.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Isotonic saline bolus infusing.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Oxygen by nasal cannula applied.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2,
+    "result": "Fingerstick glucose 108 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "apap_level",
+    "name": "Acetaminophen level",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum acetaminophen concentration: undetectable.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "asa_level",
+    "name": "Salicylate level",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum salicylate concentration: undetectable.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "etoh",
+    "name": "Ethanol level, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Serum ethanol: undetectable.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 139 mEq/L, K 3.9 mEq/L, Cl 104 mEq/L, HCO3 21 mEq/L, BUN 14 mg/dL, creatinine 0.8 mg/dL, glucose 110 mg/dL.",
+    "stateResults": {
+     "improved": "Na 142 mEq/L, K 3.4 mEq/L, Cl 101 mEq/L, HCO3 28 mEq/L, BUN 13 mg/dL, creatinine 0.8 mg/dL, glucose 112 mg/dL."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "vbg",
+    "name": "Venous blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.33, PCO2 44 mm Hg, HCO3 22 mEq/L.",
+    "stateResults": {
+     "improved": "pH 7.48, PCO2 38 mm Hg, HCO3 28 mEq/L.",
+     "stable": "pH 7.48, PCO2 38 mm Hg, HCO3 28 mEq/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.33, PCO2 44 mm Hg, PO2 82 mm Hg, HCO3 22 mEq/L.",
+    "stateResults": {
+     "worse": "pH 7.24, PCO2 54 mm Hg, PO2 64 mm Hg, HCO3 22 mEq/L.",
+     "improved": "pH 7.48, PCO2 38 mm Hg, PO2 96 mm Hg, HCO3 28 mEq/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "WBC 8,900/mm3, hemoglobin 13.2 g/dL, platelets 248,000/mm3.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 2.0 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ck",
+    "name": "Creatine kinase",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Creatine kinase 140 U/L.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "upt",
+    "name": "Pregnancy test (hCG)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Urine hCG: negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uds",
+    "name": "Urine drug screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 40,
+    "result": "Urine immunoassay: positive for tricyclic antidepressants; negative for opiates, cocaine, amphetamines, benzodiazepines and cannabinoids.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "AST 22 U/L, ALT 19 U/L, total bilirubin 0.6 mg/dL, alkaline phosphatase 74 U/L.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "activated_charcoal",
+    "name": "Activated charcoal",
+    "aliases": [
+     "charcoal",
+     "activated charcoal"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Activated charcoal given.",
+    "stateResults": {
+     "worse": "Charcoal given in an obtunded patient without a protected airway; she vomits and aspiration is suspected.",
+     "critical": "Charcoal cannot be given safely during a seizure without a protected airway."
+    },
+    "class": "neutral",
+    "why": "May be considered early in an awake patient with a protected airway; it must never take priority over bicarbonate or airway protection."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 3,
+    "result": "Lorazepam given IV.",
+    "stateResults": {
+     "critical": "Lorazepam given IV; the seizure stops."
+    },
+    "class": "neutral",
+    "why": "Benzodiazepines are first-line for TCA-induced seizures, but she is not seizing at presentation."
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Endotracheal intubation performed; ventilator set to avoid hypoventilation and acidosis.",
+    "class": "neutral",
+    "why": "Indicated if she cannot protect her airway or develops respiratory failure; avoid hypoventilation, which worsens acidosis."
+   },
+   {
+    "key": "sitter",
+    "name": "Continuous 1:1 observation (suicide precautions)",
+    "aliases": [
+     "1:1 sitter",
+     "suicide precautions",
+     "one to one observation",
+     "sitter",
+     "constant observation"
+    ],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "1:1 sitter at bedside; belongings and ligature risks removed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "poison_center",
+    "name": "Consult regional poison center / toxicology",
+    "aliases": [
+     "poison control",
+     "toxicology consult",
+     "poison center"
+    ],
+    "category": "consult",
+    "delayMin": 15,
+    "result": "Poison center agrees with sodium bicarbonate for QRS widening, recommends repeat ECGs and ICU admission with continuous monitoring.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_psych",
+    "name": "Psychiatry consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Psychiatry: high-risk suicide attempt with ongoing intent, recent losses, lives alone, firearm access and family history of suicide. Recommend involuntary hold, 1:1 observation, inpatient psychiatric admission once medically cleared, and lethal-means counseling with family.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Social work contacted her sister, who agrees to remove the handgun from the home and store it with a relative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "No infiltrate, effusion or pneumothorax.",
+    "stateResults": {
+     "worse": "Possible early right lower lobe opacity."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 40,
+    "result": "No acute intracranial abnormality.",
+    "class": "neutral",
+    "why": "Not routinely needed when altered mental status is explained by a known ingestion and there is no trauma or focal deficit."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer 0.3 µg/mL FEU.",
+    "class": "unnecessary",
+    "why": "Tachycardia is explained by the anticholinergic and sodium-channel effects of the overdose, and pulmonary embolism is not suspected."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 28 U/L.",
+    "class": "unnecessary",
+    "why": "No abdominal pain or findings suggesting pancreatitis."
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Normal MRI of the brain.",
+    "class": "unnecessary",
+    "why": "Delays care and moves an unstable, suicidal patient away from monitoring without changing management."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "Normal left ventricular size and function; no valvular disease.",
+    "class": "unnecessary",
+    "why": "The conduction abnormality is drug-induced; echocardiography does not guide acute treatment."
+   },
+   {
+    "key": "physostigmine",
+    "name": "Physostigmine",
+    "aliases": [
+     "physostigmine",
+     "antilirium"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Physostigmine given; she develops bradycardia followed by asystole.",
+    "class": "harmful",
+    "why": "Contraindicated in TCA overdose with QRS prolongation because it can precipitate bradyarrhythmia and asystole."
+   },
+   {
+    "key": "flumazenil",
+    "name": "Flumazenil",
+    "aliases": [
+     "flumazenil",
+     "romazicon"
+    ],
+    "category": "med",
+    "delayMin": 3,
+    "result": "Flumazenil given; she has a generalized seizure.",
+    "class": "harmful",
+    "why": "Can provoke seizures in TCA overdose and is contraindicated when TCA ingestion is suspected."
+   },
+   {
+    "key": "amiodarone",
+    "name": "Amiodarone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Amiodarone given; blood pressure falls and the QRS widens further.",
+    "class": "harmful",
+    "why": "Antiarrhythmics with sodium- or potassium-channel blocking effects can worsen TCA cardiotoxicity; sodium bicarbonate is the treatment."
+   },
+   {
+    "key": "haloperidol",
+    "name": "Haloperidol",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Haloperidol given; QTc lengthens further.",
+    "class": "unnecessary",
+    "why": "Prolongs QT and lowers seizure threshold; not indicated for drowsiness from an overdose."
+   },
+   {
+    "key": "discharge_home",
+    "name": "Discharge home",
+    "aliases": [
+     "discharge",
+     "send home",
+     "discharge home"
+    ],
+    "category": "other",
+    "delayMin": 0,
+    "result": "Order cancelled by the attending: the patient is medically unstable and at imminent risk of suicide.",
+    "class": "harmful",
+    "why": "Discharging a patient after a high-lethality suicide attempt with active intent and firearm access is dangerous."
+   },
+   {
+    "key": "naloxone",
+    "name": "Naloxone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Naloxone given; no change in mental status or respiration.",
+    "class": "neutral",
+    "why": "No opioid toxidrome (pupils dilated, rate preserved); reasonable only if opioid co-ingestion is suspected."
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed future antidepressant choices with lower overdose lethality and limited dispensed quantities.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lethal_means",
+    "name": "Lethal means counseling",
+    "aliases": [
+     "firearm counseling",
+     "lethal means",
+     "remove gun",
+     "means restriction"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled patient and sister on removing the firearm and stockpiled medications from the home.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "safety_plan",
+    "name": "Collaborative safety plan",
+    "aliases": [
+     "safety plan",
+     "safety planning"
+    ],
+    "category": "counsel",
+    "delayMin": 20,
+    "result": "Safety plan begun with warning signs, coping strategies, contacts and crisis line (988).",
+    "stateResults": {
+     "baseline": "She is too drowsy to participate now; revisit when awake.",
+     "worse": "She cannot participate now.",
+     "critical": "She cannot participate now."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed limiting alcohol, which worsens depression and impulsivity.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Continuous cardiac monitoring",
+    "deadlineMin": 10,
+    "points": 10,
+    "why": "TCA overdose can cause sudden ventricular dysrhythmias."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "Needed for bicarbonate, fluids and seizure treatment."
+   },
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "12-lead ECG",
+    "deadlineMin": 15,
+    "points": 15,
+    "why": "QRS duration and the terminal R wave in aVR identify sodium-channel toxicity and predict seizures and arrhythmia."
+   },
+   {
+    "keys": [
+     "sodium_bicarbonate"
+    ],
+    "label": "IV sodium bicarbonate for QRS widening",
+    "deadlineMin": 40,
+    "points": 20,
+    "why": "Sodium loading and alkalinization overcome sodium-channel blockade, narrow the QRS and correct hypotension."
+   },
+   {
+    "keys": [
+     "apap_level"
+    ],
+    "label": "Acetaminophen level",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Every intentional ingestion needs screening for occult acetaminophen co-ingestion."
+   },
+   {
+    "keys": [
+     "sitter"
+    ],
+    "label": "Suicide precautions with 1:1 observation",
+    "deadlineMin": 30,
+    "points": 10,
+    "why": "She has just attempted suicide and expresses ongoing intent."
+   },
+   {
+    "keys": [
+     "consult_psych"
+    ],
+    "label": "Psychiatry consultation",
+    "deadlineMin": 240,
+    "points": 10,
+    "why": "A high-lethality attempt with continued intent requires psychiatric evaluation and likely involuntary admission once medically stable."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "physostigmine"
+    ],
+    "penalty": 20,
+    "why": "Can cause bradycardia and asystole in TCA overdose."
+   },
+   {
+    "keys": [
+     "flumazenil"
+    ],
+    "penalty": 15,
+    "why": "Can precipitate seizures when a TCA has been ingested."
+   },
+   {
+    "keys": [
+     "amiodarone"
+    ],
+    "penalty": 10,
+    "why": "Can worsen conduction delay and hypotension; bicarbonate is the antidote for TCA cardiotoxicity."
+   },
+   {
+    "keys": [
+     "discharge_home"
+    ],
+    "penalty": 20,
+    "why": "Medically unstable and at imminent suicide risk."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "lethal_means"
+    ],
+    "label": "Lethal means counseling (firearm, medication stockpile)",
+    "points": 10,
+    "why": "Reducing access to firearms and lethal medications is one of the most effective suicide-prevention measures."
+   },
+   {
+    "keys": [
+     "safety_plan"
+    ],
+    "label": "Collaborative safety plan with crisis resources",
+    "points": 5,
+    "why": "Safety planning reduces subsequent suicidal behavior after an acute-care visit."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Safer antidepressant selection and limited supply",
+    "points": 5,
+    "why": "TCAs are highly lethal in overdose; prescribe safer agents and smaller quantities for patients at risk."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 240,
+   "points": 10,
+   "why": "QRS prolongation, recent hypotension and the need for a bicarbonate infusion require ICU monitoring for at least the period of cardiotoxicity, with suicide precautions throughout."
+  },
+  "idealManagement": [
+   "0-10 min: place on cardiac monitor and pulse oximetry, establish IV access, check fingerstick glucose, start 1:1 suicide precautions.",
+   "Within 15 min: obtain a 12-lead ECG; recognize QRS >100 ms with a terminal R wave in aVR as TCA sodium-channel toxicity.",
+   "Within 20 min: give IV sodium bicarbonate bolus, repeat until QRS narrows and blood pressure improves, then start a bicarbonate infusion targeting mild alkalemia.",
+   "Give isotonic fluid for hypotension; avoid physostigmine, flumazenil and class IA/IC or III antiarrhythmics.",
+   "Treat any seizure with a benzodiazepine; intubate if she cannot protect her airway, avoiding hypoventilation.",
+   "Send acetaminophen and salicylate levels, electrolytes, blood gas and pregnancy test; contact the poison center.",
+   "Repeat ECGs to track QRS duration; admit to the ICU within 4 hours.",
+   "Once awake: psychiatric consultation, involuntary hold if needed, lethal-means counseling with family (firearm removal), and a safety plan.",
+   "Plan inpatient psychiatric admission after medical clearance; future antidepressant choice with lower overdose toxicity."
+  ],
+  "maxSimMin": 360
+ }
+}

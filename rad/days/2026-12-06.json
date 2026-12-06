@@ -1,0 +1,722 @@
+{
+ "kind": "day",
+ "date": "2026-12-06",
+ "theme": {
+  "id": "deploy",
+  "name": "Deployment, regulation and monitoring",
+  "short": "Deployment"
+ },
+ "anchor": "from FDA clearance to the reading room: how AI tools reach radiologists",
+ "source": "daily",
+ "createdAt": 1796537594017,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Concept",
+   "topic": "FDA De Novo pathway for novel AI software",
+   "stem": "A start-up has built software that reads noncontrast head CT scans and, when it detects a pattern suggesting a specific type of brain bleed, moves the case up the radiologist's worklist (the ordered list of studies waiting to be read). Suppose no legally marketed device with the same intended use exists to compare it with, and the company and FDA agree the risk is low to moderate (it does not make the diagnosis; a radiologist still reads every scan). Software like this, intended for a medical purpose without being part of a hardware device, is called software as a medical device (SaMD).",
+   "figure": null,
+   "leadIn": "Which FDA marketing pathway best fits this situation?",
+   "choices": [
+    {
+     "text": "De Novo classification request",
+     "why": "Correct: De Novo is for novel devices of low to moderate risk that have no predicate device."
+    },
+    {
+     "text": "Premarket notification, or 510(k)",
+     "why": "A 510(k) requires showing substantial equivalence to an existing legally marketed predicate device, which does not exist here."
+    },
+    {
+     "text": "Investigational device exemption, or IDE",
+     "why": "An IDE allows a device to be studied in clinical investigations; it does not authorize marketing."
+    },
+    {
+     "text": "No submission, as all software is exempt",
+     "why": "Software intended to analyze medical images for a clinical purpose is a device and is not exempt as a category."
+    },
+    {
+     "text": "Premarket approval, or PMA",
+     "why": "PMA is the pathway for high-risk Class III devices, which this low-to-moderate-risk triage tool is not."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The two clues are 'no legally marketed device with the same intended use' (no predicate, so 510(k) is unavailable) and 'low to moderate risk' (so PMA, reserved for high-risk Class III devices, is not required). The De Novo pathway lets FDA classify a new type of low- or moderate-risk device into Class I or II and set special controls; once granted, the device can serve as a predicate for later 510(k) submissions by similar products.",
+   "objective": "Match an AI imaging device to its FDA pathway: 510(k) with a predicate, De Novo for novel low-to-moderate risk devices without one, PMA for high-risk Class III devices.",
+   "source": "US FDA, De Novo Classification Request program and 21 CFR Part 860 Subpart D; FDA Premarket Notification 510(k) and Premarket Approval program overviews; IMDRF, Software as a Medical Device: Key Definitions (2013)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q2",
+   "skill": "Concept",
+   "topic": "Predetermined change control plan (PCCP)",
+   "stem": "A vendor's FDA-cleared AI tool flags possible pneumothorax (collapsed lung) on chest radiographs. The vendor expects to retrain the model every year on newly collected images to keep up with new X-ray equipment, without changing what the tool is intended to do. The regulatory lead wants a way for these planned updates to reach hospitals without a brand-new FDA marketing submission each time.",
+   "figure": null,
+   "leadIn": "Which regulatory mechanism is designed for this purpose?",
+   "choices": [
+    {
+     "text": "A hospital institutional review board approval",
+     "why": "An IRB oversees human-subjects research; it cannot authorize changes to a marketed device."
+    },
+    {
+     "text": "A Class III premarket approval supplement",
+     "why": "PMA supplements apply to high-risk PMA devices and are themselves new submissions for each change."
+    },
+    {
+     "text": "A vendor software license agreement",
+     "why": "A contract between vendor and hospital has no regulatory effect on what changes FDA permits."
+    },
+    {
+     "text": "A Medical Device Report to FDA",
+     "why": "MDRs report deaths, serious injuries and malfunctions; they do not authorize modifications."
+    },
+    {
+     "text": "A predetermined change control plan",
+     "why": "Correct: a PCCP, authorized in the original submission, describes planned modifications, how they will be made and validated, and their impact assessment."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A predetermined change control plan (PCCP) is reviewed as part of the marketing submission. It specifies the planned modifications (here, periodic retraining on new data within the same intended use), the protocol for developing, validating and implementing them, and an impact assessment. Changes made according to an authorized PCCP do not need a new submission; changes outside it still do. FDA finalized guidance on PCCPs for AI-enabled device software functions in December 2024.",
+   "objective": "Explain that a PCCP, authorized in advance, lets a manufacturer make specified, validated model updates without a new FDA submission for each change.",
+   "source": "US FDA, Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (December 2024)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Recognizing covariate shift on a monitoring chart",
+   "stem": "A hospital monitors an AI tool that flags possible pulmonary embolism (a clot in the lung arteries) on CT pulmonary angiograms. Each month the informatics team plots the percentage of scans the tool flags and the percentage that radiologists confirm as positive, shown in the figure. In month 7 the hospital replaced its main CT scanner with a new model from a different manufacturer that uses a different image reconstruction method (the software that turns raw scanner data into images, which changes image sharpness and noise). Referral patterns and the radiologists' definition of a positive scan did not change.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Month",
+    "yLabel": "Percent of scans",
+    "series": [
+     {
+      "label": "AI flagged",
+      "points": [
+       [
+        1,
+        12
+       ],
+       [
+        2,
+        11
+       ],
+       [
+        3,
+        12
+       ],
+       [
+        4,
+        13
+       ],
+       [
+        5,
+        12
+       ],
+       [
+        6,
+        11
+       ],
+       [
+        7,
+        19
+       ],
+       [
+        8,
+        21
+       ],
+       [
+        9,
+        20
+       ],
+       [
+        10,
+        21
+       ],
+       [
+        11,
+        19
+       ],
+       [
+        12,
+        20
+       ]
+      ]
+     },
+     {
+      "label": "Radiologist-confirmed PE",
+      "points": [
+       [
+        1,
+        10
+       ],
+       [
+        2,
+        9
+       ],
+       [
+        3,
+        10
+       ],
+       [
+        4,
+        10
+       ],
+       [
+        5,
+        11
+       ],
+       [
+        6,
+        9
+       ],
+       [
+        7,
+        10
+       ],
+       [
+        8,
+        10
+       ],
+       [
+        9,
+        9
+       ],
+       [
+        10,
+        10
+       ],
+       [
+        11,
+        10
+       ],
+       [
+        12,
+        9
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 7,
+      "y": 19,
+      "label": "New CT scanner"
+     }
+    ],
+    "caption": "Monthly AI flag rate and radiologist-confirmed PE rate"
+   },
+   "leadIn": "Which type of dataset shift best explains the pattern in the figure?",
+   "choices": [
+    {
+     "text": "Label leakage during training",
+     "why": "Leakage inflates performance during development; it does not explain a sudden change in deployment tied to new equipment."
+    },
+    {
+     "text": "Prior (label) shift",
+     "why": "Prior shift means the prevalence of disease changed; the confirmed PE rate stayed near 10%."
+    },
+    {
+     "text": "Concept shift",
+     "why": "Concept shift means the relationship between image and label changed, such as a new definition of positive; the definition did not change."
+    },
+    {
+     "text": "Covariate shift",
+     "why": "Correct: the input images changed (new scanner and reconstruction) while the true positive rate stayed flat, and the model's flag rate rose."
+    },
+    {
+     "text": "Random month-to-month noise",
+     "why": "The flag rate jumped and stayed high from the exact month of the scanner change, which is a sustained, explainable shift."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "In the figure the AI flag rate is stable near 12% for months 1–6, then jumps to about 20% from month 7, exactly when the new scanner arrived. The confirmed PE rate stays near 10% throughout, so disease prevalence (prior) did not change, and the stem says the definition of a positive scan did not change (no concept shift). What changed is the distribution of the inputs, the images themselves, which is covariate shift; the extra flags are likely false positives. The response is to investigate, check performance on images from the new scanner, and work with the vendor before trusting the tool on those images.",
+   "objective": "Distinguish covariate shift (input images change, for example a new scanner) from prior shift (prevalence changes) and concept shift (the label definition changes) on a monitoring chart.",
+   "source": "Quiñonero-Candela J et al., Dataset Shift in Machine Learning (MIT Press, 2009); ACR, CAR, ESR, RANZCR and RSNA multisociety statement on developing, purchasing, implementing and monitoring AI tools in radiology (2024)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "PPV falls with prevalence after deployment",
+   "stem": "An AI tool that flags intracranial hemorrhage (bleeding inside the skull) on head CT was validated on emergency department scans, then deployed to an outpatient imaging center where bleeds are much less common. Radiologists audited a random sample of scans from each setting; the results are shown in the table. The outpatient radiologists complain that 'most of the AI flags are wrong now' and ask whether the model is broken.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Setting",
+     "Prevalence of hemorrhage",
+     "Sensitivity",
+     "Specificity",
+     "PPV"
+    ],
+    "rows": [
+     [
+      "Emergency department (validation)",
+      "20%",
+      "90%",
+      "90%",
+      "69%"
+     ],
+     [
+      "Outpatient center (deployment audit)",
+      "4%",
+      "90%",
+      "90%",
+      "27%"
+     ]
+    ],
+    "caption": "Audit of the hemorrhage-detection tool in two settings"
+   },
+   "leadIn": "Which interpretation is best supported by the table?",
+   "choices": [
+    {
+     "text": "The model's specificity has worsened at the new site",
+     "why": "Specificity is 90% in both settings."
+    },
+    {
+     "text": "Lower prevalence alone explains the lower PPV",
+     "why": "Correct: sensitivity and specificity are unchanged, and PPV falls when disease becomes rarer."
+    },
+    {
+     "text": "Covariate shift has degraded the model's sensitivity",
+     "why": "Sensitivity is 90% in both settings; there is no evidence the images changed."
+    },
+    {
+     "text": "The model needs retraining on outpatient scans",
+     "why": "Retraining is not indicated when discrimination is unchanged; the drop in PPV is an expected effect of prevalence."
+    },
+    {
+     "text": "The outpatient audit sample was too small to trust",
+     "why": "The table gives no sample size, and the PPV change is exactly what the prevalence change predicts."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Sensitivity (90%) and specificity (90%) are the same in both settings, so the model discriminates as well as before. PPV depends on prevalence. Per 100 ED scans: 18 true positives and 8 false positives (80 × 0.10), PPV = 18/26 = 69%. Per 100 outpatient scans: 3.6 true positives and 9.6 false positives (96 × 0.10), PPV = 3.6/13.2 = 27%. This is prior (label) shift: the same tool produces more false alarms per true finding where disease is rare. Sites should set expectations and thresholds for their own prevalence.",
+   "objective": "Explain that PPV falls with lower prevalence even when sensitivity and specificity are unchanged, so fewer true flags is not proof of model failure.",
+   "source": "Standard diagnostic test statistics (Bayes' theorem); ACR, CAR, ESR, RANZCR and RSNA multisociety statement on AI tools in radiology (2024)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q5",
+   "skill": "Calculation",
+   "topic": "Sensitivity from a post-deployment audit",
+   "stem": "Three months after go-live, a hospital audits 500 consecutive screening mammograms (breast X-rays) read with an AI tool that marks suspicious findings. The reference standard is biopsy results or 1-year follow-up. The audit results for the AI's case-level output are shown in the figure.",
+   "figure": {
+    "type": "confusion",
+    "tp": 38,
+    "fp": 30,
+    "fn": 12,
+    "tn": 420,
+    "caption": "AI output versus reference standard, 500 mammograms"
+   },
+   "leadIn": "What is the sensitivity of the AI tool in this audit?",
+   "choices": [
+    {
+     "text": "97%",
+     "why": "This is NPV: 420/(420 + 12) = 97%."
+    },
+    {
+     "text": "92%",
+     "why": "This is accuracy: (38 + 420)/500 = 92%."
+    },
+    {
+     "text": "93%",
+     "why": "This is specificity: 420/(420 + 30) = 93%."
+    },
+    {
+     "text": "56%",
+     "why": "This is PPV: 38/(38 + 30) = 56%."
+    },
+    {
+     "text": "76%",
+     "why": "Correct: sensitivity = TP/(TP + FN) = 38/50 = 76%."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Sensitivity is the proportion of truly positive cases that the tool flags. Truly positive cases = TP + FN = 38 + 12 = 50. Sensitivity = 38/50 = 0.76, or 76%. The other choices are the other common 2×2 measures: PPV 56%, accuracy 92%, specificity 93% and NPV 97%. Accuracy looks high mainly because most mammograms are negative.",
+   "objective": "Calculate sensitivity from an audit confusion matrix as TP/(TP + FN) and distinguish it from PPV, specificity, NPV and accuracy.",
+   "source": "Standard diagnostic test statistics",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q6",
+   "skill": "Calculation",
+   "topic": "Expected daily alert volume",
+   "stem": "A hospital is deciding whether to turn on an AI triage tool that flags intracranial hemorrhage on head CT and pages the on-call radiologist for each flag. The emergency department performs 500 head CTs per day, and about 10% show hemorrhage. In local testing, the tool's sensitivity is 90% and specificity is 96%.",
+   "figure": null,
+   "leadIn": "About how many scans per day will the tool flag?",
+   "choices": [
+    {
+     "text": "50",
+     "why": "This is the number of scans with hemorrhage, not the number flagged."
+    },
+    {
+     "text": "90",
+     "why": "This uses 1 − sensitivity (10%) instead of 1 − specificity (4%) for the false positives: 45 + 45."
+    },
+    {
+     "text": "18",
+     "why": "This counts only the false positives (450 × 0.04)."
+    },
+    {
+     "text": "45",
+     "why": "This counts only the true positives (500 × 0.10 × 0.90) and ignores false positives."
+    },
+    {
+     "text": "63",
+     "why": "Correct: 45 true positives plus 18 false positives = 63 flags per day."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Scans with hemorrhage: 500 × 0.10 = 50; flagged true positives = 50 × 0.90 = 45. Scans without hemorrhage: 450; false positives = 450 × (1 − 0.96) = 450 × 0.04 = 18. Total flags = 45 + 18 = 63 per day, of which 18/63 (about 29%) are false alarms. Estimating alert volume before go-live helps a department judge workload and alert fatigue.",
+   "objective": "Estimate daily alert volume from volume, prevalence, sensitivity and specificity as true positives plus false positives.",
+   "source": "Standard diagnostic test statistics",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Mitigating automation bias",
+   "stem": "Six months after a breast imaging practice turned on an AI tool that displays a suspicion score next to every mammogram as soon as the study opens, a quality review finds that several cancers the AI scored as low suspicion were also called negative by radiologists, even though the cancers were visible in retrospect. Before the tool, the same radiologists rarely missed lesions like these. The tool's overall performance on audit matches its validation results.",
+   "figure": null,
+   "leadIn": "Which change is most likely to reduce this problem?",
+   "choices": [
+    {
+     "text": "Show the AI score only after an independent read",
+     "why": "Correct: this targets automation bias by letting the radiologist form an opinion before seeing the AI output."
+    },
+    {
+     "text": "Stop auditing cases where the AI and reader agree",
+     "why": "Concordant misses are exactly the cases that reveal automation bias; auditing them is essential."
+    },
+    {
+     "text": "Replace the tool with one from another vendor",
+     "why": "Performance matches validation; the problem is how readers use the output, which a new vendor would not fix."
+    },
+    {
+     "text": "Have the AI read low-score studies without a radiologist",
+     "why": "This removes human review exactly where the misses occurred and is outside the tool's intended use."
+    },
+    {
+     "text": "Lower the AI threshold so it flags more studies",
+     "why": "This may catch some cancers but adds false positives and does not address over-reliance on the AI's output."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Automation bias is the tendency to over-trust an automated suggestion, here accepting a low AI score instead of independently scrutinizing the image. The clues are that the misses were cases where AI and reader agreed, the radiologists rarely missed such lesions before, and the tool itself performs as validated, so the problem is the human-AI interaction. Workflow design that has the reader commit to an independent interpretation before viewing the AI result, combined with training and continued monitoring of discordant and concordant misses, reduces this effect. How a tool is displayed is configurable in many, but not all, products.",
+   "objective": "Recognize automation bias when readers follow an AI tool into errors, and mitigate it through workflow design such as an independent read before AI output is shown.",
+   "source": "Dratsch T et al., Automation bias in mammography: the impact of artificial intelligence BI-RADS suggestions on reader performance, Radiology (2023); ACR, CAR, ESR, RANZCR and RSNA multisociety statement on AI tools in radiology (2024)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q8",
+   "skill": "Application",
+   "topic": "Local validation before go-live",
+   "stem": "A community hospital buys an FDA-cleared AI tool that detects rib fractures on chest CT. The vendor's published performance comes from large academic centers using scanners from different manufacturers than the hospital's. The hospital's AI governance committee (the group that approves, oversees and monitors AI tools) asks the PACS team (who run the picture archiving and communication system, where images are stored and viewed) how to proceed safely.",
+   "figure": null,
+   "leadIn": "Which step should come before the tool's results are shown to radiologists?",
+   "choices": [
+    {
+     "text": "Rely on the FDA clearance as proof of local accuracy",
+     "why": "Clearance is based on the submitted data and does not guarantee performance on a different site's scanners and patients."
+    },
+    {
+     "text": "Send all images to the vendor to retrain before use",
+     "why": "The hospital cannot modify a cleared device; changes are the manufacturer's responsibility under its regulatory obligations."
+    },
+    {
+     "text": "Ask the vendor for a higher-resolution version",
+     "why": "Image resolution is not the identified concern; the question is whether performance holds on local data."
+    },
+    {
+     "text": "Test it silently on local scans first",
+     "why": "Correct: a silent (shadow) trial tests performance on local patients and scanners without affecting care."
+    },
+    {
+     "text": "Enable it for all radiologists and collect complaints",
+     "why": "Complaints are an unreliable, biased signal and expose patients to an unvalidated tool."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The key clue is that the vendor's results come from different sites and scanner manufacturers, so covariate shift is possible. FDA clearance means the device met regulatory requirements on the submitted evidence; it does not prove accuracy in every setting. Running the tool in silent (shadow) mode, where it processes local studies but its output is hidden from clinicians, and comparing its results with radiologist reports or another reference lets the committee confirm acceptable local performance, set baseline metrics for later monitoring and plan workflow integration before go-live.",
+   "objective": "Validate an FDA-cleared AI tool on local data in silent mode before clinical use, because clearance does not guarantee performance at a new site.",
+   "source": "ACR, CAR, ESR, RANZCR and RSNA, Developing, purchasing, implementing and monitoring AI tools in radiology: practical considerations, multisociety statement (2024)",
+   "domain": "Deployment"
+  }
+ ],
+ "article": {
+  "title": "From FDA clearance to the reading room: how AI tools reach radiologists",
+  "dek": "An AI tool that worked in a vendor's study can still fail in your hospital, so knowing how tools are cleared, connected and watched helps you judge what the AI box on the screen is telling you.",
+  "sections": [
+   {
+    "heading": "Why this matters on your rotation",
+    "markdown": "On a radiology rotation you may see a small colored flag next to a head CT on the radiologist's **worklist** (the ordered queue of studies waiting to be read), or a box saying \"possible pulmonary embolism.\" That flag came from an AI tool that passed through three gates before it reached the screen: a **regulator** decided it could be sold, the **hospital** decided to buy it and wire it into its systems, and the **department** keeps checking that it still works.\n\nEach gate catches different problems. Knowing them helps you answer the question residents get asked all the time: \"Should I believe the AI here?\"",
+    "figure": null
+   },
+   {
+    "heading": "Gate 1: what FDA clearance does and does not mean",
+    "markdown": "In the United States, software intended to help diagnose or treat disease is regulated as a medical device even when it runs on an ordinary computer. This is called **software as a medical device (SaMD)**. The FDA uses risk to decide how much evidence it needs (Figure 1).\n\n- **510(k) clearance**: the company shows its tool is substantially equivalent to an existing legally marketed device (a *predicate*). Most radiology AI tools reach the market this way.\n- **De Novo**: for a novel device of low to moderate risk with no predicate. Once granted, it can serve as a predicate for later tools.\n- **Premarket approval (PMA)**: for high-risk (Class III) devices; it requires the most evidence.\n\nClearance means the tool met FDA requirements **for its stated intended use, on the data the company submitted**. It does not mean the tool has been tested on your hospital's scanners or patients, and it does not mean it is meant to replace the radiologist; most radiology AI tools are cleared to assist a reader.\n\nAI models are often retrained. Traditionally a significant change needed a new submission. A **predetermined change control plan (PCCP)**, described in FDA guidance finalized in December 2024, lets a manufacturer get planned updates (for example, retraining on new data with a specified validation protocol) authorized in advance, so changes within the plan do not need a new submission.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Pathway",
+      "When it is used",
+      "Key requirement"
+     ],
+     "rows": [
+      [
+       "510(k)",
+       "A similar device is already on the market",
+       "Substantial equivalence to a predicate"
+      ],
+      [
+       "De Novo",
+       "Novel device, low to moderate risk",
+       "Reasonable assurance of safety and effectiveness with special controls"
+      ],
+      [
+       "PMA",
+       "High-risk (Class III) device",
+       "Most extensive evidence, often clinical data"
+      ]
+     ],
+     "caption": "Figure 1. Main FDA marketing pathways for AI imaging software"
+    }
+   },
+   {
+    "heading": "Gate 2: wiring the tool into the department",
+    "markdown": "When a CT scanner finishes a scan, it sends the images in the **DICOM** format (the standard file and network format for medical images) to the **PACS** (picture archiving and communication system, where images are stored and viewed). An AI tool needs a copy of the right images, fast.\n\nMany departments use an **AI orchestrator** or router: software that receives images, checks which tool applies (for example, only noncontrast head CTs go to the bleed detector), sends them on, and returns the result (Figure 2). Results usually come back as a DICOM object, such as a structured report or an annotated image, and may also update the worklist priority. Exact architecture varies by vendor and site; some tools run in the hospital, others in the cloud.\n\nThis plumbing is where many \"the AI didn't run\" problems come from: a scan labeled with an unexpected series description, a protocol the router does not recognize, or a network delay. If a study is missing its AI result, the issue is often routing, not the model.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "CT scanner",
+       "sub": "sends DICOM images"
+      },
+      {
+       "label": "PACS",
+       "sub": "stores images"
+      },
+      {
+       "label": "AI orchestrator",
+       "sub": "picks studies by rule"
+      },
+      {
+       "label": "AI tool",
+       "sub": "on site or cloud"
+      },
+      {
+       "label": "Result returned",
+       "sub": "DICOM report or image"
+      },
+      {
+       "label": "Worklist and viewer",
+       "sub": "flag, priority, overlay"
+      }
+     ],
+     "caption": "Figure 2. A typical path for an image from scanner to AI result; details vary by vendor and site"
+    }
+   },
+   {
+    "heading": "Before go-live: test locally and estimate the workload",
+    "markdown": "Because clearance data may come from other hospitals, a careful department runs the tool in **silent (shadow) mode** first: it processes local studies but its output is hidden from clinicians, and the results are compared with radiologist reports. This checks performance on local scanners and patients and sets a baseline for later monitoring.\n\n**Worked example.** An emergency department performs 500 head CTs a day, and about 10% show bleeding. Local testing shows sensitivity 90% and specificity 96%.\n\n1. Scans with bleeding: 500 × 0.10 = 50. True positives: 50 × 0.90 = **45**.\n2. Scans without bleeding: 450. False positives: 450 × 0.04 = **18**.\n3. Flags per day: 45 + 18 = **63**. Positive predictive value (PPV): 45/63 = about **71%**.\n\nIf the same tool were used in an outpatient center where only 2% of head CTs show bleeding, the false positives would outnumber true ones, even though sensitivity and specificity are unchanged. Prevalence drives PPV, so the same tool \"feels\" worse where disease is rarer.",
+    "figure": null
+   },
+   {
+    "heading": "Gate 3: monitoring after go-live",
+    "markdown": "A model learns the patterns in its training data. When the data it sees in practice change, performance can drift. Three kinds of **dataset shift** are worth naming:\n\n- **Covariate shift**: the inputs change, for example a new scanner or reconstruction method (the software that turns raw scanner data into images) makes images sharper or noisier.\n- **Prior (label) shift**: disease prevalence changes, for example a new outpatient population.\n- **Concept shift**: the meaning of a label changes, for example a new definition of what counts as positive.\n\nA simple monitoring chart can reveal drift. In Figure 3, the AI flag rate jumps from about 12% to about 20% the month a new CT scanner arrives, while the radiologist-confirmed rate stays near 10%. Disease did not become more common; the images changed, so this is covariate shift and the extra flags are likely false alarms. The department should investigate and work with the vendor rather than simply trust or ignore the tool.\n\n**Humans are part of the system.** **Automation bias** is the tendency to over-trust an automated suggestion. If readers accept a low AI score without looking carefully, both can miss the same cancer. Showing AI output after an independent first look, training readers, and auditing cases where reader and AI agreed but were wrong all help. An **AI governance committee** usually owns these decisions: which tools to buy, how to validate them, who monitors them and when to switch them off.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Month",
+     "yLabel": "Percent of scans",
+     "series": [
+      {
+       "label": "AI flagged",
+       "points": [
+        [
+         1,
+         12
+        ],
+        [
+         2,
+         11
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         6,
+         11
+        ],
+        [
+         7,
+         19
+        ],
+        [
+         8,
+         21
+        ],
+        [
+         9,
+         20
+        ],
+        [
+         10,
+         21
+        ],
+        [
+         11,
+         19
+        ],
+        [
+         12,
+         20
+        ]
+       ]
+      },
+      {
+       "label": "Radiologist-confirmed",
+       "points": [
+        [
+         1,
+         10
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         10
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         5,
+         11
+        ],
+        [
+         6,
+         9
+        ],
+        [
+         7,
+         10
+        ],
+        [
+         8,
+         10
+        ],
+        [
+         9,
+         9
+        ],
+        [
+         10,
+         10
+        ],
+        [
+         11,
+         10
+        ],
+        [
+         12,
+         9
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 7,
+       "y": 19,
+       "label": "New CT scanner"
+      }
+     ],
+     "caption": "Figure 3. Monitoring an AI flag rate against confirmed findings reveals covariate shift after a scanner change"
+    }
+   }
+  ],
+  "keyPoints": [
+   "Imaging AI software intended for diagnosis is regulated by FDA as a medical device (SaMD), usually via 510(k), De Novo or, for high-risk devices, PMA.",
+   "FDA clearance covers the stated intended use and submitted data; it does not prove accuracy on your hospital's scanners and patients.",
+   "A predetermined change control plan lets a manufacturer make pre-specified, validated model updates without a new submission each time.",
+   "An orchestrator routes the right DICOM images to the right tool and returns results to PACS and the worklist; many 'AI didn't run' problems are routing problems.",
+   "Silent-mode testing on local data before go-live checks performance and lets you estimate alert volume and PPV at your prevalence.",
+   "Monitor for covariate, prior and concept shift by tracking flag rates against confirmed findings over time.",
+   "Automation bias means readers can follow the AI into errors; workflow design and audits help counter it."
+  ],
+  "glossary": [
+   {
+    "term": "Software as a medical device (SaMD)",
+    "definition": "Software intended for a medical purpose that performs that purpose without being part of a hardware medical device."
+   },
+   {
+    "term": "Predicate device",
+    "definition": "A legally marketed device to which a new device is compared in a 510(k) submission."
+   },
+   {
+    "term": "Predetermined change control plan (PCCP)",
+    "definition": "A plan authorized by FDA in a marketing submission that describes future model changes and how they will be validated."
+   },
+   {
+    "term": "AI orchestrator",
+    "definition": "Software that receives images from the scanner or PACS, sends each study to the appropriate AI tools and returns their results."
+   },
+   {
+    "term": "Silent (shadow) mode",
+    "definition": "Running an AI tool on real local cases with its output hidden from clinicians in order to measure performance safely."
+   },
+   {
+    "term": "Covariate shift",
+    "definition": "A change in the distribution of input data, such as images from a new scanner, between training and deployment."
+   },
+   {
+    "term": "Automation bias",
+    "definition": "The tendency to over-rely on an automated system's output and to under-use one's own independent judgment."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A vendor says its tool is 'FDA cleared, so no local testing is needed.' Is that right?",
+    "a": "No; clearance reflects the submitted data and intended use, so a silent-mode local validation is still needed to confirm performance on your scanners and patients."
+   },
+   {
+    "q": "A bleed detector with unchanged sensitivity and specificity moves from the ED to an outpatient clinic, and radiologists say most flags are now wrong. What explains it?",
+    "a": "Lower prevalence (prior shift) lowers PPV even when sensitivity and specificity stay the same."
+   },
+   {
+    "q": "On a rotation, a head CT has no AI result while others do. What is a common first thing to check?",
+    "a": "Whether the study was routed to the tool, for example an unrecognized protocol or series description, because missing results are often an integration problem."
+   }
+  ],
+  "furtherReading": [
+   "US FDA, Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, final guidance (2024)",
+   "IMDRF, Software as a Medical Device (SaMD): Key Definitions (2013)",
+   "Brady AP et al., Developing, purchasing, implementing and monitoring AI tools in radiology: practical considerations. A multi-society statement from the ACR, CAR, ESR, RANZCR and RSNA (2024)",
+   "DICOM Standard, NEMA PS3 (current edition)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "drift",
+  "seed": 3092920026
+ }
+}

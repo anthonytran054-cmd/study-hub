@@ -175,5 +175,22 @@
    "Explain that peer learning separates case-based learning from individual performance evaluation to encourage reporting and system improvement.",
    "Apply PDSA by running a small, measured test of change with a prediction before scaling it up."
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "themeId": "deploy",
+  "themeName": "Deployment, regulation and monitoring",
+  "anchor": "from FDA clearance to the reading room: how AI tools reach radiologists",
+  "level": "ms4",
+  "objectives": [
+   "Match an AI imaging device to its FDA pathway: 510(k) with a predicate, De Novo for novel low-to-moderate risk devices without one, PMA for high-risk Class III devices.",
+   "Explain that a PCCP, authorized in advance, lets a manufacturer make specified, validated model updates without a new FDA submission for each change.",
+   "Distinguish covariate shift (input images change, for example a new scanner) from prior shift (prevalence changes) and concept shift (the label definition changes) on a monitoring chart.",
+   "Explain that PPV falls with lower prevalence even when sensitivity and specificity are unchanged, so fewer true flags is not proof of model failure.",
+   "Calculate sensitivity from an audit confusion matrix as TP/(TP + FN) and distinguish it from PPV, specificity, NPV and accuracy.",
+   "Estimate daily alert volume from volume, prevalence, sensitivity and specificity as true positives plus false positives.",
+   "Recognize automation bias when readers follow an AI tool into errors, and mitigate it through workflow design such as an independent read before AI output is shown.",
+   "Validate an FDA-cleared AI tool on local data in silent mode before clinical use, because clearance does not guarantee performance at a new site."
+  ]
  }
 ]
