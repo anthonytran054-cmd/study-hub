@@ -234,5 +234,23 @@
    "Treat alcohol withdrawal delirium with rapidly titrated intravenous benzodiazepines, not with antipsychotics or restraints alone.",
    "Recognize postpartum psychosis as a psychiatric emergency and admit the patient for inpatient psychiatric care to protect mother and infant."
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "themeId": "em",
+  "themeName": "Emergency medicine & toxicology + Biostatistics",
+  "anchor": "trauma primary survey",
+  "objectives": [
+   "Calculate the type II error rate (beta) as 1 minus the study's power for the effect size it was designed to detect, and distinguish it from alpha and the observed p value.",
+   "Interpret a 95% confidence interval for a relative risk: an interval that includes 1.0 corresponds to p > 0.05 and a nonsignificant result, which is not proof of no effect.",
+   "Treat an incapacitated patient in a life-threatening emergency under the emergency exception (implied consent) when no surrogate is available and there is no known prior refusal.",
+   "Explain that sodium bicarbonate enhances salicylate elimination by alkalinizing the urine and trapping the ionized weak acid in the tubular lumen (ion trapping).",
+   "Treat clinically diagnosed tension pneumothorax with immediate chest decompression during the primary survey, without waiting for imaging.",
+   "Give intramuscular epinephrine in the anterolateral thigh as the first-line treatment of anaphylaxis, before any antihistamine, glucocorticoid or bronchodilator.",
+   "Start N-acetylcysteine without using the nomogram when the ingestion time is unknown and acetaminophen is detectable or aminotransferases are elevated.",
+   "Diagnose exertional heat stroke by core temperature above 40°C plus central nervous system dysfunction during exertion, and recognize that sweating does not exclude it.",
+   "Start norepinephrine as the first-line vasopressor for septic shock with a mean arterial pressure below 65 mm Hg after initial fluid resuscitation, targeting a MAP of 65 mm Hg.",
+   "Screen pregnant and reproductive-age women for intimate partner violence privately, away from the partner, with a validated tool, and refer positive screens to support services."
+  ]
  }
 ]

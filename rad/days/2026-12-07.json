@@ -1,0 +1,464 @@
+{
+ "kind": "day",
+ "date": "2026-12-07",
+ "theme": {
+  "id": "nlp",
+  "name": "NLP, large language models and foundation models",
+  "short": "NLP & LLMs"
+ },
+ "anchor": "how computers read radiology reports, from keywords to large language models",
+ "source": "daily",
+ "createdAt": 1796624078463,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "PPV of an NLP report classifier",
+   "stem": "A hospital's quality team builds a natural language processing (NLP) tool, software that reads free-text radiology reports, to flag reports that recommend follow-up imaging for an incidental finding (an unexpected abnormality unrelated to why the scan was ordered, such as a lung nodule seen on a trauma CT). To audit it, a radiologist reads 1,000 consecutive CT reports and marks which truly contain a follow-up recommendation. The tool's results compared with the radiologist's labels are shown in the figure.",
+   "figure": {
+    "type": "confusion",
+    "tp": 45,
+    "fp": 15,
+    "fn": 5,
+    "tn": 935,
+    "caption": "NLP follow-up flag versus radiologist review, 1,000 CT reports"
+   },
+   "leadIn": "When the tool flags a report, what is the probability that the report truly contains a follow-up recommendation?",
+   "choices": [
+    {
+     "text": "90%",
+     "why": "This is sensitivity, TP/(TP + FN) = 45/50; it answers how many true recommendations were caught, not how trustworthy a flag is."
+    },
+    {
+     "text": "98%",
+     "why": "This is accuracy, (45 + 935)/1,000; it is inflated by the many easy true negatives."
+    },
+    {
+     "text": "4.5%",
+     "why": "This is the share of all reports that are true positives (45/1,000), not the probability that a flag is correct."
+    },
+    {
+     "text": "75%",
+     "why": "PPV = TP/(TP + FP) = 45/(45 + 15) = 45/60 = 75%."
+    },
+    {
+     "text": "99%",
+     "why": "This is roughly specificity, 935/950 = 98.4%, or NPV, 935/940 = 99.5%; neither describes a flagged report."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The question asks about reports the tool flagged, which is positive predictive value (PPV). From the figure, the tool flagged 45 + 15 = 60 reports, of which 45 were truly positive: 45/60 = 0.75, or 75%. Sensitivity (45/50 = 90%) answers a different question: of reports that truly contain a recommendation, how many were caught. Accuracy (98%) looks high mainly because most reports have no recommendation.",
+   "objective": "Calculate the positive predictive value of an NLP report classifier from a confusion matrix as TP/(TP + FP) and distinguish it from sensitivity and accuracy.",
+   "source": "Standard diagnostic accuracy definitions (2×2 table), as used in the STARD 2015 reporting guideline for diagnostic accuracy studies.",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Counting tokens for an LLM prompt",
+   "stem": "A radiology resident is testing a large language model (LLM), a program trained on huge amounts of text to predict the next piece of text, to rewrite CT reports in plain language for patients. LLMs do not read whole words; they split text into tokens, which are words or word pieces (for example, 'pneumoperitoneum' may become several tokens). The model's cost and length limits are counted in tokens. For this model's tokenizer, the team measured an average of 1.3 tokens per English word in radiology reports. Each request contains fixed instructions of 200 tokens followed by one report. The report being tested is 600 words long.",
+   "figure": null,
+   "leadIn": "Approximately how many tokens will this request contain?",
+   "choices": [
+    {
+     "text": "980 tokens",
+     "why": "600 words × 1.3 tokens per word = 780 tokens, plus 200 instruction tokens = 980 tokens."
+    },
+    {
+     "text": "462 tokens",
+     "why": "This divides words by 1.3 instead of multiplying; there are more tokens than words, not fewer."
+    },
+    {
+     "text": "1,040 tokens",
+     "why": "This multiplies the instructions by 1.3 as well, but they were already counted in tokens."
+    },
+    {
+     "text": "780 tokens",
+     "why": "This converts the report correctly (600 × 1.3) but forgets to add the 200 instruction tokens."
+    },
+    {
+     "text": "800 tokens",
+     "why": "This adds 600 + 200 and treats each word as one token, ignoring the measured 1.3 tokens per word."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Convert the report from words to tokens with the measured ratio: 600 × 1.3 = 780 tokens. The 200-token instructions are already in tokens, so add them unchanged: 780 + 200 = 980 tokens. Because tokens usually outnumber words, especially for long medical terms that are split into pieces, word counts underestimate the true length and cost of a prompt. The exact ratio depends on the tokenizer and the text, which is why the team measured it.",
+   "objective": "Estimate the token length of an LLM request by converting words to tokens with the tokenizer's ratio and adding the fixed instruction tokens.",
+   "source": "Sennrich R, Haddow B, Birch A. Neural Machine Translation of Rare Words with Subword Units. ACL 2016 (subword tokenization).",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Negation in keyword searches",
+   "stem": "A medical student on a research elective uses the hospital's report search tool to find CT pulmonary angiograms (CT scans timed to show the lung arteries) that showed pulmonary embolism. The tool returns every report containing the phrase 'pulmonary embolism'. While checking the results, she finds the report excerpt shown in the figure listed as a positive case.",
+   "figure": {
+    "type": "code",
+    "lang": "text",
+    "text": "EXAM: CT angiography of the chest\nINDICATION: Shortness of breath, elevated D-dimer\nFINDINGS:\nPulmonary arteries: Well opacified. No filling defect to suggest\npulmonary embolism.\nLungs: Mild dependent atelectasis.\nPleura: Small left pleural effusion.\nIMPRESSION:\n1. No pulmonary embolism.\n2. Small left pleural effusion.",
+    "caption": "Excerpt from a report returned by a keyword search for 'pulmonary embolism'"
+   },
+   "leadIn": "Which is the most likely reason this report was returned as a positive case?",
+   "choices": [
+    {
+     "text": "The search confused report sections",
+     "why": "The phrase appears in both Findings and Impression, and both say there is no embolism, so section handling is not the cause."
+    },
+    {
+     "text": "The term was split into separate tokens",
+     "why": "Splitting words into tokens does not by itself reverse meaning; the phrase still matched exactly."
+    },
+    {
+     "text": "The report hedges with uncertain language",
+     "why": "Hedges such as 'cannot exclude' or 'possible' would be uncertainty; here the statement is a clear negative."
+    },
+    {
+     "text": "The search did not detect negation",
+     "why": "Both mentions are preceded by 'No', so the finding is absent; a negation-aware method such as NegEx would mark it negated."
+    },
+    {
+     "text": "The report misspells the diagnosis",
+     "why": "The phrase is spelled correctly, which is exactly why the keyword matched."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The phrase 'pulmonary embolism' appears twice in the figure, each time after a negation cue ('No filling defect to suggest' and 'No pulmonary embolism'). A plain keyword search matches the words but ignores that the finding is denied, so the report is counted as positive. Rule-based negation detection, of which NegEx is the classic example, looks for trigger phrases such as 'no' or 'no evidence of' within a short window before a finding and marks that finding as negated. Radiology reports are full of pertinent negatives, so ignoring negation produces many false positives.",
+   "objective": "Recognize that keyword searches of radiology reports produce false positives from negated findings, and that negation detection such as NegEx addresses this.",
+   "source": "Chapman WW et al. A simple algorithm for identifying negated findings and diseases in discharge summaries. Journal of Biomedical Informatics, 2001.",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Lexical metrics versus clinical accuracy",
+   "stem": "A radiology department compares two LLM-based systems that draft the Impression (the short summary at the end of a report that the ordering clinician reads first) from the Findings section. For 200 CT reports, each draft is scored with ROUGE-L, a lexical metric that measures how much of the wording overlaps with the radiologist's own impression (0 = no overlap, 1 = identical wording). Two radiologists also review every draft for clinically significant errors, such as a wrong side, a missed finding or an invented finding. The results are shown in the figure.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "System",
+     "Mean ROUGE-L",
+     "Drafts with a clinically significant error"
+    ],
+    "rows": [
+     [
+      "System X",
+      "0.61",
+      "18 of 200 (9%)"
+     ],
+     [
+      "System Y",
+      "0.52",
+      "4 of 200 (2%)"
+     ]
+    ],
+    "caption": "Automatic wording overlap versus radiologist review of 200 draft impressions"
+   },
+   "leadIn": "Which conclusion is best supported by these results?",
+   "choices": [
+    {
+     "text": "Neither can be judged without more ROUGE variants",
+     "why": "Other lexical metrics share the same blind spot; the radiologist review already answers the clinical question."
+    },
+    {
+     "text": "ROUGE-L alone is enough to choose between them",
+     "why": "ROUGE rewards shared words and can miss a single wrong word such as 'left' versus 'right', which is clinically critical."
+    },
+    {
+     "text": "System Y is preferable for its lower error rate",
+     "why": "Clinical accuracy judged by radiologists (2% vs 9% significant errors) matters more than wording overlap."
+    },
+    {
+     "text": "The systems are equivalent because both scores exceed 0.5",
+     "why": "There is no accepted ROUGE threshold for clinical safety, and the error rates clearly differ."
+    },
+    {
+     "text": "System X is safer because its wording matches better",
+     "why": "Higher word overlap does not mean fewer errors; System X has more than four times as many clinically significant errors."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The figure shows that System X has the higher ROUGE-L (0.61 vs 0.52) but also the higher rate of clinically significant errors (18/200 = 9% vs 4/200 = 2%). Lexical metrics count overlapping words and phrases; a draft that copies most of the radiologist's wording but flips 'left' to 'right' or adds a nonexistent finding can still score well. For clinical text, expert review of clinically significant errors (or metrics designed around clinical findings) is the more meaningful measure, so System Y is preferable on these data.",
+   "objective": "Interpret evaluation results for generated report text by prioritizing clinical accuracy over lexical overlap metrics such as ROUGE.",
+   "source": "Lin CY. ROUGE: A Package for Automatic Evaluation of Summaries. ACL Workshop on Text Summarization Branches Out, 2004.",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Hallucination",
+   "stem": "A radiology group pilots an LLM that drafts the Impression of chest CT reports from the Findings section. For one patient, the only input is the current Findings, which describe a 6-mm solid nodule in the right lower lobe and no prior imaging available for comparison. The draft Impression reads: 'Right lower lobe nodule, stable compared with the CT of March 2023; no follow-up needed.' No CT from March 2023 exists for this patient.",
+   "figure": null,
+   "leadIn": "Which term best describes this error?",
+   "choices": [
+    {
+     "text": "Negation error",
+     "why": "A negation error flips a present or absent finding; here the model invented a comparison that was never in the input."
+    },
+    {
+     "text": "Overfitting",
+     "why": "Overfitting means a model learned its training data too closely and generalizes poorly; it is not the name for an invented statement."
+    },
+    {
+     "text": "Covariate shift",
+     "why": "Covariate shift is a change in input data over time; it does not describe a single fabricated statement."
+    },
+    {
+     "text": "Tokenization error",
+     "why": "Tokenization splits text into pieces; it does not create new facts such as a nonexistent prior study."
+    },
+    {
+     "text": "Hallucination",
+     "why": "The model produced fluent, confident content (a prior study and its conclusion) not supported by the input."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The input stated that no prior imaging was available, yet the draft describes a specific prior CT, calls the nodule stable, and draws a management conclusion from that invented comparison. Generating plausible but unsupported content is called hallucination (some authors prefer 'confabulation'). It is dangerous because the text reads as confidently as correct text, and here it could cause a needed follow-up recommendation to be dropped. Mitigations include grounding the model in the actual source text, asking it to cite the sentence each statement comes from, and keeping a radiologist responsible for the final report.",
+   "objective": "Define hallucination as fluent model output that is not supported by the input or by fact, and recognize its clinical risk in report drafting.",
+   "source": "Ji Z et al. Survey of Hallucination in Natural Language Generation. ACM Computing Surveys, 2023.",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Retrieval-augmented generation",
+   "stem": "The CT technologists in a radiology department often ask which contrast protocol to use, for example for a patient with reduced kidney function. The department keeps its protocols in a local manual that is revised every few months. A team wants an LLM-based assistant that answers technologists' questions using the current manual and shows which manual section each answer came from. A general-purpose LLM tested on its own gave confident answers that did not match the local protocols.",
+   "figure": null,
+   "leadIn": "Which approach best fits these needs?",
+   "choices": [
+    {
+     "text": "Retrain the model once on last year's manual",
+     "why": "Training bakes in a snapshot that goes out of date with each revision and does not show the source section."
+    },
+    {
+     "text": "Add 'be accurate' to the instructions",
+     "why": "Instructions alone do not give the model knowledge of local protocols it never saw."
+    },
+    {
+     "text": "Raise the model's temperature setting",
+     "why": "Temperature controls randomness; raising it makes answers more varied, not more accurate or grounded."
+    },
+    {
+     "text": "Retrieve current passages, then answer",
+     "why": "Retrieval-augmented generation looks up the relevant current passages, gives them to the model, and can cite them."
+    },
+    {
+     "text": "Use a larger general-purpose model",
+     "why": "A bigger model still has no access to the local, frequently revised manual."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The clues are a local document the model has never seen, frequent revisions, and a need to show the source. Retrieval-augmented generation (RAG) first searches a document collection (here, the current protocol manual) for passages relevant to the question, then places those passages in the prompt and asks the model to answer from them, citing the section. Updating the manual updates the answers without retraining. RAG reduces but does not eliminate hallucination, so answers still need checking, especially for safety-critical protocols.",
+   "objective": "Explain how retrieval-augmented generation grounds LLM answers in current local documents and supports citation of sources.",
+   "source": "Lewis P et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020.",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Patient privacy when using LLMs",
+   "stem": "During a radiology rotation, a medical student wants to help patients understand their reports. She plans to copy reports from the electronic health record into a free, public consumer chatbot to generate plain-language summaries. The reports include the patient's name, date of birth, medical record number, exam dates and accession number (the identifier the department assigns to each imaging exam). Her hospital offers an LLM tool that runs inside the hospital's approved environment under a business associate agreement (BAA), a HIPAA contract in which a vendor agrees to protect patient information.",
+   "figure": null,
+   "leadIn": "Which is the most appropriate course of action?",
+   "choices": [
+    {
+     "text": "Use the public chatbot because it is for patient care",
+     "why": "Treatment purpose does not make a vendor without a BAA an appropriate recipient of PHI."
+    },
+    {
+     "text": "Delete only the patient's name, then use the public chatbot",
+     "why": "Dates, record numbers and accession numbers are also identifiers, and the public service is not covered by a BAA."
+    },
+    {
+     "text": "Use the public chatbot and then clear the history",
+     "why": "Clearing history afterward does not undo the disclosure; the data have already left the hospital."
+    },
+    {
+     "text": "Use the public chatbot after the patient agrees verbally",
+     "why": "Verbal agreement does not create the contract and safeguards HIPAA requires of a vendor handling PHI for the hospital."
+    },
+    {
+     "text": "Use the hospital's approved tool under its BAA",
+     "why": "Protected health information should go only to tools the institution has approved with appropriate agreements and safeguards."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The reports contain protected health information (PHI): name, date of birth, medical record number, exam dates and accession numbers are all identifiers under HIPAA's de-identification standard. Sending PHI to an outside service on the hospital's behalf requires a vendor bound by a business associate agreement and an institution-approved setup. Removing only the name does not de-identify the report. The hospital's approved LLM environment exists precisely for this purpose; specific rules vary by institution, so the student should also follow local policy and involve her supervisor.",
+   "objective": "Send protected health information only to institution-approved LLM tools covered by a business associate agreement, recognizing that removing the name alone does not de-identify a report.",
+   "source": "HIPAA Privacy Rule, 45 CFR 164.502(e) and 164.504(e) (business associates) and 164.514 (de-identification); HHS guidance on business associates.",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Prompt design for information extraction",
+   "stem": "A research team uses an LLM to extract follow-up recommendations from 5,000 abdominal CT reports into a spreadsheet with three columns: finding, recommended test and time interval. On review, many reports with no recommendation were given an interval anyway, such as '6 months', and the output format changed from report to report. The current prompt says only: 'Summarize the follow-up recommendations in this report.'",
+   "figure": null,
+   "leadIn": "Which prompt change would most likely reduce both problems?",
+   "choices": [
+    {
+     "text": "Combine all 5,000 reports in one request",
+     "why": "Batching everything risks exceeding the context limit and mixing up reports; it does not address invented values."
+    },
+    {
+     "text": "Ask for a longer, more detailed summary",
+     "why": "More free text increases variation in format and gives more room for unsupported details."
+    },
+    {
+     "text": "Tell the model it is an expert radiologist",
+     "why": "A role statement may change tone but does not fix the output format or stop invented intervals."
+    },
+    {
+     "text": "Define fixed fields and allow 'none stated'",
+     "why": "A defined output structure plus an explicit 'none stated' option and quoting the source sentence reduces invented values and format drift."
+    },
+    {
+     "text": "Raise the temperature for more varied answers",
+     "why": "Higher temperature increases randomness, worsening inconsistency."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The two problems are invented values for reports that have none and inconsistent output. A vague 'summarize' instruction invites free text and implicitly pressures the model to produce a recommendation. Specifying exact output fields (for example JSON with finding, test and interval), explicitly permitting 'none stated' when no recommendation exists, asking the model to quote the sentence it used, and giving a few worked examples (few-shot prompting) make outputs consistent and easier to check. Results should still be validated against a sample reviewed by people.",
+   "objective": "Design extraction prompts with a fixed output structure, an explicit option for absent information and source quotation to reduce hallucinated values and format drift.",
+   "source": "General prompt engineering practice; Brown TB et al. Language Models are Few-Shot Learners. NeurIPS 2020 (few-shot prompting).",
+   "domain": "NLP & LLMs"
+  }
+ ],
+ "article": {
+  "title": "How Computers Read Radiology Reports: From Keywords to Large Language Models",
+  "dek": "Most of what radiology knows about a patient lives in free-text reports, and every tool that searches, flags or summarizes them succeeds or fails on whether it understands words like 'no'.",
+  "sections": [
+   {
+    "heading": "Why reports are hard for computers",
+    "markdown": "A radiology report is the radiologist's written interpretation of an exam: a **Findings** section describing what was seen and an **Impression**, the short conclusion the ordering team reads first. Reports are mostly free text, written or dictated in the radiologist's own words rather than as checkboxes.\n\nThat suits people and frustrates computers. Departments want software to answer questions such as: which CT reports recommended follow-up for a lung nodule, and did the patient ever get it? Which chest radiographs this month described a pneumothorax? Researchers want to label thousands of studies to train image models. Doing this by hand is slow, so hospitals use **natural language processing (NLP)**, software that turns human language into data a computer can count.\n\nThe central difficulty is that reports are full of **pertinent negatives**: statements of what is *not* there. Look at Figure 1. The phrase 'pulmonary embolism' appears twice, and the patient does not have one.",
+    "figure": {
+     "type": "code",
+     "lang": "text",
+     "text": "EXAM: CT angiography of the chest\nFINDINGS:\nPulmonary arteries: No filling defect to suggest\npulmonary embolism.\nLungs: 5 mm nodule, right upper lobe.\nIMPRESSION:\n1. No pulmonary embolism.\n2. 5 mm right upper lobe nodule. Follow-up per\n   Fleischner Society guidance is recommended.",
+     "caption": "Figure 1. A typical report: the key diagnosis appears twice, both times negated."
+    }
+   },
+   {
+    "heading": "Step one: keywords and negation rules",
+    "markdown": "The simplest approach is a keyword search: return every report containing 'pulmonary embolism'. If you have ever used a hospital's report search for a research project, this is usually what you get. It finds almost every true case, but it also returns every report like Figure 1, where the diagnosis is denied.\n\nThe classic fix is a set of hand-written rules. **NegEx**, published in 2001, looks for trigger phrases such as 'no', 'no evidence of' or 'without' within a few words of a finding and marks that finding as negated. Later rule sets added **uncertainty** ('cannot exclude', 'possible') and **historical** mentions ('history of'), because 'possible pneumonia' and 'prior pneumonia' are not the same as pneumonia today.\n\nFigure 2 shows this rule-based pipeline: split the report into sections and sentences, find terms for the condition of interest, check each one for negation and uncertainty, then label the whole report. Rules are transparent (you can see exactly why a report was labeled) but brittle: every new phrasing ('the pulmonary arteries are clear') needs a new rule.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Report text",
+       "sub": "free-text Findings and Impression"
+      },
+      {
+       "label": "Split",
+       "sub": "sections and sentences"
+      },
+      {
+       "label": "Find terms",
+       "sub": "e.g. 'pulmonary embolism', 'PE'"
+      },
+      {
+       "label": "Check context",
+       "sub": "negated? uncertain? historical?"
+      },
+      {
+       "label": "Label report",
+       "sub": "positive, negative or uncertain"
+      }
+     ],
+     "caption": "Figure 2. A rule-based NLP pipeline with a negation and uncertainty step."
+    }
+   },
+   {
+    "heading": "A worked example: does negation detection matter?",
+    "markdown": "A student labels 1,000 CT pulmonary angiogram reports (CT scans timed so contrast fills the lung arteries) by hand; 50 truly show a pulmonary embolism.\n\n- **Keyword search alone** flags 249 reports and catches 49 of the 50 true cases. Its sensitivity (true cases found) is 49/50 = 98%, but its positive predictive value (PPV, the chance a flagged report is truly positive) is only 49/249, about 20%. Four of every five flags are negated mentions.\n- **Adding negation rules** gives the results in Figure 3: 47 true positives and 12 false positives. Sensitivity falls slightly to 47/50 = 94%, but PPV rises to 47/59, about 80%.\n\nThe lesson is a trade-off you will see repeatedly: a small loss in sensitivity can buy a large gain in PPV. Which matters more depends on the job. A research cohort can tolerate a few missed cases; a safety net that tracks follow-up recommendations cannot afford to miss many.",
+    "figure": {
+     "type": "confusion",
+     "tp": 47,
+     "fp": 12,
+     "fn": 3,
+     "tn": 938,
+     "caption": "Figure 3. Keyword search plus negation rules versus hand labels, 1,000 CT pulmonary angiogram reports."
+    }
+   },
+   {
+    "heading": "From rules to learned models to LLMs",
+    "markdown": "Instead of writing rules, later systems *learned* them from examples: thousands of reports labeled by people trained a model to recognize patterns, including negation phrasings no one wrote down. Modern models are built on the **transformer**, an architecture that weighs every word in a passage against every other word, so 'no' can influence 'embolism' even when they are far apart.\n\nA **large language model (LLM)** is a very large transformer trained on enormous amounts of text to predict the next piece of text. It does not read whole words; it reads **tokens**, words or word pieces, so 'pneumoperitoneum' may become several tokens. Length limits and costs are counted in tokens. A **foundation model** is a large model trained broadly and then adapted to many tasks, such as extracting findings, drafting an Impression or rewriting a report for a patient.\n\nLLMs handle varied phrasing far better than rules, and they can follow instructions such as 'return the nodule size and the recommended follow-up interval, or say none stated'. Their main failure is **hallucination**: fluent, confident text that is not supported by the input, such as describing a prior CT that does not exist. Two habits reduce it. **Retrieval-augmented generation (RAG)** gives the model the relevant source text (the report, or the department's protocol manual) and asks it to answer only from that text. Asking the model to **quote the sentence** it relied on makes every answer checkable.",
+    "figure": null
+   },
+   {
+    "heading": "Judging the output, and protecting patients",
+    "markdown": "Generated text is often scored with **lexical metrics** such as ROUGE, which count shared words with a reference written by a radiologist. These are cheap but blind to meaning: a summary that copies most words but says 'left' instead of 'right' scores well and is clinically wrong. For clinical use, radiologists reviewing for clinically significant errors remain the reference standard.\n\nPrivacy matters as soon as real reports are involved. Reports contain **protected health information (PHI)** under HIPAA: names, dates, medical record numbers and accession numbers (the department's identifier for each exam). Removing the name alone does not de-identify a report. PHI should go only to tools your institution has approved, typically under a **business associate agreement (BAA)**, the HIPAA contract that binds a vendor to protect it. Never paste reports into a public chatbot; rules differ between institutions, so ask what your hospital provides.\n\nOn a rotation, you will most likely meet this as a follow-up tracking list generated by NLP, a draft Impression waiting for a radiologist's edits, or a research search tool. In every case, a person remains responsible for what the software produced.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Radiology reports are mostly free text, so computers need natural language processing to search, count or summarize them.",
+   "Pertinent negatives make plain keyword searches produce many false positives.",
+   "Rule-based negation detection such as NegEx can raise PPV sharply at the cost of a small loss in sensitivity.",
+   "LLMs read tokens, handle varied phrasing well, and can follow structured extraction instructions.",
+   "Hallucination is the key LLM risk; grounding the model in source text (RAG) and requiring quoted evidence reduce it.",
+   "Word-overlap metrics such as ROUGE do not measure clinical accuracy; expert review does.",
+   "Reports contain PHI and belong only in institution-approved tools covered by a business associate agreement."
+  ],
+  "glossary": [
+   {
+    "term": "Natural language processing (NLP)",
+    "definition": "Software methods that turn human language, such as report text, into structured data a computer can use."
+   },
+   {
+    "term": "Negation detection",
+    "definition": "Identifying when a finding is mentioned as absent, as in 'no pneumothorax'."
+   },
+   {
+    "term": "Token",
+    "definition": "A word or word piece that a language model reads and generates; model limits and costs are counted in tokens."
+   },
+   {
+    "term": "Large language model (LLM)",
+    "definition": "A very large neural network trained on huge amounts of text to predict the next token, which lets it follow instructions and generate text."
+   },
+   {
+    "term": "Hallucination",
+    "definition": "Fluent model output that is not supported by the input or by fact."
+   },
+   {
+    "term": "Retrieval-augmented generation (RAG)",
+    "definition": "Supplying a model with relevant retrieved documents and asking it to answer from them."
+   },
+   {
+    "term": "Business associate agreement (BAA)",
+    "definition": "A HIPAA contract in which a vendor handling PHI for a hospital agrees to protect it."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A keyword search for 'pneumothorax' returns a report whose Impression reads 'No pneumothorax after chest tube removal.' What went wrong?",
+    "a": "The search ignored negation; the finding is mentioned only as absent."
+   },
+   {
+    "q": "An NLP tool flags 80 reports, 60 of which truly recommend follow-up. What is its PPV?",
+    "a": "60/80 = 75%; PPV is true positives divided by all flagged reports."
+   },
+   {
+    "q": "An LLM draft Impression says a nodule is 'stable since 2022', but no prior exam was provided. What is this called, and what reduces it?",
+    "a": "Hallucination; grounding the model in source text and requiring it to quote supporting sentences, with radiologist review, reduces it."
+   }
+  ],
+  "furtherReading": [
+   "Chapman WW et al. A simple algorithm for identifying negated findings and diseases in discharge summaries. Journal of Biomedical Informatics, 2001.",
+   "Lewis P et al. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020.",
+   "Lin CY. ROUGE: A Package for Automatic Evaluation of Summaries. ACL Workshop on Text Summarization Branches Out, 2004.",
+   "US Department of Health and Human Services. Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule, 2012."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "nlp",
+  "seed": 3851997470
+ }
+}

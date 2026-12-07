@@ -1,0 +1,1281 @@
+{
+ "kind": "day",
+ "date": "2026-12-07",
+ "theme": {
+  "id": "em",
+  "name": "Emergency medicine & toxicology + Biostatistics"
+ },
+ "anchor": "trauma primary survey",
+ "source": "daily",
+ "createdAt": 1796623894358,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Power and type II error",
+   "stem": "A multicenter randomized trial compares a nurse-driven early sepsis alert protocol with usual care in emergency department patients with suspected infection. Before enrollment, the investigators set a two-sided alpha of 0.05 and calculated that 1,800 patients would give the study 80% power to detect an absolute reduction in 28-day mortality of 5 percentage points. The trial enrolls exactly 1,800 patients. Mortality is 18% with the protocol and 20% with usual care (p = 0.21). An editorial asks how likely the trial was to miss a real benefit of the size the investigators planned for.",
+   "leadIn": "If the protocol truly reduces 28-day mortality by 5 percentage points, what is the probability that a trial of this design would fail to show a statistically significant difference?",
+   "choices": [
+    {
+     "text": "80%",
+     "why": "This is the power, the probability of correctly detecting the planned effect, not of missing it."
+    },
+    {
+     "text": "21%",
+     "why": "The observed p value (0.21) describes the data under the null hypothesis; it is not the probability of a type II error."
+    },
+    {
+     "text": "20%",
+     "why": "Beta, the type II error rate, equals 1 minus power: 1 − 0.80 = 0.20 for the planned 5-point effect."
+    },
+    {
+     "text": "95%",
+     "why": "This is 1 − alpha, the probability of correctly failing to reject a true null hypothesis."
+    },
+    {
+     "text": "2%",
+     "why": "This is the observed absolute mortality difference, not an error probability."
+    },
+    {
+     "text": "5%",
+     "why": "This is alpha, the probability of a type I error (finding a difference when none exists), not the probability of missing a true effect."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The stem states the trial was designed with 80% power to detect a 5-percentage-point absolute mortality reduction. Power is the probability of rejecting the null hypothesis when that specific alternative is true, so the probability of failing to reject it (a type II error, beta) is 1 − 0.80 = 0.20. The observed p value of 0.21 and the observed 2-point difference are results of this particular trial and do not define the error rate of the design. Alpha (0.05) governs type I error, the opposite mistake.",
+   "objective": "Calculate the type II error rate (beta) as 1 minus the study's power for the effect size it was designed to detect, and distinguish it from alpha and the observed p value.",
+   "source": "Standard biostatistical principles of hypothesis testing (power, alpha and beta) as tested in the USMLE Step 3 FIP content outline (FSMB/NBME)."
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Confidence intervals and statistical significance",
+   "stem": "A 61-year-old man in the intensive care unit has septic shock from pneumonia and is receiving norepinephrine. His team discusses a recently published randomized trial of early addition of a second vasopressor in adults with septic shock. The primary outcome, 90-day mortality, occurred in 31% of the intervention group and 35% of the control group. The reported relative risk was 0.88 (95% confidence interval, 0.76 to 1.02). The trial used a two-sided alpha of 0.05.",
+   "leadIn": "Which of the following is the most accurate interpretation of the primary result?",
+   "choices": [
+    {
+     "text": "The intervention significantly lowered mortality by 12%",
+     "why": "A 12% relative reduction is the point estimate, but the 95% CI crosses 1.0, so the reduction is not statistically significant."
+    },
+    {
+     "text": "There is a 95% probability that the intervention works",
+     "why": "A confidence interval is not a probability that a treatment is effective; that would require a Bayesian analysis."
+    },
+    {
+     "text": "The difference is not significant at the 0.05 level",
+     "why": "The 95% confidence interval (0.76 to 1.02) includes the null value of 1.0, so the null hypothesis is not rejected at alpha = 0.05."
+    },
+    {
+     "text": "The investigators made a type I error in this trial",
+     "why": "A type I error is rejecting a true null hypothesis; here the null was not rejected, so a type I error is not possible."
+    },
+    {
+     "text": "The two-sided p value for the comparison is below 0.05",
+     "why": "When a 95% CI for a ratio includes 1.0, the corresponding two-sided p value is greater than 0.05, not below it."
+    },
+    {
+     "text": "The trial proves the two strategies are equivalent",
+     "why": "Failure to reject the null is not proof of equivalence; the interval is compatible with a 24% reduction or a 2% increase in risk."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "For a ratio measure such as relative risk, the null value is 1.0. The stated 95% confidence interval (0.76 to 1.02) includes 1.0, which means the two-sided p value exceeds 0.05 and the result is not statistically significant at the prespecified alpha. The point estimate (RR 0.88) suggests a possible benefit, but the interval is also compatible with a small harm, so the trial neither proves benefit nor proves equivalence; it may simply be underpowered for a modest effect.",
+   "objective": "Interpret a 95% confidence interval for a relative risk: an interval that includes 1.0 corresponds to p > 0.05 and a nonsignificant result, which is not proof of no effect.",
+   "source": "Standard biostatistical principles for confidence intervals and hypothesis testing as tested in the USMLE Step 3 FIP content outline (FSMB/NBME)."
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Emergency exception to informed consent",
+   "stem": "An adult man of about 30 years is brought to the emergency department by ambulance after a high-speed motor vehicle collision. He carries no identification, and police have not been able to locate any relatives. He opens his eyes only to pain and makes incomprehensible sounds. Pulse is 136/min, respirations are 26/min, blood pressure is 76/40 mm Hg, and SpO2 is 94% on oxygen by nonrebreather mask. The abdomen is distended and tender, and a focused assessment with sonography for trauma shows free fluid in the right upper quadrant. The trauma surgeon recommends immediate transfusion of uncrossmatched blood and transfer to the operating room. There is no medical alert bracelet, wallet card or advance directive.",
+   "leadIn": "Which of the following is the most appropriate next step regarding consent for transfusion and surgery?",
+   "choices": [
+    {
+     "text": "Request an urgent ethics committee consultation",
+     "why": "Ethics consultation helps with genuine conflicts but should not delay emergency treatment when the emergency exception clearly applies."
+    },
+    {
+     "text": "Proceed under the emergency exception to consent",
+     "why": "An incapacitated patient with a life-threatening emergency, no surrogate and no known prior refusal receives treatment under implied consent."
+    },
+    {
+     "text": "Delay transfusion until police locate a family member",
+     "why": "Delaying life-saving treatment to find a surrogate would expose this patient in hemorrhagic shock to likely death."
+    },
+    {
+     "text": "Ask the paramedics to sign as the surrogate",
+     "why": "Prehospital personnel are not legally recognized surrogate decision-makers for a patient."
+    },
+    {
+     "text": "Give crystalloid only until the patient regains capacity",
+     "why": "Withholding blood to wait for capacity that will not return while he exsanguinates is not a reasonable or ethical option."
+    },
+    {
+     "text": "Obtain an emergency court order before transfusing",
+     "why": "Court involvement is reserved for disputes such as a parent refusing care for a child; it is not needed when no refusal is known and delay would be harmful."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The patient lacks decision-making capacity (eyes open only to pain, incomprehensible speech), has a life-threatening condition (hypotension with a positive FAST in hemorrhagic shock), has no reachable surrogate, and there is no evidence of a prior refusal such as a wallet card or advance directive. In this situation, the emergency exception (implied consent) allows the team to provide the treatment a reasonable person would want, including transfusion and surgery, without delay. Documentation of the emergency and the efforts to reach family should follow, but treatment must not wait.",
+   "objective": "Treat an incapacitated patient in a life-threatening emergency under the emergency exception (implied consent) when no surrogate is available and there is no known prior refusal.",
+   "source": "American Medical Association Code of Medical Ethics, Opinion 2.1.1 Informed Consent (emergency exception); American College of Surgeons ATLS, 10th edition, 2018."
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Emergency medicine",
+   "task": "Mechanism",
+   "topic": "Salicylate toxicity: urinary alkalinization",
+   "stem": "A 24-year-old woman is brought to the emergency department 5 hours after intentionally ingesting most of a bottle of over-the-counter aspirin tablets. She reports ringing in both ears and nausea and has vomited twice. Temperature is 37.9°C (100.2°F), pulse is 112/min, respirations are 30/min and deep, blood pressure is 118/72 mm Hg, and SpO2 is 99% on room air. She is alert and oriented. Arterial blood gas on room air shows pH 7.46, PaCO2 22 mm Hg and bicarbonate 15 mEq/L. Serum sodium is 140 mEq/L, chloride 103 mEq/L and potassium 3.8 mEq/L. The serum salicylate concentration is elevated, and the acetaminophen concentration is undetectable. An intravenous sodium bicarbonate infusion is started with potassium repletion, with a goal urine pH of 7.5 to 8.0.",
+   "leadIn": "Which of the following best explains how this therapy increases elimination of salicylate?",
+   "choices": [
+    {
+     "text": "It raises the glomerular filtration rate",
+     "why": "Bicarbonate does not meaningfully increase GFR; the benefit comes from changing drug ionization in the tubular fluid."
+    },
+    {
+     "text": "It displaces salicylate from albumin binding sites",
+     "why": "Displacing drug from albumin would raise the free fraction and worsen tissue toxicity; bicarbonate does not act this way."
+    },
+    {
+     "text": "It binds salicylate directly in the plasma",
+     "why": "Bicarbonate is not a chelator or binding agent; activated charcoal binds salicylate in the gut, not in plasma."
+    },
+    {
+     "text": "It traps ionized salicylate in the tubular lumen",
+     "why": "Alkaline urine converts the weak acid to its charged form, which cannot diffuse back across tubular epithelium and is excreted."
+    },
+    {
+     "text": "It speeds hepatic glycine conjugation of salicylate",
+     "why": "Hepatic conjugation pathways saturate in overdose and are not accelerated by bicarbonate."
+    },
+    {
+     "text": "It increases active proximal tubular secretion",
+     "why": "The main effect is reduced passive back-diffusion of the ionized drug, not enhanced active secretion."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Salicylic acid is a weak acid. In acidic urine much of it is nonionized and lipid-soluble, so it diffuses back from the tubular lumen into the blood. Raising urine pH with sodium bicarbonate shifts salicylate to its ionized form, which cannot cross tubular membranes, so it is trapped in the urine and excreted (ion trapping). Serum alkalinization similarly reduces movement of nonionized salicylate into the brain. The stem's tinnitus, deep rapid breathing and mixed respiratory alkalosis with an anion gap metabolic acidosis (gap 22) are classic for salicylate toxicity; potassium is repleted because hypokalemia prevents effective urinary alkalinization.",
+   "objective": "Explain that sodium bicarbonate enhances salicylate elimination by alkalinizing the urine and trapping the ionized weak acid in the tubular lumen (ion trapping).",
+   "source": "EXTRIP Workgroup, Extracorporeal treatment for salicylate poisoning: systematic review and recommendations, Annals of Emergency Medicine, 2015; Goldfrank's Toxicologic Emergencies, 11th edition, 2019."
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Tension pneumothorax in the primary survey",
+   "stem": "A 27-year-old man is brought to the emergency department 15 minutes after being stabbed in the left chest. He is anxious and speaking in short phrases. Pulse is 138/min, respirations are 34/min, blood pressure is 74/46 mm Hg, and SpO2 is 84% on oxygen by nonrebreather mask. The airway is patent. There is a 2-cm wound at the left fifth intercostal space in the midclavicular line. Breath sounds are absent on the left, and the left hemithorax is hyperresonant to percussion. The trachea is deviated to the right, and the neck veins are distended. Heart sounds are audible. Two large-bore intravenous catheters have been placed.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "CT angiography of the chest",
+     "why": "CT is only for hemodynamically stable patients; moving this patient to the scanner could be fatal."
+    },
+    {
+     "text": "Rapid 2-L crystalloid bolus",
+     "why": "Fluids do not relieve the obstructive cause of shock, and large-volume crystalloid is discouraged in trauma."
+    },
+    {
+     "text": "Pericardiocentesis",
+     "why": "Tamponade also causes hypotension and distended neck veins, but absent breath sounds, hyperresonance and tracheal shift point to tension pneumothorax."
+    },
+    {
+     "text": "Portable chest x-ray",
+     "why": "Tension pneumothorax is a clinical diagnosis; waiting for imaging in a hypotensive, hypoxemic patient delays life-saving decompression."
+    },
+    {
+     "text": "Rapid sequence intubation",
+     "why": "The airway is patent; positive-pressure ventilation before decompression can worsen a tension pneumothorax and precipitate arrest."
+    },
+    {
+     "text": "Immediate needle decompression",
+     "why": "Clinical tension pneumothorax with shock is treated at once with needle or finger decompression, followed by tube thoracostomy."
+    },
+    {
+     "text": "Extended FAST examination of the chest",
+     "why": "An eFAST can support the diagnosis but should not delay decompression when the clinical findings are already diagnostic."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "During the breathing step of the primary survey, this patient has the classic findings of tension pneumothorax: penetrating left chest wound, absent left breath sounds, hyperresonance, tracheal deviation away from the affected side, distended neck veins, hypoxemia and hypotension. This is obstructive shock and is diagnosed clinically. ATLS directs immediate decompression (needle decompression, with the anterior axillary line at the fourth or fifth intercostal space preferred in adults, or finger thoracostomy) followed by tube thoracostomy. Imaging or intubation before decompression risks cardiac arrest.",
+   "objective": "Treat clinically diagnosed tension pneumothorax with immediate chest decompression during the primary survey, without waiting for imaging.",
+   "source": "American College of Surgeons Committee on Trauma, Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition, 2018."
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Anaphylaxis in a child",
+   "stem": "An 8-year-old boy weighing 28 kg is brought to the emergency department 20 minutes after eating a cookie at a birthday party. He has a known peanut allergy, and his parents forgot his epinephrine autoinjector at home. He reports an itchy throat and stomach cramps and has vomited once. Temperature is 37.0°C (98.6°F), pulse is 138/min, respirations are 32/min, blood pressure is 76/40 mm Hg, and SpO2 is 92% on room air. He has diffuse urticaria, swelling of the lips, and expiratory wheezes throughout both lung fields. Capillary refill is 4 seconds.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intramuscular epinephrine",
+     "why": "IM epinephrine into the anterolateral thigh is first-line treatment for anaphylaxis and is given immediately."
+    },
+    {
+     "text": "Subcutaneous epinephrine",
+     "why": "Absorption after subcutaneous injection is slower and less reliable than intramuscular injection."
+    },
+    {
+     "text": "Intravenous famotidine",
+     "why": "H2 blockers are optional adjuncts for cutaneous symptoms and do not treat life-threatening features."
+    },
+    {
+     "text": "Intravenous methylprednisolone",
+     "why": "Glucocorticoids act over hours, have no proven role in acute reversal, and are at most an adjunct after epinephrine."
+    },
+    {
+     "text": "Nebulized albuterol",
+     "why": "Albuterol can be added for persistent bronchospasm, but it does not treat hypotension or laryngeal edema."
+    },
+    {
+     "text": "Observation for 4 hours",
+     "why": "Multisystem involvement with hypotension and hypoxemia is anaphylaxis and requires immediate treatment."
+    },
+    {
+     "text": "Intravenous diphenhydramine",
+     "why": "Antihistamines relieve itching and hives but do not treat airway edema, bronchospasm or shock and must not delay epinephrine."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This child meets criteria for anaphylaxis: acute onset after exposure to a known allergen with skin and mucosal involvement (urticaria, lip swelling), respiratory compromise (wheezes, SpO2 92%), gastrointestinal symptoms and hypotension for age. The first and most important treatment is intramuscular epinephrine, 0.01 mg/kg of the 1 mg/mL solution into the anterolateral thigh (maximum 0.3 mg in a prepubertal child), repeated every 5 to 15 minutes as needed, together with supine positioning, oxygen and an isotonic fluid bolus. Antihistamines, glucocorticoids and albuterol are adjuncts only.",
+   "objective": "Give intramuscular epinephrine in the anterolateral thigh as the first-line treatment of anaphylaxis, before any antihistamine, glucocorticoid or bronchodilator.",
+   "source": "Joint Task Force on Practice Parameters (AAAAI/ACAAI), Anaphylaxis: A 2023 practice parameter update; American Academy of Pediatrics clinical report on epinephrine for first-aid management of anaphylaxis, 2017."
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Acetaminophen overdose with unknown ingestion time",
+   "stem": "A 34-year-old woman is brought to the emergency department by her roommate, who found her in bed with several empty bottles of extra-strength acetaminophen. The roommate last saw her well 2 days ago. The patient says she took the pills 'sometime yesterday' but cannot give a time. She reports nausea and right upper quadrant discomfort. Temperature is 37.1°C (98.8°F), pulse is 102/min, respirations are 16/min, blood pressure is 112/70 mm Hg, and SpO2 is 99% on room air. She is alert and oriented. There is mild right upper quadrant tenderness without jaundice. Laboratory studies show a serum acetaminophen concentration of 22 mcg/mL, AST 640 U/L, ALT 710 U/L, total bilirubin 1.3 mg/dL and INR 1.4. Serum salicylate and ethanol are undetectable.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Activated charcoal and outpatient follow-up",
+     "why": "Charcoal is useful only within a few hours of ingestion, and this patient has hepatotoxicity and needs admission."
+    },
+    {
+     "text": "Oral fomepizole",
+     "why": "Fomepizole is the antidote for toxic alcohol ingestions; it is not standard therapy for acetaminophen poisoning."
+    },
+    {
+     "text": "Urgent hemodialysis",
+     "why": "Hemodialysis is reserved for massive ingestions with severe metabolic acidosis or altered mental status, which are absent here."
+    },
+    {
+     "text": "Repeat the acetaminophen level in 4 hours and plot it",
+     "why": "The Rumack-Matthew nomogram cannot be used when the time of ingestion is unknown or the presentation is late."
+    },
+    {
+     "text": "Immediate liver transplant listing",
+     "why": "Transplant evaluation is for fulminant failure meeting prognostic criteria; she is alert with only mild coagulopathy."
+    },
+    {
+     "text": "Start intravenous N-acetylcysteine",
+     "why": "NAC is indicated for any detectable acetaminophen with an unknown ingestion time or with elevated aminotransferases."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The nomogram is valid only for a single acute ingestion with a known time between 4 and 24 hours. Here the time is unknown (roommate last saw her well 2 days ago; patient says 'sometime yesterday'), acetaminophen is still detectable (22 mcg/mL), and aminotransferases are already elevated, indicating hepatotoxicity. Consensus guidelines recommend starting N-acetylcysteine immediately in this situation and continuing it until acetaminophen is undetectable and liver tests are improving. Psychiatric evaluation should follow once she is medically stable.",
+   "objective": "Start N-acetylcysteine without using the nomogram when the ingestion time is unknown and acetaminophen is detectable or aminotransferases are elevated.",
+   "source": "Dart RC et al., Management of acetaminophen poisoning in the US and Canada: a consensus statement, JAMA Network Open, 2023."
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Emergency medicine",
+   "task": "Diagnosis",
+   "topic": "Exertional heat illness",
+   "stem": "A 17-year-old boy collapses during the second hour of an outdoor football practice in August. The air temperature is 34°C (93°F) with high humidity. Teammates say he became clumsy and began answering questions inappropriately before he fell. He has no medical history and takes no medications or supplements. On the sideline, rectal temperature is 41.3°C (106.3°F), pulse is 148/min, respirations are 30/min, blood pressure is 96/54 mm Hg, and SpO2 is 98% on room air. He is agitated and disoriented to place and time. His skin is flushed and damp with sweat. Pupils are equal and reactive. Muscle tone is normal, and there is no clonus or neck stiffness. Point-of-care glucose is 104 mg/dL, and serum sodium is 139 mEq/L.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Serotonin syndrome",
+     "why": "Serotonin syndrome requires serotonergic drug exposure and causes clonus and hyperreflexia, which are absent."
+    },
+    {
+     "text": "Exercise-associated hyponatremia",
+     "why": "This causes confusion during prolonged exercise but with low serum sodium and usually without marked hyperthermia; his sodium is 139 mEq/L."
+    },
+    {
+     "text": "Malignant hyperthermia",
+     "why": "Malignant hyperthermia follows exposure to volatile anesthetics or succinylcholine and causes rigidity; neither is present."
+    },
+    {
+     "text": "Bacterial meningitis",
+     "why": "Fever with confusion can suggest meningitis, but the abrupt onset during exertion in the heat without neck stiffness points elsewhere."
+    },
+    {
+     "text": "Heat exhaustion",
+     "why": "Heat exhaustion causes fatigue and lightheadedness with a core temperature usually below 40°C and no significant central nervous system dysfunction."
+    },
+    {
+     "text": "Heat syncope",
+     "why": "Heat syncope is a brief faint from venous pooling with rapid recovery and a normal or mildly raised temperature."
+    },
+    {
+     "text": "Exertional heat stroke",
+     "why": "Core temperature above 40°C with central nervous system dysfunction during exertion in the heat defines exertional heat stroke."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "The diagnosis rests on two findings: a core (rectal) temperature above 40°C (41.3°C here) and central nervous system dysfunction (clumsiness, inappropriate answers, disorientation, agitation) during strenuous exercise in hot, humid conditions. Sweating does not exclude exertional heat stroke; dry skin is more typical of classic (nonexertional) heat stroke in older adults. Normal sodium and glucose exclude hyponatremia and hypoglycemia, and there is no drug exposure, rigidity or clonus. Treatment is immediate whole-body cold-water immersion on site (cool first, transport second) until core temperature falls to about 39°C.",
+   "objective": "Diagnose exertional heat stroke by core temperature above 40°C plus central nervous system dysfunction during exertion, and recognize that sweating does not exclude it.",
+   "source": "American College of Sports Medicine, Expert Consensus Statement on Exertional Heat Illness: Recognition, Management, and Return to Activity, 2023; National Athletic Trainers' Association Position Statement: Exertional Heat Illnesses, 2015."
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "First-line vasopressor in septic shock",
+   "stem": "A 68-year-old woman is admitted to the intensive care unit with fever, dysuria and confusion. She has type 2 diabetes mellitus and hypertension. Temperature is 39.4°C (102.9°F), pulse is 118/min, respirations are 24/min, blood pressure is 78/42 mm Hg (mean arterial pressure 54 mm Hg), and SpO2 is 95% on 2 L/min of oxygen by nasal cannula. She has costovertebral angle tenderness on the right. Urinalysis shows numerous leukocytes and bacteria. Serum lactate is 4.6 mmol/L. Blood and urine cultures were obtained, and intravenous ceftriaxone was given within the first hour. After 30 mL/kg of intravenous balanced crystalloid, her mean arterial pressure is 56 mm Hg. Bedside ultrasonography shows a hyperdynamic left ventricle and a collapsible inferior vena cava with no further fluid responsiveness on passive leg raise. A central venous catheter is being placed.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to start now?",
+   "choices": [
+    {
+     "text": "Dopamine infusion",
+     "why": "Dopamine causes more tachyarrhythmias than norepinephrine and is not recommended as a first-line vasopressor."
+    },
+    {
+     "text": "Intravenous hydrocortisone",
+     "why": "Hydrocortisone is suggested for patients with ongoing vasopressor requirements, not before a vasopressor has been started."
+    },
+    {
+     "text": "Vasopressin as sole agent",
+     "why": "Vasopressin is added to norepinephrine when MAP remains inadequate, rather than used alone as the first agent."
+    },
+    {
+     "text": "Norepinephrine infusion",
+     "why": "Norepinephrine is the first-line vasopressor for septic shock that persists after initial fluid resuscitation."
+    },
+    {
+     "text": "Phenylephrine infusion",
+     "why": "Phenylephrine is a pure alpha agonist with limited evidence in septic shock and is not first-line."
+    },
+    {
+     "text": "Intravenous albumin bolus",
+     "why": "Albumin may be used in patients who have received large volumes of crystalloid, but she is no longer fluid responsive and needs a vasopressor."
+    },
+    {
+     "text": "Dobutamine infusion",
+     "why": "Dobutamine is an inotrope for septic shock with cardiac dysfunction and persistent hypoperfusion; her ventricle is hyperdynamic."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "She has septic shock from pyelonephritis: hypotension requiring vasopressors to keep mean arterial pressure at least 65 mm Hg and a lactate above 2 mmol/L despite adequate fluid resuscitation (30 mL/kg crystalloid, no further fluid responsiveness). The Surviving Sepsis Campaign recommends norepinephrine as the first-line vasopressor, targeting an initial MAP of 65 mm Hg, and suggests starting it peripherally rather than delaying for central access. Vasopressin is added when MAP remains inadequate, and hydrocortisone when there is an ongoing vasopressor requirement.",
+   "objective": "Start norepinephrine as the first-line vasopressor for septic shock with a mean arterial pressure below 65 mm Hg after initial fluid resuscitation, targeting a MAP of 65 mm Hg.",
+   "source": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock, 2021 (Society of Critical Care Medicine/European Society of Intensive Care Medicine)."
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Screening/Prevention",
+   "topic": "Intimate partner violence screening in pregnancy",
+   "stem": "A 26-year-old woman, gravida 2, para 1, at 20 weeks' gestation comes to the office for a routine prenatal visit with her husband, who answers most questions for her. She was evaluated in the emergency department 3 weeks ago for a wrist sprain after what she described as a fall down the stairs. She has missed two prenatal appointments. Temperature is 36.8°C (98.2°F), pulse is 88/min, and blood pressure is 114/70 mm Hg. There are several yellow-green bruises of different ages on both upper arms. Fundal height is appropriate for gestational age, and fetal heart tones are 146/min. On the intake form completed with her husband present, she checked 'no' to a question about feeling unsafe at home.",
+   "leadIn": "Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Screen her privately with a validated tool",
+     "why": "USPSTF recommends screening women of reproductive age for intimate partner violence, which must be done privately, with referral to support services."
+    },
+    {
+     "text": "Accept the negative screen on the intake form",
+     "why": "A screen completed in the partner's presence is unreliable, and the bruises of different ages and missed visits raise concern."
+    },
+    {
+     "text": "Report suspected abuse to the police today",
+     "why": "Most states do not require reporting of intimate partner violence against a competent adult; reporting without consent can increase danger."
+    },
+    {
+     "text": "Order a radiographic skeletal survey",
+     "why": "Skeletal surveys are used in suspected child abuse, not to screen a pregnant adult for intimate partner violence."
+    },
+    {
+     "text": "Refer her to psychiatry for a mood disorder",
+     "why": "Nothing suggests a primary mood disorder; this would miss the safety concern that needs direct assessment."
+    },
+    {
+     "text": "Ask about abuse with her husband in the room",
+     "why": "Screening in front of a partner is unsafe and unlikely to yield a truthful answer; screening must be done privately."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Several clues raise concern for intimate partner violence: bruises of different ages on the upper arms, a recent injury with a vague mechanism, missed prenatal visits, and a husband who answers for her. Pregnancy is a period of increased risk. The USPSTF recommends that clinicians screen women of reproductive age for intimate partner violence and refer those who screen positive to ongoing support services (grade B). Screening must happen privately, without the partner present, using a brief validated instrument; ACOG recommends screening at the first prenatal visit, at least once per trimester and postpartum.",
+   "objective": "Screen pregnant and reproductive-age women for intimate partner violence privately, away from the partner, with a validated tool, and refer positive screens to support services.",
+   "source": "US Preventive Services Task Force, Intimate Partner Violence, Elder Abuse, and Abuse of Vulnerable Adults: Screening, 2018; ACOG Committee Opinion 518, Intimate Partner Violence, 2012 (reaffirmed)."
+  }
+ ],
+ "article": {
+  "title": "The Trauma Primary Survey: Finding What Kills First",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "The primary survey is a structured, repeated assessment that finds and treats immediately life-threatening injuries in the order they kill: **Airway with cervical spine protection, Breathing, Circulation with hemorrhage control, Disability and Exposure (ABCDE)**. Problems are fixed as they are found; you do not finish the survey and then go back.\n\nIn the field and in military care, control of **exsanguinating external hemorrhage** with direct pressure or a tourniquet comes even before the airway (the MARCH or xABCDE approach), and Step 3 rewards that order for a spurting limb wound.\n\nShock in an injured adult is **hemorrhagic until proven otherwise**. Early clues are tachycardia, narrowing pulse pressure, cool skin and delayed capillary refill; hypotension may appear only after substantial blood loss. Older adults, patients on beta-blockers and well-conditioned athletes may not mount a tachycardia, and pregnant patients can lose a large volume before vital signs change.\n\nNonhemorrhagic shock in trauma is usually obstructive (tension pneumothorax, cardiac tamponade) or neurogenic (hypotension with bradycardia and warm skin after a cervical or high thoracic spinal cord injury)."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Airway.** Ask the patient a question; a clear, full answer means the airway is patent for now. Look for facial fractures, stridor, burns or expanding neck hematoma. Keep the cervical spine in line. A GCS of 8 or less, or an airway that cannot be protected, calls for a definitive airway, usually rapid sequence intubation with in-line stabilization.\n2. **Breathing.** Inspect, auscultate and percuss both sides. Absent breath sounds with hyperresonance, tracheal deviation, distended neck veins and hypotension mean **tension pneumothorax: decompress immediately**, before any x-ray. Absent sounds with dullness and shock suggest massive hemothorax, which needs a chest tube and often surgery. An open (sucking) chest wound gets a three-sided occlusive dressing, then a chest tube.\n3. **Circulation.** Stop external bleeding with direct pressure or a tourniquet. Place two large-bore IVs (intraosseous if IV access fails). Draw type and crossmatch, CBC, coagulation studies, lactate and a blood gas. Look for the five places blood hides: **on the floor (external), chest, abdomen, pelvis and long bones (femur).**\n4. **Primary survey adjuncts.** Portable chest and pelvic x-rays and an extended FAST examination look at the chest, abdomen, pelvis and pericardium in minutes, at the bedside. Add cardiac monitoring, pulse oximetry, end-tidal CO2 after intubation, a urinary catheter (after checking for blood at the meatus) and a gastric tube when indicated.\n5. **Disability.** Record GCS, pupils and gross motor function in all four limbs; check glucose.\n6. **Exposure.** Undress the patient fully, log-roll to inspect the back, then cover with warm blankets and warm all fluids to prevent hypothermia.\n7. **Reassess.** Any deterioration sends you back to A. The secondary survey (head-to-toe exam and AMPLE history) begins only after the primary survey is complete and resuscitation is under way."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Hemorrhagic shock** is treated with blood, not with large volumes of crystalloid. ATLS limits initial isotonic crystalloid to about 1 L in adults and moves early to blood products. Patients who do not respond, or who respond only transiently, need activation of the **massive transfusion protocol**, using plasma, platelets and red cells in a balanced ratio, with calcium replacement and warming.\n\n**Tranexamic acid** reduces death from bleeding when given within 3 hours of injury (CRASH-2): 1 g IV over 10 minutes, then 1 g over 8 hours. It is not started after 3 hours, when it showed no benefit.\n\nThe key decision branch is **hemodynamic status plus FAST**:\n\n- Unstable with a positive FAST: straight to the operating room for laparotomy, never to CT.\n- Unstable with a negative FAST: look elsewhere (chest, pelvis, external, obstructive or neurogenic causes) and repeat the FAST.\n- Stable: CT of the involved regions guides operative or nonoperative care.\n\nPermissive hypotension (accepting a lower blood pressure until bleeding is controlled) is reasonable in penetrating torso trauma but is avoided in traumatic brain injury, where hypotension worsens outcome.\n\nFor the evidence-minded: the PROPPR trial (2015) compared 1:1:1 with 1:1:2 plasma:platelet:red-cell ratios and found no statistically significant difference in 24-hour or 30-day mortality, although fewer patients in the 1:1:1 group died of exsanguination in the first 24 hours. A nonsignificant primary result is not proof that two strategies are equal; a trial powered for a large mortality difference can miss a smaller real one (a **type II error**)."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy:** the mother is resuscitated first. After about 20 weeks, displace the uterus to the left (manual displacement or a wedge under the right hip) to relieve aortocaval compression. Give Rh(D) immune globulin to Rh-negative patients with abdominal trauma, and monitor the fetus after mid-pregnancy to detect placental abruption.\n- **Children:** airway is smaller and more anterior, hypotension is a late sign, and fluid and blood are dosed by weight.\n- **Older adults and anticoagulated patients:** normal vital signs can hide significant bleeding; reverse anticoagulation early in active hemorrhage or intracranial injury."
+   }
+  ],
+  "traps": [
+   "Tension pneumothorax is a clinical diagnosis; ordering a chest x-ray before decompressing a hypotensive patient is the wrong answer.",
+   "An unstable patient with a positive FAST goes to the operating room, not to the CT scanner.",
+   "Continuing liters of crystalloid instead of starting blood products in hemorrhagic shock is penalized.",
+   "Hypotension with bradycardia and warm extremities after spinal injury suggests neurogenic shock, but hemorrhage must still be excluded first.",
+   "Tranexamic acid helps only when given within 3 hours of injury.",
+   "A urinary catheter should not be placed when there is blood at the urethral meatus until urethral injury is excluded by retrograde urethrogram.",
+   "In late pregnancy, failing to displace the uterus to the left leaves the mother hypotensive from aortocaval compression.",
+   "Moving to the secondary survey before fixing a primary survey problem is the classic sequencing error."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Step",
+    "Life threat to find",
+    "Key finding",
+    "Immediate action"
+   ],
+   "rows": [
+    [
+     "Airway",
+     "Obstruction, inability to protect airway",
+     "Stridor, GCS 8 or less, facial burns or fractures",
+     "Definitive airway with in-line cervical stabilization"
+    ],
+    [
+     "Breathing",
+     "Tension pneumothorax",
+     "Absent breath sounds, hyperresonance, tracheal shift, shock",
+     "Immediate needle or finger decompression, then chest tube"
+    ],
+    [
+     "Breathing",
+     "Massive hemothorax",
+     "Absent breath sounds, dullness, shock",
+     "Chest tube, blood products, surgical consultation"
+    ],
+    [
+     "Circulation",
+     "Intra-abdominal hemorrhage",
+     "Shock with positive FAST",
+     "Massive transfusion and laparotomy"
+    ],
+    [
+     "Circulation",
+     "Cardiac tamponade",
+     "Hypotension, distended neck veins, pericardial fluid on FAST",
+     "Operative pericardial window or thoracotomy; pericardiocentesis as a bridge"
+    ],
+    [
+     "Disability",
+     "Expanding intracranial lesion",
+     "Falling GCS, unilateral dilated pupil",
+     "Airway, avoid hypotension and hypoxia, neurosurgery and CT once stable"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A man with a gunshot wound to the right chest has absent right breath sounds, dullness to percussion and blood pressure of 78/40 mm Hg. Next step?",
+    "a": "Right tube thoracostomy with blood product resuscitation; dullness plus shock indicates massive hemothorax rather than tension pneumothorax."
+   },
+   {
+    "q": "After a fall, a woman has blood pressure 82/50 mm Hg that rises briefly with 1 L of crystalloid and then falls again; FAST is positive. Next step?",
+    "a": "Activate massive transfusion and take her directly to laparotomy; a transient responder with hemoperitoneum is unstable and should not go to CT."
+   },
+   {
+    "q": "A motorcyclist arrives 4 hours after injury in hemorrhagic shock. Should tranexamic acid be started?",
+    "a": "No; tranexamic acid showed benefit only when given within 3 hours of injury."
+   }
+  ],
+  "guidelines": [
+   "American College of Surgeons Committee on Trauma, Advanced Trauma Life Support (ATLS) Student Course Manual, 10th edition, 2018.",
+   "CRASH-2 Collaborators, Effects of tranexamic acid on death, vascular occlusive events and blood transfusion in trauma patients with significant haemorrhage, Lancet, 2010; and time-to-treatment analysis, Lancet, 2011.",
+   "Holcomb JB et al., Transfusion of plasma, platelets, and red blood cells in a 1:1:1 vs a 1:1:2 ratio (PROPPR), JAMA, 2015.",
+   "American College of Surgeons, ACS TQIP Massive Transfusion in Trauma Guidelines, 2014."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Car crash in a 34-year-old man",
+  "patient": {
+   "age": 34,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "23:40",
+  "chiefComplaint": "Brought in by ambulance after a motor vehicle collision",
+  "history": "A 34-year-old man was the unrestrained driver of a car that struck a utility pole at highway speed about 25 minutes ago. Airbags deployed. Paramedics found him confused at the scene and noted heavy steering-wheel contact with the left lower chest and upper abdomen. He received 500 mL of crystalloid en route. He reports left upper abdominal and left chest pain. He does not recall the crash. Past history: none. Medications: none. Allergies: none known. Social: drinks alcohol on weekends; smell of alcohol at the scene; smokes half a pack per day. Tetanus immunization status unknown. Family history noncontributory.",
+  "exam": {
+   "General": "Pale, diaphoretic young man on a backboard with a cervical collar, anxious and moaning.",
+   "HEENT": "Small forehead abrasion. Pupils equal and reactive. No hemotympanum. Airway patent, speaking in full sentences.",
+   "Neck": "In cervical collar; trachea midline; no distended neck veins.",
+   "Chest/Lungs": "Tenderness and abrasion over left lower ribs; equal breath sounds bilaterally; no crepitus.",
+   "Cardiac": "Tachycardic, regular rhythm, no murmurs; heart sounds not muffled.",
+   "Abdomen": "Mildly distended; tenderness and guarding in the left upper quadrant; seatbelt sign absent; abrasion over the left upper quadrant from steering wheel.",
+   "Extremities": "Cool hands and feet; capillary refill 4 seconds; no long-bone deformity; pelvis stable to gentle compression.",
+   "Neuro": "Opens eyes to voice, confused, obeys commands. GCS 13 (E3 V4 M6). Moves all four extremities.",
+   "Skin": "Cool, clammy, pale; abrasions as noted.",
+   "Genitourinary/Pelvic": "No blood at the urethral meatus; no perineal hematoma.",
+   "Rectal": "Normal tone; no gross blood.",
+   "Psychiatric": "Anxious; smells of alcohol."
+  },
+  "trueDiagnosis": "Hemorrhagic shock from blunt splenic injury (hemoperitoneum) after a motor vehicle collision",
+  "states": {
+   "baseline": {
+    "label": "Hemorrhagic shock",
+    "status": "He's pale and clammy and keeps asking what happened.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 132,
+     "sbp": 84,
+     "dbp": 52,
+     "rr": 26,
+     "temp": 36.2,
+     "spo2": 96
+    }
+   },
+   "worse": {
+    "label": "Worsening shock",
+    "status": "His pressure is dropping and he's getting harder to rouse.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Opens eyes to voice, confused, localizes pain. GCS 12.",
+     "Abdomen": "Increasingly distended, diffusely tender with guarding."
+    },
+    "vitals": {
+     "hr": 146,
+     "sbp": 70,
+     "dbp": 40,
+     "rr": 30,
+     "temp": 35.9,
+     "spo2": 94
+    }
+   },
+   "critical": {
+    "label": "Near-arrest",
+    "status": "He's barely responding and I can hardly feel a radial pulse.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Opens eyes to pain only, incomprehensible sounds, withdraws from pain. GCS 8.",
+     "Skin": "Cold, mottled extremities."
+    },
+    "vitals": {
+     "hr": 158,
+     "sbp": 52,
+     "dbp": 28,
+     "rr": 34,
+     "temp": 35.4,
+     "spo2": 88
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "No pulse! He's in PEA arrest.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 35,
+     "spo2": 0
+    }
+   },
+   "improved": {
+    "label": "Transient response",
+    "status": "Pressure is a little better with the blood, but he still looks pale.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 116,
+     "sbp": 96,
+     "dbp": 58,
+     "rr": 24,
+     "temp": 36,
+     "spo2": 98
+    }
+   },
+   "stabilized": {
+    "label": "Postoperative, stable",
+    "status": "He's back from the OR; pressures are holding without more blood.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Midline laparotomy incision, dressing dry.",
+     "Neuro": "Sedated after surgery, moves all extremities."
+    },
+    "vitals": {
+     "hr": 98,
+     "sbp": 116,
+     "dbp": 70,
+     "rr": 18,
+     "temp": 36.6,
+     "spo2": 99
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 15,
+    "unless": [
+     "transfusion",
+     "ex_lap"
+    ],
+    "toState": "worse",
+    "message": "His blood pressure is down to 70 systolic and he is more confused."
+   },
+   {
+    "atMin": 60,
+    "unless": [
+     "ex_lap"
+    ],
+    "toState": "critical",
+    "message": "He is barely responsive, systolic pressure in the 50s. The blood is not keeping up with the bleeding."
+   },
+   {
+    "atMin": 105,
+    "unless": [
+     "ex_lap"
+    ],
+    "toState": "arrest",
+    "message": "He has lost his pulse; the monitor shows pulseless electrical activity."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "transfusion"
+    ],
+    "delayMin": 10,
+    "toState": "improved",
+    "message": "Blood pressure has risen to 96 systolic with the transfusion, but he remains tachycardic."
+   },
+   {
+    "after": [
+     "ex_lap"
+    ],
+    "delayMin": 0,
+    "toState": "stabilized",
+    "message": "The surgeons report the spleen was removed and bleeding is controlled; vitals are stabilizing."
+   }
+  ],
+  "orders": [
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 2,
+    "result": "Two large-bore (16-gauge) peripheral IV catheters placed in both antecubital fossae.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous cardiac monitoring: sinus tachycardia.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous pulse oximetry in place.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 1,
+    "result": "Oxygen by nonrebreather mask applied.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "fast",
+    "name": "FAST ultrasound",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 5,
+    "result": "FAST: large volume of free fluid in the left upper quadrant (splenorenal space) and in the hepatorenal space. No pericardial effusion. Lung sliding present bilaterally.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Type and crossmatch sent to blood bank; blood type O positive, antibody screen negative. Crossmatched units available in 45 minutes; uncrossmatched O blood available now.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "transfusion",
+    "name": "Transfuse packed red blood cells",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Massive transfusion protocol activated. Uncrossmatched packed red cells with plasma and platelets in a balanced ratio are being transfused through a warmer.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "txa",
+    "name": "Tranexamic acid",
+    "aliases": [
+     "tranexamic acid",
+     "txa",
+     "cyklokapron"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Tranexamic acid 1 g IV over 10 minutes given, to be followed by 1 g infused over 8 hours.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 5,
+    "result": "Trauma surgeon at bedside: agrees with hemodynamically unstable blunt abdominal trauma with positive FAST; recommends immediate laparotomy.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ex_lap",
+    "name": "Exploratory laparotomy",
+    "aliases": [
+     "exploratory laparotomy",
+     "laparotomy",
+     "ex lap",
+     "or",
+     "operating room",
+     "splenectomy"
+    ],
+    "category": "procedure",
+    "delayMin": 40,
+    "result": "Exploratory laparotomy: shattered spleen with active bleeding, splenectomy performed; small liver laceration with no active bleeding. Hemostasis achieved; about 2.5 L of hemoperitoneum evacuated.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 5,
+    "result": "Portable chest x-ray: nondisplaced fractures of the left 9th and 10th ribs. No pneumothorax, hemothorax or widened mediastinum.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "xr_pelvis",
+    "name": "Pelvic x-ray",
+    "aliases": [
+     "pelvis x-ray",
+     "xr pelvis",
+     "pelvic radiograph",
+     "ap pelvis"
+    ],
+    "category": "imaging",
+    "delayMin": 5,
+    "result": "Portable AP pelvis x-ray: no pelvic ring fracture or diastasis.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "Hemoglobin 11.4 g/dL, hematocrit 34%, leukocytes 14,200/mm3, platelets 228,000/mm3.",
+    "stateResults": {
+     "worse": "Hemoglobin 9.1 g/dL, hematocrit 27%, leukocytes 15,000/mm3, platelets 176,000/mm3.",
+     "critical": "Hemoglobin 6.8 g/dL, hematocrit 20%, leukocytes 15,800/mm3, platelets 112,000/mm3.",
+     "improved": "Hemoglobin 9.6 g/dL, hematocrit 29%, platelets 165,000/mm3.",
+     "stabilized": "Hemoglobin 9.8 g/dL, hematocrit 29%, platelets 150,000/mm3."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Sodium 140 mEq/L, potassium 3.9 mEq/L, chloride 106 mEq/L, bicarbonate 18 mEq/L, BUN 16 mg/dL, creatinine 1.1 mg/dL, glucose 162 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "PT 13.8 seconds, INR 1.2, aPTT 32 seconds, fibrinogen 210 mg/dL.",
+    "stateResults": {
+     "critical": "PT 18.2 seconds, INR 1.7, aPTT 44 seconds, fibrinogen 120 mg/dL."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "Lactate 5.2 mmol/L.",
+    "stateResults": {
+     "stabilized": "Lactate 2.4 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "pH 7.29, PaCO2 32 mm Hg, PaO2 182 mm Hg on nonrebreather, bicarbonate 15 mEq/L, base deficit 9.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "calcium_gluconate",
+    "name": "Calcium gluconate, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Calcium given for transfusion-associated hypocalcemia; ionized calcium now within normal range.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "etoh",
+    "name": "Ethanol level, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Serum ethanol 162 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uds",
+    "name": "Urine drug screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Urine drug screen negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Urinalysis: 3-5 RBC/hpf, no gross hematuria.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Sinus tachycardia at 132/min, no ST-segment changes, no arrhythmia.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "1 L warmed isotonic crystalloid infused; transient small rise in blood pressure.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Urinary catheter placed after normal perineal and rectal exam; clear yellow urine, 20 mL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "CT head without contrast: no intracranial hemorrhage, no skull fracture.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "fentanyl",
+    "name": "Fentanyl, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Small-dose fentanyl given; pain improved, blood pressure unchanged.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tdap",
+    "name": "Tdap vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Tdap administered.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Patient transported to CT. During the scan blood pressure falls further. CT shows a shattered spleen with active contrast extravasation and large hemoperitoneum.",
+    "class": "harmful",
+    "why": "Taking a hemodynamically unstable patient with a positive FAST to the CT scanner delays definitive hemorrhage control and risks arrest in the scanner."
+   },
+   {
+    "key": "heparin",
+    "name": "Heparin, unfractionated IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Heparin bolus given.",
+    "class": "harmful",
+    "why": "Anticoagulation in a patient with active intra-abdominal hemorrhage worsens bleeding."
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Ketorolac given.",
+    "class": "harmful",
+    "why": "An NSAID impairs platelet function and is contraindicated in active hemorrhage."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "D-dimer markedly elevated.",
+    "class": "unnecessary",
+    "why": "D-dimer is uninterpretable after major trauma and does not change management."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lipase 42 U/L.",
+    "class": "unnecessary",
+    "why": "Lipase does not change the immediate management of hemorrhagic shock with a positive FAST."
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "High-sensitivity troponin T within normal limits.",
+    "class": "unnecessary",
+    "why": "There is no chest wall or ECG evidence of blunt cardiac injury, and the result would not change the need for laparotomy."
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "MRI could not be performed because the patient is unstable.",
+    "class": "unnecessary",
+    "why": "MRI has no role in the primary survey and removes an unstable patient from the resuscitation bay."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Formal transthoracic echocardiogram: hyperdynamic left ventricle, underfilled chambers, no pericardial effusion.",
+    "class": "unnecessary",
+    "why": "The FAST already excluded pericardial effusion; a formal echo delays surgery."
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Rapid sequence intubation performed; blood pressure drops after induction and positive-pressure ventilation.",
+    "stateResults": {
+     "critical": "Rapid sequence intubation performed for depressed consciousness; airway secured."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_seatbelt",
+    "name": "Counsel: seat belt and injury prevention",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Patient counseled on consistent seatbelt use after recovery.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Brief alcohol intervention performed and referral to treatment offered.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 30,
+    "result": "Social work will meet the patient and family after surgery.",
+    "class": "neutral",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "Two large-bore IV lines",
+    "deadlineMin": 5,
+    "points": 10,
+    "why": "Circulation step of the primary survey requires two large-bore peripheral lines for resuscitation."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 5,
+    "points": 5,
+    "why": "Continuous monitoring is part of the primary survey adjuncts."
+   },
+   {
+    "keys": [
+     "fast"
+    ],
+    "label": "FAST examination",
+    "deadlineMin": 15,
+    "points": 15,
+    "why": "FAST identifies hemoperitoneum as the source of shock in an unstable blunt trauma patient."
+   },
+   {
+    "keys": [
+     "type_screen"
+    ],
+    "label": "Type and crossmatch",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "Crossmatched blood will be needed for ongoing transfusion."
+   },
+   {
+    "keys": [
+     "transfusion"
+    ],
+    "label": "Early blood products (massive transfusion)",
+    "deadlineMin": 15,
+    "points": 20,
+    "why": "Hemorrhagic shock is resuscitated with blood products in a balanced ratio rather than large-volume crystalloid."
+   },
+   {
+    "keys": [
+     "txa"
+    ],
+    "label": "Tranexamic acid within 3 hours",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "TXA given within 3 hours of injury reduces death from bleeding (CRASH-2)."
+   },
+   {
+    "keys": [
+     "consult_surgery",
+     "ex_lap"
+    ],
+    "label": "Trauma surgery consult",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "An unstable patient with a positive FAST needs a surgeon immediately."
+   },
+   {
+    "keys": [
+     "ex_lap"
+    ],
+    "label": "Emergency laparotomy",
+    "deadlineMin": 30,
+    "points": 20,
+    "why": "Hemodynamic instability with a positive FAST is an indication for immediate laparotomy rather than CT."
+   },
+   {
+    "keys": [
+     "cxr"
+    ],
+    "label": "Chest x-ray",
+    "deadlineMin": 20,
+    "points": 5,
+    "why": "Portable chest x-ray is a primary survey adjunct to exclude hemothorax or pneumothorax as a source of shock."
+   },
+   {
+    "keys": [
+     "xr_pelvis"
+    ],
+    "label": "Pelvic x-ray",
+    "deadlineMin": 20,
+    "points": 5,
+    "why": "Portable pelvic x-ray excludes a pelvic fracture as a source of hemorrhage."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "ct_abd"
+    ],
+    "penalty": 20,
+    "why": "CT in a hemodynamically unstable patient delays hemorrhage control."
+   },
+   {
+    "keys": [
+     "heparin"
+    ],
+    "penalty": 15,
+    "why": "Anticoagulation worsens active hemorrhage."
+   },
+   {
+    "keys": [
+     "ketorolac"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs impair platelet function during active bleeding."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_seatbelt"
+    ],
+    "label": "Seatbelt use",
+    "points": 5,
+    "why": "He was unrestrained; seatbelts reduce death and serious injury in crashes."
+   },
+   {
+    "keys": [
+     "counsel_alcohol"
+    ],
+    "label": "Alcohol screening and brief intervention",
+    "points": 5,
+    "why": "Positive blood alcohol after a crash calls for a brief intervention, which ACS-verified trauma centers must provide."
+   },
+   {
+    "keys": [
+     "tdap"
+    ],
+    "label": "Tetanus immunization",
+    "points": 5,
+    "why": "Abrasions in a patient with unknown tetanus status warrant Tdap."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 150,
+   "points": 10,
+   "why": "After emergency splenectomy for hemorrhagic shock he needs ICU monitoring for ongoing resuscitation, coagulopathy and re-bleeding."
+  },
+  "idealManagement": [
+   "0-2 min: Primary survey: confirm patent airway with cervical spine protection, check breathing, apply oxygen and continuous monitoring.",
+   "0-5 min: Place two large-bore IVs; draw type and crossmatch, CBC, coagulation studies, lactate, ABG and ethanol.",
+   "0-10 min: Identify hemorrhagic shock (tachycardia, hypotension, cool skin); limit crystalloid and activate the massive transfusion protocol with uncrossmatched blood.",
+   "0-15 min: Perform FAST (positive for hemoperitoneum) and portable chest and pelvic x-rays as primary survey adjuncts.",
+   "5-15 min: Call the trauma surgeon to the bedside.",
+   "Within 60 min (and within 3 hours of injury): Give tranexamic acid 1 g IV over 10 minutes.",
+   "15-30 min: Take the patient directly to the operating room for exploratory laparotomy; do not send him to CT.",
+   "During resuscitation: Replace calcium, keep the patient warm, and avoid anticoagulants and NSAIDs.",
+   "After surgery: Admit to the ICU; complete the secondary survey and tertiary survey, give Tdap, and later counsel on seatbelt use and alcohol with a brief intervention."
+  ],
+  "maxSimMin": 180
+ }
+}

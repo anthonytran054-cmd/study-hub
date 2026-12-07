@@ -192,5 +192,22 @@
    "Recognize automation bias when readers follow an AI tool into errors, and mitigate it through workflow design such as an independent read before AI output is shown.",
    "Validate an FDA-cleared AI tool on local data in silent mode before clinical use, because clearance does not guarantee performance at a new site."
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "themeId": "nlp",
+  "themeName": "NLP, large language models and foundation models",
+  "anchor": "how computers read radiology reports, from keywords to large language models",
+  "level": "ms4",
+  "objectives": [
+   "Calculate the positive predictive value of an NLP report classifier from a confusion matrix as TP/(TP + FP) and distinguish it from sensitivity and accuracy.",
+   "Estimate the token length of an LLM request by converting words to tokens with the tokenizer's ratio and adding the fixed instruction tokens.",
+   "Recognize that keyword searches of radiology reports produce false positives from negated findings, and that negation detection such as NegEx addresses this.",
+   "Interpret evaluation results for generated report text by prioritizing clinical accuracy over lexical overlap metrics such as ROUGE.",
+   "Define hallucination as fluent model output that is not supported by the input or by fact, and recognize its clinical risk in report drafting.",
+   "Explain how retrieval-augmented generation grounds LLM answers in current local documents and supports citation of sources.",
+   "Send protected health information only to institution-approved LLM tools covered by a business associate agreement, recognizing that removing the name alone does not de-identify a report.",
+   "Design extraction prompts with a fixed output structure, an explicit option for absent information and source quotation to reduce hallucinated values and format drift."
+  ]
  }
 ]
