@@ -252,5 +252,23 @@
    "Start norepinephrine as the first-line vasopressor for septic shock with a mean arterial pressure below 65 mm Hg after initial fluid resuscitation, targeting a MAP of 65 mm Hg.",
    "Screen pregnant and reproductive-age women for intimate partner violence privately, away from the partner, with a validated tool, and refer positive screens to support services."
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "themeId": "gi",
+  "themeName": "GI & hepatology + Epidemiology",
+  "anchor": "acute pancreatitis",
+  "objectives": [
+   "Recognize lead-time bias when screening lengthens survival from diagnosis by the interval it advances diagnosis while age at death is unchanged.",
+   "Calculate cumulative incidence as new cases divided by the population at risk at the start of follow-up, excluding people who already have the disease.",
+   "Respect the informed refusal of blood products by an adult with decision-making capacity, even when life-threatening and opposed by family, while continuing all other indicated care.",
+   "Identify intra-acinar premature activation of trypsinogen to trypsin as the initiating event of acute pancreatitis, whatever the trigger.",
+   "Start a vasoactive drug (octreotide) and antibiotic prophylaxis (ceftriaxone) before endoscopy in a patient with cirrhosis and suspected variceal hemorrhage.",
+   "Treat acute cholangitis from a common bile duct stone with antibiotics plus biliary drainage by ERCP, rather than antibiotics alone or further imaging.",
+   "Distinguish secondary from spontaneous bacterial peritonitis in cirrhotic ascites by protein above 1 g/dL, glucose below 50 mg/dL, LDH above the serum upper limit of normal and polymicrobial Gram stain.",
+   "Begin colonoscopy at age 40 (or 10 years before the relative's diagnosis, if earlier), repeated every 5 years, for a person whose first-degree relative had colorectal cancer before age 60.",
+   "Treat intrahepatic cholestasis of pregnancy (third-trimester palmar-plantar pruritus with elevated bile acids) with ursodeoxycholic acid.",
+   "Treat stable infected pancreatic necrosis first with antibiotics that penetrate necrosis and delay drainage until the collection walls off, using a minimally invasive step-up approach if needed."
+  ]
  }
 ]

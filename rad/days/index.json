@@ -209,5 +209,22 @@
    "Send protected health information only to institution-approved LLM tools covered by a business associate agreement, recognizing that removing the name alone does not de-identify a report.",
    "Design extraction prompts with a fixed output structure, an explicit option for absent information and source quotation to reduce hallucinated values and format drift."
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "themeId": "lead",
+  "themeName": "Informatics leadership: governance, procurement and change",
+  "anchor": "what an imaging informaticist actually does all day",
+  "level": "ms4",
+  "objectives": [
+   "Calculate a simple payback period as upfront cost divided by net annual savings, subtracting recurring costs such as maintenance.",
+   "Compute a weighted vendor score as the sum of each criterion score times its pre-agreed weight, and recognize that unweighted totals can hide real differences.",
+   "Use a model inventory to spot tools in clinical use that lack a named owner, local validation or ongoing monitoring.",
+   "Interpret adoption data after an AI go-live, recognizing that workflow integration and peer training, not just model accuracy, drive use.",
+   "Recognize that blanket delays of imaging results to patients are likely information blocking, while honoring an individual patient's request to delay access is permitted.",
+   "Explain that an AI model inventory records each tool's use, version, owner, validation and monitoring, enabling quick response to vendor updates and safety notices.",
+   "Use a product's DICOM conformance statement during procurement to check which DICOM services and object types it supports.",
+   "Plan PACS migration in reverse chronological order (newest first) so that recent priors needed for comparison are available at go-live."
+  ]
  }
 ]

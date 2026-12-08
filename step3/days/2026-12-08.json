@@ -1,0 +1,1335 @@
+{
+ "kind": "day",
+ "date": "2026-12-08",
+ "theme": {
+  "id": "gi",
+  "name": "GI & hepatology + Epidemiology"
+ },
+ "anchor": "acute pancreatitis",
+ "source": "daily",
+ "createdAt": 1796710261047,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Lead-time bias in cancer screening",
+   "stem": "A health system pilots annual abdominal imaging to detect pancreatic adenocarcinoma in adults aged 60 to 75 years with new-onset diabetes mellitus. Investigators compare screen-detected patients with patients from the same population whose cancers were diagnosed after symptoms developed. Median survival measured from the date of diagnosis is 26 months in the screen-detected group and 11 months in the symptom-detected group. Tumor stage, histologic grade and treatment received are similar in the two groups once symptoms appear, and the median age at death from pancreatic cancer is the same in both groups. Review of serial images shows that screening advanced the date of diagnosis by a median of about 15 months.",
+   "leadIn": "Which of the following best explains the longer survival in the screen-detected group?",
+   "choices": [
+    {
+     "text": "Overdiagnosis bias",
+     "why": "Overdiagnosis would require detection of cancers that would never have caused symptoms or death; all patients here died of pancreatic cancer at the same age."
+    },
+    {
+     "text": "Selection bias",
+     "why": "Selection (volunteer) bias would apply if healthier people chose screening; both groups came from the same population and death occurred at the same age."
+    },
+    {
+     "text": "Recall bias",
+     "why": "Recall bias affects self-reported past exposures in case-control studies, not survival measured from documented diagnosis dates."
+    },
+    {
+     "text": "Confounding by indication",
+     "why": "Confounding by indication applies when the reason for a treatment is itself linked to outcome; no treatment choice drives the difference here."
+    },
+    {
+     "text": "Length-time bias",
+     "why": "Length-time bias arises when screening preferentially finds slow-growing tumors; here grade and stage were similar and the gain equals the diagnostic advance, which points to lead time."
+    },
+    {
+     "text": "Lead-time bias",
+     "why": "Screening moved the diagnosis date earlier by about the same 15 months that survival increased, while age at death was unchanged, so survival from diagnosis rose without any delay in death."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Survival measured from diagnosis was 15 months longer in the screened group, which matches the 15 months by which imaging advanced the diagnosis, and the age at death was identical. Earlier detection only started the survival clock sooner; it did not postpone death. This is lead-time bias. The fair test of a screening program is disease-specific mortality in a randomized trial, not survival from diagnosis.",
+   "objective": "Recognize lead-time bias when screening lengthens survival from diagnosis by the interval it advances diagnosis while age at death is unchanged.",
+   "source": "USPSTF, Screening for Pancreatic Cancer: Recommendation Statement, 2019 (and standard epidemiologic principles of screening evaluation)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Cumulative incidence vs prevalence",
+   "stem": "A public health department follows a cohort of 2,000 adults who inject drugs and enroll in a syringe services program. At enrollment, 400 have chronic hepatitis C virus infection confirmed by HCV RNA testing. All participants are retested 12 months later. During that year, 80 participants who were HCV RNA negative at enrollment acquire new HCV infection. No participant dies, is lost to follow-up, clears infection or is treated during the year.",
+   "leadIn": "Which of the following is the 1-year cumulative incidence of hepatitis C infection in this cohort?",
+   "choices": [
+    {
+     "text": "4%",
+     "why": "This divides the 80 new cases by all 2,000 participants, wrongly including the 400 already infected, who were not at risk."
+    },
+    {
+     "text": "20%",
+     "why": "This is the prevalence at enrollment (400 / 2,000), a measure of existing disease rather than new disease."
+    },
+    {
+     "text": "5%",
+     "why": "Cumulative incidence is new cases divided by the population at risk at the start: 80 / (2,000 - 400) = 80 / 1,600 = 5%."
+    },
+    {
+     "text": "24%",
+     "why": "This is the prevalence at 12 months ((400 + 80) / 2,000), not the incidence."
+    },
+    {
+     "text": "30%",
+     "why": "This divides all infected people at 12 months by only the at-risk group ((400 + 80) / 1,600), mixing prevalent cases into the numerator."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Incidence counts only new cases among people who could develop the disease. The 400 participants already infected at enrollment are excluded from the denominator, leaving 1,600 at risk; 80 new infections / 1,600 = 5% over 1 year. Prevalence, by contrast, counts all existing cases in the whole population at a point in time (20% at enrollment, 24% at 12 months).",
+   "objective": "Calculate cumulative incidence as new cases divided by the population at risk at the start of follow-up, excluding people who already have the disease.",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice, 3rd ed (Lesson 3: Measures of Risk)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Refusal of transfusion with decision-making capacity",
+   "stem": "A 52-year-old man comes to the emergency department after two episodes of hematemesis and black stools over the past 6 hours. He takes naproxen daily for knee pain. He is a Jehovah's Witness. Temperature is 36.8°C (98.2°F), pulse is 108/min, respirations are 18/min, blood pressure is 104/66 mm Hg and SpO2 is 98% on room air. He is alert and oriented, answers questions appropriately and is able to restate the risks of his condition, including death, in his own words. Hemoglobin is 6.6 g/dL. Two large-bore intravenous catheters are placed, crystalloid is started and urgent endoscopy is arranged. When red blood cell transfusion is recommended, he declines all blood products and shows a signed advance directive refusing transfusion. His wife, who is at the bedside, pleads with the team to transfuse him.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Honor the refusal and continue care without blood products",
+     "why": "A capable adult may refuse any treatment, including life-saving transfusion; the team continues all other indicated care."
+    },
+    {
+     "text": "Transfuse red blood cells under the emergency exception to consent",
+     "why": "The emergency exception applies only when the patient lacks capacity and no valid refusal is known; this patient has capacity and a documented refusal."
+    },
+    {
+     "text": "Delay endoscopy until he agrees to accept transfusion",
+     "why": "Withholding other indicated treatment to pressure a patient is coercive and harmful; endoscopy should proceed as planned."
+    },
+    {
+     "text": "Request psychiatric consultation before accepting his decision",
+     "why": "Any treating physician can assess capacity; a psychiatry consult is reserved for unclear capacity and must not delay endoscopy here."
+    },
+    {
+     "text": "Obtain consent for transfusion from his wife as next of kin",
+     "why": "A surrogate decides only when the patient lacks capacity; a capable adult's own decision cannot be overridden by family."
+    },
+    {
+     "text": "Seek an emergency court order to permit transfusion",
+     "why": "Courts may be involved for minors or when capacity is genuinely in doubt, not to override a capable adult's informed refusal."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The patient is alert, oriented and can describe the risks of refusal, including death, so he has decision-making capacity, and his refusal is consistent with a signed advance directive. A capable adult's informed refusal must be respected even when the treatment is life-saving and family members disagree. The team should document the informed refusal, continue every other indicated intervention (resuscitation with crystalloid, urgent endoscopic hemostasis, intravenous proton pump inhibitor) and discuss which blood-sparing measures he accepts.",
+   "objective": "Respect the informed refusal of blood products by an adult with decision-making capacity, even when life-threatening and opposed by family, while continuing all other indicated care.",
+   "source": "AMA Code of Medical Ethics, Opinion 2.1.1 Informed Consent and Opinion 5.2 Advance Directives"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Pathogenesis of acute pancreatitis",
+   "stem": "A 47-year-old woman is admitted with 10 hours of severe epigastric pain radiating to the back, with nausea and vomiting. She has had intermittent postprandial right upper quadrant pain for a year. She does not drink alcohol. Temperature is 37.9°C (100.2°F), pulse is 104/min, respirations are 20/min and blood pressure is 128/78 mm Hg. The epigastrium is tender with voluntary guarding. Serum lipase is more than 10 times the upper limit of normal, alanine aminotransferase is 210 U/L and triglycerides are 140 mg/dL. Ultrasonography shows multiple gallstones and a common bile duct of 6 mm. A medical student asks how a stone passing through the ampulla leads to inflammation of the pancreas.",
+   "leadIn": "Which of the following is the key early event that initiates injury of the pancreatic parenchyma in this condition?",
+   "choices": [
+    {
+     "text": "Bacterial infection ascending the pancreatic duct",
+     "why": "Infection may complicate established necrosis later in the course, but it is not the initiating event, which is why prophylactic antibiotics are not used."
+    },
+    {
+     "text": "Defective CFTR-mediated ductal bicarbonate secretion",
+     "why": "CFTR variants predispose to recurrent and chronic pancreatitis, but this patient's trigger is an obstructing gallstone, not a channel defect."
+    },
+    {
+     "text": "Ischemia from thrombosis of the splenic vein",
+     "why": "Splenic vein thrombosis is a complication of pancreatitis that causes gastric varices; it does not initiate acinar injury."
+    },
+    {
+     "text": "Hydrolysis of serum triglycerides into toxic free fatty acids",
+     "why": "This mechanism underlies hypertriglyceridemia-induced pancreatitis; her triglyceride level is normal."
+    },
+    {
+     "text": "Infiltration of the gland by IgG4-positive plasma cells",
+     "why": "IgG4-positive plasma cell infiltration defines type 1 autoimmune pancreatitis, which presents with painless jaundice and a diffusely enlarged gland."
+    },
+    {
+     "text": "Premature activation of trypsinogen within acinar cells",
+     "why": "Intra-acinar conversion of trypsinogen to trypsin activates other zymogens and causes autodigestion and inflammation, the common pathway of acute pancreatitis."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Lipase above three times normal with typical epigastric pain radiating to the back establishes acute pancreatitis, and gallstones with a raised ALT and no alcohol use point to a biliary cause. Transient obstruction at the ampulla raises ductal pressure and disrupts acinar secretion, and the common early event in all forms of acute pancreatitis is premature activation of trypsinogen to trypsin inside acinar cells. Trypsin then activates other proenzymes (such as phospholipase A2 and elastase), producing autodigestion, cytokine release and, in severe cases, a systemic inflammatory response.",
+   "objective": "Identify intra-acinar premature activation of trypsinogen to trypsin as the initiating event of acute pancreatitis, whatever the trigger.",
+   "source": "American College of Gastroenterology, Guidelines: Management of Acute Pancreatitis, 2024"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Suspected variceal hemorrhage in cirrhosis",
+   "stem": "A 58-year-old man with alcohol-associated cirrhosis is brought to the emergency department after vomiting bright red blood twice in the past hour. He has known ascites and takes furosemide and spironolactone; he has never had endoscopy. Temperature is 36.9°C (98.4°F), pulse is 118/min, respirations are 20/min, blood pressure is 92/58 mm Hg and SpO2 is 97% on room air. He is alert. Examination shows scleral icterus, spider angiomas, splenomegaly and shifting dullness. Hemoglobin is 7.8 g/dL, platelet count is 72,000/mm3 and INR is 1.7. Two large-bore intravenous catheters are placed, crystalloid is started, blood is sent for crossmatch and gastroenterology is called for endoscopy.",
+   "leadIn": "Which of the following is the most appropriate next step in management while awaiting endoscopy?",
+   "choices": [
+    {
+     "text": "Fresh frozen plasma to correct the INR",
+     "why": "INR does not reflect bleeding risk in cirrhosis, and plasma adds volume that raises portal pressure; it is not recommended to correct INR."
+    },
+    {
+     "text": "Intravenous propranolol",
+     "why": "Nonselective beta-blockers are for prevention of bleeding, not acute hemorrhage, and worsen hypotension in a bleeding patient."
+    },
+    {
+     "text": "CT angiography of the abdomen",
+     "why": "CT angiography helps localize brisk lower or obscure bleeding; suspected variceal bleeding is diagnosed and treated endoscopically."
+    },
+    {
+     "text": "Transfusion to a hemoglobin of 10 g/dL",
+     "why": "A liberal target raises portal pressure and increases rebleeding and death; transfuse to about 7 g/dL (restrictive strategy)."
+    },
+    {
+     "text": "Transjugular intrahepatic portosystemic shunt",
+     "why": "TIPS is used after endoscopic therapy (pre-emptive in high-risk patients or rescue for failure), not before endoscopy."
+    },
+    {
+     "text": "Octreotide infusion plus intravenous ceftriaxone",
+     "why": "Suspected variceal bleeding in cirrhosis calls for a vasoactive drug and antibiotic prophylaxis started before endoscopy."
+    },
+    {
+     "text": "Placement of a balloon tamponade tube",
+     "why": "Balloon tamponade is a temporary bridge for massive bleeding uncontrolled by drugs and endoscopy, not a first step."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Hematemesis in a patient with cirrhosis, ascites, splenomegaly and thrombocytopenia (clinically significant portal hypertension) should be treated as variceal hemorrhage until endoscopy proves otherwise. Along with cautious volume resuscitation, a vasoactive agent (octreotide in the US) should be started as soon as variceal bleeding is suspected, and short-term antibiotic prophylaxis (ceftriaxone for advanced cirrhosis) reduces infection, rebleeding and mortality. Endoscopic band ligation within 12 hours follows. Transfuse restrictively and do not correct the INR with plasma.",
+   "objective": "Start a vasoactive drug (octreotide) and antibiotic prophylaxis (ceftriaxone) before endoscopy in a patient with cirrhosis and suspected variceal hemorrhage.",
+   "source": "AASLD Practice Guidance, Risk Stratification and Management of Portal Hypertension and Varices in Cirrhosis, 2024"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Acute cholangitis due to choledocholithiasis",
+   "stem": "A 71-year-old woman is admitted from the emergency department with 1 day of right upper quadrant pain, chills and dark urine. Temperature is 39.1°C (102.4°F), pulse is 106/min, respirations are 20/min, blood pressure is 118/70 mm Hg and SpO2 is 96% on room air. She is alert and oriented. She has scleral icterus and right upper quadrant tenderness without peritoneal signs. Leukocyte count is 16,800/mm3, total bilirubin is 4.6 mg/dL, alkaline phosphatase is 420 U/L, alanine aminotransferase is 260 U/L, lipase is normal, creatinine is 0.9 mg/dL and platelet count is 210,000/mm3. Ultrasonography shows gallstones, a common bile duct of 11 mm and an echogenic focus with shadowing in the distal duct. Blood cultures are drawn, piperacillin-tazobactam is started and she receives intravenous fluids. Six hours later, blood pressure remains stable and she is mentating normally.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Magnetic resonance cholangiopancreatography",
+     "why": "MRCP is for intermediate likelihood of a duct stone; a visualized stone with a dilated duct and cholangitis already mandate drainage."
+    },
+    {
+     "text": "Percutaneous cholecystostomy tube placement",
+     "why": "Cholecystostomy drains the gallbladder in high-risk acute cholecystitis; it does not decompress an obstructed common bile duct."
+    },
+    {
+     "text": "Continued antibiotics alone for 7 days",
+     "why": "Antibiotics without drainage fail in obstructive cholangitis; most patients need biliary decompression, urgently if severe."
+    },
+    {
+     "text": "Hepatobiliary iminodiacetic acid scan",
+     "why": "HIDA scanning evaluates cystic duct patency in suspected cholecystitis and adds nothing once a duct stone is seen."
+    },
+    {
+     "text": "Laparoscopic cholecystectomy during this admission",
+     "why": "Cholecystectomy prevents recurrence after the duct is cleared, but it does not drain an obstructed, infected bile duct."
+    },
+    {
+     "text": "Endoscopic retrograde cholangiopancreatography",
+     "why": "ERCP with sphincterotomy and stone extraction provides biliary drainage, which is definitive source control for cholangitis from a duct stone."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Fever, jaundice and right upper quadrant pain with leukocytosis, cholestatic liver tests and a dilated common bile duct containing a stone establish acute cholangitis from choledocholithiasis. She has no organ dysfunction (normal mentation, blood pressure, creatinine and platelets), so this is not severe cholangitis, but biliary drainage is still required after blood cultures, antibiotics and fluids. ERCP is the preferred drainage method and should be done within 24 to 48 hours in moderate cholangitis, or urgently if she deteriorates. Cholecystectomy should follow, ideally during the same admission.",
+   "objective": "Treat acute cholangitis from a common bile duct stone with antibiotics plus biliary drainage by ERCP, rather than antibiotics alone or further imaging.",
+   "source": "Tokyo Guidelines 2018 (TG18) for acute cholangitis; ASGE Guideline on the Role of Endoscopy in the Evaluation and Management of Choledocholithiasis, 2019"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Peritonitis in a patient with cirrhotic ascites",
+   "stem": "A 63-year-old man with hepatitis C-related cirrhosis and ascites is admitted with 2 days of diffuse abdominal pain and fever. He had a diagnostic paracentesis 3 months ago that showed a total protein of 0.8 g/dL and no neutrophilia. Temperature is 38.6°C (101.5°F), pulse is 112/min, respirations are 22/min, blood pressure is 106/64 mm Hg and SpO2 is 96% on room air. The abdomen is tense, distended and diffusely tender. Diagnostic paracentesis shows cloudy fluid with a leukocyte count of 9,600/mm3 (88% neutrophils), total protein 2.4 g/dL, glucose 22 mg/dL and lactate dehydrogenase 610 U/L; the upper limit of normal for serum lactate dehydrogenase is 225 U/L. Gram stain shows gram-negative rods, gram-positive cocci and gram-positive rods. Serum glucose is 104 mg/dL.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Peritoneal carcinomatosis",
+     "why": "Malignant ascites is usually lymphocytic with positive cytology and lacks bacteria on Gram stain."
+    },
+    {
+     "text": "Tuberculous peritonitis",
+     "why": "Tuberculous peritonitis gives a lymphocyte-predominant, high-protein exudate with a negative Gram stain."
+    },
+    {
+     "text": "Monomicrobial non-neutrocytic bacterascites",
+     "why": "Bacterascites requires a positive culture with an ascitic neutrophil count below 250/mm3; this count is far higher."
+    },
+    {
+     "text": "Culture-negative neutrocytic ascites",
+     "why": "This label applies to a neutrophil count of 250/mm3 or more with a negative culture; the Gram stain here already shows multiple organisms."
+    },
+    {
+     "text": "Spontaneous bacterial peritonitis",
+     "why": "SBP is usually monomicrobial with low ascitic protein and normal glucose and LDH; this fluid meets criteria suggesting a surgical source."
+    },
+    {
+     "text": "Secondary bacterial peritonitis",
+     "why": "Neutrophilic ascites with protein above 1 g/dL, glucose below 50 mg/dL, LDH above the serum upper limit of normal and a polymicrobial Gram stain indicate a surgical source."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The ascitic neutrophil count is far above 250/mm3, confirming bacterial peritonitis. Total protein above 1 g/dL, glucose below 50 mg/dL and LDH above the upper limit of normal for serum (Runyon criteria), together with a polymicrobial Gram stain, point to secondary peritonitis from a perforated or abscessed viscus rather than spontaneous bacterial peritonitis; his prior fluid had low protein, so the sharp rise is also suspicious. He needs urgent abdominal CT, broad-spectrum antibiotics with anaerobic coverage and surgical consultation.",
+   "objective": "Distinguish secondary from spontaneous bacterial peritonitis in cirrhotic ascites by protein above 1 g/dL, glucose below 50 mg/dL, LDH above the serum upper limit of normal and polymicrobial Gram stain.",
+   "source": "AASLD Practice Guidance, Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome, 2021"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Colorectal cancer screening with a family history",
+   "stem": "A 40-year-old man comes to the office for a routine health maintenance visit. He feels well and has no abdominal pain, change in bowel habits, rectal bleeding or weight loss. His father was diagnosed with colon adenocarcinoma at age 55 and is alive after treatment; no other relatives have had cancer. He does not smoke and drinks alcohol rarely. Temperature is 36.7°C (98.1°F), pulse is 70/min, respirations are 14/min and blood pressure is 122/76 mm Hg. Body mass index is 26 kg/m2. Physical examination shows no abnormalities. Complete blood count is normal. He has never been screened for colorectal cancer.",
+   "leadIn": "Which of the following is the most appropriate recommendation regarding colorectal cancer screening?",
+   "choices": [
+    {
+     "text": "Colonoscopy now, repeated every 5 years if normal",
+     "why": "A first-degree relative with colorectal cancer before age 60 warrants colonoscopy starting at 40 (or 10 years before the relative's diagnosis, if earlier) every 5 years."
+    },
+    {
+     "text": "No screening until symptoms develop",
+     "why": "Screening is aimed at asymptomatic people; waiting for symptoms forfeits the benefit of finding precancerous polyps."
+    },
+    {
+     "text": "Annual fecal immunochemical testing beginning now",
+     "why": "Stool-based tests are average-risk options; colonoscopy is the recommended test for a first-degree relative diagnosed before 60."
+    },
+    {
+     "text": "Colonoscopy at age 45, repeated every 10 years",
+     "why": "This is the average-risk schedule; his father's diagnosis before 60 places him at increased risk."
+    },
+    {
+     "text": "Colonoscopy at age 50, repeated every 5 years",
+     "why": "Starting at 50 is too late for someone whose first-degree relative was diagnosed before 60."
+    },
+    {
+     "text": "CT colonography now, repeated every 5 years",
+     "why": "CT colonography is an average-risk alternative and is not the preferred test for increased familial risk."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "He has one first-degree relative diagnosed with colorectal cancer before age 60 (father at 55). The US Multi-Society Task Force recommends colonoscopy every 5 years beginning at age 40 or 10 years before the youngest affected relative's diagnosis, whichever comes first; here that is age 40, so he should start now. Average-risk options (stool tests, CT colonography, starting at 45) do not apply.",
+   "objective": "Begin colonoscopy at age 40 (or 10 years before the relative's diagnosis, if earlier), repeated every 5 years, for a person whose first-degree relative had colorectal cancer before age 60.",
+   "source": "US Multi-Society Task Force on Colorectal Cancer, Colorectal Cancer Screening: Recommendations for Physicians and Patients, 2017"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Pharmacotherapy",
+   "topic": "Intrahepatic cholestasis of pregnancy",
+   "stem": "A 31-year-old woman, gravida 2, para 1, at 32 weeks' gestation comes to the office because of 2 weeks of intense itching of her palms and soles that is worse at night. She has no rash, abdominal pain, headache or visual symptoms. Her pregnancy has otherwise been uncomplicated. Temperature is 36.8°C (98.2°F), pulse is 84/min, respirations are 16/min and blood pressure is 116/72 mm Hg. Examination shows excoriations on the arms and legs without primary skin lesions; there is no jaundice. Fundal height is 32 cm and fetal heart rate is 140/min. Total serum bile acids are 34 µmol/L, alanine aminotransferase is 96 U/L, total bilirubin is 1.1 mg/dL and platelet count is 230,000/mm3. Urinalysis shows no protein. Hepatitis serologies are negative and right upper quadrant ultrasonography is normal.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "text": "Topical clobetasol",
+     "why": "There is no primary dermatosis to treat; pruritus here is driven by cholestasis."
+    },
+    {
+     "text": "Cholestyramine",
+     "why": "Cholestyramine is less effective than ursodiol and can worsen vitamin K deficiency; it is not first-line."
+    },
+    {
+     "text": "Oral hydroxyzine",
+     "why": "Antihistamines may help sleep but do not treat the underlying cholestasis and are not first-line."
+    },
+    {
+     "text": "Oral prednisone",
+     "why": "Glucocorticoids do not treat cholestasis of pregnancy and are given in pregnancy for other indications such as fetal lung maturity."
+    },
+    {
+     "text": "Ursodeoxycholic acid",
+     "why": "Ursodiol is the recommended first-line drug for maternal pruritus in intrahepatic cholestasis of pregnancy."
+    },
+    {
+     "text": "Rifampin",
+     "why": "Rifampin has been used as an add-on for refractory pruritus but is not first-line therapy."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Third-trimester pruritus of the palms and soles, worse at night, without a primary rash, with elevated total bile acids and aminotransferases, normal imaging and negative hepatitis serologies, defines intrahepatic cholestasis of pregnancy. The absence of hypertension, proteinuria and thrombocytopenia argues against preeclampsia or HELLP. SMFM recommends ursodeoxycholic acid as first-line therapy for maternal symptoms. Delivery timing is then planned by the peak bile acid level.",
+   "objective": "Treat intrahepatic cholestasis of pregnancy (third-trimester palmar-plantar pruritus with elevated bile acids) with ursodeoxycholic acid.",
+   "source": "Society for Maternal-Fetal Medicine Consult Series #53: Intrahepatic Cholestasis of Pregnancy, 2021"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Infected necrotizing pancreatitis",
+   "stem": "A 49-year-old man is in the intensive care unit on hospital day 14 for severe alcohol-associated acute pancreatitis. He required norepinephrine for 3 days early in the course, which was weaned off 8 days ago, and he now tolerates nasojejunal tube feeding. For the past 2 days he has had new fever. Temperature is 38.8°C (101.8°F), pulse is 108/min, respirations are 20/min, blood pressure is 124/74 mm Hg and SpO2 is 96% on 2 L/min of oxygen by nasal cannula. The abdomen is distended and tender in the epigastrium without rigidity. Leukocyte count has risen from 11,000 to 19,500/mm3. Blood cultures are drawn. Contrast-enhanced CT of the abdomen shows a heterogeneous necrotic collection involving about half of the pancreatic body and tail with gas bubbles within it and no defined enhancing wall. Urinalysis and chest radiograph show no source of infection.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Switch tube feeding to parenteral nutrition",
+     "why": "Enteral feeding maintains gut barrier function and lowers infection; parenteral nutrition is reserved for intolerance."
+    },
+    {
+     "text": "Endoscopic transmural debridement today",
+     "why": "Endoscopic necrosectomy is a step-up option once necrosis is walled off (about 4 weeks) or if he deteriorates, not first."
+    },
+    {
+     "text": "Observation with repeat CT in 1 week",
+     "why": "Fever with gas in necrosis indicates infected necrosis, which needs antibiotics; observation alone risks sepsis."
+    },
+    {
+     "text": "Meropenem and delay of any drainage",
+     "why": "Stable infected necrosis is treated first with antibiotics that penetrate necrosis, postponing intervention until the collection walls off."
+    },
+    {
+     "text": "Open surgical necrosectomy today",
+     "why": "Early open necrosectomy increases morbidity and mortality; debridement is deferred and done minimally invasively when needed."
+    },
+    {
+     "text": "Fine-needle aspiration of the collection",
+     "why": "Gas in necrosis already indicates infection, so routine FNA is unnecessary; it is reserved for unclear cases."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "New fever and rising leukocytosis in week 2 of necrotizing pancreatitis, with gas within the necrotic collection and no other source, indicate infected pancreatic necrosis. Because he is hemodynamically stable and the collection is not yet walled off, guidelines recommend antibiotics known to penetrate pancreatic necrosis (such as a carbapenem) and delaying drainage or debridement, preferably until about 4 weeks after onset. If he deteriorates or fails to improve, a minimally invasive step-up approach (percutaneous or endoscopic transmural drainage, then debridement if needed) is preferred over open surgery. Enteral feeding should continue.",
+   "objective": "Treat stable infected pancreatic necrosis first with antibiotics that penetrate necrosis and delay drainage until the collection walls off, using a minimally invasive step-up approach if needed.",
+   "source": "AGA Clinical Practice Update on the Management of Pancreatic Necrosis, 2020; American College of Gastroenterology Guidelines: Management of Acute Pancreatitis, 2024"
+  }
+ ],
+ "article": {
+  "title": "Acute pancreatitis: diagnose with two of three, resuscitate early, and avoid reflex antibiotics",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Acute pancreatitis presents with acute, persistent epigastric pain that often radiates to the back, usually with nausea and vomiting. Patients may lean forward for relief and look dehydrated: tachycardia, dry mucous membranes and low urine output. Fever can occur early from sterile inflammation and does not by itself mean infection.\n\nThe two leading causes in the US are **gallstones** and **alcohol**. Others to consider are hypertriglyceridemia, hypercalcemia, drugs, post-ERCP pancreatitis, trauma and, in older adults with no clear cause, a pancreatic tumor.\n\nFindings that suggest more severe disease include persistent tachycardia or hypotension, hypoxemia, confusion, rising BUN or creatinine, hemoconcentration, and the systemic inflammatory response syndrome. Flank or periumbilical ecchymosis signals retroperitoneal hemorrhage but is uncommon and late.\n\nAn epidemiology link worth knowing: acute pancreatitis is common but short-lived, so its **prevalence** at any moment is low relative to its **incidence**. Prevalence is roughly incidence times average duration, which is why a brief illness with many new cases each year can still have few cases on any given day, while chronic pancreatitis accumulates a higher prevalence."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Make the diagnosis with two of three criteria** (revised Atlanta classification): characteristic abdominal pain; serum lipase or amylase at least 3 times the upper limit of normal; or characteristic findings on imaging. Lipase is preferred because it stays elevated longer and is more specific.\n2. **Do not order CT just to confirm** a diagnosis already made by pain and lipase. Reserve contrast CT or MRI for an uncertain diagnosis or for a patient who fails to improve after 48 to 72 hours, when necrosis and collections become visible.\n3. **Order transabdominal ultrasound in every patient** to look for gallstones and duct dilation, even when alcohol seems the obvious cause.\n4. **Check triglycerides and calcium**, especially when there are no gallstones and no significant alcohol use. Triglycerides above 1,000 mg/dL are considered a likely cause.\n5. **Stratify risk at admission** using vital signs, organ function, BUN, hematocrit and the presence of SIRS. Repeat the assessment over the first 48 hours because severity is defined by how organ failure evolves.\n6. **Classify severity** (revised Atlanta): mild has no organ failure and no local complications; moderately severe has transient organ failure (resolving within 48 hours) or local complications; severe has persistent organ failure lasting more than 48 hours.\n7. **Look for cholangitis**: fever, jaundice and right upper quadrant pain with rising bilirubin in a patient with gallstone pancreatitis changes management."
+   },
+   {
+    "heading": "Management",
+    "markdown": "- **Fluids**: start early, goal-directed resuscitation, preferably with lactated Ringer solution, and reassess often using heart rate, blood pressure, urine output and BUN. Current guidance favors moderate rather than aggressive volumes because overly aggressive fluids increase fluid overload without improving outcomes.\n- **Analgesia**: opioids are safe and appropriate; adequate pain control is part of good care.\n- **Nutrition**: in mild pancreatitis, start oral feeding within 24 hours as tolerated, with a low-fat solid diet. In severe disease, use enteral feeding (nasogastric or nasojejunal) rather than parenteral nutrition.\n- **No prophylactic antibiotics**, even in severe or necrotizing disease. Treat proven extrapancreatic infection, or suspected infected necrosis, which is suggested by new fever or deterioration after 7 to 10 days, especially with gas in necrosis on CT.\n- **ERCP**: within 24 hours for gallstone pancreatitis **with cholangitis**. Do not perform ERCP for gallstone pancreatitis without cholangitis or ongoing biliary obstruction.\n- **Cholecystectomy**: for mild gallstone pancreatitis, perform it during the same admission to prevent recurrence. In necrotizing biliary pancreatitis, delay it until collections resolve or are managed.\n- **Infected necrosis**: in a stable patient, give antibiotics that penetrate necrosis (for example a carbapenem) and delay intervention until the collection walls off, preferably about 4 weeks. When intervention is needed, use a minimally invasive step-up approach (percutaneous or endoscopic transmural drainage, then debridement) rather than early open surgery.\n- **Disposition**: admit; transfer to an ICU for persistent organ failure, rising lactate or worsening respiratory status.\n- **Prevent recurrence**: brief alcohol intervention during admission, smoking cessation, and treatment of hypertriglyceridemia or hypercalcemia when present."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy**: gallstones are the most common cause. Ultrasound is the first imaging test, and laparoscopic cholecystectomy can be performed when indicated, ideally in the second trimester.\n- **Hypertriglyceridemia-induced pancreatitis**: insulin infusion lowers triglycerides, especially in patients with hyperglycemia; long-term triglyceride control with diet, alcohol avoidance and medication prevents recurrence.\n- **Older adult with a first unexplained episode**: consider a pancreatic or ampullary neoplasm and image the pancreas once the acute illness settles."
+   }
+  ],
+  "traps": [
+   "Ordering CT on arrival when typical pain and lipase above 3 times normal already establish the diagnosis.",
+   "Skipping right upper quadrant ultrasound in a heavy drinker: gallstones still need to be excluded in every patient.",
+   "Giving prophylactic carbapenems for necrotizing pancreatitis without evidence of infection.",
+   "Sending a patient with gallstone pancreatitis but no cholangitis for urgent ERCP.",
+   "Keeping a patient with mild pancreatitis NPO for days instead of starting oral feeding within 24 hours.",
+   "Choosing parenteral nutrition over enteral feeding in severe pancreatitis.",
+   "Discharging a patient after mild gallstone pancreatitis without same-admission cholecystectomy.",
+   "Calling severe pancreatitis from the lipase level: the degree of enzyme elevation does not predict severity."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Key finding",
+    "Best next step"
+   ],
+   "rows": [
+    [
+     "Typical pain, lipase above 3x ULN",
+     "Diagnosis established",
+     "Lactated Ringer resuscitation, analgesia; no CT needed"
+    ],
+    [
+     "Any new acute pancreatitis",
+     "Cause not yet established",
+     "Right upper quadrant ultrasound; triglycerides and calcium"
+    ],
+    [
+     "Gallstone pancreatitis with fever, jaundice, rising bilirubin",
+     "Cholangitis",
+     "Antibiotics and ERCP within 24 hours"
+    ],
+    [
+     "Mild gallstone pancreatitis, improving",
+     "No cholangitis",
+     "Oral feeding and cholecystectomy before discharge"
+    ],
+    [
+     "No improvement after 72 hours",
+     "Possible necrosis or collection",
+     "Contrast-enhanced CT"
+    ],
+    [
+     "Fever in week 2 with gas in necrosis, stable",
+     "Infected necrosis",
+     "Carbapenem; delay drainage, step-up approach"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 39-year-old woman has epigastric pain radiating to the back and lipase 8 times normal. Ultrasound shows gallstones and a normal common bile duct; bilirubin is normal and she is afebrile. What is the next step after initial stabilization?",
+    "a": "Supportive care with fluids, analgesia and early feeding, then laparoscopic cholecystectomy during the same admission; ERCP is not indicated without cholangitis."
+   },
+   {
+    "q": "On day 2 of mild pancreatitis, a resident wants to start imipenem because the patient's temperature is 38.0°C. What is the right response?",
+    "a": "Do not start antibiotics: early fever reflects sterile inflammation, and prophylactic antibiotics are not recommended without documented infection."
+   },
+   {
+    "q": "A patient with acute pancreatitis has no gallstones, does not drink alcohol and takes no new drugs. Which laboratory tests identify common remaining causes?",
+    "a": "Serum triglycerides and calcium, because hypertriglyceridemia and hypercalcemia are treatable causes."
+   }
+  ],
+  "guidelines": [
+   "American College of Gastroenterology, Guidelines: Management of Acute Pancreatitis, 2024",
+   "American Gastroenterological Association, Guideline on Initial Management of Acute Pancreatitis, 2018",
+   "AGA Clinical Practice Update on the Management of Pancreatic Necrosis, 2020",
+   "Revised Atlanta Classification of Acute Pancreatitis, Acute Pancreatitis Classification Working Group, 2012"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Epigastric pain and vomiting in a 46-year-old man",
+  "patient": {
+   "age": 46,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "07:40",
+  "chiefComplaint": "Severe upper abdominal pain and vomiting since last night",
+  "history": "A 46-year-old man has had constant, severe epigastric pain for 12 hours that began several hours after a weekend of heavy drinking. The pain radiates straight through to his back, is worse lying flat and is slightly better leaning forward. He has vomited six times (nonbloody, bilious) and cannot keep fluids down. No diarrhea, melena or hematemesis. No prior similar episodes. No chest pain or dyspnea. Past history: hypertension. Medications: amlodipine 5 mg daily. No new medications. Allergies: none known. Social: drinks about 8 to 10 beers daily for years, more on weekends; last drink was about 14 hours ago; smokes one pack of cigarettes per day; no illicit drug use. Works as a warehouse supervisor and lives with his wife. Family history: father had myocardial infarction at 66; no pancreatic disease.",
+  "exam": {
+   "General": "Uncomfortable, lying curled on his side, diaphoretic.",
+   "HEENT": "Dry mucous membranes. No scleral icterus.",
+   "Neck": "Supple, no jugular venous distention.",
+   "Chest/Lungs": "Shallow breaths because of pain; clear to auscultation bilaterally.",
+   "Cardiac": "Tachycardic, regular rhythm, no murmurs.",
+   "Abdomen": "Mildly distended. Marked epigastric tenderness with voluntary guarding; no rebound or rigidity. Hypoactive bowel sounds. No hepatosplenomegaly palpable. No flank or periumbilical ecchymosis.",
+   "Extremities": "No edema. Capillary refill 3 seconds.",
+   "Neuro": "Alert and oriented. Mild fine tremor of outstretched hands. No asterixis. Nonfocal.",
+   "Skin": "Warm, diaphoretic. No jaundice, no spider angiomas.",
+   "Genitourinary/Pelvic": "Normal male genitalia.",
+   "Rectal": "Normal tone, brown stool, guaiac negative.",
+   "Psychiatric": "Anxious because of pain; appropriate; denies suicidal ideation."
+  },
+  "trueDiagnosis": "Acute alcohol-associated pancreatitis with hypovolemia (initially mild, at risk of progression to organ failure without fluid resuscitation)",
+  "states": {
+   "baseline": {
+    "label": "Tachycardic, in pain",
+    "status": "He is still in a lot of pain and asking for something for it.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 114,
+     "sbp": 132,
+     "dbp": 82,
+     "rr": 22,
+     "temp": 37.8,
+     "spo2": 96
+    }
+   },
+   "improved": {
+    "label": "Improving",
+    "status": "Heart rate is down, he is making urine and says the pain is more tolerable.",
+    "terminal": false,
+    "exam": {
+     "General": "Resting more comfortably.",
+     "HEENT": "Moist mucous membranes.",
+     "Extremities": "Capillary refill under 2 seconds."
+    },
+    "vitals": {
+     "hr": 92,
+     "sbp": 128,
+     "dbp": 78,
+     "rr": 18,
+     "temp": 37.5,
+     "spo2": 97
+    }
+   },
+   "worse": {
+    "label": "Hypovolemic",
+    "status": "He looks worse, his heart rate is climbing and he has not urinated since arrival.",
+    "terminal": false,
+    "exam": {
+     "General": "Ill-appearing, restless.",
+     "Abdomen": "More distended, diffusely tender with guarding."
+    },
+    "vitals": {
+     "hr": 128,
+     "sbp": 102,
+     "dbp": 62,
+     "rr": 26,
+     "temp": 38.1,
+     "spo2": 94
+    }
+   },
+   "critical": {
+    "label": "Shock with organ failure",
+    "status": "His pressure is low, he is confused and his oxygen saturation is dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Lethargic, mottled knees.",
+     "Chest/Lungs": "Bibasilar crackles, decreased breath sounds at the left base.",
+     "Neuro": "Confused, oriented to person only."
+    },
+    "vitals": {
+     "hr": 142,
+     "sbp": 78,
+     "dbp": 44,
+     "rr": 32,
+     "temp": 38.4,
+     "spo2": 88
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He is unresponsive and pulseless. A code has been called.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 120,
+    "unless": [
+     "lr_iv",
+     "ns_bolus"
+    ],
+    "toState": "worse",
+    "message": "Nurse: His heart rate is up to 128 and his pressure is drifting down. He has not voided since he arrived."
+   },
+   {
+    "atMin": 480,
+    "unless": [
+     "lr_iv",
+     "ns_bolus"
+    ],
+    "toState": "critical",
+    "message": "Nurse: His blood pressure is 78/44 and he is confused. Saturation is 88% on room air."
+   },
+   {
+    "atMin": 900,
+    "unless": [
+     "lr_iv",
+     "ns_bolus"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: He is unresponsive and has no pulse. We are starting CPR."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "lr_iv"
+    ],
+    "delayMin": 180,
+    "toState": "improved",
+    "message": "Nurse: After the fluids his heart rate is in the low 90s and he has put out urine. He says the pain is better."
+   },
+   {
+    "after": [
+     "ns_bolus"
+    ],
+    "delayMin": 180,
+    "toState": "improved",
+    "message": "Nurse: After the saline his heart rate has come down and he is making urine."
+   }
+  ],
+  "orders": [
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Two peripheral intravenous catheters placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Sinus tachycardia on the cardiac monitor.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "SpO2 96% on room air.",
+    "stateResults": {
+     "worse": "SpO2 94% on room air.",
+     "critical": "SpO2 88% on room air."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "WBC 13,800/mm3, hemoglobin 16.2 g/dL, hematocrit 48%, platelets 228,000/mm3, MCV 101 fL.",
+    "stateResults": {
+     "worse": "WBC 15,900/mm3, hemoglobin 17.1 g/dL, hematocrit 51%, platelets 214,000/mm3.",
+     "improved": "WBC 12,100/mm3, hemoglobin 14.3 g/dL, hematocrit 42%, platelets 210,000/mm3."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 137 mEq/L, K 3.6 mEq/L, Cl 99 mEq/L, HCO3 22 mEq/L, BUN 24 mg/dL, creatinine 1.1 mg/dL, glucose 148 mg/dL, calcium 8.7 mg/dL, albumin 4.0 g/dL, total bilirubin 1.0 mg/dL, AST 88 U/L, ALT 46 U/L, alkaline phosphatase 92 U/L.",
+    "stateResults": {
+     "worse": "Na 139 mEq/L, K 3.5 mEq/L, HCO3 19 mEq/L, BUN 34 mg/dL, creatinine 1.8 mg/dL, glucose 162 mg/dL, calcium 8.1 mg/dL.",
+     "critical": "Na 140 mEq/L, K 4.6 mEq/L, HCO3 15 mEq/L, BUN 46 mg/dL, creatinine 2.9 mg/dL, glucose 210 mg/dL, calcium 7.4 mg/dL.",
+     "improved": "BUN 18 mg/dL, creatinine 0.9 mg/dL, HCO3 24 mEq/L, calcium 8.5 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 40,
+    "result": "Na 137 mEq/L, K 3.6 mEq/L, Cl 99 mEq/L, HCO3 22 mEq/L, BUN 24 mg/dL, creatinine 1.1 mg/dL, glucose 148 mg/dL, calcium 8.7 mg/dL.",
+    "stateResults": {
+     "worse": "BUN 34 mg/dL, creatinine 1.8 mg/dL, HCO3 19 mEq/L, calcium 8.1 mg/dL.",
+     "critical": "BUN 46 mg/dL, creatinine 2.9 mg/dL, HCO3 15 mEq/L, calcium 7.4 mg/dL.",
+     "improved": "BUN 18 mg/dL, creatinine 0.9 mg/dL, HCO3 24 mEq/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 2,140 U/L (reference 13-60 U/L).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "amylase",
+    "name": "Amylase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Amylase 690 U/L (reference 30-110 U/L).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Total bilirubin 1.0 mg/dL, AST 88 U/L, ALT 46 U/L, alkaline phosphatase 92 U/L, albumin 4.0 g/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lipid",
+    "name": "Lipid panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Triglycerides 210 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 1.5 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "phos",
+    "name": "Phosphorus, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Phosphorus 2.8 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "etoh",
+    "name": "Ethanol level, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Blood alcohol not detected.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 2.1 mmol/L.",
+    "stateResults": {
+     "worse": "Lactate 3.4 mmol/L.",
+     "critical": "Lactate 5.8 mmol/L.",
+     "improved": "Lactate 1.2 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Specific gravity 1.030, trace ketones, no protein, no blood, no leukocyte esterase.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2,
+    "result": "Fingerstick glucose 152 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "High-sensitivity troponin I below the 99th percentile.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "Sinus tachycardia at 112/min; normal axis and intervals; no ST-segment changes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "crp",
+    "name": "C-reactive protein",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "C-reactive protein 4.2 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.38, PaCO2 34 mm Hg, PaO2 82 mm Hg, HCO3 21 mEq/L on room air.",
+    "stateResults": {
+     "critical": "pH 7.24, PaCO2 30 mm Hg, PaO2 56 mm Hg, HCO3 13 mEq/L on room air."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lr_iv",
+    "name": "Lactated Ringer solution IV (bolus then maintenance infusion)",
+    "aliases": [
+     "lactated ringer",
+     "lactated ringers",
+     "ringer lactate",
+     "lr",
+     "lr bolus",
+     "lr infusion",
+     "iv fluids"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Lactated Ringer bolus started, followed by a maintenance infusion with reassessment of heart rate, blood pressure and urine output.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Normal saline bolus started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Morphine given IV; pain improved from 9/10 to 5/10.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "fentanyl",
+    "name": "Fentanyl, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Fentanyl given IV; pain improved from 9/10 to 5/10.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hydromorphone",
+    "name": "Hydromorphone IV",
+    "aliases": [
+     "dilaudid",
+     "hydromorphone iv"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Hydromorphone given IV; pain improved from 9/10 to 4/10.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ondansetron given IV; nausea improved.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "thiamine",
+    "name": "Thiamine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Thiamine given IV.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Lorazepam given IV; he is drowsy.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "us_abd",
+    "name": "Ultrasound, abdomen/RUQ",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "Right upper quadrant ultrasound: no gallstones or sludge, common bile duct 4 mm, mildly echogenic liver consistent with steatosis. Pancreas partly obscured by bowel gas; visualized portion is enlarged and hypoechoic.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "CT abdomen with contrast: diffusely enlarged pancreas with peripancreatic fat stranding; no necrosis, fluid collection or gallstones.",
+    "stateResults": {
+     "critical": "CT abdomen: diffuse pancreatic edema with peripancreatic fluid; left pleural effusion; no clear necrosis yet."
+    },
+    "class": "unnecessary",
+    "why": "The diagnosis is already established by typical pain and lipase above 3 times normal, and early CT does not change management or detect necrosis reliably in the first 72 hours."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "No infiltrate, effusion or free air under the diaphragm.",
+    "stateResults": {
+     "critical": "Small left pleural effusion and bibasilar atelectasis."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer elevated.",
+    "class": "unnecessary",
+    "why": "There is no clinical suspicion of thromboembolism, and an elevated D-dimer in acute inflammation is nonspecific."
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "BNP 30 pg/mL.",
+    "class": "unnecessary",
+    "why": "There are no signs of heart failure, and the result does not guide management."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Noncontrast CT head: no acute abnormality.",
+    "class": "unnecessary",
+    "why": "He is alert with a nonfocal examination and no trauma."
+   },
+   {
+    "key": "npo_prolonged",
+    "name": "Keep NPO until lipase normalizes",
+    "aliases": [
+     "npo",
+     "nothing by mouth",
+     "bowel rest"
+    ],
+    "category": "nursing",
+    "delayMin": 0,
+    "result": "Nothing by mouth ordered until lipase normalizes.",
+    "class": "unnecessary",
+    "why": "In mild acute pancreatitis, early oral feeding as tolerated (within 24 hours) is recommended; prolonged bowel rest offers no benefit."
+   },
+   {
+    "key": "oral_diet",
+    "name": "Low-fat solid diet as tolerated",
+    "aliases": [
+     "diet",
+     "oral feeding",
+     "low fat diet",
+     "advance diet",
+     "clear liquids"
+    ],
+    "category": "nursing",
+    "delayMin": 60,
+    "result": "Low-fat diet ordered as tolerated once nausea is controlled.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tpn",
+    "name": "Total parenteral nutrition",
+    "aliases": [
+     "parenteral nutrition",
+     "tpn"
+    ],
+    "category": "med",
+    "delayMin": 240,
+    "result": "Central parenteral nutrition started.",
+    "class": "unnecessary",
+    "why": "Parenteral nutrition is reserved for patients who cannot tolerate enteral feeding and adds line-related infection risk."
+   },
+   {
+    "key": "pip_tazo",
+    "name": "Piperacillin-tazobactam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Piperacillin-tazobactam given IV.",
+    "class": "harmful",
+    "why": "Prophylactic antibiotics are not recommended in acute pancreatitis without documented infection and promote resistant organisms and Clostridioides difficile infection."
+   },
+   {
+    "key": "ercp",
+    "name": "Endoscopic retrograde cholangiopancreatography",
+    "aliases": [
+     "ercp"
+    ],
+    "category": "procedure",
+    "delayMin": 180,
+    "result": "ERCP performed: normal common bile duct without stones.",
+    "class": "harmful",
+    "why": "ERCP is indicated in acute pancreatitis only with cholangitis or persistent biliary obstruction; this patient has neither and the procedure can worsen pancreatitis."
+   },
+   {
+    "key": "consult_gi",
+    "name": "Gastroenterology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Gastroenterology agrees with the diagnosis of alcohol-associated acute pancreatitis and recommends supportive care with fluids, analgesia and early feeding.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Surgery: no surgical indication; no gallstones.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 240,
+    "result": "Social work meets with the patient and provides information on outpatient alcohol treatment programs.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Urinary catheter placed; 40 mL concentrated urine.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Brief intervention for alcohol use completed; he agrees to discuss treatment options.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Smoking cessation counseling provided.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "nicotine",
+    "name": "Nicotine replacement therapy",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Nicotine patch applied.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Reviewed warning signs (worsening pain, fever, vomiting, jaundice) for after discharge.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Large-bore access is needed for fluid resuscitation and analgesia."
+   },
+   {
+    "keys": [
+     "lipase"
+    ],
+    "label": "Serum lipase",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Lipase above 3 times the upper limit of normal with typical pain confirms acute pancreatitis."
+   },
+   {
+    "keys": [
+     "cmp",
+     "bmp"
+    ],
+    "label": "Metabolic panel (BUN, creatinine, calcium)",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "BUN and creatinine assess hypovolemia and severity, and calcium and glucose are needed for management."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Complete blood count",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Hematocrit reflects hemoconcentration, a marker of risk for severe disease."
+   },
+   {
+    "keys": [
+     "lr_iv",
+     "ns_bolus"
+    ],
+    "label": "Early IV fluid resuscitation",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "Early goal-directed fluid resuscitation, preferably with lactated Ringer solution, corrects hypovolemia and is the main supportive treatment."
+   },
+   {
+    "keys": [
+     "morphine",
+     "fentanyl",
+     "hydromorphone"
+    ],
+    "label": "Opioid analgesia",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Pain control is a core part of early management, and opioids are appropriate in acute pancreatitis."
+   },
+   {
+    "keys": [
+     "us_abd"
+    ],
+    "label": "Abdominal ultrasound for gallstones",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "Transabdominal ultrasound is recommended in every patient with acute pancreatitis to look for gallstones, even when alcohol is the likely cause."
+   },
+   {
+    "keys": [
+     "lipid"
+    ],
+    "label": "Triglyceride level",
+    "deadlineMin": 1440,
+    "points": 5,
+    "why": "Triglycerides should be measured to exclude hypertriglyceridemia as a cause or cofactor."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "pip_tazo"
+    ],
+    "penalty": 10,
+    "why": "Prophylactic antibiotics do not reduce infection or mortality in acute pancreatitis and cause resistance and C. difficile infection."
+   },
+   {
+    "keys": [
+     "ercp"
+    ],
+    "penalty": 15,
+    "why": "ERCP without cholangitis or biliary obstruction exposes the patient to procedural risk, including worsening pancreatitis, with no benefit."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_alcohol"
+    ],
+    "label": "Alcohol brief intervention",
+    "points": 10,
+    "why": "Alcohol cessation is the key measure to prevent recurrent and chronic pancreatitis, and brief intervention during admission is recommended."
+   },
+   {
+    "keys": [
+     "counsel_smoking",
+     "nicotine"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking is an independent risk factor for recurrent and chronic pancreatitis."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Return precautions",
+    "points": 5,
+    "why": "He should know which symptoms signal complications after discharge."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "He has acute pancreatitis with hypovolemia and needs inpatient fluid resuscitation and monitoring; ICU care is reserved for organ failure."
+  },
+  "idealManagement": [
+   "0-10 min: IV access, cardiac monitor and pulse oximetry, ECG to exclude cardiac cause of epigastric pain.",
+   "0-15 min: Start lactated Ringer bolus followed by a moderate maintenance rate, reassessing heart rate, blood pressure, urine output and BUN.",
+   "0-15 min: IV opioid analgesia and an antiemetic.",
+   "0-30 min: CBC, CMP, lipase, magnesium, phosphorus, lactate, urinalysis and triglycerides.",
+   "45 min: Lipase above 3 times normal with typical pain confirms acute pancreatitis; no CT is needed.",
+   "Within 24 h: Right upper quadrant ultrasound to exclude gallstones.",
+   "Give thiamine and monitor for alcohol withdrawal.",
+   "Admit to the ward; avoid prophylactic antibiotics and ERCP.",
+   "Within 24 h: Start a low-fat oral diet as tolerated rather than prolonged NPO.",
+   "Before discharge: brief alcohol intervention, smoking cessation and return precautions."
+  ],
+  "maxSimMin": 2880
+ }
+}

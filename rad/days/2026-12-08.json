@@ -1,0 +1,642 @@
+{
+ "kind": "day",
+ "date": "2026-12-08",
+ "theme": {
+  "id": "lead",
+  "name": "Informatics leadership: governance, procurement and change",
+  "short": "Leadership"
+ },
+ "anchor": "what an imaging informaticist actually does all day",
+ "source": "daily",
+ "createdAt": 1796710408630,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Payback period for an IT purchase",
+   "stem": "A radiology department is deciding whether to buy a new speech recognition and structured reporting system (software that turns the radiologist's dictation into report text and fills report templates). The one-time upfront cost, including installation and training, is $120,000. The finance office estimates the system will save $50,000 per year, mostly by eliminating outsourced transcription. Annual maintenance and support fees are $10,000 per year. Ignore inflation and interest.",
+   "figure": null,
+   "leadIn": "What is the simple payback period, the time for net savings to equal the upfront cost?",
+   "choices": [
+    {
+     "text": "4.0 years",
+     "why": "This subtracts the maintenance fee twice ($120,000 / $30,000)."
+    },
+    {
+     "text": "2.0 years",
+     "why": "This adds the maintenance fee to the savings ($120,000 / $60,000) instead of subtracting it."
+    },
+    {
+     "text": "3.0 years",
+     "why": "Net annual savings are $50,000 - $10,000 = $40,000, and $120,000 / $40,000 = 3.0 years."
+    },
+    {
+     "text": "2.4 years",
+     "why": "This ignores the annual maintenance fee ($120,000 / $50,000)."
+    },
+    {
+     "text": "12.0 years",
+     "why": "This divides the upfront cost by the maintenance fee alone ($120,000 / $10,000)."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Payback period = upfront cost / net annual savings. Net annual savings = gross savings minus recurring costs = $50,000 - $10,000 = $40,000 per year. Payback = $120,000 / $40,000 = 3.0 years. Forgetting recurring costs such as maintenance and support is the most common error and makes an IT purchase look better than it is.",
+   "objective": "Calculate a simple payback period as upfront cost divided by net annual savings, subtracting recurring costs such as maintenance.",
+   "source": "General healthcare finance principles (capital budgeting: payback period and return on investment)",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Weighted vendor scorecard",
+   "stem": "A hospital is choosing among three vendors of an AI tool that flags suspected intracranial hemorrhage on head CT. The evaluation committee agreed on weights before the demonstrations: clinical performance on local test cases 40%, integration with PACS and the worklist (PACS is the picture archiving and communication system where radiologists view images) 30%, total cost 20% and vendor support 10%. Each vendor was scored from 1 to 10 on each criterion, as shown in the figure.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Criterion (weight)",
+     "Vendor A",
+     "Vendor B",
+     "Vendor C"
+    ],
+    "rows": [
+     [
+      "Clinical performance (40%)",
+      "9",
+      "7",
+      "8"
+     ],
+     [
+      "Integration (30%)",
+      "5",
+      "8",
+      "6"
+     ],
+     [
+      "Total cost (20%)",
+      "6",
+      "7",
+      "9"
+     ],
+     [
+      "Vendor support (10%)",
+      "8",
+      "6",
+      "5"
+     ]
+    ],
+    "caption": "Committee scores (1 = worst, 10 = best) for three AI vendors."
+   },
+   "leadIn": "Which vendor has the highest weighted score?",
+   "choices": [
+    {
+     "text": "Vendor A, with a clinical score of 9",
+     "why": "Choosing on a single criterion ignores the weights the committee agreed on in advance."
+    },
+    {
+     "text": "Vendor B, with a weighted score of 7.2",
+     "why": "Vendor B scores 2.8 + 2.4 + 1.4 + 0.6 = 7.2, just below Vendor C."
+    },
+    {
+     "text": "Vendor C, with a weighted score of 7.3",
+     "why": "Vendor C scores 3.2 + 1.8 + 1.8 + 0.5 = 7.3, the highest weighted total."
+    },
+    {
+     "text": "Vendor A, with a weighted score of 7.1",
+     "why": "Vendor A has the best clinical score, but its weak integration score pulls its weighted total down to 7.1."
+    },
+    {
+     "text": "No vendor, since all three total 28",
+     "why": "The unweighted sums are tied at 28, but the committee's weights break the tie."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Multiply each score by its weight and add. Vendor A: 9(0.4) + 5(0.3) + 6(0.2) + 8(0.1) = 3.6 + 1.5 + 1.2 + 0.8 = 7.1. Vendor B: 7(0.4) + 8(0.3) + 7(0.2) + 6(0.1) = 2.8 + 2.4 + 1.4 + 0.6 = 7.2. Vendor C: 8(0.4) + 6(0.3) + 9(0.2) + 5(0.1) = 3.2 + 1.8 + 1.8 + 0.5 = 7.3. Unweighted totals are all 28, which shows why agreeing on weights before seeing vendors keeps the decision tied to the department's priorities.",
+   "objective": "Compute a weighted vendor score as the sum of each criterion score times its pre-agreed weight, and recognize that unweighted totals can hide real differences.",
+   "source": "General procurement practice (weighted-criteria decision matrix used in vendor evaluation and RFP scoring)",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Reading an AI model inventory",
+   "stem": "Every AI tool used in a radiology department is supposed to be listed in a model inventory, a register that records what each tool does, who is accountable for it and how it is checked over time. The department's AI governance committee (a group of radiologists, IT staff, quality and compliance leaders that approves and oversees AI tools) reviews the inventory excerpt shown in the figure.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Tool",
+     "Use",
+     "Clinical owner",
+     "Local validation",
+     "Ongoing monitoring"
+    ],
+    "rows": [
+     [
+      "Hemorrhage triage (head CT)",
+      "Reorders worklist",
+      "Neuroradiology lead",
+      "Completed before go-live",
+      "Monthly audit"
+     ],
+     [
+      "Pulmonary nodule detection (chest CT)",
+      "Marks findings for radiologist",
+      "None listed",
+      "Vendor data only",
+      "None"
+     ],
+     [
+      "Bone age estimation (hand radiograph)",
+      "Pilot, not used for reports",
+      "Pediatric radiology lead",
+      "In progress",
+      "Not yet started"
+     ],
+     [
+      "Protocol suggestion (MRI orders)",
+      "Suggests protocol; technologist confirms",
+      "MRI section chief",
+      "Completed",
+      "Quarterly review"
+     ]
+    ],
+    "caption": "Excerpt from the department's AI model inventory."
+   },
+   "leadIn": "Which entry represents the most serious governance gap?",
+   "choices": [
+    {
+     "text": "Hemorrhage triage on head CT",
+     "why": "It has an owner, local validation and monthly audits, which is what good governance looks like."
+    },
+    {
+     "text": "Protocol suggestion for MRI orders",
+     "why": "It has an owner, completed validation, quarterly review and a human confirming each suggestion."
+    },
+    {
+     "text": "Nodule detection on chest CT",
+     "why": "It is in clinical use with no accountable owner, no local validation and no monitoring, so nobody would notice if it failed."
+    },
+    {
+     "text": "Bone age estimation on hand radiographs",
+     "why": "Incomplete validation is acceptable for a pilot that does not affect reports, as long as it stays out of clinical use."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The nodule tool affects clinical reads (it marks findings radiologists see), yet the inventory shows no clinical owner, only vendor validation data and no ongoing monitoring. That combination means no one is accountable, performance at this site is unknown and drift would go unnoticed. The bone age tool also lacks monitoring, but it is a pilot not used for reports, so the risk is far lower.",
+   "objective": "Use a model inventory to spot tools in clinical use that lack a named owner, local validation or ongoing monitoring.",
+   "source": "ACR Data Science Institute resources on AI governance; FDA/Health Canada/MHRA Good Machine Learning Practice for Medical Device Development: Guiding Principles, 2021",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Adoption after AI go-live",
+   "stem": "The same FDA-cleared head CT hemorrhage AI tool went live at two hospitals in one health system in week 1. The figure shows the percentage of eligible head CTs for which a radiologist opened the AI result, by week. At Site B in week 6, the team held short sessions led by radiologist super-users (colleagues trained to coach peers) and moved the AI result from a separate web viewer into the radiologists' main reading worklist. Site A made no changes. Model sensitivity and specificity on monthly audits were similar at both sites.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Week after go-live",
+    "yLabel": "Studies with AI result opened (%)",
+    "series": [
+     {
+      "label": "Site A",
+      "points": [
+       [
+        1,
+        18
+       ],
+       [
+        2,
+        22
+       ],
+       [
+        3,
+        20
+       ],
+       [
+        4,
+        19
+       ],
+       [
+        5,
+        21
+       ],
+       [
+        6,
+        20
+       ],
+       [
+        7,
+        22
+       ],
+       [
+        8,
+        21
+       ],
+       [
+        9,
+        23
+       ],
+       [
+        10,
+        22
+       ],
+       [
+        11,
+        21
+       ],
+       [
+        12,
+        22
+       ]
+      ]
+     },
+     {
+      "label": "Site B",
+      "points": [
+       [
+        1,
+        17
+       ],
+       [
+        2,
+        21
+       ],
+       [
+        3,
+        22
+       ],
+       [
+        4,
+        20
+       ],
+       [
+        5,
+        19
+       ],
+       [
+        6,
+        24
+       ],
+       [
+        7,
+        45
+       ],
+       [
+        8,
+        58
+       ],
+       [
+        9,
+        66
+       ],
+       [
+        10,
+        70
+       ],
+       [
+        11,
+        72
+       ],
+       [
+        12,
+        71
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 6,
+      "y": 24,
+      "label": "Site B: training + worklist integration"
+     }
+    ],
+    "caption": "Weekly use of the AI result at two sites."
+   },
+   "leadIn": "Which conclusion is best supported by these data?",
+   "choices": [
+    {
+     "text": "Higher use at Site B proves that patient outcomes improved",
+     "why": "Opening the result is a process measure; outcome improvement needs separate evidence."
+    },
+    {
+     "text": "Site A should replace the tool with another vendor's product",
+     "why": "The tool performs similarly at both sites; Site A's problem is adoption, which Site B's changes addressed."
+    },
+    {
+     "text": "Workflow integration and peer training raised use",
+     "why": "Use at Site B rose sharply after week 6 while Site A stayed flat, with the same model and similar accuracy."
+    },
+    {
+     "text": "The model performs worse at Site A than at Site B",
+     "why": "The chart shows use, not accuracy, and audits found similar performance at both sites."
+    },
+    {
+     "text": "Hemorrhage prevalence must be higher at Site B",
+     "why": "Prevalence would change how often the tool flags cases, not whether radiologists open the result at all."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Both sites used the same model, both started at about 20% use, and audits showed similar accuracy. Only Site B changed anything, in week 6, and its use climbed to about 70% within a few weeks while Site A stayed near 20%. The best-supported explanation is that putting the result inside the existing workflow and peer coaching drove adoption. Adoption is a process measure, so it does not by itself show better patient outcomes.",
+   "objective": "Interpret adoption data after an AI go-live, recognizing that workflow integration and peer training, not just model accuracy, drive use.",
+   "source": "General change management and implementation science principles; ACR Data Science Institute resources on AI implementation",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Information blocking and immediate release of results",
+   "stem": "Since the 21st Century Cures Act information blocking rules took effect, imaging reports at a hospital are released to the patient portal as soon as they are finalized, sometimes before the ordering physician has called the patient. After a patient read a new lung cancer finding in the portal before her oncology visit, an oncologist asks the radiology informatics lead to configure the system to hold every CT report that contains the word 'malignancy' for 7 days. The hospital's compliance office must sign off on any change.",
+   "figure": null,
+   "leadIn": "Which response by the informatics lead is most appropriate?",
+   "choices": [
+    {
+     "text": "Stop releasing imaging reports to the portal altogether",
+     "why": "Ending portal access to reports would clearly interfere with patients' access to their electronic health information."
+    },
+    {
+     "text": "Remove impressions from portal reports and release findings only",
+     "why": "Releasing an altered, incomplete report still interferes with access to the patient's full information."
+    },
+    {
+     "text": "Build the 7-day hold for all reports mentioning malignancy",
+     "why": "A blanket delay for a category of reports is likely information blocking because it is not based on an individual determination or patient request."
+    },
+    {
+     "text": "Keep prompt release and let patients choose to wait for review",
+     "why": "Honoring an individual patient's request to delay access is permitted, while prompt release by default respects the patient's right of access."
+    },
+    {
+     "text": "Hold all imaging reports until the ordering physician signs off",
+     "why": "Delaying every report to clinician review is a broad practice that would likely interfere with patient access."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Under the ONC information blocking rule, practices likely to interfere with access to electronic health information are prohibited unless an exception applies. The preventing harm exception requires an individualized judgment about risk to life or physical safety, so a blanket hold on every report mentioning malignancy does not fit it. A patient may, however, ask not to receive results before talking with a clinician, and honoring that individual request is permitted. Details of how a portal implements preferences vary by EHR vendor, and the compliance office should confirm the final design.",
+   "objective": "Recognize that blanket delays of imaging results to patients are likely information blocking, while honoring an individual patient's request to delay access is permitted.",
+   "source": "ONC 21st Century Cures Act Final Rule (45 CFR Part 171, Information Blocking), 2020",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Model inventory for vendor updates",
+   "stem": "A vendor emails the radiology department that a new version of its chest radiograph AI software corrects a problem with images from portable machines. The chief medical information officer asks which departments use the software, which version is installed, who the clinical owner is and when it was last validated locally. The informatics lead answers within minutes.",
+   "figure": null,
+   "leadIn": "Which governance tool most directly made this quick answer possible?",
+   "choices": [
+    {
+     "text": "A business associate agreement",
+     "why": "A BAA is a HIPAA contract governing how a vendor protects patient data; it does not track deployments or versions."
+    },
+    {
+     "text": "An AI model inventory",
+     "why": "An inventory records each tool's use, version, owner, validation and monitoring, so updates can be traced quickly."
+    },
+    {
+     "text": "A service level agreement",
+     "why": "An SLA sets uptime and response-time commitments; it does not list where a tool is used or its validation history."
+    },
+    {
+     "text": "A request for proposal",
+     "why": "An RFP solicits vendor bids before purchase; it is not a record of what is installed now."
+    },
+    {
+     "text": "A DICOM conformance statement",
+     "why": "This vendor document describes which DICOM services a product supports, not where it is deployed or who owns it."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "A model inventory is a living register of every AI tool, with its intended use, location, installed version, accountable clinical owner, validation results and monitoring plan. When a vendor issues an update or a safety notice, the inventory lets the department find every affected deployment and the person responsible, then plan revalidation. The other documents matter in procurement and contracting but do not track deployed tools.",
+   "objective": "Explain that an AI model inventory records each tool's use, version, owner, validation and monitoring, enabling quick response to vendor updates and safety notices.",
+   "source": "ACR Data Science Institute resources on AI governance; FDA/Health Canada/MHRA Good Machine Learning Practice: Guiding Principles, 2021",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "DICOM conformance statement in procurement",
+   "stem": "Before signing a contract for a new mammography AI product, the PACS team wants to know whether the product can receive breast tomosynthesis images, whether it returns its results as a DICOM structured report (a standardized coded results object) or as secondary capture images (screenshots stored as images), and which network services it uses to send and receive studies. DICOM is the international standard for storing and exchanging medical images.",
+   "figure": null,
+   "leadIn": "Which vendor document is designed to answer these questions?",
+   "choices": [
+    {
+     "text": "The FDA 510(k) summary",
+     "why": "A 510(k) summary describes the regulatory basis and performance testing, not the product's DICOM services and object types."
+    },
+    {
+     "text": "The end-user license agreement",
+     "why": "A license agreement sets legal terms of use and does not describe interoperability."
+    },
+    {
+     "text": "The business associate agreement",
+     "why": "A BAA defines HIPAA obligations for handling protected health information."
+    },
+    {
+     "text": "The service level agreement",
+     "why": "An SLA covers uptime and support response times, not technical DICOM capabilities."
+    },
+    {
+     "text": "The DICOM conformance statement",
+     "why": "The DICOM standard (PS3.2) requires this document to list the services and object types a product supports."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A DICOM conformance statement, whose format is defined in DICOM PS3.2, describes which DICOM services (for example storing or querying images) and which information objects (for example tomosynthesis images, structured reports, secondary capture) a product supports and in which roles. Reviewing it before purchase shows whether the product will fit the existing PACS and modalities. Real-world behavior can still vary by version and configuration, so testing is also needed.",
+   "objective": "Use a product's DICOM conformance statement during procurement to check which DICOM services and object types it supports.",
+   "source": "DICOM Standard PS3.2: Conformance",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Migrating priors in a PACS replacement",
+   "stem": "A hospital is replacing its PACS with a new system. Its archive holds 15 years of studies, and copying all of them will take several months. Radiologists will read new studies in the new system from go-live day, and they routinely compare new images with the patient's prior studies (earlier exams of the same body part). The migration team must decide the order in which to move the old studies.",
+   "figure": null,
+   "leadIn": "Which migration order best supports radiologists at go-live?",
+   "choices": [
+    {
+     "text": "Random order to spread load across servers",
+     "why": "Load balancing does not justify leaving recent priors missing at go-live."
+    },
+    {
+     "text": "Newest studies first, moving back in time",
+     "why": "Recent priors are the most likely to be needed for comparison, so moving them first serves go-live best."
+    },
+    {
+     "text": "Alphabetical order by patient last name",
+     "why": "This ignores clinical need; some patients' recent priors would be unavailable for months."
+    },
+    {
+     "text": "Largest studies first to free storage space",
+     "why": "Size does not reflect clinical need for comparison; storage can be planned separately."
+    },
+    {
+     "text": "Oldest studies first, moving forward in time",
+     "why": "This leaves the most recent priors, the ones most often needed for comparison, unavailable for months."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Comparison with priors is essential to accurate reading, and the studies most often needed are the most recent ones. Migrating in reverse chronological order (newest first) makes the useful priors available earliest; older studies follow. Many sites also prefetch priors for patients with upcoming scheduled exams. Exact strategies vary by vendor and site, but leaving recent priors behind is a common cause of 'my old scan is not in PACS' complaints after go-live.",
+   "objective": "Plan PACS migration in reverse chronological order (newest first) so that recent priors needed for comparison are available at go-live.",
+   "source": "General PACS migration practice; SIIM educational resources on imaging informatics",
+   "domain": "Leadership"
+  }
+ ],
+ "article": {
+  "title": "What an imaging informaticist actually does all day",
+  "dek": "Behind every scan that shows up on time, every report that reaches the right chart and every AI tool that helps rather than hurts, someone made the systems, rules and people work together.",
+  "sections": [
+   {
+    "heading": "Why the job exists",
+    "markdown": "On a radiology rotation you will see radiologists read images in **PACS** (the picture archiving and communication system, the software that stores images and displays them), dictate into **speech recognition** software that turns their voice into a report, and watch that report appear in the **EHR** (electronic health record) where the ordering team reads it. Each of those is a different system, often from a different vendor, and they talk to each other through standards: **DICOM** for images and **HL7** for orders and reports.\n\nAn **imaging informaticist** is the person, often a radiologist with extra training or an IT professional who specializes in imaging, who keeps those systems working together and makes decisions about which new systems to bring in. When you hear a resident say \"the scan is not in PACS\" or \"the report never crossed to the chart,\" the informatics team is who gets the call.\n\nThe work splits into three kinds of activity: keeping today's systems running, deciding and buying tomorrow's systems, and helping people change how they work. A typical day touches all three.",
+    "figure": null
+   },
+   {
+    "heading": "A day in the life",
+    "markdown": "Figure 1 shows how one informaticist's day might be divided. The proportions vary widely by site and role; this is an illustration, not survey data.\n\n- **Morning troubleshooting.** A CT scanner sent a study with the wrong accession number (the unique ID that links an order to its images), so the images are orphaned in PACS and cannot be matched to the order. The informaticist reconciles the record so the radiologist can read it.\n- **Governance meeting.** The **AI governance committee** (radiologists, IT, quality, compliance and sometimes patient representatives) reviews a request to deploy a new AI tool. They check the **model inventory**, the register of every AI tool with its owner, version, validation and monitoring plan.\n- **Vendor evaluation.** The team scores vendors for a new reporting system against criteria agreed in advance, and reviews each product's **DICOM conformance statement**, a document that lists exactly which DICOM services and image types the product supports.\n- **Change management.** The informaticist trains super-users (clinicians who coach their peers), collects feedback after a go-live and fixes friction points, such as an AI result that requires opening a separate window.\n- **Communication.** Translating between groups: explaining to executives why a PACS upgrade needs downtime, or to clinicians why patients now see reports in the portal immediately.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Troubleshooting",
+      "Governance",
+      "Vendor and projects",
+      "Training and change",
+      "Communication"
+     ],
+     "series": [
+      {
+       "label": "Illustrative day (8 hours)",
+       "values": [
+        2,
+        1.5,
+        2,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "yLabel": "Hours",
+     "caption": "Figure 1. An illustrative split of one informaticist's 8-hour day. Real proportions vary by site and role."
+    }
+   },
+   {
+    "heading": "Governance: deciding before deploying",
+    "markdown": "Governance means agreeing on who decides, by what rules, and who is accountable afterward. For AI tools, a common sequence is shown in Figure 2.\n\n1. **Request**: a section asks for a tool and states the clinical problem it solves.\n2. **Review**: the committee checks regulatory status, security and privacy, and cost.\n3. **Local validation**: the tool runs in silent mode (results hidden from radiologists) on local cases, because performance can differ at a new site with different scanners and patients.\n4. **Go-live** with a named clinical owner and training.\n5. **Monitoring**: periodic audits compare AI output with final reports.\n6. **Retire or update**: when performance drifts or a vendor releases a new version, the inventory shows exactly where the tool is used.\n\nWithout this process, tools pile up with no owner, and when something goes wrong no one knows which studies were affected.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Request",
+       "sub": "clinical problem stated"
+      },
+      {
+       "label": "Review",
+       "sub": "regulatory, security, cost"
+      },
+      {
+       "label": "Local validation",
+       "sub": "silent mode"
+      },
+      {
+       "label": "Go-live",
+       "sub": "named owner, training"
+      },
+      {
+       "label": "Monitoring",
+       "sub": "periodic audits"
+      },
+      {
+       "label": "Update or retire",
+       "sub": "tracked in inventory"
+      }
+     ],
+     "caption": "Figure 2. A typical AI governance life cycle. Steps and names vary by institution."
+    }
+   },
+   {
+    "heading": "Procurement and a worked example",
+    "markdown": "Buying software is a clinical decision as much as a financial one, and informaticists help leaders weigh both. One basic tool is the **payback period**: how long until savings cover the upfront cost.\n\nSuppose a new reporting system costs **$120,000** up front, saves **$50,000 per year** by replacing outsourced transcription, and has **$10,000 per year** in maintenance fees.\n\n1. Net annual savings = $50,000 - $10,000 = **$40,000**.\n2. Payback period = $120,000 / $40,000 = **3 years**.\n\nIf you forget the maintenance fee, you get 2.4 years, which makes the project look better than it is. Recurring costs (support, licenses, storage, staff time) are where IT budgets most often go wrong.\n\nMoney is only one criterion. Committees also weigh clinical performance, how well the product fits into the PACS and worklist, vendor support, and the contract itself: the **service level agreement** (SLA) sets uptime and response-time commitments, and a **business associate agreement** (BAA) sets HIPAA obligations for any vendor that handles patient data.",
+    "figure": null
+   },
+   {
+    "heading": "Change: where projects succeed or fail",
+    "markdown": "A technically perfect system that nobody uses has failed. Informaticists spend much of their time on **adoption**: getting people to change how they work.\n\nWhat tends to help: putting new information inside the tool people already use (the reading worklist rather than a separate web page), recruiting respected peers as super-users, keeping training short and specific, and fixing small irritations quickly. What tends to hurt: launching without the people who will use the system, or measuring success only by whether the software was installed.\n\nPatient access is a current example. Under the **21st Century Cures Act** information blocking rules, many hospitals release imaging reports to patients through the portal as soon as they are final. Clinicians worried about patients reading bad news first; informaticists help design solutions that comply with the rules, such as letting individual patients choose to wait for a clinician's review, rather than holding all results.\n\nOn your rotation, notice how often the bottleneck is not the technology but the workflow around it.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "An imaging informaticist keeps PACS, reporting, EHR and AI systems working together and helps decide which new systems to adopt.",
+   "Many daily problems, such as a scan 'not in PACS', come from mismatched identifiers between orders and images.",
+   "AI governance assigns a named owner, requires local validation and ongoing monitoring, and records each tool in a model inventory.",
+   "A DICOM conformance statement tells you which image types and services a product supports before you buy it.",
+   "Payback period equals upfront cost divided by net annual savings, and recurring costs must be subtracted.",
+   "Adoption depends on workflow fit and peer training as much as on technical performance.",
+   "Blanket delays of results to patients are likely information blocking, but individual patient requests to wait can be honored."
+  ],
+  "glossary": [
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system: the software that stores medical images and displays them for reading."
+   },
+   {
+    "term": "DICOM",
+    "definition": "The international standard for formatting, storing and exchanging medical images and related data."
+   },
+   {
+    "term": "HL7",
+    "definition": "A family of standards for exchanging clinical messages such as orders and reports between hospital systems."
+   },
+   {
+    "term": "Accession number",
+    "definition": "A unique identifier for an imaging order that links the order, the images and the report."
+   },
+   {
+    "term": "Model inventory",
+    "definition": "A register of every AI tool in use with its purpose, version, owner, validation and monitoring plan."
+   },
+   {
+    "term": "DICOM conformance statement",
+    "definition": "A vendor document, defined by DICOM PS3.2, listing the DICOM services and object types a product supports."
+   },
+   {
+    "term": "Service level agreement",
+    "definition": "A contract section that sets a vendor's commitments for uptime, support and response times."
+   },
+   {
+    "term": "Information blocking",
+    "definition": "Practices likely to interfere with access to electronic health information, prohibited under the 21st Century Cures Act unless an exception applies."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A resident says a patient's CT from this morning is 'not in PACS' even though the technologist finished the scan. What is a common informatics cause?",
+    "a": "The images were sent with a wrong or missing accession number or patient ID, so they cannot be matched to the order and sit unlinked until reconciled."
+   },
+   {
+    "q": "A new AI tool costs $90,000 up front, saves $40,000 per year and has $10,000 per year in fees. What is the payback period?",
+    "a": "3 years, because net savings are $40,000 - $10,000 = $30,000 per year and $90,000 / $30,000 = 3."
+   },
+   {
+    "q": "An FDA-cleared AI tool is about to go live. Why does the committee still require local validation?",
+    "a": "Performance can differ at a new site with different scanners, protocols and patients, so the tool is checked on local cases before results reach radiologists."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard PS3.2: Conformance (NEMA)",
+   "ONC 21st Century Cures Act Final Rule, 45 CFR Part 171 (Information Blocking), 2020",
+   "FDA, Health Canada and MHRA, Good Machine Learning Practice for Medical Device Development: Guiding Principles, 2021",
+   "Branstetter BF, ed. Practical Imaging Informatics: Foundations and Applications for Medical Imaging (SIIM), Springer"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "workflow",
+  "seed": 3744615614
+ }
+}
