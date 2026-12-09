@@ -1,0 +1,544 @@
+{
+ "kind": "day",
+ "date": "2026-12-09",
+ "theme": {
+  "id": "metrics",
+  "name": "Diagnostic performance: ROC, PR and operating points",
+  "short": "Performance metrics"
+ },
+ "anchor": "sensitivity, specificity and predictive values in screening",
+ "source": "daily",
+ "createdAt": 1796796848207,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "PPV at screening prevalence",
+   "stem": "On a breast imaging rotation, you are told that a screening mammogram (a routine X-ray of the breasts in a woman with no symptoms) is 'positive' when the radiologist recalls the patient for more imaging. Assume a hypothetical program screens 10,000 women, the prevalence of breast cancer among them is 0.5%, the sensitivity of screening is 90% and its specificity is 90%.",
+   "figure": null,
+   "leadIn": "Approximately what proportion of recalled women actually have breast cancer (the positive predictive value)?",
+   "choices": [
+    {
+     "text": "About 4%",
+     "why": "Correct: 45 true positives out of 45 + 995 = 1,040 positives is about 4.3%."
+    },
+    {
+     "text": "About 0.5%",
+     "why": "This is the prevalence, the probability of cancer before the test result is known."
+    },
+    {
+     "text": "About 90%",
+     "why": "This is the sensitivity (or specificity), which ignores prevalence."
+    },
+    {
+     "text": "About 45%",
+     "why": "This mistakes the count of true positives (45) for a percentage."
+    },
+    {
+     "text": "About 10%",
+     "why": "This is the false-positive rate (1 minus specificity), not the PPV."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Build the 2×2 table. Cancers = 0.5% × 10,000 = 50; without cancer = 9,950. True positives = 90% × 50 = 45; false negatives = 5. True negatives = 90% × 9,950 = 8,955; false positives = 9,950 − 8,955 = 995. PPV = TP / (TP + FP) = 45 / 1,040 ≈ 4.3%. Even a test that is 90% sensitive and 90% specific produces mostly false positives when the disease is rare, which is why most screening recalls turn out benign.",
+   "objective": "Compute PPV from sensitivity, specificity and prevalence by building a 2×2 table for a hypothetical screened population, and explain why it is low when prevalence is low.",
+   "source": "Standard diagnostic test definitions (e.g., Altman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994)",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Positive likelihood ratio",
+   "stem": "Your hospital's PACS (picture archiving and communication system, the software that stores and displays medical images) now shows a flag from an AI tool that looks for pneumothorax (collapsed lung) on chest radiographs. In the local validation study, the tool had a sensitivity of 88% and a specificity of 92%.",
+   "figure": null,
+   "leadIn": "What is the positive likelihood ratio of a flag from this tool?",
+   "choices": [
+    {
+     "text": "7.3",
+     "why": "This divides sensitivity by (1 − sensitivity), mixing up which error rate goes in the denominator."
+    },
+    {
+     "text": "0.96",
+     "why": "This divides sensitivity by specificity, which has no standard meaning."
+    },
+    {
+     "text": "1.8",
+     "why": "This adds sensitivity and specificity, which is not a likelihood ratio."
+    },
+    {
+     "text": "11",
+     "why": "Correct: LR+ = sensitivity / (1 − specificity) = 0.88 / 0.08 = 11."
+    },
+    {
+     "text": "0.13",
+     "why": "This is the negative likelihood ratio, (1 − sensitivity) / specificity = 0.12 / 0.92."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The positive likelihood ratio compares how often a positive result occurs in people with the condition versus without it: LR+ = sensitivity / (1 − specificity) = 0.88 / (1 − 0.92) = 0.88 / 0.08 = 11. A flag makes pneumothorax 11 times more likely in odds terms than before the flag. Unlike PPV, likelihood ratios do not depend on prevalence, so they can be combined with each patient's pretest probability.",
+   "objective": "Calculate the positive likelihood ratio as sensitivity divided by (1 − specificity) and distinguish it from the negative likelihood ratio.",
+   "source": "Standard diagnostic test definitions (e.g., Deeks JJ, Altman DG. Diagnostic tests 4: likelihood ratios. BMJ 2004)",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "AUC versus the operating region",
+   "stem": "A screening program is choosing between two AI models that flag suspicious lung nodules on low-dose chest CT (a CT scan using a reduced radiation dose, used for lung cancer screening). Because almost all screened people are healthy, the program has decided it cannot accept a false-positive rate above 10%. The ROC curves (receiver operating characteristic curves, which plot true-positive rate against false-positive rate across all thresholds) are shown. The area under the curve (AUC) is about 0.85 for Model A and 0.84 for Model B.",
+   "figure": {
+    "type": "roc",
+    "curves": [
+     {
+      "label": "Model A",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        0.3
+       ],
+       [
+        0.1,
+        0.5
+       ],
+       [
+        0.2,
+        0.8
+       ],
+       [
+        0.3,
+        0.9
+       ],
+       [
+        0.5,
+        0.96
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "label": "Model B",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        0.55
+       ],
+       [
+        0.1,
+        0.7
+       ],
+       [
+        0.2,
+        0.76
+       ],
+       [
+        0.3,
+        0.82
+       ],
+       [
+        0.5,
+        0.9
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.1,
+      "y": 0.5,
+      "label": "A at FPR 0.10"
+     },
+     {
+      "x": 0.1,
+      "y": 0.7,
+      "label": "B at FPR 0.10"
+     }
+    ],
+    "caption": "ROC curves for two nodule-detection models. Marks show each model's sensitivity at a false-positive rate of 0.10."
+   },
+   "leadIn": "Which conclusion is best supported by the figure?",
+   "choices": [
+    {
+     "text": "Model B, because it is more sensitive at the allowed false-positive rate",
+     "why": "Correct: at FPR 0.10, Model B detects about 70% of nodules versus about 50% for Model A."
+    },
+    {
+     "text": "Model A, because a higher AUC means it is better at every threshold",
+     "why": "AUC summarizes the whole curve; the curves cross, so Model A is better only at higher false-positive rates."
+    },
+    {
+     "text": "Neither model, because an AUC under 0.90 is unusable for screening",
+     "why": "There is no universal AUC cutoff; usefulness depends on performance at the chosen operating point."
+    },
+    {
+     "text": "Either model, because AUCs of 0.85 and 0.84 are practically the same",
+     "why": "Similar AUCs can hide large differences in the region that matters, as here."
+    },
+    {
+     "text": "Model A, because its curve reaches a higher true-positive rate overall",
+     "why": "That advantage is at false-positive rates of 0.2 and above, which the program has ruled out."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "An operating point is the single threshold a model actually runs at, giving one sensitivity and one false-positive rate. Reading the curves at FPR = 0.10 (the program's limit), Model A's sensitivity is about 0.50 and Model B's is about 0.70. The curves cross near FPR 0.2: Model A wins at high false-positive rates, which inflates its AUC, but the program cannot operate there. When the acceptable region is known, compare models in that region rather than by overall AUC.",
+   "objective": "Compare models at the clinically required operating region rather than by overall AUC, especially when ROC curves cross.",
+   "source": "Standard ROC methodology (e.g., Obuchowski NA. Receiver operating characteristic curves and their use in radiology. Radiology 2003)",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Precision–recall in a rare finding",
+   "stem": "A research team built a model to flag incidental adrenal nodules (small growths on the adrenal glands) on abdominal CT reports. In a test set where about 2% of scans have a nodule, the model's ROC AUC is 0.95. At the threshold the team chose, recall (sensitivity) is 0.90 but precision (positive predictive value) is only 0.15. A resident says the two numbers 'must be a bug' because a model with AUC 0.95 cannot have such low precision.",
+   "figure": null,
+   "leadIn": "Which explanation is most accurate?",
+   "choices": [
+    {
+     "text": "Low prevalence makes false positives outnumber true positives",
+     "why": "Correct: with 98% negatives, even a small false-positive rate produces many false positives relative to the few true positives, which ROC AUC does not reveal."
+    },
+    {
+     "text": "Precision is low because recall is high, and the two always sum to 1",
+     "why": "Precision and recall often trade off but are not complements of each other."
+    },
+    {
+     "text": "The model is overfitted, which lowers precision but not AUC",
+     "why": "Overfitting lowers performance on new data in general; it is not what separates these two metrics."
+    },
+    {
+     "text": "The test set is too large, which inflates the number of false negatives",
+     "why": "Test set size affects the uncertainty of estimates, not the expected precision."
+    },
+    {
+     "text": "ROC AUC was miscalculated because it must match the precision",
+     "why": "AUC and precision measure different things and need not agree."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "ROC curves use the false-positive rate, FP / (FP + TN), which stays small when there are many true negatives. Precision, TP / (TP + FP), compares false positives with true positives. At 2% prevalence, a 1,000-scan set has about 20 positives and 980 negatives; flagging 18 true positives with a false-positive rate of about 10% adds about 100 false positives, so precision is about 18/118 ≈ 0.15 while the ROC looks excellent. For rare findings, a precision–recall curve shows the workload of false alarms more honestly.",
+   "objective": "Explain why a model can have a high ROC AUC but low precision when the finding is rare, and why precision–recall curves are informative in that setting.",
+   "source": "Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS One 2015",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "MRMC reader studies",
+   "stem": "A vendor wants to show that radiologists detect more fractures on wrist radiographs (X-ray images) when an AI tool highlights suspicious areas. A colleague proposes testing it with one experienced radiologist who reads 2,000 cases with and without the tool. The study design team instead recommends a multi-reader, multi-case (MRMC) study in which about a dozen radiologists of different experience each read the same few hundred cases with and without AI.",
+   "figure": null,
+   "leadIn": "What is the main reason for using multiple readers as well as multiple cases?",
+   "choices": [
+    {
+     "text": "So each case gets a majority-vote reference standard",
+     "why": "The reference standard (truth) should come from an independent source such as follow-up or expert panel, not the study readers."
+    },
+    {
+     "text": "So the readers can discuss difficult cases before scoring them",
+     "why": "Readers in an MRMC study read independently; discussion would make their results non-independent."
+    },
+    {
+     "text": "So the study needs fewer cases to reach statistical significance",
+     "why": "Adding readers does not remove the need for enough cases; both sources of variability matter."
+    },
+    {
+     "text": "So results generalize to other radiologists, not just one",
+     "why": "Correct: readers vary in skill and in how they use AI, so reader variability must be sampled and included in the uncertainty."
+    },
+    {
+     "text": "So the vendor avoids needing FDA review of the software",
+     "why": "Study design does not determine whether a device needs FDA review."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A study of one radiologist tells you how that person performs with the tool. Radiologists differ in skill, and AI may help a trainee more than an expert, so the effect depends on who is reading. MRMC designs sample both readers and cases and use statistical methods that account for both sources of variability, so the conclusion applies to similar radiologists reading similar cases. MRMC studies are commonly used to evaluate computer-aided detection devices.",
+   "objective": "Explain that MRMC reader studies sample both readers and cases so that results about AI-assisted reading generalize beyond a single reader.",
+   "source": "FDA guidance: Clinical Performance Assessment: Considerations for Computer-Assisted Detection Devices Applied to Radiology Images and Radiology Device Data in Premarket Notification (510(k)) Submissions",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "What F1 ignores",
+   "stem": "A PACS team compares two AI tools that flag intracranial hemorrhage (bleeding inside the skull) on head CT. The vendor slide reports only the F1 score, the harmonic mean of precision and recall, for each tool. The neuroradiology chief asks what the F1 score leaves out.",
+   "figure": null,
+   "leadIn": "Which cell of the 2×2 table does the F1 score not use at all?",
+   "choices": [
+    {
+     "text": "False positives",
+     "why": "False positives enter through precision, TP / (TP + FP)."
+    },
+    {
+     "text": "True positives",
+     "why": "True positives appear in both precision and recall."
+    },
+    {
+     "text": "False negatives",
+     "why": "False negatives enter through recall, TP / (TP + FN)."
+    },
+    {
+     "text": "True negatives",
+     "why": "Correct: F1 is built only from TP, FP and FN, so it says nothing about how many normal scans were correctly left unflagged."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Precision is TP / (TP + FP) and recall is TP / (TP + FN); F1 = 2 × precision × recall / (precision + recall). None of these use true negatives. That makes F1 useful when positives are rare and true negatives are plentiful, but it cannot tell you the specificity, and its value shifts with prevalence. A full picture needs the 2×2 table or sensitivity and specificity alongside precision.",
+   "objective": "Recognize that F1 combines precision and recall and ignores true negatives, so it does not reflect specificity.",
+   "source": "Standard machine learning evaluation definitions (e.g., scikit-learn documentation on precision, recall and F-measure)",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Vendor metrics and local prevalence",
+   "stem": "Your hospital is about to switch on an AI tool that flags pulmonary embolism (a blood clot in the lung arteries) on CT pulmonary angiograms and moves flagged studies to the top of the radiologists' worklist. The vendor's brochure reports sensitivity 95% and specificity 90% on a test set in which 30% of scans had pulmonary embolism. At your hospital, about 8% of these scans are positive. The radiologists ask the informatics team what to expect after go-live.",
+   "figure": null,
+   "leadIn": "Which is the most appropriate response?",
+   "choices": [
+    {
+     "text": "Expect a lower PPV than at 30% prevalence and measure it locally",
+     "why": "Correct: at lower prevalence the same sensitivity and specificity yield more false-positive flags per true positive, so local monitoring is needed."
+    },
+    {
+     "text": "Lower the threshold so the flag count matches the vendor's test set",
+     "why": "Lowering the threshold creates even more false positives; matching flag counts is not a goal."
+    },
+    {
+     "text": "Skip local checks because the tool is cleared for this use by the FDA",
+     "why": "Clearance does not guarantee the same performance on local scanners, protocols and patients."
+    },
+    {
+     "text": "Expect the same PPV because sensitivity and specificity are unchanged",
+     "why": "PPV depends on prevalence even if sensitivity and specificity are stable."
+    },
+    {
+     "text": "Expect a higher PPV because there are fewer positives to find",
+     "why": "Lower prevalence lowers PPV and raises NPV."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "With sensitivity 0.95 and specificity 0.90: at 30% prevalence, per 1,000 scans, TP = 285 and FP = 70, so PPV ≈ 80%. At 8% prevalence, TP = 76 and FP = 92, so PPV ≈ 45%. More than half the flags would be false alarms, which affects worklist triage and trust in the tool. Sensitivity and specificity may also differ on local equipment and patients, so the team should measure performance on local cases before and after go-live.",
+   "objective": "Predict that a tool's PPV falls when local prevalence is lower than in the vendor's test set, and plan local measurement before relying on vendor numbers.",
+   "source": "ACR Data Science Institute, Assess-AI and AI-LAB resources on local validation and monitoring; standard diagnostic test definitions",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q8",
+   "skill": "Interpretation",
+   "topic": "Negative predictive value",
+   "stem": "An emergency department pilots an AI tool that reads wrist radiographs for fractures before the radiologist's final report. During the pilot, every study is later confirmed by the radiologist's report and follow-up. The results are shown. A student says, 'If the AI says no fracture, there's a 90% chance there's really no fracture, because the specificity is 90%.'",
+   "figure": {
+    "type": "confusion",
+    "tp": 80,
+    "fp": 90,
+    "fn": 20,
+    "tn": 810,
+    "caption": "Pilot results for an AI wrist-fracture tool (1,000 studies). Positive = AI flagged a fracture."
+   },
+   "leadIn": "Based on the figure, what is the probability that a patient whose study is not flagged truly has no fracture?",
+   "choices": [
+    {
+     "text": "About 80%",
+     "why": "This is sensitivity, TP / (TP + FN)."
+    },
+    {
+     "text": "About 47%",
+     "why": "This is the PPV, TP / (TP + FP) = 80 / 170, which applies to flagged studies."
+    },
+    {
+     "text": "About 98%",
+     "why": "Correct: NPV = TN / (TN + FN) = 810 / 830 ≈ 97.6%."
+    },
+    {
+     "text": "About 2%",
+     "why": "This is the proportion of unflagged studies that do have a fracture, FN / (FN + TN)."
+    },
+    {
+     "text": "About 90%",
+     "why": "This is specificity, TN / (TN + FP), which conditions on the true status, not on the AI result."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The question starts from the AI result (not flagged) and asks about the truth, so it is the negative predictive value. Unflagged studies = TN + FN = 810 + 20 = 830, of which 810 have no fracture: NPV = 810 / 830 ≈ 0.976. Specificity (810 / 900 = 0.90) answers a different question: among patients without a fracture, how many were not flagged. Note that 20 fractures were still missed, so a negative flag does not replace the radiologist's read.",
+   "objective": "Distinguish NPV (probability of no disease given a negative result) from specificity (probability of a negative result given no disease) using a confusion matrix.",
+   "source": "Standard diagnostic test definitions (e.g., Altman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994)",
+   "domain": "Performance metrics"
+  }
+ ],
+ "article": {
+  "title": "Why most screening recalls are normal: sensitivity, specificity and predictive values",
+  "dek": "The same mammogram reader or AI tool can look excellent or disappointing depending on who is being scanned, and knowing why keeps you from misreading both reports and vendor brochures.",
+  "sections": [
+   {
+    "heading": "Why it matters in a radiology department",
+    "markdown": "Screening means imaging people who have no symptoms to find disease early: screening mammography (breast X-rays), low-dose chest CT for lung cancer in long-term smokers, and so on. When a screening study looks suspicious, the patient is **recalled**, meaning called back for more imaging such as extra mammogram views or an ultrasound.\n\nOn a breast imaging rotation you will notice something that surprises many students: most recalled women do not have cancer. That is not a sign that the radiologists are careless. It is arithmetic. The same arithmetic explains why an AI tool that looked impressive in a vendor's study can flood a worklist (the queue of studies waiting to be read) with false alarms at your hospital. Four numbers, and how they depend on prevalence, are the whole story.",
+    "figure": null
+   },
+   {
+    "heading": "Four numbers from one 2×2 table",
+    "markdown": "Every yes-or-no test result can be sorted into a 2×2 table (a **confusion matrix**): true positives (TP, disease present and test positive), false positives (FP), false negatives (FN) and true negatives (TN).\n\n- **Sensitivity** = TP / (TP + FN): of the people *with* disease, how many did we catch? Also called recall or true-positive rate.\n- **Specificity** = TN / (TN + FP): of the people *without* disease, how many did we correctly call negative?\n- **Positive predictive value (PPV)** = TP / (TP + FP): of the people we called positive, how many really have disease? In machine learning this is called precision.\n- **Negative predictive value (NPV)** = TN / (TN + FN): of the people we called negative, how many are truly disease-free?\n\nThe easy way to keep them apart is to ask what you are starting from. Sensitivity and specificity start from the truth (the columns). Predictive values start from the test result (the rows), which is the position you are in when you read a report. A patient holding a 'positive' result wants the PPV, not the sensitivity.",
+    "figure": null
+   },
+   {
+    "heading": "A worked example",
+    "markdown": "Take a hypothetical screening program of 10,000 women with a cancer prevalence of 0.6%, a sensitivity of 85% and a specificity of 90%. These are teaching numbers, not the results of any real program.\n\n1. Cancers = 0.6% × 10,000 = **60**; women without cancer = **9,940**.\n2. True positives = 85% × 60 = **51**; false negatives = **9**.\n3. True negatives = 90% × 9,940 = **8,946**; false positives = 9,940 − 8,946 = **994**.\n4. PPV = 51 / (51 + 994) = 51 / 1,045 ≈ **4.9%**.\n5. NPV = 8,946 / (8,946 + 9) ≈ **99.9%**.\n\nFigure 1 shows the table. Almost 20 healthy women are recalled for every cancer found, simply because healthy women vastly outnumber women with cancer. Meanwhile, a negative screen is very reassuring, though not perfect: 9 cancers were missed and may present later as interval cancers (cancers found between scheduled screens).",
+    "figure": {
+     "type": "confusion",
+     "tp": 51,
+     "fp": 994,
+     "fn": 9,
+     "tn": 8946,
+     "caption": "Figure 1. Hypothetical screening of 10,000 women: prevalence 0.6%, sensitivity 85%, specificity 90%. PPV ≈ 4.9%, NPV ≈ 99.9%."
+    }
+   },
+   {
+    "heading": "Prevalence moves predictive values, not sensitivity",
+    "markdown": "Sensitivity and specificity describe how the test behaves within diseased and healthy people separately, so in principle they do not depend on how common the disease is. (In practice they can shift if the case mix changes, for example if cancers in one population are smaller and harder to see. This is called spectrum effect.) Predictive values, in contrast, change a great deal with prevalence.\n\nFigure 2 keeps the same test (sensitivity 85%, specificity 90%) and varies the prevalence. In a screening population near 0.6%, PPV is about 5%. In a diagnostic setting, such as a woman with a palpable lump, where prevalence might be 30%, the same test's PPV is close to 80%.\n\nThis is the key point for AI tools. A vendor may report results on an **enriched** test set, one deliberately loaded with positive cases so that the study is not enormous. If your hospital's prevalence is much lower, expect a lower PPV, meaning more false flags per true finding, even if the model is just as sensitive and specific. Many radiology departments therefore check performance on their own cases before relying on a tool.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Prevalence (%)",
+     "yLabel": "Positive predictive value (%)",
+     "series": [
+      {
+       "label": "Sensitivity 85%, specificity 90%",
+       "points": [
+        [
+         0.1,
+         0.8
+        ],
+        [
+         0.6,
+         4.9
+        ],
+        [
+         1,
+         7.9
+        ],
+        [
+         5,
+         30.9
+        ],
+        [
+         10,
+         48.6
+        ],
+        [
+         20,
+         68
+        ],
+        [
+         30,
+         78.5
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 0.6,
+       "y": 4.9,
+       "label": "Screening"
+      },
+      {
+       "x": 30,
+       "y": 78.5,
+       "label": "Diagnostic"
+      }
+     ],
+     "caption": "Figure 2. Same test, different populations: PPV rises steeply with prevalence."
+    }
+   },
+   {
+    "heading": "Choosing an operating point",
+    "markdown": "Most AI tools and many human judgments produce a score, not a yes or no. A **threshold** turns the score into a decision, and the chosen threshold is called the **operating point**. Lowering the threshold catches more disease (higher sensitivity) but flags more healthy people (lower specificity); raising it does the opposite. An ROC curve (receiver operating characteristic curve) plots this trade-off across all thresholds, and its area under the curve (AUC) summarizes it in one number. But a program runs at one point on that curve, so ask what the sensitivity, specificity and PPV are at the threshold actually in use.\n\nThe right point depends on consequences. Screening programs try to balance missed cancers against the cost, anxiety and biopsies that follow false positives. A tool that only reorders a worklist, while a radiologist still reads every study, can tolerate more false positives than one that decides who gets read at all.\n\nOn your rotation, try this: when a report says a finding is 'suspicious', ask what population the patient came from. That pretest probability changes what the result means far more than most people expect.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Sensitivity and specificity start from the true disease status; PPV and NPV start from the test result, which is where a clinician reading a report stands.",
+   "In low-prevalence screening, even a good test produces many more false positives than true positives, so most recalls are benign.",
+   "A negative screening result has a high NPV but is not perfect; missed cancers can appear between screens.",
+   "Predictive values change with prevalence, while sensitivity and specificity are largely stable unless the case mix changes.",
+   "Vendor results from enriched test sets usually overstate the PPV you will see in a lower-prevalence local population.",
+   "An AI tool runs at a single operating point, so ask for performance at that threshold, not just the AUC.",
+   "Build a 2×2 table for 10,000 hypothetical patients whenever predictive values are needed; it prevents most errors."
+  ],
+  "glossary": [
+   {
+    "term": "Screening",
+    "definition": "Testing people without symptoms to detect disease early, such as screening mammography or low-dose lung CT."
+   },
+   {
+    "term": "Recall",
+    "definition": "In breast imaging, calling a screened patient back for additional imaging because of a possible abnormality; in machine learning, another word for sensitivity."
+   },
+   {
+    "term": "Prevalence",
+    "definition": "The proportion of people in the tested population who have the disease at the time of testing."
+   },
+   {
+    "term": "Positive predictive value",
+    "definition": "The probability that a person with a positive result truly has the disease, TP / (TP + FP), also called precision."
+   },
+   {
+    "term": "Negative predictive value",
+    "definition": "The probability that a person with a negative result is truly disease-free, TN / (TN + FN)."
+   },
+   {
+    "term": "Operating point",
+    "definition": "The specific threshold at which a scoring test or AI model is run, fixing one sensitivity and specificity pair."
+   },
+   {
+    "term": "Enriched test set",
+    "definition": "A study dataset deliberately loaded with positive cases, which makes PPV look higher than in routine practice."
+   },
+   {
+    "term": "Worklist",
+    "definition": "The queue of imaging studies waiting for a radiologist to interpret, often shown inside PACS."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A test has sensitivity 80% and specificity 95%. In 1,000 people with 1% prevalence, how many false positives are there?",
+    "a": "About 50: 990 people without disease × 5% false-positive rate ≈ 49.5."
+   },
+   {
+    "q": "An AI tool's PPV was 70% in the vendor's study but 30% at your hospital, with similar sensitivity and specificity. What is the most likely reason?",
+    "a": "Lower local prevalence: fewer true positives relative to false positives lowers PPV."
+   },
+   {
+    "q": "A patient with a negative screening mammogram asks whether that means she definitely has no cancer. What number best answers her, and why is the answer 'not definitely'?",
+    "a": "The NPV; it is very high in screening but below 100% because some cancers are missed (false negatives)."
+   }
+  ],
+  "furtherReading": [
+   "Altman DG, Bland JM. Diagnostic tests 1: sensitivity and specificity. BMJ 1994.",
+   "Altman DG, Bland JM. Diagnostic tests 2: predictive values. BMJ 1994.",
+   "Obuchowski NA. Receiver operating characteristic curves and their use in radiology. Radiology 2003.",
+   "American College of Radiology, ACR BI-RADS Atlas, 5th edition (2013), follow-up and outcome monitoring section."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "threshold",
+  "seed": 2024781963
+ }
+}

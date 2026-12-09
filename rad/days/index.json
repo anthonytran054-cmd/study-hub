@@ -226,5 +226,22 @@
    "Use a product's DICOM conformance statement during procurement to check which DICOM services and object types it supports.",
    "Plan PACS migration in reverse chronological order (newest first) so that recent priors needed for comparison are available at go-live."
   ]
+ },
+ {
+  "date": "2026-12-09",
+  "themeId": "metrics",
+  "themeName": "Diagnostic performance: ROC, PR and operating points",
+  "anchor": "sensitivity, specificity and predictive values in screening",
+  "level": "ms4",
+  "objectives": [
+   "Compute PPV from sensitivity, specificity and prevalence by building a 2×2 table for a hypothetical screened population, and explain why it is low when prevalence is low.",
+   "Calculate the positive likelihood ratio as sensitivity divided by (1 − specificity) and distinguish it from the negative likelihood ratio.",
+   "Compare models at the clinically required operating region rather than by overall AUC, especially when ROC curves cross.",
+   "Explain why a model can have a high ROC AUC but low precision when the finding is rare, and why precision–recall curves are informative in that setting.",
+   "Explain that MRMC reader studies sample both readers and cases so that results about AI-assisted reading generalize beyond a single reader.",
+   "Recognize that F1 combines precision and recall and ignores true negatives, so it does not reflect specificity.",
+   "Predict that a tool's PPV falls when local prevalence is lower than in the vendor's test set, and plan local measurement before relying on vendor numbers.",
+   "Distinguish NPV (probability of no disease given a negative result) from specificity (probability of a negative result given no disease) using a confusion matrix."
+  ]
  }
 ]
