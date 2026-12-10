@@ -1,0 +1,1476 @@
+{
+ "kind": "day",
+ "date": "2026-12-10",
+ "theme": {
+  "id": "id",
+  "name": "Infectious disease + Epidemiology"
+ },
+ "anchor": "new HIV diagnosis",
+ "source": "daily",
+ "createdAt": 1796883543785,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Food-specific attack rates",
+   "stem": "A county health officer investigates an outbreak of abrupt vomiting and abdominal cramps that began 2 to 4 hours after a catered retirement lunch. All 100 attendees are interviewed, and 40 meet the case definition. Among people who ate each item, the number ill was: chicken salad, 36 of 60; vegetable rice pilaf, 34 of 80; sheet cake, 38 of 90; potato soup, 15 of 25; fruit cup, 20 of 50. Among people who did not eat each item, the number ill was: chicken salad, 4 of 40; vegetable rice pilaf, 6 of 20; sheet cake, 2 of 10; potato soup, 25 of 75; fruit cup, 20 of 50. No food was left over for testing.",
+   "leadIn": "Based on these data, which of the following foods is the most likely vehicle of the outbreak?",
+   "choices": [
+    {
+     "text": "Fruit cup",
+     "why": "Attack rates are 40% in both groups, a relative risk of 1.0, which indicates no association."
+    },
+    {
+     "text": "Vegetable rice pilaf",
+     "why": "Attack rates are 42.5% and 30%, a relative risk of about 1.4."
+    },
+    {
+     "text": "Chicken salad",
+     "why": "Correct: attack rate 60% in those who ate it and 10% in those who did not, a relative risk of 6."
+    },
+    {
+     "text": "Potato soup",
+     "why": "Its attack rate in eaters is also 60%, but people who skipped it were often ill too (33%), so the relative risk is only 1.8."
+    },
+    {
+     "text": "Sheet cake",
+     "why": "It was eaten by the most ill people (38), but that reflects popularity: attack rates are 42% and 20%, a relative risk of about 2.1."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The vehicle should combine a high attack rate in people who ate it with a low attack rate in people who did not. Chicken salad: 36/60 = 60% versus 4/40 = 10%, so the relative risk is 6. It also accounts for 36 of the 40 cases. Potato soup has the same 60% attack rate in eaters, but 25/75 = 33% of people who avoided it were ill. Sheet cake has the largest count of ill eaters only because 90 people ate it. Vomiting within 2 to 4 hours suggests a preformed toxin, such as Staphylococcus aureus enterotoxin.",
+   "objective": "Identify the likely vehicle in a point-source outbreak by comparing attack rates in exposed and unexposed people (relative risk), not by counting ill people who ate the food.",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice, 3rd edition, Lesson 6: Investigating an Outbreak"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Vaccine effectiveness from attack rates",
+   "stem": "During an influenza A outbreak at a retirement community, the medical director of the on-site clinic reviews the records of all 400 residents. Of these, 300 had received the current season's influenza vaccine at least 4 weeks before the first case, and 100 had not. Over the next 6 weeks, laboratory-confirmed influenza developed in 24 vaccinated residents and 20 unvaccinated residents. Several family members ask whether the vaccine \"did anything,\" because more than half of the people who became ill had been vaccinated. The groups were similar in age, comorbidities and testing practices.",
+   "leadIn": "Which of the following is the best estimate of vaccine effectiveness against confirmed influenza in this outbreak?",
+   "choices": [
+    {
+     "text": "80%",
+     "why": "This is the share of unvaccinated residents who stayed well (80 of 100)."
+    },
+    {
+     "text": "45%",
+     "why": "This is the share of cases that were unvaccinated (20 of 44), which ignores the size of each group."
+    },
+    {
+     "text": "60%",
+     "why": "Correct: 1 - (8% / 20%) = 0.60."
+    },
+    {
+     "text": "40%",
+     "why": "This is the relative risk (8% / 20%); effectiveness is 1 minus this value."
+    },
+    {
+     "text": "92%",
+     "why": "This is the share of vaccinated residents who stayed well (276 of 300), without comparison to the unvaccinated group."
+    },
+    {
+     "text": "12%",
+     "why": "This is the absolute risk reduction (20% - 8%), not the relative reduction that defines vaccine effectiveness."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Vaccine effectiveness is the proportional reduction in attack rate: (attack rate in unvaccinated - attack rate in vaccinated) / attack rate in unvaccinated, which equals 1 - relative risk. The attack rate is 24/300 = 8% in vaccinated and 20/100 = 20% in unvaccinated residents. The relative risk is 0.40, so effectiveness is 60%. More cases were vaccinated (24 versus 20) only because three quarters of the residents were vaccinated.",
+   "objective": "Calculate vaccine effectiveness as 1 minus the relative risk (attack rate in vaccinated divided by attack rate in unvaccinated people).",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice, 3rd edition, Lesson 3: Measures of Risk"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Partner notification after HIV diagnosis",
+   "stem": "A 41-year-old man comes to the office for follow-up 5 days after HIV infection was confirmed. He feels well and has agreed to begin antiretroviral therapy today. Temperature is 36.8 C (98.2 F), pulse is 74/min, respirations are 14/min and blood pressure is 126/78 mm Hg. Examination is normal. He says his wife of 12 years does not know about the diagnosis. They have condomless intercourse, and she is not a patient of this practice. He becomes tearful and says, \"I can't tell her. She would know I was with someone else.\" He denies any violence in the relationship and has no thoughts of harming himself or others. The physician has explained that new HIV diagnoses are reported to the health department.",
+   "leadIn": "Which of the following is the most appropriate next step regarding his wife?",
+   "choices": [
+    {
+     "text": "Mail an unsigned letter to his wife advising her to have an HIV test",
+     "why": "This is an unapproved disclosure by the physician that could identify him and gives her no support or counseling."
+    },
+    {
+     "text": "Telephone his wife today and tell her about the HIV exposure",
+     "why": "Direct disclosure without first seeking his agreement breaches confidentiality; whether a physician may do this at all depends on state law, and it is considered only after voluntary approaches fail."
+    },
+    {
+     "text": "Explore his concerns and offer health department partner services",
+     "why": "Correct: voluntary, assisted notification protects the partner while keeping his trust and confidentiality."
+    },
+    {
+     "text": "Delay antiretroviral therapy until he agrees to inform his wife",
+     "why": "Treatment must not be made conditional on disclosure, and delay raises the risk of transmission."
+    },
+    {
+     "text": "Ask him to bring his wife in for testing without stating the reason",
+     "why": "This involves the physician in deceiving the wife and prevents her from making an informed choice."
+    },
+    {
+     "text": "Keep the matter private because only he can decide to raise it",
+     "why": "Leaving it there ignores a preventable, serious risk to an identifiable person and an available service."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The patient is willing to engage but is afraid (\"I can't tell her\"), and his wife is an identifiable person at ongoing risk. The first step is to explore the barriers, encourage disclosure and offer help. Trained health department partner services staff can notify partners without naming the patient and can link them to testing, pre- or postexposure prophylaxis. He should also be advised about condoms until viral suppression is sustained. Screening for partner violence, which he denies, comes before any notification plan. Laws on physician notification vary by state, so breaching confidentiality is not a first step.",
+   "objective": "After a new HIV diagnosis, address barriers to disclosure and offer voluntary, confidential health department partner services before considering any breach of confidentiality.",
+   "source": "CDC, Recommendations for Partner Services Programs for HIV Infection, Syphilis, Gonorrhea, and Chlamydial Infection, MMWR, 2008; AMA Code of Medical Ethics, Opinion 8.1"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Creatinine rise after starting dolutegravir",
+   "stem": "A 36-year-old woman comes to the office 4 weeks after starting dolutegravir plus tenofovir alafenamide-emtricitabine for newly diagnosed HIV infection. She feels well and takes no other medications or supplements. Temperature is 36.7 C (98.1 F), pulse is 70/min, respirations are 14/min and blood pressure is 116/72 mm Hg. Examination is normal. HIV RNA has fallen from 64,000 to 60 copies/mL. Serum creatinine is 1.0 mg/dL; it was 0.8 mg/dL before treatment. Blood urea nitrogen, potassium, bicarbonate, phosphorus and serum cystatin C are normal and unchanged. Urinalysis shows no protein, glucose, blood or casts.",
+   "leadIn": "Which of the following mechanisms best explains the change in serum creatinine?",
+   "choices": [
+    {
+     "text": "Decreased tubular secretion of creatinine",
+     "why": "Correct: dolutegravir inhibits the organic cation transporter OCT2, which raises serum creatinine without lowering true GFR."
+    },
+    {
+     "text": "Mitochondrial injury to proximal tubular cells",
+     "why": "This is the mechanism of tenofovir nephrotoxicity (mainly with tenofovir disoproxil), which causes glycosuria, phosphate wasting, proteinuria or acidosis."
+    },
+    {
+     "text": "Constriction of the afferent arteriole",
+     "why": "This would lower true GFR, so cystatin C and often urea nitrogen would rise; it is seen with NSAIDs or calcineurin inhibitors."
+    },
+    {
+     "text": "T-cell-mediated interstitial inflammation",
+     "why": "Interstitial nephritis would reduce true GFR and often causes pyuria, white cell casts or rash."
+    },
+    {
+     "text": "Crystal precipitation within the tubular lumen",
+     "why": "This occurs with drugs such as indinavir, atazanavir or intravenous acyclovir, with crystals, hematuria or pyuria."
+    },
+    {
+     "text": "Increased creatinine release from muscle",
+     "why": "Rhabdomyolysis would cause muscle symptoms and a urinalysis positive for blood without red cells."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Creatinine is eliminated by filtration and, to a smaller extent, by tubular secretion through OCT2 on the basolateral membrane of proximal tubular cells. Dolutegravir blocks OCT2, so serum creatinine rises slightly in the first weeks and then plateaus. The normal, unchanged cystatin C (a filtration marker that is not secreted) and the bland urinalysis show that true GFR has not changed. No regimen change is needed. Bictegravir (OCT2 and MATE1) and cobicistat (MATE1) raise creatinine by a similar route, as does trimethoprim.",
+   "objective": "Explain the early, small, stable creatinine rise with dolutegravir as inhibition of OCT2-mediated tubular secretion, not a fall in glomerular filtration.",
+   "source": "HHS Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV, 2026; dolutegravir (Tivicay) US prescribing information"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Reactive HIV screen with negative differentiation assay",
+   "stem": "A 27-year-old man comes to the office because of 6 days of fever, sore throat, fatigue and a rash on his trunk. He had condomless receptive anal intercourse with a new partner 3 weeks ago and has never taken HIV preexposure prophylaxis. Temperature is 38.4 C (101.1 F), pulse is 96/min, respirations are 16/min and blood pressure is 118/72 mm Hg. Examination shows shallow oral ulcers, tender cervical and axillary lymph nodes, and a maculopapular rash on the chest. A heterophile antibody test is negative. A laboratory-based HIV-1/2 antigen/antibody immunoassay is reactive. The HIV-1/HIV-2 antibody differentiation immunoassay is negative.",
+   "leadIn": "Which of the following is the most appropriate next test?",
+   "choices": [
+    {
+     "text": "Epstein-Barr virus antibody panel",
+     "why": "It might be used for heterophile-negative mononucleosis, but it does not explain the reactive HIV test."
+    },
+    {
+     "text": "CD4 T-lymphocyte count",
+     "why": "It stages established HIV infection but does not diagnose it; counts can fall in many acute illnesses."
+    },
+    {
+     "text": "Repeat antigen/antibody test in 3 months",
+     "why": "Waiting would miss acute infection, when viral load and transmission risk are high and treatment should begin."
+    },
+    {
+     "text": "Plasma HIV-1 RNA assay",
+     "why": "Correct: discordant results in a suspected acute infection are resolved with a nucleic acid test."
+    },
+    {
+     "text": "HIV-1 Western blot",
+     "why": "It detects antibody later than current assays, would probably be negative now, and is no longer part of the recommended algorithm."
+    },
+    {
+     "text": "HIV-2 proviral DNA assay",
+     "why": "HIV-2 testing is considered when HIV-1 RNA is negative and there is an epidemiologic link, such as West Africa."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Fever, pharyngitis, rash, mucosal ulcers and lymphadenopathy 3 weeks after a high-risk exposure suggest acute retroviral syndrome. The fourth-generation test detects p24 antigen before antibodies appear, so it can be reactive while the antibody-only differentiation assay is still negative. The CDC algorithm calls for an HIV-1 nucleic acid test next. A positive result establishes acute HIV-1 infection, and antiretroviral therapy should be started promptly after a sample for genotype is drawn. A negative result indicates that the initial screen was a false positive in most cases.",
+   "objective": "Order an HIV-1 RNA (nucleic acid) test when the antigen/antibody screen is reactive but the antibody differentiation assay is negative or indeterminate.",
+   "source": "CDC and Association of Public Health Laboratories, Laboratory Testing for the Diagnosis of HIV Infection: Updated Recommendations, 2014 (algorithm quick reference updated 2018)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Initial ART with hepatitis B coinfection",
+   "stem": "A 44-year-old woman comes to the clinic 1 week after HIV-1 infection was diagnosed. She has no symptoms, takes no medications and has never used HIV preexposure prophylaxis. Temperature is 36.9 C (98.4 F), pulse is 72/min, respirations are 14/min and blood pressure is 122/76 mm Hg. Examination is normal. CD4 count is 390/mm3 and HIV RNA is 48,000 copies/mL. Genotype shows no resistance mutations, and HLA-B*5701 is negative. Serum creatinine is 0.8 mg/dL and ALT is 71 U/L. Hepatitis B surface antigen is positive, hepatitis B core IgM is negative and HBV DNA is 310,000 IU/mL. Hepatitis C and hepatitis D antibodies are negative. A pregnancy test is negative, and she does not plan to become pregnant.",
+   "leadIn": "Which of the following is the most appropriate treatment?",
+   "choices": [
+    {
+     "text": "Dolutegravir, abacavir and lamivudine",
+     "why": "HLA-B*5701 is negative, but abacavir has no useful HBV activity, so lamivudine would be the only active HBV drug."
+    },
+    {
+     "text": "Long-acting intramuscular cabotegravir and rilpivirine",
+     "why": "This regimen has no HBV activity and is used mainly to replace oral therapy in virally suppressed people without HBV."
+    },
+    {
+     "text": "Darunavir-cobicistat and lamivudine",
+     "why": "A two-drug option for selected people who cannot take preferred regimens; it leaves lamivudine as the only HBV-active drug."
+    },
+    {
+     "text": "Entecavir alone, with HIV therapy deferred",
+     "why": "Entecavir has weak HIV activity and can select the M184V mutation when used without full antiretroviral therapy."
+    },
+    {
+     "text": "Bictegravir, tenofovir alafenamide and emtricitabine",
+     "why": "Correct: a recommended initial HIV regimen that contains two drugs active against HBV, including tenofovir."
+    },
+    {
+     "text": "Dolutegravir and lamivudine",
+     "why": "Recommended for many people with HIV, but only when chronic HBV infection is excluded; lamivudine alone against HBV selects for resistance."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Positive hepatitis B surface antigen with negative core IgM, raised ALT and HBV DNA of 310,000 IU/mL indicates chronic HBV infection along with HIV. All people with both infections should receive an HIV regimen that also fully treats HBV, which means tenofovir alafenamide or tenofovir disoproxil plus emtricitabine or lamivudine. Bictegravir-tenofovir alafenamide-emtricitabine meets both needs. She should be warned not to stop it abruptly, because HBV can flare when active drugs are withdrawn.",
+   "objective": "Treat HIV-HBV coinfection with an antiretroviral regimen that includes tenofovir plus emtricitabine or lamivudine, and avoid regimens with lamivudine as the only HBV-active drug.",
+   "source": "HHS Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV, 2026 (What to Start; Hepatitis B Virus/HIV Coinfection)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Suspected bacterial meningitis with a focal deficit",
+   "stem": "A 4-year-old girl is brought to the emergency department because of 1 day of fever, vomiting and headache. For the past 2 hours she has been difficult to wake. She was previously healthy and has no drug allergies; her parents declined several routine vaccines. Temperature is 39.7 C (103.5 F), pulse is 148/min, respirations are 28/min, blood pressure is 98/60 mm Hg and SpO2 is 98% on room air. She opens her eyes to voice and moans. The neck is stiff, and she moves her left arm and leg less than the right. There is no rash. Capillary refill is 2 seconds. Intravenous access is obtained and blood is drawn for culture, complete blood count, electrolytes and glucose. Bedside glucose is 94 mg/dL. Head CT can be done in about 45 minutes.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Lumbar puncture now, then vancomycin and ceftriaxone",
+     "why": "This would be the right order in a child without focal deficits or other signs of raised intracranial pressure."
+    },
+    {
+     "text": "Intravenous acyclovir alone, then electroencephalography",
+     "why": "Herpes encephalitis may be considered, but acyclovir alone leaves likely bacterial meningitis untreated."
+    },
+    {
+     "text": "Vancomycin and ceftriaxone now, then head CT",
+     "why": "Correct: a focal deficit and depressed consciousness require imaging before lumbar puncture, but antibiotics must not wait for it."
+    },
+    {
+     "text": "Head CT now, then lumbar puncture and antibiotics",
+     "why": "The imaging is needed, but holding antibiotics until after CT and lumbar puncture causes a harmful delay."
+    },
+    {
+     "text": "Ceftriaxone for the child after CSF Gram stain results",
+     "why": "Cerebrospinal fluid cannot be safely obtained yet, and treatment should not depend on Gram stain results."
+    },
+    {
+     "text": "Brain MRI with contrast, then treatment based on findings",
+     "why": "MRI is useful for suspected abscess or venous thrombosis later, but it is slow and would delay treatment."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Fever, neck stiffness and altered consciousness suggest bacterial meningitis. Left-sided weakness is a focal deficit, so head CT should come before lumbar puncture because of the risk of herniation. IDSA guidance is to draw blood cultures and then start empiric antimicrobial therapy immediately, before CT, when lumbar puncture must be delayed. Vancomycin plus ceftriaxone covers Streptococcus pneumoniae (including resistant strains) and Neisseria meningitidis; ceftriaxone also covers Haemophilus influenzae type b. Dexamethasone, if used, is given before or with the first antibiotic dose, mainly for suspected H. influenzae type b disease, which matters in an undervaccinated child.",
+   "objective": "In suspected bacterial meningitis with a focal deficit or depressed consciousness, draw blood cultures and give empiric antibiotics before head CT and lumbar puncture.",
+   "source": "IDSA, Practice Guidelines for the Management of Bacterial Meningitis, 2004"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "New conduction delay in infective endocarditis",
+   "stem": "A 52-year-old man is in the hospital on day 6 of intravenous cefazolin for methicillin-susceptible Staphylococcus aureus endocarditis of the native aortic valve. Transthoracic echocardiography on admission showed an 8-mm vegetation with mild aortic regurgitation. Fever resolved on day 3 but returned last night. He has no chest pain, dyspnea or rash. Temperature is 38.7 C (101.7 F), pulse is 88/min, respirations are 18/min, blood pressure is 124/66 mm Hg and SpO2 is 97% on room air. A soft diastolic murmur is unchanged, and the lungs are clear. The intravenous catheter site is clean. The PR interval is 260 ms; it was 160 ms on admission. There are no ST-segment changes. Serum potassium is 4.2 mEq/L, and troponin and eosinophil count are normal. He takes no drugs that slow AV conduction.",
+   "leadIn": "Which of the following is the most likely cause of these new findings?",
+   "choices": [
+    {
+     "text": "Acute pericarditis",
+     "why": "It causes pleuritic chest pain, a rub and diffuse ST elevation with PR depression, not PR prolongation."
+    },
+    {
+     "text": "Perivalvular abscess",
+     "why": "Correct: infection has spread from the aortic annulus to the nearby conduction tissue."
+    },
+    {
+     "text": "Viral myocarditis",
+     "why": "It can cause conduction delay, but a raised troponin is expected, and it is far less likely during active aortic valve infection."
+    },
+    {
+     "text": "Septic coronary embolism",
+     "why": "This would usually cause chest pain, ST-segment changes and a raised troponin."
+    },
+    {
+     "text": "Cefazolin drug fever",
+     "why": "Drug fever is possible in the second week of a beta-lactam, but it would not prolong the PR interval."
+    },
+    {
+     "text": "Septic pulmonary emboli",
+     "why": "These follow right-sided endocarditis and cause cough, pleuritic pain or nodular infiltrates."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Recurrent fever during appropriate therapy plus a new first-degree AV block (PR 160 to 260 ms) in aortic valve endocarditis points to perivalvular extension. The aortic annulus lies next to the AV node and proximal bundle of His. S. aureus and aortic valve involvement both raise the risk. Transesophageal echocardiography should be done promptly because transthoracic imaging often misses an abscess. An annular or aortic abscess or heart block due to infection is an indication for early surgery, and he needs telemetry because complete heart block can follow.",
+   "objective": "Suspect perivalvular abscess when a new AV conduction delay or persistent or recurrent fever develops during treatment of aortic valve endocarditis.",
+   "source": "AHA Scientific Statement, Infective Endocarditis in Adults, 2015; ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease, 2020"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Adult immunizations at age 55",
+   "stem": "A 55-year-old woman comes to the office in October for a health maintenance visit. She feels well and takes no medications. She has no chronic medical conditions, does not smoke, and works as an accountant. She had shingles on the left chest 3 years ago, which resolved without complications. Immunization records show a complete hepatitis B series, two doses of MMR vaccine and a Tdap dose 4 years ago. She received this season's influenza and COVID-19 vaccines last week at a pharmacy. She has never received a pneumococcal, zoster or respiratory syncytial virus (RSV) vaccine. Temperature is 36.8 C (98.2 F), pulse is 68/min, respirations are 14/min and blood pressure is 118/74 mm Hg. Examination is normal.",
+   "leadIn": "Which of the following is the most appropriate set of vaccines to recommend today?",
+   "choices": [
+    {
+     "text": "PCV20 alone",
+     "why": "This omits zoster vaccine, which is recommended from age 50 even after an episode of shingles."
+    },
+    {
+     "text": "RSV and recombinant zoster vaccines",
+     "why": "RSV vaccination at ages 50 to 74 is for people at increased risk of severe disease, and this choice omits pneumococcal vaccine."
+    },
+    {
+     "text": "Recombinant zoster vaccine alone",
+     "why": "This reflects the older age threshold of 65 years for pneumococcal vaccination; it is now 50 years."
+    },
+    {
+     "text": "PPSV23 and recombinant zoster vaccine",
+     "why": "PPSV23 is used only to complete the series after PCV15; it is not given alone as the first pneumococcal vaccine."
+    },
+    {
+     "text": "Td booster and PCV20",
+     "why": "A tetanus booster is due every 10 years, and her Tdap was 4 years ago; zoster vaccine is also missing."
+    },
+    {
+     "text": "PCV20 and recombinant zoster vaccine",
+     "why": "Correct: both are routinely recommended from age 50, and a past episode of shingles does not remove the need for zoster vaccination."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Adults aged 50 or older who have never had a pneumococcal conjugate vaccine should receive one dose of PCV15, PCV20 or PCV21 (PCV15 is followed by PPSV23). Recombinant zoster vaccine is recommended at age 50 or older as two doses 2 to 6 months apart, regardless of previous herpes zoster, once the acute episode has resolved. She is healthy and 55, so she does not meet the risk-based indication for RSV vaccine. Her Tdap 4 years ago is current. The two vaccines can be given at the same visit at different sites.",
+   "objective": "At age 50 or older, recommend a pneumococcal conjugate vaccine and the two-dose recombinant zoster series, even after a previous episode of shingles.",
+   "source": "CDC, Adult Immunization Schedule Notes, 2025; AAFP, Adult Immunization Schedule, 2026"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Sepsis with an obstructing ureteral stone",
+   "stem": "A 47-year-old woman is in the emergency department because of 2 days of left flank pain and 12 hours of shaking chills. On arrival, temperature was 39.5 C (103.1 F), pulse 128/min, respirations 24/min and blood pressure 84/48 mm Hg. Urinalysis showed pyuria and nitrites, and serum lactate was 4.1 mmol/L. Blood and urine cultures were drawn, and intravenous cefepime and balanced crystalloid were started within 30 minutes. Noncontrast CT shows an 8-mm stone in the proximal left ureter with moderate hydronephrosis and perinephric stranding. Pulse is now 112/min and blood pressure is 102/60 mm Hg. Serum creatinine is 1.6 mg/dL; platelets and coagulation studies are normal. Pregnancy test is negative.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Percutaneous nephrolithotomy during this admission",
+     "why": "This is elective treatment for large kidney stones, done only after infection has been controlled."
+    },
+    {
+     "text": "Tamsulosin and fluids to promote passage of the stone",
+     "why": "Medical expulsive therapy is for distal stones of 10 mm or less in stable patients without infection."
+    },
+    {
+     "text": "Shock wave lithotripsy within the next 24 hours",
+     "why": "It is contraindicated with untreated infection and obstruction and does not drain the kidney promptly."
+    },
+    {
+     "text": "Urgent ureteral stent or percutaneous nephrostomy",
+     "why": "Correct: an infected, obstructed kidney needs immediate decompression; the stone itself is treated later."
+    },
+    {
+     "text": "Continued antibiotics with repeat CT in 48 hours",
+     "why": "Antibiotics penetrate an obstructed kidney poorly, so waiting without drainage raises the risk of death."
+    },
+    {
+     "text": "Urgent ureteroscopy with laser lithotripsy of the stone",
+     "why": "Definitive stone removal during active infection can worsen sepsis; it is delayed until the infection has been treated."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "She has sepsis (fever, hypotension, lactate 4.1 mmol/L) from urinary infection above an obstructing ureteral stone (8-mm stone with hydronephrosis). Antibiotics and fluids have been started and her blood pressure has improved, but the source has not been controlled. The obstructed collecting system must be drained urgently with a retrograde ureteral stent or a percutaneous nephrostomy; either is acceptable, depending on local expertise and patient factors. Definitive stone treatment waits until the infection has resolved.",
+   "objective": "In sepsis from an obstructing ureteral stone, drain the collecting system urgently with a stent or nephrostomy and delay definitive stone treatment until the infection is treated.",
+   "source": "AUA/Endourological Society Guideline, Surgical Management of Stones, 2016; Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock, 2026"
+  }
+ ],
+ "article": {
+  "title": "A New HIV Diagnosis: The First Visit and the First Three Months",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Most people with a new HIV diagnosis feel well and are found by screening. USPSTF recommends screening everyone aged 15 to 65 at least once, people outside that range who are at increased risk, and all pregnant women.\n\nThink of HIV in three clinical settings:\n\n- **Acute infection**, usually 2 to 4 weeks after exposure: fever, sore throat, rash, mucosal ulcers, lymphadenopathy and sometimes aseptic meningitis. It resembles mononucleosis with a negative heterophile test.\n- **Chronic infection** with clues: shingles in a young adult, oral thrush, recurrent bacterial pneumonia, severe seborrheic dermatitis, unexplained thrombocytopenia or weight loss, or any other sexually transmitted infection.\n- **Advanced disease**: subacute dyspnea with hypoxemia (*Pneumocystis* pneumonia), headache with a low CD4 count (cryptococcal meningitis), or ring-enhancing brain lesions (toxoplasmosis)."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Screen** with a laboratory HIV-1/2 antigen/antibody immunoassay.\n2. **If reactive**, run an HIV-1/HIV-2 antibody differentiation assay. If that is positive, HIV is confirmed.\n3. **If the differentiation assay is negative or indeterminate**, order HIV-1 RNA. A positive RNA result means acute infection. Order RNA from the start if you suspect a very recent exposure.\n4. **Stage and plan treatment**: CD4 count, HIV RNA and genotype (reverse transcriptase and protease). Add integrase genotyping if the person has taken long-acting cabotegravir for prevention. Order HLA-B*5701 only if abacavir is being considered.\n5. **Look for coinfections**: hepatitis B surface antigen, surface antibody and core antibody; hepatitis C antibody; hepatitis A immunity; syphilis serology; gonorrhea and chlamydia at every exposed site; a TB blood test or skin test (5 mm or more is positive); and toxoplasma IgG.\n6. **Check baseline safety**: CBC, creatinine, liver tests, glucose, lipids, urinalysis and a pregnancy test when relevant.\n7. **If CD4 is 200 or lower**, add a serum cryptococcal antigen, and ask about headache, vision change, cough, fever and weight loss before starting treatment."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Treat everyone, whatever the CD4 count, and start as soon as possible.** Same-day treatment is reasonable once samples are drawn. Do not wait for the genotype when using a tenofovir-containing integrase inhibitor regimen.\n\nRecommended initial regimens for most people who have never used cabotegravir for prevention (HHS, September 2026):\n\n- Bictegravir-tenofovir alafenamide-emtricitabine\n- Dolutegravir plus tenofovir (either form) plus emtricitabine or lamivudine\n- Dolutegravir-lamivudine, only when chronic hepatitis B and lamivudine resistance have been excluded\n\nThe 2026 update removed the older viral load ceiling of 500,000 copies/mL for dolutegravir-lamivudine. Hepatitis B results still have to come first.\n\n**When to delay:** with cryptococcal meningitis, antiretroviral therapy (ART) is generally deferred for 4 to 6 weeks after antifungal therapy begins. With *Pneumocystis* pneumonia, do the opposite and start within 2 weeks.\n\n**Prophylaxis by CD4 count:**\n\n- Below 200: trimethoprim-sulfamethoxazole for *Pneumocystis*. Stop once the count has been 200 or higher for at least 3 months on ART.\n- Below 100 with positive toxoplasma IgG: double-strength trimethoprim-sulfamethoxazole daily covers both infections.\n- Below 50: no *Mycobacterium avium* prophylaxis if ART is started immediately.\n\n**Follow-up:** repeat HIV RNA about 4 to 8 weeks after starting, then regularly until it is suppressed. If it is not falling as expected, ask about adherence and about antacids, calcium or iron, which bind integrase inhibitors. Then repeat resistance testing.\n\n**Prevention:** give inactivated vaccines (pneumococcal, hepatitis A and B, meningococcal ACWY, influenza, recombinant zoster). Avoid live vaccines when CD4 is below 200. For people aged 40 to 75, discuss a statin: HHS guidance recommends at least moderate intensity when 10-year cardiovascular risk is 5% or higher. **People who keep an undetectable viral load do not transmit HIV through sex.**"
+   },
+   {
+    "heading": "Special populations and the epidemiology link",
+    "markdown": "- **Hepatitis B coinfection:** the regimen must contain tenofovir plus emtricitabine or lamivudine. Stopping it can cause a severe hepatitis flare.\n- **Pregnancy:** start at once. Dolutegravir with two nucleoside drugs is a preferred choice; avoid cobicistat-boosted regimens because drug levels fall.\n- **Latent TB:** exclude active disease, then treat. Check interactions first: rifampin should not be combined with bictegravir.\n\n**Epidemiology in practice.** New diagnoses are reportable, and partner services help to find clusters. Suppose 12 of 60 people who shared syringes have HIV, compared with 3 of 90 people in the same network who did not. The attack rates are 20% and 3.3%, so the **relative risk is 6**. The odds ratio is (12 x 87) / (48 x 3) = 7.25. It is larger than the relative risk because the outcome is not rare among the exposed. A case-control study can give only the odds ratio."
+   }
+  ],
+  "traps": [
+   "A reactive antigen/antibody screen with a negative differentiation assay is possible acute HIV: order HIV-1 RNA, not a Western blot.",
+   "Dolutegravir-lamivudine before hepatitis B results are known is wrong, even when the patient wants to start today.",
+   "A CD4 count of 600 is not a reason to delay ART.",
+   "A small, stable creatinine rise after starting dolutegravir or bictegravir is reduced tubular secretion, not kidney injury.",
+   "Azithromycin for Mycobacterium avium is no longer routine when ART starts immediately, even with a CD4 count below 50.",
+   "Headache with a low CD4 count needs evaluation for cryptococcal meningitis before ART, because early ART can worsen outcomes.",
+   "New or worsening symptoms weeks after starting ART with a falling viral load suggest immune reconstitution: treat the infection and usually continue ART."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Finding",
+    "Action",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Reactive screen, negative differentiation",
+     "HIV-1 RNA",
+     "Detects acute infection"
+    ],
+    [
+     "HBsAg positive",
+     "Tenofovir + emtricitabine or lamivudine in the regimen",
+     "Treats both viruses"
+    ],
+    [
+     "CD4 below 200",
+     "Trimethoprim-sulfamethoxazole",
+     "Prevents Pneumocystis pneumonia"
+    ],
+    [
+     "CD4 200 or lower",
+     "Serum cryptococcal antigen",
+     "Finds early cryptococcal disease"
+    ],
+    [
+     "Prior long-acting cabotegravir",
+     "Integrase genotype; boosted darunavir if ART cannot wait",
+     "Possible integrase resistance"
+    ],
+    [
+     "Cryptococcal meningitis",
+     "Delay ART 4 to 6 weeks",
+     "Avoids dangerous immune reconstitution"
+    ],
+    [
+     "TB test positive, no active TB",
+     "Treat latent TB; check interactions",
+     "High risk of reactivation"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 30-year-old man with newly diagnosed HIV wants to start treatment today. CD4 and hepatitis B results are pending, and he has never used preexposure prophylaxis. Which regimen is suitable?",
+    "a": "Bictegravir-tenofovir alafenamide-emtricitabine (or dolutegravir plus tenofovir and emtricitabine), because it can be started before the genotype and also covers hepatitis B if it is present."
+   },
+   {
+    "q": "A woman with a CD4 count of 35 starts ART on the day of diagnosis. She has no symptoms, and her toxoplasma IgG is positive. Which prophylaxis does she need?",
+    "a": "Trimethoprim-sulfamethoxazole, one double-strength tablet daily, because it covers Pneumocystis and toxoplasma; M. avium prophylaxis is not needed with immediate ART."
+   },
+   {
+    "q": "A patient has a CD4 count of 40, a positive serum cryptococcal antigen and a headache. What comes before ART?",
+    "a": "Lumbar puncture with opening pressure and CSF antigen and culture, because cryptococcal meningitis requires antifungal therapy first and ART is generally deferred 4 to 6 weeks."
+   }
+  ],
+  "guidelines": [
+   "HHS Panel on Antiretroviral Guidelines for Adults and Adolescents: Guidelines for the Use of Antiretroviral Agents in Adults and Adolescents With HIV, 2026",
+   "NIH/CDC/HIVMA-IDSA: Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV, updated 2026",
+   "USPSTF: Screening for HIV Infection, 2019",
+   "CDC/APHL: Laboratory Testing for the Diagnosis of HIV Infection, 2014 (quick reference updated 2018)",
+   "HHS: Recommendations for the Use of Antiretroviral Drugs During Pregnancy (Perinatal HIV Clinical Guidelines)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Shortness of breath in a 38-year-old man",
+  "patient": {
+   "age": 38,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "14:10",
+  "chiefComplaint": "Worsening shortness of breath for 3 weeks",
+  "history": "A 38-year-old man comes to the emergency department because of 3 weeks of slowly worsening shortness of breath, dry cough and low-grade fevers. He first noticed it climbing stairs; now he is breathless crossing a room. An urgent care clinic gave him amoxicillin 10 days ago without benefit. He has lost about 7 kg (15 lb) over 4 months and has had a sore mouth for a month. He had shingles last year. He denies hemoptysis, chest pain, leg swelling, headache, vision change or confusion. Past history: none other. Medications: none. Allergies: none known. Social: works as a line cook, lives with a roommate, has had male and female partners with inconsistent condom use, and has never been tested for HIV or taken preexposure prophylaxis. He does not smoke, drinks two beers a week and does not inject drugs. No travel, incarceration or known tuberculosis exposure. Family history: mother with hypertension.",
+  "exam": {
+   "General": "Thin man, tachypneic, speaking in short sentences.",
+   "HEENT": "White plaques on the soft palate and buccal mucosa that scrape off. Normal optic fundi.",
+   "Neck": "Supple. Small, mobile, nontender posterior cervical lymph nodes.",
+   "Chest/Lungs": "Faint bilateral fine crackles at the end of inspiration; no wheezes or dullness.",
+   "Cardiac": "Regular tachycardia. Normal S1 and S2, no murmur, rub or gallop.",
+   "Abdomen": "Soft, nontender. No hepatosplenomegaly.",
+   "Extremities": "No edema, calf tenderness or clubbing.",
+   "Neuro": "Alert and oriented. Cranial nerves, strength and gait normal.",
+   "Skin": "Healed dermatomal scars on the right chest. Greasy scale on the eyebrows and nasolabial folds. No needle marks.",
+   "Genitourinary/Pelvic": "Normal external genitalia, no ulcers or discharge.",
+   "Rectal": "Normal tone, brown stool, guaiac negative.",
+   "Psychiatric": "Worried but cooperative; denies suicidal thoughts."
+  },
+  "trueDiagnosis": "Moderate-to-severe Pneumocystis jirovecii pneumonia as the first presentation of advanced HIV infection",
+  "states": {
+   "baseline": {
+    "label": "Hypoxemic, stable pressure",
+    "status": "He is breathing fast and gets winded just moving up the bed. His saturation is in the high 80s on room air.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 112,
+     "sbp": 118,
+     "dbp": 72,
+     "rr": 28,
+     "temp": 38.4,
+     "spo2": 87
+    }
+   },
+   "supported": {
+    "label": "Comfortable on oxygen",
+    "status": "He says his breathing is easier with the oxygen, but he still gets short of breath when he talks or moves.",
+    "terminal": false,
+    "exam": {
+     "General": "Thin man, mildly tachypneic on supplemental oxygen, speaking in short sentences."
+    },
+    "vitals": {
+     "hr": 98,
+     "sbp": 118,
+     "dbp": 72,
+     "rr": 24,
+     "temp": 38.2,
+     "spo2": 94
+    }
+   },
+   "worse": {
+    "label": "Worsening hypoxemia",
+    "status": "He is working harder to breathe and his saturation keeps dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Anxious, using accessory muscles, speaking in single words.",
+     "Chest/Lungs": "Diffuse fine crackles with poor air movement; accessory muscle use."
+    },
+    "vitals": {
+     "hr": 124,
+     "sbp": 110,
+     "dbp": 66,
+     "rr": 34,
+     "temp": 38.8,
+     "spo2": 83
+    }
+   },
+   "critical": {
+    "label": "Respiratory failure",
+    "status": "He is exhausted and drowsy, and his saturation is in the 70s.",
+    "terminal": false,
+    "exam": {
+     "General": "Drowsy, exhausted, cyanotic lips.",
+     "Neuro": "Drowsy, follows simple commands only after repeated prompting."
+    },
+    "vitals": {
+     "hr": 136,
+     "sbp": 88,
+     "dbp": 52,
+     "rr": 40,
+     "temp": 39,
+     "spo2": 74
+    }
+   },
+   "improved": {
+    "label": "Improving on treatment",
+    "status": "He walked to the bathroom without stopping and his fever is gone. He wants to know when he can go home.",
+    "terminal": false,
+    "exam": {
+     "General": "Comfortable, speaking in full sentences.",
+     "Chest/Lungs": "Clear to auscultation; no accessory muscle use."
+    },
+    "vitals": {
+     "hr": 82,
+     "sbp": 120,
+     "dbp": 74,
+     "rr": 18,
+     "temp": 37,
+     "spo2": 95
+    }
+   },
+   "arrest": {
+    "label": "Respiratory arrest",
+    "status": "He has stopped breathing and has no pulse. A code has been called.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 60,
+    "unless": [
+     "oxygen",
+     "intubation"
+    ],
+    "toState": "worse",
+    "message": "Nurse: His saturation is 83% on room air and he is using his neck muscles to breathe."
+   },
+   {
+    "atMin": 240,
+    "unless": [
+     "oxygen",
+     "intubation"
+    ],
+    "toState": "critical",
+    "message": "Nurse: His saturation is in the 70s and he is getting drowsy. He still has no oxygen ordered."
+   },
+   {
+    "atMin": 480,
+    "unless": [
+     "oxygen",
+     "intubation"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: He stopped breathing and I can't feel a pulse. We are starting CPR."
+   },
+   {
+    "atMin": 900,
+    "unless": [
+     "tmp_smx",
+     "pentamidine_iv"
+    ],
+    "toState": "worse",
+    "message": "Nurse: He needs more oxygen than before and is breathing in the 30s. He is still febrile."
+   },
+   {
+    "atMin": 1800,
+    "unless": [
+     "tmp_smx",
+     "pentamidine_iv"
+    ],
+    "toState": "critical",
+    "message": "Nurse: He is exhausted and his saturation is in the 70s even on high-flow oxygen."
+   },
+   {
+    "atMin": 2880,
+    "unless": [
+     "tmp_smx",
+     "pentamidine_iv"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: He has no pulse. We are starting CPR."
+   },
+   {
+    "atMin": 2940,
+    "unless": [
+     "prednisone",
+     "methylpred"
+    ],
+    "toState": "worse",
+    "message": "Nurse: Since we started treatment he actually needs more oxygen, and he looks more short of breath than yesterday."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "oxygen"
+    ],
+    "delayMin": 5,
+    "toState": "supported",
+    "message": "Nurse: He is on oxygen and his saturation is 94%. He says it is easier to breathe."
+   },
+   {
+    "after": [
+     "tmp_smx",
+     "prednisone"
+    ],
+    "delayMin": 4320,
+    "toState": "improved",
+    "message": "Nurse: He has been afebrile since yesterday, he is on room air at 95%, and he walked the hallway."
+   },
+   {
+    "after": [
+     "tmp_smx",
+     "methylpred"
+    ],
+    "delayMin": 4320,
+    "toState": "improved",
+    "message": "Nurse: He has been afebrile since yesterday, he is on room air at 95%, and he walked the hallway."
+   },
+   {
+    "after": [
+     "tmp_smx"
+    ],
+    "delayMin": 8640,
+    "toState": "improved",
+    "message": "Nurse: It took several days, but his fever is gone and he is finally off oxygen."
+   }
+  ],
+  "orders": [
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "SpO2 87% on room air at rest; falls to 80% after walking 10 meters.",
+    "stateResults": {
+     "supported": "SpO2 94% on oxygen at rest.",
+     "worse": "SpO2 83%.",
+     "critical": "SpO2 74%.",
+     "improved": "SpO2 95% on room air; 93% after walking."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 2,
+    "result": "Oxygen started by nasal cannula and titrated to a saturation of 92% or higher.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Peripheral intravenous access established.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "On room air: pH 7.48, PaCO2 30 mm Hg, PaO2 56 mm Hg, HCO3 22 mEq/L. Calculated A-a gradient about 56 mm Hg.",
+    "stateResults": {
+     "supported": "On supplemental oxygen: pH 7.46, PaCO2 32 mm Hg, PaO2 74 mm Hg, HCO3 22 mEq/L. Room-air PaO2 before oxygen was 56 mm Hg, with an A-a gradient of about 56 mm Hg.",
+     "critical": "pH 7.27, PaCO2 54 mm Hg, PaO2 42 mm Hg, HCO3 24 mEq/L."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Bilateral symmetric perihilar interstitial opacities. No lobar consolidation, cavity, effusion, pneumothorax or enlarged hilar nodes.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "WBC 4,100/mm3 with absolute lymphocytes 600/mm3; hemoglobin 11.6 g/dL; MCV 88 fL; platelets 168,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 135, K 4.0, Cl 102, HCO3 22 mEq/L; BUN 14, creatinine 0.9 mg/dL; glucose 96 mg/dL; AST 34, ALT 30 U/L; alkaline phosphatase 82 U/L; bilirubin 0.6 mg/dL; albumin 3.1 g/dL.",
+    "class": "appropriate",
+    "why": "",
+    "stateResults": {
+     "improved": "Na 136, K 4.8, Cl 104, HCO3 21 mEq/L; BUN 15, creatinine 1.1 mg/dL; glucose 118 mg/dL. The potassium has risen slightly on trimethoprim. AST 30, ALT 28 U/L."
+    }
+   },
+   {
+    "key": "ldh",
+    "name": "Lactate dehydrogenase",
+    "aliases": [
+     "ldh",
+     "lactate dehydrogenase"
+    ],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "LDH 468 U/L (reference 140-280 U/L).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lactate 1.6 mmol/L.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Two sets: no growth at 48 hours.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "resp_pcr",
+    "name": "Respiratory viral PCR (influenza/SARS-CoV-2)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 90,
+    "result": "Influenza A and B, SARS-CoV-2 and RSV not detected.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hiv",
+    "name": "HIV-1/2 antigen/antibody test",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "HIV-1/2 antigen/antibody immunoassay reactive. HIV-1/HIV-2 antibody differentiation assay: HIV-1 positive.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cd4",
+    "name": "CD4 T-lymphocyte count",
+    "aliases": [
+     "cd4",
+     "cd4 count",
+     "t cell count",
+     "lymphocyte subsets"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "CD4 count 62/mm3 (9%).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hiv_rna",
+    "name": "HIV-1 RNA (viral load)",
+    "aliases": [
+     "viral load",
+     "hiv rna",
+     "hiv pcr",
+     "hiv viral load"
+    ],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "HIV-1 RNA 410,000 copies/mL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hiv_genotype",
+    "name": "HIV genotype resistance test",
+    "aliases": [
+     "genotype",
+     "hiv resistance",
+     "hiv genotype",
+     "resistance testing"
+    ],
+    "category": "lab",
+    "delayMin": 10080,
+    "result": "HIV-1 genotype: no reverse transcriptase, protease or integrase resistance mutations.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pjp_pcr",
+    "name": "Induced sputum for Pneumocystis (PCR/DFA stain)",
+    "aliases": [
+     "induced sputum",
+     "pcp stain",
+     "pjp pcr",
+     "pneumocystis pcr",
+     "pneumocystis stain",
+     "sputum pcp",
+     "silver stain"
+    ],
+    "category": "lab",
+    "delayMin": 480,
+    "result": "Induced sputum: Pneumocystis jirovecii detected by PCR; cysts seen on direct fluorescent antibody stain.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bronchoscopy",
+    "name": "Bronchoscopy with bronchoalveolar lavage",
+    "aliases": [
+     "bronchoscopy",
+     "bal",
+     "bronch",
+     "bronchoalveolar lavage"
+    ],
+    "category": "procedure",
+    "delayMin": 720,
+    "result": "Airways normal. Lavage fluid: Pneumocystis cysts on direct fluorescent antibody stain; bacterial and mycobacterial stains negative.",
+    "class": "neutral",
+    "why": "Useful when induced sputum is negative or not available."
+   },
+   {
+    "key": "afb_sputum",
+    "name": "Sputum AFB smears and TB PCR",
+    "aliases": [
+     "afb",
+     "afb smear",
+     "tb pcr",
+     "sputum afb",
+     "acid fast",
+     "genexpert"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Acid-fast smears negative on serial specimens; Mycobacterium tuberculosis PCR not detected. Cultures pending.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "airborne_isolation",
+    "name": "Airborne isolation",
+    "aliases": [
+     "isolation",
+     "airborne precautions",
+     "respiratory isolation",
+     "negative pressure room"
+    ],
+    "category": "nursing",
+    "delayMin": 10,
+    "result": "Patient moved to a negative-pressure room with airborne precautions.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "igra",
+    "name": "Interferon-gamma release assay (TB blood test)",
+    "aliases": [
+     "igra",
+     "quantiferon",
+     "tb blood test",
+     "ppd",
+     "tst",
+     "t-spot"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Interferon-gamma release assay: negative. Repeat after the CD4 count rises to 200/mm3 or higher.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hep_panel",
+    "name": "Hepatitis panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "HBsAg negative, anti-HBs negative, anti-HBc negative; anti-HCV negative; hepatitis A IgG negative.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "rpr",
+    "name": "Syphilis serology",
+    "aliases": [
+     "rpr",
+     "vdrl",
+     "syphilis",
+     "treponemal antibody"
+    ],
+    "category": "lab",
+    "delayMin": 480,
+    "result": "Treponemal antibody nonreactive.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "gc_ct",
+    "name": "Gonorrhea/chlamydia NAAT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Gonorrhea and chlamydia nucleic acid tests of urine, throat and rectum: not detected.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "toxo_igg",
+    "name": "Toxoplasma IgG",
+    "aliases": [
+     "toxo",
+     "toxoplasma",
+     "toxoplasma igg"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Toxoplasma gondii IgG positive.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "crag",
+    "name": "Serum cryptococcal antigen",
+    "aliases": [
+     "crag",
+     "cryptococcal antigen",
+     "cryptococcus antigen"
+    ],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Serum cryptococcal antigen negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "No pulmonary embolism. Diffuse bilateral ground-glass opacities.",
+    "class": "unnecessary",
+    "why": "Subacute symptoms with fever and diffuse interstitial opacities already explain the hypoxemia; a CT angiogram adds contrast exposure without changing treatment."
+   },
+   {
+    "key": "lung_biopsy",
+    "name": "Surgical lung biopsy",
+    "aliases": [
+     "lung biopsy",
+     "open lung biopsy",
+     "vats biopsy"
+    ],
+    "category": "procedure",
+    "delayMin": 2880,
+    "result": "Alveoli filled with foamy eosinophilic exudate; Pneumocystis cysts on silver stain.",
+    "class": "unnecessary",
+    "why": "Induced sputum or lavage makes the diagnosis without the risk of pneumothorax."
+   },
+   {
+    "key": "tmp_smx",
+    "name": "Trimethoprim-sulfamethoxazole (treatment dose)",
+    "aliases": [
+     "tmp-smx",
+     "tmp smx",
+     "bactrim",
+     "septra",
+     "cotrimoxazole",
+     "trimethoprim sulfamethoxazole",
+     "trimethoprim"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Trimethoprim-sulfamethoxazole started at treatment dose (15-20 mg/kg/day of the trimethoprim component in divided doses, intravenous at first) for a planned 21 days.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "prednisone",
+    "name": "Prednisone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Prednisone 40 mg by mouth twice daily started; planned taper over 21 days.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "methylpred",
+    "name": "Methylprednisolone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Intravenous methylprednisolone started at 80% of the prednisone dose.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ceftriaxone 1 g IV given.",
+    "class": "appropriate",
+    "why": "Reasonable empiric cover for bacterial pneumonia until test results return."
+   },
+   {
+    "key": "azithromycin",
+    "name": "Azithromycin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Azithromycin 500 mg given.",
+    "class": "appropriate",
+    "why": "Reasonable empiric cover for atypical pneumonia until test results return."
+   },
+   {
+    "key": "pentamidine_iv",
+    "name": "Pentamidine, intravenous",
+    "aliases": [
+     "pentamidine"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Intravenous pentamidine infused. Blood pressure and glucose are being monitored.",
+    "class": "neutral",
+    "why": "A second-line drug with more toxicity; trimethoprim-sulfamethoxazole is first choice when it can be tolerated."
+   },
+   {
+    "key": "art",
+    "name": "Antiretroviral therapy (integrase inhibitor + 2 NRTIs)",
+    "aliases": [
+     "art",
+     "haart",
+     "antiretroviral",
+     "antiretrovirals",
+     "biktarvy",
+     "bictegravir",
+     "dolutegravir",
+     "hiv treatment",
+     "hiv medication"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Bictegravir-tenofovir alafenamide-emtricitabine started by mouth once daily.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "mac_prophylaxis",
+    "name": "Azithromycin weekly (MAC prophylaxis)",
+    "aliases": [
+     "mac prophylaxis",
+     "azithromycin weekly"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Azithromycin 1,200 mg weekly started.",
+    "class": "unnecessary",
+    "why": "Primary M. avium prophylaxis is for CD4 below 50/mm3 without effective ART; his count is 62/mm3 and he is starting ART."
+   },
+   {
+    "key": "mmr_vaccine",
+    "name": "MMR vaccine (live)",
+    "aliases": [
+     "mmr",
+     "measles vaccine"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "MMR vaccine given.",
+    "class": "harmful",
+    "why": "Live vaccines are contraindicated when the CD4 count is below 200/mm3."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "He becomes sleepy and his respiratory effort falls.",
+    "class": "harmful",
+    "why": "His restlessness is due to hypoxemia; sedation can precipitate respiratory failure."
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Endotracheal tube placed and position confirmed. Ventilated with a low tidal volume strategy.",
+    "class": "neutral",
+    "why": "Reserved for respiratory failure despite oxygen."
+   },
+   {
+    "key": "pneumo_vax",
+    "name": "Pneumococcal vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Pneumococcal conjugate vaccine (PCV20) given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Inactivated influenza vaccine given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_id",
+    "name": "Infectious disease consult",
+    "aliases": [
+     "infectious disease",
+     "id consult",
+     "hiv specialist"
+    ],
+    "category": "consult",
+    "delayMin": 240,
+    "result": "Infectious disease: agree with trimethoprim-sulfamethoxazole for 21 days, then daily prophylaxis. Start antiretroviral therapy within 2 weeks. Clinic visit arranged.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_safe_sex",
+    "name": "Counsel: safe sex",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed condoms, preexposure prophylaxis for partners, and that a sustained undetectable viral load prevents sexual transmission.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "partner_services",
+    "name": "Partner notification / health department report",
+    "aliases": [
+     "partner notification",
+     "partner services",
+     "contact tracing",
+     "health department",
+     "report to health department"
+    ],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "He agrees to work with health department partner services. The diagnosis is reported as required.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed daily adherence, finishing 21 days of treatment, then prophylaxis, and separating antacids, calcium and iron from the integrase inhibitor.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Advised to return for worse breathing, rash, new headache, vision change or fever.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "oxygen"
+    ],
+    "label": "Supplemental oxygen",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "SpO2 is 87% at rest on room air."
+   },
+   {
+    "keys": [
+     "abg"
+    ],
+    "label": "Arterial blood gas",
+    "deadlineMin": 60,
+    "points": 8,
+    "why": "A room-air PaO2 below 70 mm Hg or an A-a gradient of 35 mm Hg or more is the criterion for adjunctive steroids."
+   },
+   {
+    "keys": [
+     "cxr"
+    ],
+    "label": "Chest radiograph",
+    "deadlineMin": 60,
+    "points": 8,
+    "why": "Diffuse bilateral interstitial opacities point to Pneumocystis pneumonia."
+   },
+   {
+    "keys": [
+     "hiv"
+    ],
+    "label": "HIV antigen/antibody test",
+    "deadlineMin": 120,
+    "points": 12,
+    "why": "Thrush, weight loss, shingles at a young age and subacute hypoxemia suggest undiagnosed HIV."
+   },
+   {
+    "keys": [
+     "pjp_pcr",
+     "bronchoscopy"
+    ],
+    "label": "Respiratory specimen for Pneumocystis",
+    "deadlineMin": 1440,
+    "points": 8,
+    "why": "Microbiologic confirmation is recommended, but treatment should not wait for it."
+   },
+   {
+    "keys": [
+     "tmp_smx"
+    ],
+    "label": "Trimethoprim-sulfamethoxazole",
+    "deadlineMin": 360,
+    "points": 20,
+    "why": "First-line treatment; start on clinical suspicion."
+   },
+   {
+    "keys": [
+     "prednisone",
+     "methylpred"
+    ],
+    "label": "Adjunctive corticosteroid",
+    "deadlineMin": 1440,
+    "points": 15,
+    "why": "With a PaO2 of 56 mm Hg, early steroids reduce respiratory failure and death; start with antimicrobial therapy and no later than 72 hours."
+   },
+   {
+    "keys": [
+     "cd4"
+    ],
+    "label": "CD4 count",
+    "deadlineMin": 2880,
+    "points": 5,
+    "why": "Stages HIV and guides prophylaxis."
+   },
+   {
+    "keys": [
+     "hiv_rna"
+    ],
+    "label": "HIV viral load",
+    "deadlineMin": 2880,
+    "points": 5,
+    "why": "Baseline for judging response to ART."
+   },
+   {
+    "keys": [
+     "hep_panel"
+    ],
+    "label": "Viral hepatitis serologies",
+    "deadlineMin": 2880,
+    "points": 5,
+    "why": "Hepatitis B status determines which ART regimens are safe."
+   },
+   {
+    "keys": [
+     "art"
+    ],
+    "label": "Antiretroviral therapy",
+    "deadlineMin": 10080,
+    "points": 10,
+    "why": "ART should start within 2 weeks of the Pneumocystis diagnosis when possible."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "mmr_vaccine"
+    ],
+    "penalty": 10,
+    "why": "Live vaccine with a CD4 count below 200/mm3."
+   },
+   {
+    "keys": [
+     "lorazepam"
+    ],
+    "penalty": 10,
+    "why": "Sedating a hypoxemic patient can precipitate respiratory failure."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_safe_sex"
+    ],
+    "label": "Safer sex and transmission",
+    "points": 5,
+    "why": "Reduces transmission until the viral load is suppressed."
+   },
+   {
+    "keys": [
+     "partner_services"
+    ],
+    "label": "Partner notification and reporting",
+    "points": 5,
+    "why": "Partners need testing and prevention; HIV is reportable."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Medication adherence",
+    "points": 5,
+    "why": "Adherence prevents resistance and relapse of Pneumocystis pneumonia."
+   },
+   {
+    "keys": [
+     "pneumo_vax",
+     "flu_vax"
+    ],
+    "label": "Inactivated vaccines",
+    "points": 3,
+    "why": "Pneumococcal and influenza vaccines are indicated in HIV."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "Resting hypoxemia with a PaO2 below 70 mm Hg requires hospital admission."
+  },
+  "idealManagement": [
+   "0-10 min: pulse oximetry, oxygen to keep SpO2 at 92% or higher, IV access",
+   "Within 30 min: arterial blood gas and chest radiograph; CBC, CMP, LDH, lactate, blood cultures, viral respiratory PCR",
+   "Within 1-2 h: HIV antigen/antibody test with consent; airborne isolation and sputum for AFB until tuberculosis is excluded",
+   "Within 2-6 h: start trimethoprim-sulfamethoxazole at treatment dose without waiting for confirmation; ceftriaxone and azithromycin are reasonable until results return",
+   "With the first antimicrobial doses: prednisone 40 mg twice daily, because PaO2 is below 70 mm Hg on room air",
+   "By 6 h: admit to the ward; send induced sputum for Pneumocystis",
+   "Day 1-2: CD4 count, HIV RNA, genotype, hepatitis A, B and C, syphilis, gonorrhea/chlamydia, toxoplasma IgG and cryptococcal antigen; infectious disease consult",
+   "Follow potassium and creatinine on high-dose trimethoprim; watch for rash",
+   "Within 2 weeks, and ideally before discharge: start an integrase inhibitor plus tenofovir and emtricitabine",
+   "Before discharge: adherence, safer sex, partner services, inactivated vaccines; avoid live vaccines",
+   "After 21 days of treatment: daily trimethoprim-sulfamethoxazole prophylaxis until CD4 is 200/mm3 or higher for at least 3 months on ART"
+  ],
+  "maxSimMin": 11520
+ }
+}

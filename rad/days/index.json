@@ -243,5 +243,22 @@
    "Predict that a tool's PPV falls when local prevalence is lower than in the vendor's test set, and plan local measurement before relying on vendor numbers.",
    "Distinguish NPV (probability of no disease given a negative result) from specificity (probability of a negative result given no disease) using a confusion matrix."
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "themeId": "dicom",
+  "themeName": "DICOM and pixel data: tags, Hounsfield units and windowing",
+  "anchor": "the DICOM information model: patient, study, series, instance",
+  "level": "ms4",
+  "objectives": [
+   "Convert a stored CT pixel value to Hounsfield units with HU = stored value x rescale slope + rescale intercept.",
+   "Calculate displayed contrast as the density difference divided by window width times the number of gray shades, and explain why narrow windows reveal subtle lesions.",
+   "Use Study, Series and SOP Instance UIDs to work out how files group into studies, series and instances.",
+   "Choose a window level near the density of the tissue of interest and a narrow width to show subtle soft-tissue lesions.",
+   "Recognize a left-right flip after DICOM-to-NIfTI conversion as lost or ignored orientation information, and check overlays against known anatomy.",
+   "Explain that windowing and saving to 8-bit screenshots permanently clips and merges CT densities, while the original DICOM data keep the full range.",
+   "Explain why UIDs must be remapped consistently during de-identification so that slices stay grouped in their series and study.",
+   "Contrast calibrated CT Hounsfield units with conventional MR signal, which is in arbitrary units and must be interpreted relative to other tissue in the image."
+  ]
  }
 ]

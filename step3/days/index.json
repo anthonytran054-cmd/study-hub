@@ -288,5 +288,23 @@
    "Add an SGLT2 inhibitor for a patient with type 2 diabetes, eGFR of at least 20 and albuminuria despite maximal ACE inhibitor or ARB therapy, and avoid dual RAAS blockade.",
    "Manage pediatric STEC-associated HUS with supportive care (isotonic volume expansion and close monitoring), avoiding antibiotics, antimotility agents, prophylactic platelets and plasma exchange."
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "themeId": "id",
+  "themeName": "Infectious disease + Epidemiology",
+  "anchor": "new HIV diagnosis",
+  "objectives": [
+   "Identify the likely vehicle in a point-source outbreak by comparing attack rates in exposed and unexposed people (relative risk), not by counting ill people who ate the food.",
+   "Calculate vaccine effectiveness as 1 minus the relative risk (attack rate in vaccinated divided by attack rate in unvaccinated people).",
+   "After a new HIV diagnosis, address barriers to disclosure and offer voluntary, confidential health department partner services before considering any breach of confidentiality.",
+   "Explain the early, small, stable creatinine rise with dolutegravir as inhibition of OCT2-mediated tubular secretion, not a fall in glomerular filtration.",
+   "Order an HIV-1 RNA (nucleic acid) test when the antigen/antibody screen is reactive but the antibody differentiation assay is negative or indeterminate.",
+   "Treat HIV-HBV coinfection with an antiretroviral regimen that includes tenofovir plus emtricitabine or lamivudine, and avoid regimens with lamivudine as the only HBV-active drug.",
+   "In suspected bacterial meningitis with a focal deficit or depressed consciousness, draw blood cultures and give empiric antibiotics before head CT and lumbar puncture.",
+   "Suspect perivalvular abscess when a new AV conduction delay or persistent or recurrent fever develops during treatment of aortic valve endocarditis.",
+   "At age 50 or older, recommend a pneumococcal conjugate vaccine and the two-dose recombinant zoster series, even after a previous episode of shingles.",
+   "In sepsis from an obstructing ureteral stone, drain the collecting system urgently with a stent or nephrostomy and delay definitive stone treatment until the infection is treated."
+  ]
  }
 ]

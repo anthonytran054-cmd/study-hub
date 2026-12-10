@@ -1,0 +1,522 @@
+{
+ "kind": "day",
+ "date": "2026-12-10",
+ "theme": {
+  "id": "dicom",
+  "name": "DICOM and pixel data: tags, Hounsfield units and windowing",
+  "short": "DICOM & pixels"
+ },
+ "anchor": "the DICOM information model: patient, study, series, instance",
+ "source": "daily",
+ "createdAt": 1796883522259,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Stored value to Hounsfield units",
+   "stem": "A student on a research elective measures an incidental adrenal nodule on a noncontrast CT. CT density is reported in Hounsfield units (HU), where water is 0 and air is about -1000. Her script reads the numbers exactly as stored in the image file and reports a mean of 1,029 for the nodule. The file header (the descriptive fields stored with the image) lists Rescale Slope = 1 and Rescale Intercept = -1024. She recalls that a homogeneous adrenal nodule of 10 HU or less on noncontrast CT suggests a lipid-rich benign adenoma.",
+   "figure": null,
+   "leadIn": "What is the mean density of the nodule in Hounsfield units?",
+   "choices": [
+    {
+     "text": "5 HU",
+     "why": "Correct: 1,029 x 1 + (-1024) = 5 HU, which is within the range for a lipid-rich adenoma."
+    },
+    {
+     "text": "29 HU",
+     "why": "This comes from subtracting 1,000 instead of the intercept given in the header."
+    },
+    {
+     "text": "-5 HU",
+     "why": "This reverses the subtraction (1,024 - 1,029)."
+    },
+    {
+     "text": "1,029 HU",
+     "why": "This is the stored value. It would mean dense bone, which shows why the rescale step matters."
+    },
+    {
+     "text": "2,053 HU",
+     "why": "This comes from adding 1,024 instead of adding the negative intercept."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "HU = stored value x slope + intercept = 1,029 x 1 + (-1024) = 5 HU. CT files often store numbers with an offset so that negative densities such as air can be kept as non-negative integers. A viewer applies the slope and intercept automatically, but a custom script must do it explicitly unless its library does. Always read the two values from the header, because they can differ between scanners and series.",
+   "objective": "Convert a stored CT pixel value to Hounsfield units with HU = stored value x rescale slope + rescale intercept.",
+   "source": "DICOM PS3.3 (CT Image Module; Modality LUT Module)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Window width and visible contrast",
+   "stem": "On a radiology rotation, a student asks why the radiologist changes the window when looking for liver lesions. The radiologist explains that a window maps a chosen range of CT densities, measured in Hounsfield units (HU), evenly onto the screen's shades of gray. Anything below the range is black and anything above it is white. On this display there are 256 shades. A lesion measures 60 HU and the surrounding liver measures 80 HU, and both lie inside the window.",
+   "figure": null,
+   "leadIn": "With a window width of 160 HU, about how many shades of gray separate the lesion from the liver?",
+   "choices": [
+    {
+     "text": "32 shades",
+     "why": "Correct: 20/160 of 256 shades = 32."
+    },
+    {
+     "text": "20 shades",
+     "why": "This assumes that 1 HU always equals 1 shade, which is true only when the width is 256 HU."
+    },
+    {
+     "text": "128 shades",
+     "why": "This uses the liver's full 80 HU (80/160 x 256) instead of the 20 HU difference."
+    },
+    {
+     "text": "8 shades",
+     "why": "This is 160 divided by 20, the inverse of the needed fraction, without multiplying by 256 shades."
+    },
+    {
+     "text": "13 shades",
+     "why": "This is the answer for a 400 HU window (20/400 x 256), the typical wide soft-tissue setting."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The density difference is 80 - 60 = 20 HU. The window spreads 160 HU over 256 shades, so the difference covers 20/160 = 1/8 of the range, and 256/8 = 32 shades. With a 400 HU width, the same lesion would differ by only about 13 shades. A narrow window therefore makes subtle lesions easier to see, at the cost of making noise more visible too. The window changes only the display; the measured densities stay the same.",
+   "objective": "Calculate displayed contrast as the density difference divided by window width times the number of gray shades, and explain why narrow windows reveal subtle lesions.",
+   "source": "DICOM PS3.3 (VOI LUT Module, window center and width); Bushberg et al., The Essential Physics of Medical Imaging",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Counting studies, series and instances",
+   "stem": "A student receives six DICOM files (the standard file format for medical images) for a case conference. The table shown lists identifiers from each file's header, with the long unique identifiers (UIDs) shortened to their endings. A study is one imaging examination, a series is one set of images within it, and an instance is a single stored object, such as one slice. Each level has its own UID.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "File",
+     "Patient ID",
+     "Study UID",
+     "Series UID",
+     "Instance UID",
+     "Content"
+    ],
+    "rows": [
+     [
+      "1",
+      "4417",
+      "...51",
+      "...51.1",
+      "...51.1.1",
+      "Axial CT slice"
+     ],
+     [
+      "2",
+      "4417",
+      "...51",
+      "...51.1",
+      "...51.1.2",
+      "Axial CT slice"
+     ],
+     [
+      "3",
+      "4417",
+      "...51",
+      "...51.2",
+      "...51.2.1",
+      "Coronal CT slice"
+     ],
+     [
+      "4",
+      "4417",
+      "...51",
+      "...51.2",
+      "...51.2.2",
+      "Coronal CT slice"
+     ],
+     [
+      "5",
+      "4417",
+      "...51",
+      "...51.3",
+      "...51.3.1",
+      "Radiation dose report"
+     ],
+     [
+      "6",
+      "4417",
+      "...88",
+      "...88.1",
+      "...88.1.1",
+      "Chest radiograph"
+     ]
+    ],
+    "caption": "Identifiers from six DICOM files (UIDs shortened)."
+   },
+   "leadIn": "How many studies, series and instances do these files contain?",
+   "choices": [
+    {
+     "text": "2 studies, 4 series, 5 instances",
+     "why": "This leaves out the dose report, but it is an instance even though it is not a picture."
+    },
+    {
+     "text": "1 study, 4 series, 6 instances",
+     "why": "This treats everything from one patient as one study; the radiograph has a different Study UID."
+    },
+    {
+     "text": "4 studies, 2 series, 6 instances",
+     "why": "This swaps the study and series levels."
+    },
+    {
+     "text": "2 studies, 3 series, 6 instances",
+     "why": "This leaves out the dose report series or the radiograph series; non-image objects also belong to a series."
+    },
+    {
+     "text": "2 studies, 4 series, 6 instances",
+     "why": "Correct: two different Study UIDs, four different Series UIDs and six different Instance UIDs."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Count the different values in each column. Study UID: ...51 and ...88, so there are 2 studies. Series UID: ...51.1, ...51.2, ...51.3 and ...88.1, so there are 4 series. Instance UID: all six are different, so there are 6 instances. The shared Patient ID (4417) links both studies to one patient. The dose report shows that an instance can be a document as well as an image.",
+   "objective": "Use Study, Series and SOP Instance UIDs to work out how files group into studies, series and instances.",
+   "source": "DICOM PS3.3 (Composite Instance Information Object Definitions: patient, study, series, instance)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Choosing a window for a liver lesion",
+   "stem": "A student opens a contrast-enhanced abdominal CT to find a subtle, low-density liver lesion described in the report. The viewer opens with the image shown, at a window level (center) of -600 Hounsfield units (HU) and a window width of 1500 HU. The liver and spleen look almost uniformly bright, and she cannot see the lesion. Enhanced liver in this image measures roughly 60 HU, and the lesion is somewhat lower.",
+   "figure": {
+    "type": "ct",
+    "wl": -600,
+    "ww": 1500,
+    "caption": "Axial CT of the upper abdomen displayed at level -600 HU, width 1500 HU."
+   },
+   "leadIn": "Which display setting is most likely to make the lesion visible?",
+   "choices": [
+    {
+     "text": "Level 60 HU, width 2000 HU",
+     "why": "The center is right, but the width is so large that a small density difference covers only a few shades."
+    },
+    {
+     "text": "Level 400 HU, width 1800 HU",
+     "why": "This is a bone-type window; it is too wide to show a subtle soft-tissue difference."
+    },
+    {
+     "text": "Level -100 HU, width 160 HU",
+     "why": "This covers -180 to -20 HU, the fat range, so the liver and most solid lesions would be white."
+    },
+    {
+     "text": "Level -600 HU, width 160 HU",
+     "why": "This covers -680 to -520 HU, so the liver and the lesion would both be pure white."
+    },
+    {
+     "text": "Level 60 HU, width 160 HU",
+     "why": "Correct: the window is centered on liver density and narrow enough to separate similar densities."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The image is shown with a lung window covering -1350 to 150 HU. Liver at about 60 HU sits near the bright end, and a difference of a few tens of HU is only a small part of the 1500 HU range. To see a subtle lesion, center the window near the tissue of interest and narrow it. Level 60 and width 160 covers -20 to 140 HU. Nothing about the scan needs to be repeated, because the window changes only the display and not the stored densities.",
+   "objective": "Choose a window level near the density of the tissue of interest and a narrow width to show subtle soft-tissue lesions.",
+   "source": "DICOM PS3.3 (VOI LUT Module, window center and width)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Left-right orientation in DICOM-to-NIfTI conversion",
+   "stem": "A student joins an AI project that outlines liver tumors. CT slices are converted from DICOM, the hospital format, to NIfTI, a single-file volume format common in research. To convert, a home-made script copies only the pixel numbers and writes no position or direction information. When the model's outlines are drawn back on the original CT, each one is the right shape and at the right slice, but it lies over the spleen side instead of the liver side. DICOM describes positions with the x-axis increasing toward the patient's left, and NIfTI uses an x-axis that increases toward the patient's right.",
+   "figure": null,
+   "leadIn": "Which fix best addresses the cause of this problem?",
+   "choices": [
+    {
+     "text": "Apply the rescale slope and intercept before conversion",
+     "why": "Missing rescaling would give wrong densities, not a mirror-image position."
+    },
+    {
+     "text": "Retrain the model on many more examples of liver tumors",
+     "why": "The outlines have the right shape and slice, so the model is finding the tumors; the error is in geometry."
+    },
+    {
+     "text": "Display the CT with a narrower window during the overlay",
+     "why": "A window changes brightness and contrast only; it cannot move an outline."
+    },
+    {
+     "text": "Convert the CT slices at a higher bit depth than before",
+     "why": "Bit depth affects how finely densities are stored, not where they lie in the body."
+    },
+    {
+     "text": "Use a converter that carries over the orientation information",
+     "why": "Correct: the geometry must be translated between the two axis conventions, not dropped."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Outlines with the right shape on the right slice but on the wrong side point to a left-right flip. DICOM patient coordinates increase toward the left, posterior and head; NIfTI coordinates increase toward the right, anterior and head. A sound converter uses the DICOM position and orientation fields to write the correct orientation matrix (the affine) in the NIfTI file, and the return step must use it. Established converters such as dcm2niix do this. A quick check is to overlay a few cases and confirm that the liver is on the patient's right before any analysis.",
+   "objective": "Recognize a left-right flip after DICOM-to-NIfTI conversion as lost or ignored orientation information, and check overlays against known anatomy.",
+   "source": "DICOM PS3.3 (Image Plane Module); NIfTI-1 data format specification; Li et al., The first step for neuroimaging data analysis: DICOM to NIfTI conversion, Journal of Neuroscience Methods, 2016",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "What is lost in an 8-bit screenshot",
+   "stem": "For a teaching file, a resident saves a chest CT slice as an ordinary PNG screenshot while the viewer is set to a lung window, which covers about -1350 to 150 Hounsfield units (HU). The screenshot stores 256 shades of gray. The original CT slice stores thousands of possible density values per pixel. Later, a student who has only the screenshot wants to judge whether a bright area in a rib is denser than normal bone.",
+   "figure": null,
+   "leadIn": "Why can't the student answer this from the screenshot?",
+   "choices": [
+    {
+     "text": "The PNG format always discards image detail when it compresses",
+     "why": "PNG compression is lossless; the loss came from windowing to 256 shades before saving."
+    },
+    {
+     "text": "The rescale slope and intercept were changed by the lung window",
+     "why": "A window does not alter the header's rescale values; it changes only the display."
+    },
+    {
+     "text": "The screenshot turned the image into a separate DICOM series",
+     "why": "A PNG is not a DICOM object, and creating a new series would not itself remove density information."
+    },
+    {
+     "text": "Densities above the window were saved as the same white",
+     "why": "Correct: everything above 150 HU became one value, so the differences are gone for good."
+    },
+    {
+     "text": "The screenshot kept all densities but hid them from the viewer",
+     "why": "A typical screenshot saves only the displayed shades; no hidden density values remain to be restored."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A window maps its chosen range onto the available shades and clips the rest. With a lung window ending at about 150 HU, all bone above that became pure white, whether it was 300 or 1200 HU. Saving the displayed picture keeps only those shades, so no later adjustment can separate them again. The original DICOM image still holds the full range and can be shown with a bone window. This is also why AI training data should come from the original pixel data and not from screenshots.",
+   "objective": "Explain that windowing and saving to 8-bit screenshots permanently clips and merges CT densities, while the original DICOM data keep the full range.",
+   "source": "DICOM PS3.3 (VOI LUT Module; Image Pixel Module)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Keeping UIDs consistent during de-identification",
+   "stem": "A student is preparing CT scans for a research archive. Each scan is one study containing one series of 300 slices, stored as 300 DICOM files. Every file carries a Study UID, a Series UID and an Instance UID, which are long unique identifiers for the examination, the set of images and the single slice. To remove identifiers, her script gives every file three new random UIDs, generated separately for each file. The pixel data are unchanged. She then loads one patient's files into a viewer.",
+   "figure": null,
+   "leadIn": "What is the viewer most likely to show?",
+   "choices": [
+    {
+     "text": "One slice, because the others are overwritten",
+     "why": "This can happen when files share one Instance UID; here each file has a different one."
+    },
+    {
+     "text": "One study with a single series of 300 slices",
+     "why": "This would happen if each original UID were replaced by the same new UID in every file that shared it."
+    },
+    {
+     "text": "No images, because the pixel data are unreadable",
+     "why": "The pixel data were not changed, so each slice can still be displayed."
+    },
+    {
+     "text": "One study with 300 series of one slice each",
+     "why": "This would happen if the Study UID had been kept the same and only the Series UIDs differed."
+    },
+    {
+     "text": "300 separate studies, each with a single slice",
+     "why": "Correct: files are grouped by matching Study and Series UIDs, and no two files match any more."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Software rebuilds an examination by matching UIDs: files with the same Study UID belong to one study, and files with the same Series UID belong to one series. New values generated separately for each file break both links, so 300 slices look like 300 unrelated studies. De-identification should use consistent mapping: each original UID gets one replacement, used everywhere that the original appeared. DICOM's confidentiality profile asks for replacement UIDs that are internally consistent within a set of instances.",
+   "objective": "Explain why UIDs must be remapped consistently during de-identification so that slices stay grouped in their series and study.",
+   "source": "DICOM PS3.15 Annex E (Attribute Confidentiality Profiles); DICOM PS3.3",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "CT numbers versus MR signal",
+   "stem": "A student reads that a renal lesion measured 8 Hounsfield units (HU) on a noncontrast CT and that the report called this fluid density. On the next case, an MRI of the kidneys, she places the same measuring tool on a cyst and gets a signal value of 412. She asks what 412 means and whether it can be compared with a table of normal values, as she did for the CT.",
+   "figure": null,
+   "leadIn": "Which of the following is the best answer?",
+   "choices": [
+    {
+     "text": "MR signal is a direct count of water molecules in each pixel",
+     "why": "Signal depends on proton density, relaxation times, coil sensitivity and scan settings, so it is not a count."
+    },
+    {
+     "text": "MR signal needs a rescale intercept, which makes water equal 0",
+     "why": "A rescale step may restore the stored scale in some MR files, but it does not tie the signal to water."
+    },
+    {
+     "text": "MR signal has no fixed scale, so compare it within the image",
+     "why": "Correct: conventional MR values are in arbitrary units that vary with scanner, coil and settings."
+    },
+    {
+     "text": "MR signal is standardized by DICOM, so a normal table applies",
+     "why": "DICOM standardizes how values are stored and labeled; it does not make conventional MR signal quantitative."
+    },
+    {
+     "text": "MR signal is in Hounsfield units, so 412 indicates dense bone",
+     "why": "Hounsfield units describe x-ray attenuation and are used for CT, not for MR signal."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "CT numbers are calibrated: water is defined as 0 HU and air as about -1000 HU, so 8 HU suggests fluid on a properly calibrated scanner. Conventional MR signal is relative. The same cyst could read 412 on one scanner and 900 on another. Radiologists therefore describe MR signal relative to another tissue in the same image, for example 'hyperintense to kidney'. Quantitative maps, such as apparent diffusion coefficient (ADC) maps, are an exception because they carry physical units. AI projects usually normalize MR intensity for the same reason.",
+   "objective": "Contrast calibrated CT Hounsfield units with conventional MR signal, which is in arbitrary units and must be interpreted relative to other tissue in the image.",
+   "source": "DICOM PS3.3 (CT Image Module; MR Image Module); Bushberg et al., The Essential Physics of Medical Imaging",
+   "domain": "DICOM & pixels"
+  }
+ ],
+ "article": {
+  "title": "Patient, Study, Series, Instance: How Every Scan Is Organized",
+  "dek": "Four nested levels explain how images find the right patient, why a scan can seem to be missing, and what researchers must keep intact.",
+  "sections": [
+   {
+    "heading": "Why this matters on a rotation",
+    "markdown": "You are on call and the surgeon asks, \"Is the CT up yet?\" You open **PACS** (picture archiving and communication system, the software that stores and shows images) and see the scan listed, but only 2 images are there. Is the scan missing, still arriving or filed somewhere else?\n\nTo answer, you need to know how medical images are organized. Nearly all hospital imaging uses **DICOM**, the international standard for storing and sending medical images. Each DICOM file carries two things: the picture itself and a **header**, a list of labeled facts about the picture. Each fact sits in a field called a **tag**, such as the patient's name or the slice thickness.\n\nA modern CT can produce hundreds of files. Nothing in a single file says \"I am page 37 of a 480-page book\" in plain words. Instead, the header places each file in a hierarchy with four levels.",
+    "figure": null
+   },
+   {
+    "heading": "The four levels",
+    "markdown": "Think of a medical chart. The **patient** is the person. A **study** is one imaging examination, such as \"CT abdomen and pelvis with contrast, Tuesday.\" A **series** is one set of images within the study, usually made with one set of settings. An **instance** is one stored object, most often a single slice. Figure 1 shows the nesting.\n\nOne patient can have many studies, one study has one or more series, and one series has one or more instances.\n\nTwo details surprise newcomers:\n\n- A series is not always a separate trip through the scanner. Thin slices, thick slices and coronal views can all be computed from the same scan, and each is usually its own series.\n- An instance is not always a picture. A radiation dose report or a saved measurement can be an instance too.\n\nSome newer \"enhanced\" formats put many slices in a single instance, so the file count alone does not always tell you the slice count.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Patient",
+       "sub": "the person"
+      },
+      {
+       "label": "Study",
+       "sub": "one examination"
+      },
+      {
+       "label": "Series",
+       "sub": "one set of images"
+      },
+      {
+       "label": "Instance",
+       "sub": "one stored object, often a slice"
+      }
+     ],
+     "caption": "Figure 1. The DICOM hierarchy. Each level can contain many of the next."
+    }
+   },
+   {
+    "heading": "The identifiers that hold it together",
+    "markdown": "Names are poor identifiers: two patients can share one, and typing errors happen. DICOM therefore gives every study, series and instance a **UID** (unique identifier), a long string of numbers and dots that should never be reused anywhere in the world.\n\nSoftware groups files by matching these values. Files with the same Study Instance UID belong to one study. Files with the same Series Instance UID belong to one series. The SOP Instance UID marks the single object. (\"SOP\" stands for service-object pair; you can read it as \"this exact object.\")\n\nThe patient level is different. It relies on the **Patient ID**, usually the medical record number, which is assigned locally. The same person can have different numbers at two hospitals, so an outside CD often needs its Patient ID matched to your hospital's number before the old scan appears beside the new one.\n\nThe **accession number** is a separate label. It ties the images to the order and the report, and it is often the quickest thing to search for when you call the reading room. How it maps to studies varies by site.",
+    "figure": null
+   },
+   {
+    "heading": "Worked example: one CT, five series",
+    "markdown": "A patient has a CT of the abdomen and pelvis. Figure 2 lists what reaches PACS.\n\nAdd up the instances: 2 + 120 + 480 + 90 + 1 = **693 instances** in **5 series**, all in **1 study** for **1 patient**.\n\nHow much storage is that? A typical CT slice has 512 x 512 pixels, and each pixel takes 2 bytes. That is 524,288 bytes, or about 0.5 megabytes (MB) per slice. The three sets of slices contain 120 + 480 + 90 = 690 slices, so they need about 690 x 0.5 = 345 MB before compression.\n\nNow go back to the surgeon's question. If PACS shows 2 images, you may be seeing only the scout series (the quick overview pictures used to plan the scan). The thin slices may still be on their way. The study exists, but it is not complete.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Series",
+      "Content",
+      "Instances"
+     ],
+     "rows": [
+      [
+       "1",
+       "Scout (planning) views",
+       "2"
+      ],
+      [
+       "2",
+       "Axial slices, 5 mm",
+       "120"
+      ],
+      [
+       "3",
+       "Axial slices, 1.25 mm",
+       "480"
+      ],
+      [
+       "4",
+       "Coronal slices",
+       "90"
+      ],
+      [
+       "5",
+       "Radiation dose report",
+       "1"
+      ]
+     ],
+     "caption": "Figure 2. One example CT study as it might be stored. Series numbers and contents vary by site."
+    }
+   },
+   {
+    "heading": "When the hierarchy breaks",
+    "markdown": "Most \"missing scan\" problems become simpler when you ask which level failed.\n\n- **Patient level:** the scan is filed under another Patient ID, for example a temporary emergency number. Search by accession number or by date and scanner.\n- **Study level:** the study has not been sent, or it was done under a different order.\n- **Series level:** one series, such as the coronal views, was not sent. The technologist can often resend it.\n- **Instance level:** a few slices were lost in transfer. Compare the image count in PACS with the count on the scanner.\n\nResearch adds one more trap. Figure 3 shows part of a header. When scans are de-identified, the UIDs are often replaced. Each old UID must be replaced by the same new value in every file that shared it. If each file gets its own random Study UID, a 300-slice scan turns into 300 one-slice \"studies.\"\n\nThe hierarchy also matters when you divide data for artificial intelligence (AI). Slices from one patient look alike, so training and test sets should be split at the **patient** level, not by instance.",
+    "figure": {
+     "type": "code",
+     "lang": "dicom",
+     "text": "(0010,0020) Patient ID            4417\n(0008,0050) Accession Number      A20931\n(0020,000D) Study Instance UID    1.2.3.4.51\n(0020,000E) Series Instance UID   1.2.3.4.51.3\n(0008,0018) SOP Instance UID      1.2.3.4.51.3.37\n(0008,0060) Modality              CT\n(0020,0013) Instance Number       37",
+     "caption": "Figure 3. Simplified header excerpt with made-up identifiers. Focus on the names; there is no need to memorize the tag numbers."
+    }
+   }
+  ],
+  "keyPoints": [
+   "DICOM organizes images as patient, study, series and instance, each nested in the one before.",
+   "A study is one examination, a series is one set of images, and an instance is one stored object.",
+   "Software groups files by matching UIDs, not by file names or folders.",
+   "Patient ID is assigned locally, so outside scans may need to be matched to your hospital's number.",
+   "When a scan seems to be missing, work out which level failed before asking for a repeat scan.",
+   "De-identification must replace UIDs consistently, or slices lose their series and study.",
+   "Split AI datasets by patient so that near-identical slices do not appear in both training and test sets."
+  ],
+  "glossary": [
+   {
+    "term": "DICOM",
+    "definition": "Digital Imaging and Communications in Medicine, the standard for storing and exchanging medical images."
+   },
+   {
+    "term": "PACS",
+    "definition": "The system that stores, retrieves and displays a hospital's images."
+   },
+   {
+    "term": "Header",
+    "definition": "The list of labeled facts stored in a DICOM file along with the picture."
+   },
+   {
+    "term": "Tag",
+    "definition": "The numeric address of one header field, such as Patient ID."
+   },
+   {
+    "term": "UID",
+    "definition": "A unique identifier that marks one study, series or instance and should never be reused."
+   },
+   {
+    "term": "Accession number",
+    "definition": "A label from the ordering system that links images to the order and the report."
+   },
+   {
+    "term": "Scout",
+    "definition": "A quick, low-detail overview image used to plan a CT scan."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A CT study contains a scout series of 2 images, an axial series of 200 images and a coronal series of 80 images. How many series and instances are there?",
+    "a": "3 series and 282 instances, because each set is one series and each image is one instance (2 + 200 + 80)."
+   },
+   {
+    "q": "A patient's outside MRI was loaded from a CD, but it does not appear next to her new MRI in PACS. Which level should you suspect first?",
+    "a": "The patient level, because the outside hospital used a different Patient ID that has to be matched to the local one."
+   },
+   {
+    "q": "An AI team puts 80% of all CT slices in the training set and 20% in the test set at random. What is wrong?",
+    "a": "Slices from the same patient can land in both sets, so test results look too good; the split should be by patient."
+   }
+  ],
+  "furtherReading": [
+   "DICOM PS3.3: Information Object Definitions (NEMA)",
+   "DICOM PS3.6: Data Dictionary (NEMA)",
+   "DICOM PS3.15: Security and System Management Profiles, Annex E (NEMA)",
+   "Pianykh OS. Digital Imaging and Communications in Medicine (DICOM): A Practical Introduction and Survival Guide. Springer"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "window",
+  "seed": 1863724963
+ }
+}
