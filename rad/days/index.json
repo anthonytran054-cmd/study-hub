@@ -260,5 +260,22 @@
    "Explain why UIDs must be remapped consistently during de-identification so that slices stay grouped in their series and study.",
    "Contrast calibrated CT Hounsfield units with conventional MR signal, which is in arbitrary units and must be interpreted relative to other tissue in the image."
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "themeId": "interop",
+  "themeName": "Interoperability: HL7 v2, FHIR, DICOMweb and IHE",
+  "anchor": "FHIR resources for imaging: ServiceRequest, ImagingStudy, DiagnosticReport",
+  "level": "ms4",
+  "objectives": [
+   "Identify ServiceRequest as the FHIR resource for an imaging order, distinct from ImagingStudy (images) and DiagnosticReport (report).",
+   "Interpret DiagnosticReport.status to distinguish a preliminary radiology read from a final, amended or cancelled report.",
+   "Recalculate study-level series and instance counts in an ImagingStudy after a series is rejected through IOCM.",
+   "Estimate uncompressed CT study size from image count, matrix size and bits per pixel.",
+   "Interpret an HL7 v2 ADT merge message and predict how PACS should relink studies from the retired identifier to the surviving one.",
+   "Resolve an unmatched study caused by manual demographic entry by reconciling it to the correct patient and order rather than rescanning or reading under the wrong identifier.",
+   "Distinguish DICOMweb search (QIDO-RS), retrieve (WADO-RS) and store (STOW-RS) services.",
+   "Recognize the LOINC/RSNA Radiology Playbook as the standard for harmonizing radiology procedure names across sites and systems."
+  ]
  }
 ]

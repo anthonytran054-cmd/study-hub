@@ -1,0 +1,1313 @@
+{
+ "kind": "day",
+ "date": "2026-12-11",
+ "theme": {
+  "id": "surg",
+  "name": "Surgery & perioperative care + Ethics"
+ },
+ "anchor": "small bowel obstruction",
+ "source": "daily",
+ "createdAt": 1796969475225,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Refusal of blood products before urgent surgery",
+   "stem": "A 44-year-old woman is evaluated in the emergency department for 2 days of colicky abdominal pain and bilious vomiting. She had a cesarean delivery 8 years ago. Temperature is 37.9 C (100.2 F), pulse is 112/min, respirations are 20/min, and blood pressure is 104/66 mm Hg. The abdomen is distended with focal tenderness and guarding in the lower abdomen. Hemoglobin is 9.1 g/dL and lactate is 3.4 mmol/L. CT of the abdomen shows a closed-loop small bowel obstruction with reduced wall enhancement. The surgeon recommends urgent laparotomy and explains that significant blood loss is possible. The patient is alert, oriented, and able to restate the risks, including death, of declining transfusion. She is a Jehovah's Witness and states clearly that she consents to surgery but refuses transfusion of red cells, plasma, or platelets under any circumstances, including if she is dying. She carries a signed advance directive stating the same. Her husband, who is not a Jehovah's Witness, asks the team to transfuse her if it becomes necessary to save her life.",
+   "leadIn": "Which of the following is the most appropriate course of action?",
+   "choices": [
+    {
+     "text": "Request a psychiatric evaluation of capacity before taking her to surgery",
+     "why": "Capacity is already demonstrated; a refusal on religious grounds is not evidence of incapacity, and delay endangers ischemic bowel."
+    },
+    {
+     "text": "Transfuse only if she loses consciousness, since her wishes then are unknown",
+     "why": "Her wishes are known and documented in advance; loss of consciousness does not revoke a valid, specific refusal."
+    },
+    {
+     "text": "Proceed with surgery, honor her refusal, and minimize blood loss",
+     "why": "A capacitated adult may refuse any treatment, including life-saving transfusion; the team proceeds with the surgery she accepts and minimizes blood loss."
+    },
+    {
+     "text": "Seek a court order permitting transfusion if hemoglobin falls during surgery",
+     "why": "Courts are sought for minors or when capacity is in doubt, not to override an informed refusal by a capacitated adult."
+    },
+    {
+     "text": "Accept the husband's request as surrogate consent for transfusion if needed",
+     "why": "A surrogate speaks only when the patient lacks capacity; she has capacity and has stated her own wishes."
+    },
+    {
+     "text": "Delay surgery until the hospital ethics committee has reviewed her refusal",
+     "why": "Ethics review can support the team but must not delay urgent surgery for strangulated bowel when the patient's wishes are clear."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "This patient has decision-making capacity: she is alert, oriented, understands the consequences including death, and expresses a consistent choice backed by a written advance directive. A capacitated adult may accept one treatment (laparotomy for a closed-loop obstruction with signs of ischemia: lactate 3.4, reduced wall enhancement) while refusing another (transfusion). The physician must respect that refusal even if she becomes unconscious, and should proceed promptly with surgery while using blood-conservation strategies (meticulous hemostasis, minimizing phlebotomy, and discussing in advance which products or techniques, such as cell salvage, she will accept). The husband has no authority to override a capacitated patient or her clear advance directive.",
+   "objective": "Respect an informed refusal of blood products by an adult with decision-making capacity, including after she loses consciousness, and proceed with the surgery she accepts using blood-conservation strategies.",
+   "source": "American Medical Association Code of Medical Ethics, Opinions 2.1.1 (Informed Consent) and 5.2 (Advance Directives); American College of Surgeons Statements on Principles"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Emergency exception to informed consent",
+   "stem": "A 29-year-old man is brought to the emergency department by ambulance after his car struck a tree at high speed. He was found unresponsive at the scene. On arrival, Glasgow Coma Scale score is 7. Pulse is 138/min, respirations are 28/min, and blood pressure is 76/40 mm Hg despite 2 L of crystalloid and 2 units of uncrossmatched red cells. The abdomen is distended with a seatbelt mark. Focused assessment with sonography for trauma shows free fluid in the right upper quadrant and pelvis. He is intubated. He carries no identification beyond a driver's license, has no wallet card or advance directive, and the police are still trying to locate his family. The trauma surgeon believes he needs an exploratory laparotomy now.",
+   "leadIn": "Which of the following is the most appropriate next step regarding consent?",
+   "choices": [
+    {
+     "text": "Proceed with laparotomy under the emergency exception",
+     "why": "He lacks capacity, no surrogate or known wishes are available, and delay threatens life, so consent is implied."
+    },
+    {
+     "text": "Delay laparotomy until police reach a family member for consent",
+     "why": "Waiting for a surrogate is appropriate only if the delay would not risk serious harm; this patient is in hemorrhagic shock."
+    },
+    {
+     "text": "Continue transfusion and defer surgery until he regains capacity",
+     "why": "Ongoing intra-abdominal hemorrhage with hypotension cannot be managed with transfusion alone; delay is likely fatal."
+    },
+    {
+     "text": "Obtain written consent from the emergency physician as a witness",
+     "why": "Another clinician cannot give consent for the patient; the emergency exception, not a proxy signature, justifies treatment."
+    },
+    {
+     "text": "Ask the hospital ethics committee chair to consent on his behalf",
+     "why": "An ethics committee does not serve as a surrogate decision-maker and is not needed for emergency care."
+    },
+    {
+     "text": "Obtain an emergency court order authorizing the laparotomy",
+     "why": "Court involvement is unnecessary and too slow in a life-threatening emergency with no known objection."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The emergency exception applies when a patient lacks capacity (intubated, GCS 7), treatment is needed immediately to prevent death or serious harm (hypotension of 76/40 mm Hg despite fluids and blood, positive FAST), no surrogate is available, and there is no known prior refusal (no wallet card or advance directive). In this situation consent is presumed because a reasonable person would want life-saving care. The surgeon should proceed and document the emergency, the lack of capacity and the unavailability of a surrogate, and continue efforts to reach the family.",
+   "objective": "Apply the emergency exception to informed consent when a patient without capacity needs immediate life-saving surgery and no surrogate or known prior refusal is available.",
+   "source": "American Medical Association Code of Medical Ethics, Opinion 2.1.1 (Informed Consent); American College of Surgeons Statements on Principles"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Likelihood ratio of CT for appendicitis",
+   "stem": "Investigators study 200 consecutive adults presenting to an emergency department with suspected acute appendicitis. Every patient undergoes contrast-enhanced CT of the abdomen and pelvis, read by radiologists blinded to the final diagnosis. The reference standard is surgical pathology or, for patients not operated on, uneventful 30-day follow-up. Of the 80 patients with appendicitis, CT is read as positive in 76. Of the 120 patients without appendicitis, CT is read as positive in 6.",
+   "leadIn": "Which of the following is the positive likelihood ratio of CT for appendicitis in this study?",
+   "choices": [
+    {
+     "text": "0.05",
+     "why": "This is the false-positive rate (6/120), the denominator of the positive likelihood ratio; the negative likelihood ratio is also about 0.05."
+    },
+    {
+     "text": "0.93",
+     "why": "This is the positive predictive value (76/82), which depends on prevalence, unlike a likelihood ratio."
+    },
+    {
+     "text": "12.7",
+     "why": "This results from dividing 76 by 6 without converting each count to a proportion of its own group."
+    },
+    {
+     "text": "19",
+     "why": "Sensitivity 0.95 divided by (1 minus specificity 0.95), or 0.95/0.05, equals 19."
+    },
+    {
+     "text": "25",
+     "why": "This value does not correspond to any correct calculation from the table."
+    },
+    {
+     "text": "0.95",
+     "why": "This is the sensitivity (76/80) and also the specificity (114/120), not their combination."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Build the 2 x 2 table: true positives 76, false negatives 4, false positives 6, true negatives 114. Sensitivity = 76/80 = 0.95. Specificity = 114/120 = 0.95, so 1 minus specificity = 6/120 = 0.05. Positive likelihood ratio = sensitivity / (1 minus specificity) = 0.95/0.05 = 19. Because it is built from sensitivity and specificity, the likelihood ratio does not change with prevalence, whereas the positive predictive value (76/82, about 0.93) does.",
+   "objective": "Calculate a positive likelihood ratio as sensitivity divided by (1 minus specificity) and distinguish it from the prevalence-dependent positive predictive value.",
+   "source": "Standard epidemiologic definitions of diagnostic test accuracy (sensitivity, specificity, likelihood ratios, predictive values)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Renal/Urinary",
+   "discipline": "Surgery",
+   "task": "Mechanism",
+   "topic": "Paradoxical aciduria with prolonged vomiting",
+   "stem": "A 57-year-old man is admitted with 4 days of crampy upper abdominal pain and repeated vomiting of nonbloody, nonbilious fluid after a prior gastrectomy with gastrojejunostomy. He has eaten nothing and kept down little fluid. Pulse is 108/min and blood pressure is 102/64 mm Hg supine with orthostatic dizziness. Mucous membranes are dry. CT shows dilation of the gastric remnant and proximal jejunum to a transition point near the anastomosis. Serum studies show sodium 134 mEq/L, potassium 2.8 mEq/L, chloride 84 mEq/L, bicarbonate 38 mEq/L, BUN 42 mg/dL, and creatinine 1.5 mg/dL. Arterial pH is 7.53. Urine pH is 5.5, and urine chloride is below 10 mEq/L.",
+   "leadIn": "Which of the following best explains the acidic urine despite the systemic alkalosis?",
+   "choices": [
+    {
+     "text": "Inhibition of carbonic anhydrase in the collecting duct",
+     "why": "Carbonic anhydrase inhibition causes bicarbonaturia and an alkaline urine, the opposite of this finding."
+    },
+    {
+     "text": "Respiratory compensation that retains carbon dioxide",
+     "why": "Hypoventilation raises PaCO2 modestly but does not set urine pH; the kidney's handling of H+ does."
+    },
+    {
+     "text": "Lactic acid produced by ischemic bowel excreted in urine",
+     "why": "There is no evidence of ischemia, and lactate excretion does not explain the low urine chloride and alkalemia."
+    },
+    {
+     "text": "Distal hydrogen ion secretion driven by aldosterone",
+     "why": "Volume depletion activates aldosterone; with sodium avidity, chloride depletion and hypokalemia, the distal nephron secretes H+ and keeps reclaiming bicarbonate."
+    },
+    {
+     "text": "Primary failure of proximal tubular bicarbonate reabsorption",
+     "why": "Proximal (type 2) renal tubular acidosis causes a non-anion-gap metabolic acidosis, not alkalosis."
+    },
+    {
+     "text": "Loss of bicarbonate-rich small bowel fluid in the vomitus",
+     "why": "Loss of bicarbonate-rich fluid causes metabolic acidosis, not the alkalosis present here."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Repeated vomiting of gastric acid generates metabolic alkalosis (bicarbonate 38 mEq/L, pH 7.53) with hypochloremia and hypokalemia. Normally the kidney would excrete the excess bicarbonate, producing alkaline urine. Here volume depletion (orthostasis, BUN 42 mg/dL) activates the renin-angiotensin-aldosterone system, so the kidney prioritizes sodium retention. Chloride depletion (urine chloride below 10 mEq/L) limits bicarbonate secretion, and aldosterone plus hypokalemia drive distal H+ secretion, so the urine becomes acidic: paradoxical aciduria. Treatment is isotonic saline with potassium chloride, which restores volume and chloride and allows bicarbonate excretion.",
+   "objective": "Explain paradoxical aciduria in vomiting-induced metabolic alkalosis as aldosterone-driven distal hydrogen ion secretion in the setting of volume, chloride and potassium depletion, corrected by saline with potassium chloride.",
+   "source": "Standard renal acid-base physiology (metabolic alkalosis maintained by volume and chloride depletion)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Diagnosis",
+   "topic": "Cause of small bowel obstruction in an older woman",
+   "stem": "A 79-year-old woman is brought to the emergency department by her daughter because of 2 days of crampy periumbilical pain, 6 episodes of bilious vomiting, and no passage of stool or flatus for 24 hours. She has never had abdominal surgery. She has hypertension treated with amlodipine. Temperature is 37.4 C (99.3 F), pulse is 104/min, respirations are 18/min, blood pressure is 138/82 mm Hg, and SpO2 is 97% on room air. The abdomen is distended and tympanic with high-pitched bowel sounds and mild diffuse tenderness without guarding. In the right groin there is a 2.5-cm firm, tender, nonreducible bulge located below the inguinal ligament and lateral to the pubic tubercle. Leukocyte count is 11,200/mm3 and lactate is 1.4 mmol/L. Abdominal radiographs show multiple dilated small bowel loops with air-fluid levels and little colonic gas.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Incarcerated femoral hernia",
+     "why": "A nonreducible bulge below the inguinal ligament and lateral to the pubic tubercle in an older woman with obstruction is a femoral hernia."
+    },
+    {
+     "text": "Incarcerated obturator hernia",
+     "why": "Obturator hernias rarely produce a palpable groin mass; they cause medial thigh pain (Howship-Romberg sign) and are seen on CT."
+    },
+    {
+     "text": "Gallstone ileus",
+     "why": "Gallstone ileus would not explain the tender irreducible groin mass; look for pneumobilia and an ectopic stone."
+    },
+    {
+     "text": "Incarcerated direct inguinal hernia",
+     "why": "Inguinal hernias lie above the inguinal ligament and their necks are superior and medial to the pubic tubercle."
+    },
+    {
+     "text": "Sigmoid volvulus",
+     "why": "Sigmoid volvulus is a large bowel obstruction with marked colonic distension, not small bowel loops with a collapsed colon."
+    },
+    {
+     "text": "Suppurative inguinal lymphadenitis",
+     "why": "Lymphadenitis may cause a tender groin mass but does not cause mechanical small bowel obstruction."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "In a patient with no prior abdominal surgery, a groin hernia is the leading cause of small bowel obstruction, and the groin must always be examined. The bulge here sits below the inguinal ligament and lateral to the pubic tubercle, the location of the femoral canal. Femoral hernias are most common in older women and have a high rate of incarceration and strangulation because the femoral ring is narrow and rigid. An incarcerated femoral hernia with obstruction needs urgent surgical repair; signs of strangulation (fever, rising lactate, overlying erythema, peritonitis) make it emergent.",
+   "objective": "Diagnose an incarcerated femoral hernia as the cause of small bowel obstruction from a nonreducible mass below the inguinal ligament and lateral to the pubic tubercle, and examine the groin in every patient with obstruction.",
+   "source": "HerniaSurge Group, International Guidelines for Groin Hernia Management, Hernia 2018"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Initial management of adhesive small bowel obstruction",
+   "stem": "A 63-year-old man is admitted from the emergency department with 1 day of crampy abdominal pain, abdominal distension, and 4 episodes of bilious vomiting. He had an open sigmoid colectomy for diverticulitis 5 years ago. Temperature is 37.2 C (99.0 F), pulse is 98/min, respirations are 16/min, blood pressure is 128/78 mm Hg, and SpO2 is 98% on room air. The abdomen is distended with a healed midline scar, hyperactive bowel sounds, and mild diffuse tenderness without guarding or rebound. There is no groin or incisional hernia. Leukocyte count is 9,400/mm3, BUN is 28 mg/dL, creatinine is 1.1 mg/dL, potassium is 3.5 mEq/L, and lactate is 1.2 mmol/L. CT of the abdomen and pelvis with IV contrast shows dilated proximal small bowel with a single transition point in the lower abdomen, decompressed distal ileum, and gas in the colon. Bowel wall enhancement is normal, and there is no closed loop, pneumatosis, mesenteric swirl, or free fluid.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Colonoscopy to exclude an obstructing colon cancer",
+     "why": "The colon contains gas and the transition point is in the small bowel; colonoscopy would not help and requires a bowel preparation."
+    },
+    {
+     "text": "Oral barium small bowel follow-through study",
+     "why": "Barium is avoided when obstruction or perforation is possible; a water-soluble contrast agent is used instead if a contrast study is wanted."
+    },
+    {
+     "text": "Empiric piperacillin-tazobactam for bacterial overgrowth",
+     "why": "Antibiotics are not indicated for uncomplicated obstruction without ischemia, perforation or infection."
+    },
+    {
+     "text": "Nasogastric decompression and IV isotonic fluids",
+     "why": "Adhesive obstruction without signs of ischemia or closed loop is first managed nonoperatively with decompression and fluid and electrolyte replacement."
+    },
+    {
+     "text": "Exploratory laparotomy with adhesiolysis today",
+     "why": "Immediate surgery is for peritonitis, strangulation, closed-loop obstruction or failure of nonoperative management, none of which is present."
+    },
+    {
+     "text": "Metoclopramide to stimulate bowel motility",
+     "why": "Prokinetic drugs are contraindicated in mechanical obstruction and can worsen pain or provoke perforation."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A prior laparotomy (sigmoid colectomy) plus CT showing a single transition point with decompressed distal bowel indicates adhesive small bowel obstruction. Gas in the colon suggests a partial obstruction. Nothing points to strangulation: he is afebrile, there is no peritonitis, lactate is normal, and CT shows normal wall enhancement without a closed loop, pneumatosis or free fluid. Such patients are managed first with bowel rest, nasogastric decompression, IV isotonic fluids with electrolyte correction and close serial examinations. A water-soluble contrast challenge can then predict and may hasten resolution; surgery is needed if he develops signs of ischemia or does not resolve.",
+   "objective": "Manage adhesive small bowel obstruction without signs of ischemia or closed loop nonoperatively with bowel rest, nasogastric decompression, IV fluids and serial examinations.",
+   "source": "World Society of Emergency Surgery, Bologna Guidelines for Diagnosis and Management of Adhesive Small Bowel Obstruction (2017 update, published 2018); Eastern Association for the Surgery of Trauma, Evaluation and Management of Small-Bowel Obstruction practice management guideline (2012)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Preoperative cardiac evaluation before elevated-risk surgery",
+   "stem": "A 58-year-old man comes to the office for evaluation before an elective laparoscopic right hemicolectomy for a cecal adenocarcinoma found on screening colonoscopy. He has hypertension and type 2 diabetes mellitus treated with lisinopril and metformin. He has never had chest pain, dyspnea, syncope, or palpitations. He plays doubles tennis twice a week and climbs 3 flights of stairs at work without stopping or symptoms. He does not smoke. Temperature is 36.8 C (98.2 F), pulse is 72/min, respirations are 14/min, blood pressure is 132/80 mm Hg, and SpO2 is 98% on room air. Cardiac examination shows a regular rhythm without murmurs, and there is no jugular venous distension or edema. Hemoglobin A1c is 7.1% and creatinine is 0.9 mg/dL. A resting ECG shows normal sinus rhythm without Q waves or ST changes.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Exercise treadmill stress testing",
+     "why": "Stress testing is for patients with elevated risk and poor or unknown functional capacity in whom results would change management."
+    },
+    {
+     "text": "Invasive coronary angiography",
+     "why": "Coronary angiography is reserved for indications that exist independent of surgery, such as an acute coronary syndrome."
+    },
+    {
+     "text": "Proceed with surgery as scheduled",
+     "why": "He has no active cardiac condition and functional capacity well above 4 METs, so additional testing would not change management."
+    },
+    {
+     "text": "Start metoprolol 1 day before surgery",
+     "why": "Beta-blockers should not be started on the day of or just before surgery; doing so increases stroke and mortality."
+    },
+    {
+     "text": "Transthoracic echocardiography",
+     "why": "Echocardiography is for dyspnea of unknown cause, suspected heart failure or significant valvular disease, none of which is present."
+    },
+    {
+     "text": "Coronary CT angiography",
+     "why": "Routine anatomic coronary imaging before noncardiac surgery is not recommended in asymptomatic patients."
+    },
+    {
+     "text": "Pharmacologic nuclear stress testing",
+     "why": "He can exercise and has excellent functional capacity; pharmacologic stress testing is not indicated."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Colectomy is an elevated-risk procedure, so the next question is functional capacity. Playing doubles tennis and climbing 3 flights of stairs without symptoms each exceed 4 metabolic equivalents (METs). He has no active cardiac condition (no angina, heart failure symptoms, significant arrhythmia or valvular disease) and a normal resting ECG. When functional capacity is at least 4 METs, guidelines recommend proceeding to surgery without further cardiac testing, because testing would not change management.",
+   "objective": "Proceed to elevated-risk noncardiac surgery without further cardiac testing when a patient without active cardiac conditions has a functional capacity of at least 4 METs.",
+   "source": "ACC/AHA/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery, 2024"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Acute limb ischemia from embolism",
+   "stem": "A 76-year-old woman is brought to the emergency department 3 hours after the sudden onset of severe pain in her left leg while watching television. She has atrial fibrillation and stopped taking apixaban 2 months ago because of cost. Temperature is 36.9 C (98.4 F), pulse is 112/min and irregularly irregular, respirations are 18/min, blood pressure is 148/86 mm Hg, and SpO2 is 96% on room air. The left foot and calf are pale and cool. Femoral pulses are palpable bilaterally; the left popliteal, dorsalis pedis, and posterior tibial pulses are absent and not detectable by handheld Doppler, while Doppler venous signals are present. Light touch is mildly decreased over the left toes, and she can move the toes and ankle fully. The right leg is normal. ECG shows atrial fibrillation without acute ST changes. A vascular surgeon has been called.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to start now?",
+   "choices": [
+    {
+     "text": "Systemic IV alteplase for clot lysis",
+     "why": "Systemic thrombolysis is not used for limb ischemia; if lysis is chosen it is given by catheter directly into the clot."
+    },
+    {
+     "text": "Resume oral apixaban at the usual dose",
+     "why": "Oral anticoagulation is for long-term prevention after revascularization; an immediately reversible IV agent is preferred now."
+    },
+    {
+     "text": "Cilostazol for claudication symptoms",
+     "why": "Cilostazol treats chronic claudication and has no role in acute ischemia."
+    },
+    {
+     "text": "Warfarin with a target INR of 2 to 3",
+     "why": "Warfarin takes days to work and is not appropriate as initial therapy before possible surgery."
+    },
+    {
+     "text": "Aspirin 325 mg orally as the only agent",
+     "why": "Antiplatelet therapy alone does not prevent propagation of an embolic thrombus; anticoagulation is required."
+    },
+    {
+     "text": "IV unfractionated heparin",
+     "why": "Immediate systemic anticoagulation limits clot propagation in acute limb ischemia while revascularization is arranged."
+    },
+    {
+     "text": "Clopidogrel loading dose and maintenance",
+     "why": "Antiplatelet therapy is not the initial treatment for acute embolic limb ischemia."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Sudden onset of a pale, cool, pulseless leg in a patient with atrial fibrillation who stopped anticoagulation indicates acute limb ischemia from an embolus. Absent arterial Doppler signals with present venous signals, mild sensory loss limited to the toes, and preserved motor function indicate a threatened but salvageable limb (Rutherford IIa). Guidelines recommend immediate systemic anticoagulation with IV unfractionated heparin, unless contraindicated, to prevent thrombus propagation, followed by urgent revascularization (embolectomy or catheter-directed therapy) chosen by the vascular team. Heparin is preferred because it acts immediately and can be stopped or reversed before surgery.",
+   "objective": "Start IV unfractionated heparin immediately in acute limb ischemia, then arrange urgent revascularization based on limb viability.",
+   "source": "ACC/AHA/AACVPR/APMA/ABC/SCAI/SVM/SVN/SVS/SIR/VESS Guideline for the Management of Lower Extremity Peripheral Artery Disease, 2024"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Fever after colectomy",
+   "stem": "A 61-year-old man has fever on postoperative day 6 after an elective open sigmoid colectomy with primary anastomosis for recurrent diverticulitis. He had been tolerating a regular diet since day 3 but now reports anorexia and increasing left lower abdominal pain. Temperature is 38.9 C (102.0 F), pulse is 108/min, respirations are 18/min, blood pressure is 126/74 mm Hg, and SpO2 is 96% on room air. Lungs are clear. The midline incision is clean and dry without erythema, induration, or drainage. The abdomen is mildly distended with focal tenderness in the left lower quadrant and no rigidity or rebound. Calves are not swollen or tender. Peripheral IV sites are clean, and the urinary catheter was removed on day 2. Leukocyte count is 18,600/mm3 with 88% neutrophils. Urinalysis is normal. Chest radiograph shows no infiltrate.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Incentive spirometry and observation",
+     "why": "Atelectasis is not a proven cause of postoperative fever, and focal abdominal signs on day 6 require evaluation."
+    },
+    {
+     "text": "Empiric IV vancomycin for line-related infection",
+     "why": "IV sites are clean; empiric gram-positive coverage would not address a likely polymicrobial intra-abdominal infection."
+    },
+    {
+     "text": "Duplex ultrasonography of both legs",
+     "why": "Venous thromboembolism can cause fever, but there are no leg findings and the abdominal signs are more specific."
+    },
+    {
+     "text": "Immediate reoperation with exploratory laparotomy",
+     "why": "Return to surgery is needed for diffuse peritonitis or instability; a stable patient with focal findings needs imaging first."
+    },
+    {
+     "text": "CT of the abdomen and pelvis with IV contrast",
+     "why": "Fever, focal pain and leukocytosis on postoperative day 6 after colectomy suggest anastomotic leak or abscess, which CT identifies and helps drain."
+    },
+    {
+     "text": "Open the incision to drain a wound infection",
+     "why": "The wound is clean without erythema or induration; opening it would not address the abdominal source."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Fever beginning around postoperative days 5 to 7 after bowel surgery, with new focal abdominal pain, anorexia and leukocytosis of 18,600/mm3, should be considered an anastomotic leak or intra-abdominal abscess until proven otherwise. Other sources have been addressed: clear lungs and chest radiograph, clean incision, normal urinalysis, clean IV sites and no leg findings. He is hemodynamically stable without diffuse peritonitis, so CT with IV contrast is the next step to define a leak or abscess, which can often be treated with percutaneous drainage plus antibiotics; diffuse peritonitis or instability would require reoperation.",
+   "objective": "Evaluate fever with focal abdominal signs 5 to 7 days after bowel surgery with contrast-enhanced CT for anastomotic leak or abscess when the patient is stable without diffuse peritonitis.",
+   "source": "Surgical Infection Society, Revised Guidelines on the Management of Intra-Abdominal Infection, 2017; IDSA/SIS Guidelines for Complicated Intra-abdominal Infection, 2010"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Emergency medicine",
+   "task": "Screening/Prevention",
+   "topic": "Tetanus prophylaxis after trauma",
+   "stem": "A 34-year-old man is evaluated in the emergency department after a motorcycle crash. He was wearing a helmet. Temperature is 36.9 C (98.4 F), pulse is 92/min, respirations are 16/min, blood pressure is 134/82 mm Hg, and SpO2 is 99% on room air. He has mild left upper quadrant tenderness. Focused assessment with sonography for trauma is negative, and CT of the abdomen and pelvis with IV contrast shows no solid organ injury or free fluid. He has a 6-cm deep laceration on the right forearm with embedded road gravel and soil, which is irrigated and debrided. He completed all childhood vaccinations, and the state immunization registry shows a Td booster 7 years ago and no adult dose of Tdap.",
+   "leadIn": "Which of the following is the most appropriate tetanus prophylaxis?",
+   "choices": [
+    {
+     "text": "Tdap plus tetanus immune globulin",
+     "why": "Tetanus immune globulin is added only when the primary series is incomplete or unknown."
+    },
+    {
+     "text": "Tdap vaccine now",
+     "why": "A contaminated wound more than 5 years after the last tetanus dose needs a booster, and Tdap is given because he has never had an adult dose."
+    },
+    {
+     "text": "Repeat the 3-dose primary series",
+     "why": "He completed the primary series; a single booster is sufficient."
+    },
+    {
+     "text": "DTaP vaccine now",
+     "why": "DTaP is formulated for children younger than 7 years, not adults."
+    },
+    {
+     "text": "No vaccine needed",
+     "why": "No booster is needed for a dirty wound only if the last dose was less than 5 years ago."
+    },
+    {
+     "text": "Tetanus immune globulin alone",
+     "why": "Passive immunization alone is not indicated in a fully vaccinated person and provides no lasting protection."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This is a contaminated wound (gravel and soil) in a man who completed his primary tetanus series. For such wounds, ACIP recommends a tetanus toxoid-containing booster if 5 or more years have passed since the last dose; his last dose was 7 years ago. Because he has no record of an adult Tdap dose, Tdap is preferred to also boost pertussis immunity. Tetanus immune globulin is reserved for patients with fewer than 3 prior doses or an unknown history. The negative FAST and CT also allow discharge from the trauma standpoint with return precautions.",
+   "objective": "Give a tetanus toxoid-containing booster (Tdap if no prior adult dose) for a contaminated wound when 5 or more years have passed since the last dose, reserving tetanus immune globulin for an incomplete or unknown primary series.",
+   "source": "CDC Advisory Committee on Immunization Practices, Use of Tetanus Toxoid, Reduced Diphtheria Toxoid, and Acellular Pertussis Vaccines: Updated Recommendations, 2019 (MMWR 2020)"
+  }
+ ],
+ "article": {
+  "title": "Small bowel obstruction: decompress, image, and decide who needs the operating room",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Small bowel obstruction (SBO) presents with **crampy, intermittent abdominal pain, distension, vomiting and obstipation**. The more proximal the obstruction, the earlier and more prominent the vomiting and the less the distension; distal obstruction produces more distension and later, sometimes feculent, vomiting.\n\nIn adults with prior abdominal or pelvic surgery, **adhesions** are the leading cause. In a patient with no surgical history, look first for a **hernia** (inguinal, femoral, umbilical, incisional), then for malignancy, Crohn disease, gallstone ileus or intussusception. Always examine every scar and both groins.\n\nExamination usually shows a distended, tympanic abdomen with high-pitched bowel sounds early and quieter bowel sounds later. Signs of **volume depletion** are common: tachycardia, dry mucous membranes, orthostasis and a rising BUN and creatinine. Vomiting produces a **hypokalemic, hypochloremic metabolic alkalosis**.\n\nThe central question is whether the bowel is **strangulated** (compromised blood supply). Warning signs include constant rather than colicky pain, pain out of proportion, fever, tachycardia that persists after fluids, peritonitis, leukocytosis and an elevated lactate. No single finding reliably excludes ischemia, so repeated examination matters."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Assess stability and peritonitis first.** A patient with peritonitis or septic shock needs resuscitation and urgent surgical exploration; imaging should not delay the operating room.\n2. Place IV access and send a CBC, electrolytes with BUN and creatinine, magnesium, lactate, lipase, coagulation studies and type and screen.\n3. Upright and supine abdominal radiographs can show dilated small bowel loops with air-fluid levels and help exclude free air, but they can miss obstruction and cannot assess ischemia.\n4. **CT of the abdomen and pelvis with IV contrast** is the key test. It confirms obstruction, finds the transition point, suggests the cause and identifies high-risk features: closed loop, mesenteric swirl, reduced bowel wall enhancement, pneumatosis, portal venous gas, mesenteric edema or free fluid.\n5. Classify the patient: **complicated** (peritonitis, strangulation or closed loop on CT) versus **uncomplicated** adhesive SBO.\n6. Consult general surgery early for every patient with SBO, whatever the planned approach."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Everyone:** NPO, isotonic IV fluids, correction of potassium and other electrolytes, analgesia, antiemetics, a urinary catheter to track output when hypovolemia is significant, and **nasogastric decompression** for vomiting or marked distension.\n\n**Uncomplicated adhesive SBO** is managed nonoperatively at first, with serial abdominal examinations by the surgical team. A **water-soluble contrast challenge** (diatrizoate through the NG tube, then a radiograph hours later) has diagnostic and therapeutic value: contrast reaching the colon predicts resolution without surgery. Most adhesive obstructions resolve this way.\n\n**Operate** when there is peritonitis, strangulation or closed loop on CT, clinical deterioration, or failure to resolve with nonoperative management. A hernia causing obstruction is repaired rather than watched, and an incarcerated hernia that cannot be safely reduced needs urgent surgery.\n\n**What to avoid:** prokinetic drugs such as metoclopramide, oral barium, and routine antibiotics in uncomplicated obstruction.\n\n**Consent link:** discuss possible laparotomy, including risks, benefits and alternatives, early, while the patient still has capacity. A capacitated adult may accept surgery yet refuse blood products; the team must honor that refusal and plan blood-conservation measures rather than seek a surrogate or court order."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **No prior surgery:** think hernia, malignancy, Crohn disease or gallstone ileus; obstruction in a \"virgin abdomen\" generally needs a cause identified, and many patients need surgery.\n- **Older women:** femoral hernias are easily missed and have a high risk of strangulation; examine below the inguinal ligament.\n- **Early postoperative obstruction:** distinguish from postoperative ileus; CT helps, and early obstruction after surgery is often managed nonoperatively at first unless there are signs of ischemia.\n- **Pregnancy:** adhesions and volvulus are causes; do not withhold needed imaging, and involve obstetrics early."
+   }
+  ],
+  "traps": [
+   "The step after confirming uncomplicated adhesive SBO is NPO, nasogastric decompression and IV fluids, not immediate laparotomy.",
+   "Peritonitis or hemodynamic instability goes to the operating room after resuscitation; do not delay for CT.",
+   "A normal lactate or leukocyte count does not exclude strangulation; worsening examination findings do not need lab confirmation.",
+   "In a patient with no prior abdominal surgery, examine the groins; a mass below the inguinal ligament and lateral to the pubic tubercle is a femoral hernia.",
+   "Vomiting causes hypokalemic, hypochloremic metabolic alkalosis with paradoxical aciduria; treat with isotonic saline and potassium chloride.",
+   "Metoclopramide and other prokinetics are contraindicated in mechanical obstruction.",
+   "Choose water-soluble contrast rather than barium when a contrast study is needed in suspected obstruction.",
+   "A capacitated patient can consent to laparotomy while refusing transfusion, and that refusal stands if she later loses consciousness."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Scenario",
+    "Key findings",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Uncomplicated adhesive SBO",
+     "Prior surgery, single transition point, normal wall enhancement, no peritonitis",
+     "NPO, NG tube, IV fluids, serial exams, water-soluble contrast challenge"
+    ],
+    [
+     "Strangulation or closed loop",
+     "Constant pain, fever, peritonitis, rising lactate, reduced enhancement or swirl on CT",
+     "Resuscitation and urgent surgery"
+    ],
+    [
+     "Peritonitis or shock",
+     "Rigid abdomen, hypotension",
+     "Resuscitate and go to the operating room without delay for imaging"
+    ],
+    [
+     "Incarcerated hernia",
+     "Tender, nonreducible groin or abdominal wall mass",
+     "Urgent surgical repair"
+    ],
+    [
+     "Failed nonoperative management",
+     "No resolution or contrast not reaching colon",
+     "Operative exploration"
+    ],
+    [
+     "Early postoperative obstruction",
+     "Recent surgery, distension, vomiting",
+     "CT to distinguish from ileus; usually nonoperative unless ischemia"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 60-year-old man with a prior colectomy has SBO on CT with a single transition point, normal bowel enhancement and no peritonitis. What is the next step?",
+    "a": "NPO, nasogastric decompression and IV isotonic fluids with serial examinations, because there are no signs of ischemia."
+   },
+   {
+    "q": "Twelve hours later the same patient develops fever, constant pain, guarding and a lactate of 4 mmol/L. What now?",
+    "a": "Urgent laparotomy, because these findings indicate strangulation."
+   },
+   {
+    "q": "An 80-year-old woman with no surgical history has SBO and a tender lump below the right inguinal ligament. What is the cause?",
+    "a": "Incarcerated femoral hernia, which needs urgent repair."
+   }
+  ],
+  "guidelines": [
+   "World Society of Emergency Surgery, Bologna Guidelines for Diagnosis and Management of Adhesive Small Bowel Obstruction, 2017 update (published 2018)",
+   "Eastern Association for the Surgery of Trauma, Evaluation and Management of Small-Bowel Obstruction practice management guideline, 2012",
+   "American College of Radiology, ACR Appropriateness Criteria: Suspected Small-Bowel Obstruction, 2019 update",
+   "HerniaSurge Group, International Guidelines for Groin Hernia Management, 2018",
+   "American Medical Association Code of Medical Ethics, Opinion 2.1.1 (Informed Consent)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Abdominal pain and vomiting in a 66-year-old woman",
+  "patient": {
+   "age": 66,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "21:30",
+  "chiefComplaint": "Crampy belly pain and vomiting since yesterday",
+  "history": "A 66-year-old woman reports 30 hours of crampy, intermittent periumbilical pain that comes in waves every few minutes, progressive abdominal bloating, and 7 episodes of vomiting, first of food and now of green fluid. She last passed flatus about 12 hours ago and had a small bowel movement yesterday morning. She has had almost nothing to drink since this morning and feels lightheaded when standing. No fever, chills, hematochezia, melena, or urinary symptoms. Past history: total abdominal hysterectomy for fibroids at age 45 and open appendectomy at age 19; hypertension; no prior episodes like this. Medications: lisinopril 20 mg daily (took it this morning) and a daily multivitamin. Allergies: none known. Social: smokes 1 pack of cigarettes per day for 40 years; drinks 1 glass of wine on weekends; no drug use; retired school librarian living with her husband. Family history: father had colon cancer at age 78. Last colonoscopy at age 60 was normal.",
+  "exam": {
+   "General": "Uncomfortable woman lying still between waves of pain, intermittently retching.",
+   "HEENT": "Dry mucous membranes. No scleral icterus.",
+   "Neck": "Flat neck veins. Supple.",
+   "Chest/Lungs": "Clear to auscultation bilaterally. No crackles.",
+   "Cardiac": "Tachycardic, regular rhythm. No murmurs.",
+   "Abdomen": "Distended and tympanic. Healed lower midline and right lower quadrant scars. High-pitched, hyperactive bowel sounds with rushes. Mild diffuse tenderness without guarding, rigidity, or rebound. No hernias at the scars, umbilicus, or either groin.",
+   "Extremities": "No edema. Capillary refill 3 seconds.",
+   "Neuro": "Alert and oriented. No focal deficits.",
+   "Skin": "Decreased turgor. No rash or jaundice.",
+   "Genitourinary/Pelvic": "Deferred; surgically absent uterus, no complaints.",
+   "Rectal": "Small amount of soft brown stool, guaiac negative. No masses.",
+   "Psychiatric": "Anxious but appropriate. Has full decision-making capacity."
+  },
+  "trueDiagnosis": "Adhesive partial small bowel obstruction with hypovolemia and prerenal acute kidney injury",
+  "states": {
+   "baseline": {
+    "label": "Obstructed, dry",
+    "status": "She's still vomiting and her pulse is fast, but her pressure is holding.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 108,
+     "sbp": 112,
+     "dbp": 68,
+     "rr": 18,
+     "temp": 37.3,
+     "spo2": 97
+    }
+   },
+   "hypovolemic": {
+    "label": "Hypotensive",
+    "status": "Her pressure is dropping, she's lightheaded, and she hasn't made any urine.",
+    "terminal": false,
+    "exam": {
+     "General": "Pale, diaphoretic, and drowsy.",
+     "Extremities": "Cool hands and feet. Capillary refill 4 seconds."
+    },
+    "vitals": {
+     "hr": 126,
+     "sbp": 86,
+     "dbp": 52,
+     "rr": 22,
+     "temp": 37.3,
+     "spo2": 96
+    }
+   },
+   "aspiration": {
+    "label": "Aspiration",
+    "status": "She vomited a large amount of brown fluid while lying flat, coughed, and now she's working hard to breathe.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Coarse crackles and rhonchi over the right lower lung field.",
+     "General": "In respiratory distress, using accessory muscles."
+    },
+    "vitals": {
+     "hr": 132,
+     "sbp": 92,
+     "dbp": 54,
+     "rr": 32,
+     "temp": 38.2,
+     "spo2": 86
+    }
+   },
+   "improved": {
+    "label": "Decompressed",
+    "status": "The NG tube has put out about 900 mL of bilious fluid, her pain and nausea are better, and she's making urine.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Less distended. Mild diffuse tenderness without guarding or rebound. Bowel sounds present.",
+     "HEENT": "Moist mucous membranes."
+    },
+    "vitals": {
+     "hr": 90,
+     "sbp": 124,
+     "dbp": 74,
+     "rr": 16,
+     "temp": 37.1,
+     "spo2": 98
+    }
+   },
+   "resolving": {
+    "label": "Resolving",
+    "status": "She's passing gas, NG output has dropped, and she says she feels hungry.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Soft, minimally distended, nontender. Normal bowel sounds."
+    },
+    "vitals": {
+     "hr": 80,
+     "sbp": 128,
+     "dbp": 76,
+     "rr": 14,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She's unresponsive with no pulse. We've called a code.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 120,
+    "unless": [
+     "ns_bolus"
+    ],
+    "toState": "hypovolemic",
+    "message": "Her blood pressure is now 86/52 and she hasn't voided since arrival."
+   },
+   {
+    "atMin": 240,
+    "unless": [
+     "ng"
+    ],
+    "toState": "aspiration",
+    "message": "She just vomited a large volume and aspirated; oxygen saturation is 86%."
+   },
+   {
+    "atMin": 480,
+    "unless": [
+     "ns_bolus"
+    ],
+    "toState": "arrest",
+    "message": "She has become unresponsive and pulseless."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ns_bolus",
+     "ng"
+    ],
+    "delayMin": 120,
+    "toState": "improved",
+    "message": "After fluids and nasogastric decompression she looks much better and is making urine."
+   },
+   {
+    "after": [
+     "ns_bolus",
+     "ng",
+     "water_soluble_contrast"
+    ],
+    "delayMin": 720,
+    "toState": "resolving",
+    "message": "She has passed flatus and a small stool; NG output is low."
+   }
+  ],
+  "orders": [
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Two large-bore peripheral IV lines placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "1-L normal saline bolus infused; maintenance isotonic fluid running.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ng",
+    "name": "Nasogastric tube",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Nasogastric tube placed to low intermittent suction; 600 mL of bilious fluid returned immediately. Position confirmed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "Sinus tachycardia on the monitor.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "SpO2 97% on room air.",
+    "stateResults": {
+     "aspiration": "SpO2 86% on room air."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Urinary catheter placed; 40 mL of concentrated urine.",
+    "stateResults": {
+     "improved": "Urine output 60 to 80 mL per hour.",
+     "resolving": "Urine output adequate."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "WBC 11,400/mm3 (78% neutrophils, no bands); hemoglobin 15.2 g/dL; hematocrit 46%; platelets 312,000/mm3.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 137 mEq/L; K 3.2 mEq/L; Cl 94 mEq/L; HCO3 31 mEq/L; BUN 38 mg/dL; creatinine 1.5 mg/dL (baseline 0.8 mg/dL last year); glucose 118 mg/dL.",
+    "stateResults": {
+     "improved": "Na 138 mEq/L; K 3.6 mEq/L; Cl 101 mEq/L; HCO3 27 mEq/L; BUN 26 mg/dL; creatinine 1.1 mg/dL.",
+     "resolving": "Na 139 mEq/L; K 3.9 mEq/L; Cl 104 mEq/L; HCO3 25 mEq/L; BUN 14 mg/dL; creatinine 0.8 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 137 mEq/L; K 3.2 mEq/L; Cl 94 mEq/L; HCO3 31 mEq/L; BUN 38 mg/dL; creatinine 1.5 mg/dL; glucose 118 mg/dL; albumin 4.0 g/dL; total bilirubin 0.7 mg/dL; AST 22 U/L; ALT 19 U/L; alkaline phosphatase 74 U/L.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 1.8 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "phos",
+    "name": "Phosphorus, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Phosphorus 3.4 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lactate 1.5 mmol/L.",
+    "stateResults": {
+     "hypovolemic": "Lactate 3.1 mmol/L.",
+     "aspiration": "Lactate 3.6 mmol/L."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 38 U/L (normal).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Specific gravity 1.030; no leukocyte esterase, nitrite, blood, or protein.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "PT 12.1 seconds; INR 1.0; aPTT 29 seconds.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Blood type O positive; antibody screen negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "Sinus tachycardia at 106/min; normal intervals; no ST-segment changes; small U waves.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin T below the 99th percentile.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "xr_kub",
+    "name": "Abdominal x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Supine and upright abdominal films: multiple dilated small bowel loops up to 3.8 cm with air-fluid levels in a step-ladder pattern; some gas in the colon and rectum; no free air under the diaphragm.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Upright chest radiograph: clear lungs; no free air under the diaphragm.",
+    "stateResults": {
+     "aspiration": "New right lower lobe airspace opacity consistent with aspiration."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT abdomen and pelvis with IV contrast: dilated proximal and mid small bowel loops up to 3.9 cm with a single transition point in the right lower quadrant near the appendectomy site without a mass, consistent with an adhesive band. Distal ileum is decompressed and there is gas and stool in the colon. Normal bowel wall enhancement; no closed loop, mesenteric swirl, pneumatosis, portal venous gas, free fluid, or free air. No hernia.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "us_abd",
+    "name": "Ultrasound, abdomen/RUQ",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Limited study because of bowel gas; dilated fluid-filled small bowel loops; normal gallbladder; no free fluid.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "water_soluble_contrast",
+    "name": "Water-soluble contrast challenge (oral or NG diatrizoate) with follow-up abdominal radiograph",
+    "aliases": [
+     "gastrografin",
+     "gastrografin challenge",
+     "diatrizoate",
+     "water soluble contrast",
+     "small bowel contrast challenge",
+     "contrast challenge"
+    ],
+    "category": "imaging",
+    "delayMin": 480,
+    "result": "Water-soluble contrast given through the NG tube, which was clamped for 2 hours. Abdominal radiograph 8 hours later shows contrast in the right colon, predicting resolution without surgery.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "IV morphine given; pain improved from 8/10 to 4/10.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "IV ondansetron given; nausea slightly improved.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "potassium",
+    "name": "Potassium chloride",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "IV potassium chloride added to isotonic fluids.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Subcutaneous enoxaparin prophylaxis started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pantoprazole",
+    "name": "Pantoprazole, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV pantoprazole given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Supplemental oxygen applied.",
+    "stateResults": {
+     "aspiration": "Supplemental oxygen by nonrebreather; SpO2 rises to 93%."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "metoclopramide",
+    "name": "Metoclopramide IV",
+    "aliases": [
+     "reglan",
+     "metoclopramide"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "IV metoclopramide given; cramping pain worsens and she vomits again.",
+    "class": "harmful",
+    "why": "Prokinetic drugs are contraindicated in mechanical bowel obstruction and can worsen pain or cause perforation."
+   },
+   {
+    "key": "barium_sbft",
+    "name": "Oral barium small bowel follow-through",
+    "aliases": [
+     "barium swallow",
+     "small bowel follow through",
+     "barium study",
+     "upper gi with small bowel follow through"
+    ],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Barium given orally; she vomits part of it. Slow transit to dilated small bowel loops.",
+    "class": "harmful",
+    "why": "Barium can inspissate above an obstruction, causes severe peritonitis if perforation occurs, and is an aspiration risk in a vomiting patient."
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV ceftriaxone given.",
+    "class": "unnecessary",
+    "why": "Antibiotics are not indicated for uncomplicated obstruction without ischemia, perforation or another infection."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Noncontrast head CT: no acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "Her lightheadedness is from volume depletion and she has no neurologic findings."
+   },
+   {
+    "key": "stress",
+    "name": "Cardiac stress test",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Study cannot be performed while she is vomiting and NPO.",
+    "class": "unnecessary",
+    "why": "Stress testing has no role in acute abdominal obstruction and would delay care."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer 0.8 mcg/mL FEU (mildly elevated).",
+    "class": "unnecessary",
+    "why": "She has no features of venous thromboembolism, and a nonspecific elevation would prompt needless testing."
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "General surgery evaluates her, agrees with nonoperative management with serial examinations, and admits her to the surgical service.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_gi",
+    "name": "Gastroenterology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Gastroenterology recommends surgical management of the obstruction; no endoscopic role.",
+    "class": "unnecessary",
+    "why": "Small bowel obstruction is a surgical problem; gastroenterology has no role in its acute management."
+   },
+   {
+    "key": "informed_consent",
+    "name": "Discuss and document informed consent for possible laparotomy",
+    "aliases": [
+     "informed consent",
+     "consent for surgery",
+     "discuss surgery risks",
+     "surgical consent"
+    ],
+    "category": "counsel",
+    "delayMin": 20,
+    "result": "You explain that surgery may be needed if she worsens or does not improve, including risks, benefits and alternatives. She has capacity, asks good questions, and agrees.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "You advise her to quit smoking and offer pharmacotherapy and support; she is willing to try.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "You explain that adhesive obstruction can recur and review symptoms that should bring her back promptly.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "advance_directive",
+    "name": "Discuss advance directives",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "She names her husband as health care proxy and wants full treatment.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Rapid-sequence intubation performed after NG suction; tube position confirmed.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "transfusion",
+    "name": "Transfuse packed red blood cells",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 90,
+    "result": "One unit of red cells transfused.",
+    "class": "harmful",
+    "why": "Her hemoglobin is elevated from hemoconcentration; transfusion exposes her to risk without benefit."
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Large-bore access is needed for resuscitation in a vomiting, volume-depleted patient."
+   },
+   {
+    "keys": [
+     "ns_bolus"
+    ],
+    "label": "Isotonic fluid resuscitation",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "She is hypovolemic with prerenal acute kidney injury; isotonic fluids restore perfusion."
+   },
+   {
+    "keys": [
+     "ng"
+    ],
+    "label": "Nasogastric decompression",
+    "deadlineMin": 120,
+    "points": 15,
+    "why": "Decompression relieves vomiting and distension and prevents aspiration."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Electrolytes and renal function",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Vomiting causes hypokalemic, hypochloremic metabolic alkalosis and prerenal injury that guide fluid and potassium replacement."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Complete blood count",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Leukocytosis can signal strangulation, and hemoconcentration reflects volume depletion."
+   },
+   {
+    "keys": [
+     "lactate"
+    ],
+    "label": "Lactate",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "An elevated lactate raises concern for bowel ischemia or hypoperfusion."
+   },
+   {
+    "keys": [
+     "ct_abd"
+    ],
+    "label": "CT abdomen and pelvis",
+    "deadlineMin": 180,
+    "points": 15,
+    "why": "CT confirms obstruction, locates the transition point and looks for closed loop or ischemia that would mandate surgery."
+   },
+   {
+    "keys": [
+     "consult_surgery"
+    ],
+    "label": "Surgical consultation",
+    "deadlineMin": 240,
+    "points": 15,
+    "why": "Every patient with small bowel obstruction needs early surgical evaluation and serial examinations."
+   },
+   {
+    "keys": [
+     "water_soluble_contrast"
+    ],
+    "label": "Water-soluble contrast challenge",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "In adhesive obstruction without ischemia, contrast reaching the colon predicts nonoperative resolution and may shorten the course."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "metoclopramide"
+    ],
+    "penalty": 15,
+    "why": "Prokinetics are contraindicated in mechanical obstruction."
+   },
+   {
+    "keys": [
+     "barium_sbft"
+    ],
+    "penalty": 15,
+    "why": "Oral barium is avoided in suspected obstruction because of inspissation, peritonitis if perforation occurs and aspiration risk."
+   },
+   {
+    "keys": [
+     "transfusion"
+    ],
+    "penalty": 10,
+    "why": "Transfusion is not indicated for hemoconcentrated, non-bleeding patients."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "informed_consent"
+    ],
+    "label": "Informed consent for possible surgery",
+    "points": 5,
+    "why": "She has capacity and should understand that surgery may become necessary, with its risks, benefits and alternatives, before any emergency arises."
+   },
+   {
+    "keys": [
+     "counsel_smoking"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking raises perioperative pulmonary and wound complications and long-term cardiovascular risk."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Recurrence warning signs",
+    "points": 5,
+    "why": "Adhesive obstruction can recur, so she should know which symptoms need prompt return."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "A stable patient with adhesive obstruction and no signs of ischemia is admitted to a surgical ward for decompression, fluids and serial examinations."
+  },
+  "idealManagement": [
+   "0-15 min: place two large-bore IVs, cardiac monitor and pulse oximetry; keep NPO.",
+   "0-30 min: start an isotonic saline bolus and give IV analgesia and an antiemetic.",
+   "0-30 min: send CBC, electrolytes with renal function, magnesium, lactate, lipase, coagulation studies and type and screen; obtain an ECG.",
+   "Within 30 min: place a nasogastric tube to low intermittent suction and a urinary catheter to track output.",
+   "Within 1-2 hours: CT of the abdomen and pelvis with IV contrast to confirm adhesive obstruction and exclude closed loop or ischemia.",
+   "Within 2 hours: replace potassium in the IV fluids once urine output is established.",
+   "Within 2-4 hours: obtain surgical consultation; discuss informed consent for possible laparotomy while she has capacity.",
+   "Within 6 hours: admit to the surgical ward for serial abdominal examinations, VTE prophylaxis and fluid balance.",
+   "Within 24 hours: give a water-soluble contrast challenge through the NG tube with a follow-up radiograph.",
+   "Before discharge: counsel smoking cessation and recurrence warning signs; proceed to surgery if signs of ischemia develop or obstruction fails to resolve."
+  ],
+  "maxSimMin": 2160
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "kind": "day",
+ "date": "2026-12-11",
+ "theme": {
+  "id": "interop",
+  "name": "Interoperability: HL7 v2, FHIR, DICOMweb and IHE",
+  "short": "Interoperability"
+ },
+ "anchor": "FHIR resources for imaging: ServiceRequest, ImagingStudy, DiagnosticReport",
+ "source": "daily",
+ "createdAt": 1796969652737,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Concept",
+   "topic": "FHIR ServiceRequest as the imaging order",
+   "stem": "On a medicine rotation you order a CT of the chest for a patient with suspected pulmonary embolism. A clinical decision support app built on FHIR (Fast Healthcare Interoperability Resources, a web standard that represents health data as small, linked records called resources) needs to read your order before the scan is performed so it can check whether the indication is appropriate. No images or report exist yet.",
+   "figure": null,
+   "leadIn": "Which FHIR resource represents your order for the CT?",
+   "choices": [
+    {
+     "text": "ImagingStudy",
+     "why": "ImagingStudy describes the DICOM study produced by the scanner: its series and images, not the order."
+    },
+    {
+     "text": "Observation",
+     "why": "Observation is for individual measurements or findings, such as a lab value or a single coded finding, not orders."
+    },
+    {
+     "text": "ServiceRequest",
+     "why": "ServiceRequest records a request for a procedure or diagnostic service, such as an imaging order, before anything is performed."
+    },
+    {
+     "text": "Encounter",
+     "why": "Encounter describes the patient's visit or admission, the context in which the order is placed, not the order itself."
+    },
+    {
+     "text": "DiagnosticReport",
+     "why": "DiagnosticReport holds the interpretation (the radiology report) after the study is read."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The imaging workflow maps onto three FHIR resources: ServiceRequest (the order, created when you click 'order CT'), ImagingStudy (the images once acquired, pointing back to the order through basedOn) and DiagnosticReport (the radiologist's report, also pointing to the order and the study). Because no images or report exist yet, only the ServiceRequest can carry the indication and requested procedure the app needs.",
+   "objective": "Identify ServiceRequest as the FHIR resource for an imaging order, distinct from ImagingStudy (images) and DiagnosticReport (report).",
+   "source": "HL7 FHIR R4 (v4.0.1) resource definitions: ServiceRequest, ImagingStudy, DiagnosticReport",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q2",
+   "skill": "Interpretation",
+   "topic": "Reading a FHIR DiagnosticReport status",
+   "stem": "At 6:30 a.m. you check overnight results for a patient admitted after a fall. The EHR's developer view shows the FHIR DiagnosticReport for her head CT, shown in the figure. The resident read it overnight, and the attending radiologist starts reviewing overnight studies at 8 a.m.",
+   "figure": {
+    "type": "code",
+    "lang": "fhir",
+    "text": "{\n  \"resourceType\": \"DiagnosticReport\",\n  \"id\": \"dr-20417\",\n  \"status\": \"preliminary\",\n  \"category\": [{\"text\": \"Radiology\"}],\n  \"code\": {\"text\": \"CT head without contrast\"},\n  \"subject\": {\"reference\": \"Patient/pt-100245\"},\n  \"basedOn\": [{\"reference\": \"ServiceRequest/sr-5531\"}],\n  \"imagingStudy\": [{\"reference\": \"ImagingStudy/is-8812\"}],\n  \"issued\": \"2026-12-10T02:14:00-06:00\",\n  \"resultsInterpreter\": [{\"display\": \"Radiology resident, overnight\"}],\n  \"conclusion\": \"No acute intracranial hemorrhage.\"\n}",
+    "caption": "FHIR R4 DiagnosticReport for an overnight head CT (abridged)."
+   },
+   "leadIn": "Which interpretation of this resource is most accurate?",
+   "choices": [
+    {
+     "text": "It is the final, signed report and will not change",
+     "why": "That would be status final; later changes would then appear as amended or corrected."
+    },
+    {
+     "text": "The report was entered in error and should be ignored",
+     "why": "That would be status entered-in-error, not preliminary."
+    },
+    {
+     "text": "It is a preliminary read that may still change",
+     "why": "A status of preliminary means verified results are not yet final; the attending's final report may add or change findings."
+    },
+    {
+     "text": "The CT order was cancelled before the scan was done",
+     "why": "A cancelled report would have status cancelled, and the resource points to an acquired ImagingStudy."
+    },
+    {
+     "text": "The images have not yet been sent to the PACS",
+     "why": "The report references an ImagingStudy, and a read was issued; status describes the report, not image transfer."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The key element is \"status\": \"preliminary\". In FHIR, a preliminary DiagnosticReport contains early results that are not yet final, here an overnight resident read issued at 02:14. The conclusion is useful for immediate care, but you should check for the final report after the attending reviews it, and watch for a later status of final, amended or corrected. The basedOn and imagingStudy references simply link the report to the order (ServiceRequest) and the images (ImagingStudy).",
+   "objective": "Interpret DiagnosticReport.status to distinguish a preliminary radiology read from a final, amended or cancelled report.",
+   "source": "HL7 FHIR R4 (v4.0.1) DiagnosticReport resource and the diagnostic-report-status value set",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "ImagingStudy counts after an IOCM rejection",
+   "stem": "A CT technologist notices that the coronal reformatted series for a chest CT was built with the wrong reconstruction settings. Using the PACS quality-control tool, she rejects that whole series for quality reasons; the PACS sends this rejection to the other archives using the IHE Imaging Object Change Management (IOCM) profile, a standard way of telling every system that images have been rejected or corrected. The FHIR ImagingStudy for the exam before the rejection is shown in the figure. Assume the ImagingStudy is updated to reflect only the images that remain available, and no new images are sent.",
+   "figure": {
+    "type": "code",
+    "lang": "fhir",
+    "text": "{\n  \"resourceType\": \"ImagingStudy\",\n  \"status\": \"available\",\n  \"basedOn\": [{\"reference\": \"ServiceRequest/sr-7720\"}],\n  \"numberOfSeries\": 4,\n  \"numberOfInstances\": 698,\n  \"series\": [\n    {\"number\": 1, \"modality\": {\"code\": \"CT\"}, \"description\": \"Scout\", \"numberOfInstances\": 2},\n    {\"number\": 2, \"modality\": {\"code\": \"CT\"}, \"description\": \"Axial 5 mm\", \"numberOfInstances\": 96},\n    {\"number\": 3, \"modality\": {\"code\": \"CT\"}, \"description\": \"Axial 1 mm\", \"numberOfInstances\": 480},\n    {\"number\": 4, \"modality\": {\"code\": \"CT\"}, \"description\": \"Coronal 2 mm\", \"numberOfInstances\": 120}\n  ]\n}",
+    "caption": "FHIR R4 ImagingStudy for a chest CT before the coronal series is rejected (abridged)."
+   },
+   "leadIn": "After the rejection, what should numberOfSeries and numberOfInstances be?",
+   "choices": [
+    {
+     "text": "3 series and 698 instances",
+     "why": "This removes the series but forgets its 120 images."
+    },
+    {
+     "text": "3 series and 578 instances",
+     "why": "Removing series 4 leaves 3 series, and 698 minus 120 leaves 578 instances."
+    },
+    {
+     "text": "3 series and 218 instances",
+     "why": "This wrongly subtracts the 480-image axial 1 mm series instead of the coronal series."
+    },
+    {
+     "text": "4 series and 578 instances",
+     "why": "This subtracts the images but forgets that the whole series is gone."
+    },
+    {
+     "text": "4 series and 120 instances",
+     "why": "This confuses the rejected series' image count with the study total."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The study starts with 4 series and 2 + 96 + 480 + 120 = 698 instances (an instance is one DICOM object, here one image). Rejecting series 4 removes 1 series and its 120 images: 4 - 1 = 3 series and 698 - 120 = 578 instances. Exactly how and when each system updates its counts after an IOCM rejection note varies by vendor, but the remaining available content is what downstream users should see.",
+   "objective": "Recalculate study-level series and instance counts in an ImagingStudy after a series is rejected through IOCM.",
+   "source": "HL7 FHIR R4 (v4.0.1) ImagingStudy resource; IHE Radiology Technical Framework, Imaging Object Change Management (IOCM) profile",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "Size of a study retrieved by DICOMweb",
+   "stem": "A research team plans to retrieve CT studies from the PACS with DICOMweb (DICOM's web-based services for searching, retrieving and storing images over HTTP). Each study has 3 series of 120 images. Each image is a 512 x 512 matrix of pixels, and each pixel is stored in 16 bits (2 bytes). Ignore headers and compression, and use 1 MB = 1,048,576 bytes (so 512 x 512 x 2 bytes = 0.5 MB).",
+   "figure": null,
+   "leadIn": "About how much uncompressed pixel data does one study contain?",
+   "choices": [
+    {
+     "text": "90 MB",
+     "why": "This assumes 1 byte (8 bits) per pixel instead of 2 bytes."
+    },
+    {
+     "text": "180 MB",
+     "why": "360 images x 0.5 MB per image = 180 MB."
+    },
+    {
+     "text": "360 MB",
+     "why": "This assumes 1 MB per image, double the true size."
+    },
+    {
+     "text": "1,440 MB",
+     "why": "This uses 16 bits as if it were 16 bytes per pixel, forgetting to divide bits by 8 (an 8-fold overestimate)."
+    },
+    {
+     "text": "60 MB",
+     "why": "This counts only one series of 120 images."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Images per study = 3 x 120 = 360. Bytes per image = 512 x 512 pixels x 2 bytes = 524,288 bytes = 0.5 MB. Study size = 360 x 0.5 MB = 180 MB. Real transfers differ because of headers and any compression the server or client negotiates, which varies by system, but this arithmetic sets the expected order of magnitude for storage and network planning.",
+   "objective": "Estimate uncompressed CT study size from image count, matrix size and bits per pixel.",
+   "source": "DICOM Standard PS3.3 (Image Pixel Module: Rows, Columns, Bits Allocated) and PS3.18 (Web Services)",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q5",
+   "skill": "Interpretation",
+   "topic": "HL7 v2 patient merge message and PACS",
+   "stem": "An unconscious trauma patient arrives in the emergency department and is registered under a temporary 'unknown' medical record number (MRN). Two CT scans are filed under that MRN. The next morning she is identified as a long-standing patient of the hospital, and registration merges the records. The interface engine sends the HL7 v2 message shown in the figure to the PACS. HL7 v2 messages are text lines called segments: MSH is the header that names the message type, PID describes the patient, and MRG lists the identifier being merged away.",
+   "figure": {
+    "type": "code",
+    "lang": "hl7",
+    "text": "MSH|^~\\&|ADT|MAINHOSP|PACS|RADIOLOGY|20261210143000||ADT^A40^ADT_A39|MSG00417|P|2.5.1\nEVN|A40|20261210143000\nPID|1||100245^^^MAINHOSP^MR||DOE^JANE^A||19580314|F\nMRG|873311^^^MAINHOSP^MR",
+    "caption": "HL7 v2.5.1 ADT^A40 (merge patient identifier list) message, fictional patient."
+   },
+   "leadIn": "What should the PACS do when it receives this message?",
+   "choices": [
+    {
+     "text": "Link the CTs to MRN 100245 with her priors",
+     "why": "A40 merges the MRG identifier (873311) into the PID identifier (100245), so her new CTs should join her history under the surviving MRN."
+    },
+    {
+     "text": "Move the prior studies from MRN 100245 to MRN 873311",
+     "why": "This reverses the direction: PID holds the surviving identifier and MRG the one merged away."
+    },
+    {
+     "text": "Delete the CTs that were filed under MRN 873311",
+     "why": "A merge moves or relinks data; deleting the scans would lose clinical images."
+    },
+    {
+     "text": "Create a new patient record with MRN 873311",
+     "why": "873311 is the identifier being retired, not a new patient."
+    },
+    {
+     "text": "Ignore it because PACS uses only DICOM, not HL7",
+     "why": "PACS and RIS routinely receive HL7 v2 ADT messages to keep demographics and identifiers in sync."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "MSH shows the message type ADT^A40, a merge of patient identifiers. The PID segment carries the surviving MRN (100245) and the MRG segment the MRN being merged away (873311). The PACS should therefore relink the two trauma CTs to MRN 100245 so they appear with her prior imaging and comparisons are possible. How a PACS carries this out (relinking in its database versus rewriting stored DICOM headers) varies by vendor, and failure to process merges is a common reason a study seems 'not in PACS' under the expected patient.",
+   "objective": "Interpret an HL7 v2 ADT merge message and predict how PACS should relink studies from the retired identifier to the surviving one.",
+   "source": "HL7 Version 2.5.1, Chapter 3 (Patient Administration), ADT^A40 and the MRG segment; IHE Radiology Patient Information Reconciliation (PIR) profile",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Unmatched study after a worklist outage",
+   "stem": "During a 2-hour outage of the modality worklist (the electronic list from which a scanner pulls the patient's name, MRN and accession number, the unique number for that exam order), a CT technologist types a patient's details in by hand and mistypes one digit of the MRN. The scan completes and the images reach the PACS. An hour later the ordering team calls radiology because the CT is 'not in PACS' and no report has appeared, although the radiologists can see an unmatched study on the PACS quality-control list.",
+   "figure": null,
+   "leadIn": "What is the best way for the PACS team to resolve this?",
+   "choices": [
+    {
+     "text": "Reconcile the study to the correct order",
+     "why": "Correcting the demographics and linking the study to the right accession number restores normal workflow without rescanning; reconciliation tools and propagation vary by vendor."
+    },
+    {
+     "text": "Rescan the patient after the worklist is restored",
+     "why": "Repeating the CT exposes the patient to unnecessary radiation when the images already exist."
+    },
+    {
+     "text": "Ask the technologist to resend the images unchanged",
+     "why": "Resending the same wrong identifiers would produce the same unmatched study."
+    },
+    {
+     "text": "Read the study under the mistyped MRN as it is",
+     "why": "A report attached to the wrong identifier will not reach the correct chart and creates a patient-safety risk."
+    },
+    {
+     "text": "Delete the study and have the ordering team reorder",
+     "why": "Deleting valid images and reordering wastes time and may lead to an unnecessary repeat scan."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "When the worklist works, the scanner copies the correct demographics, accession number and Study Instance UID from the scheduled order (the IHE Scheduled Workflow approach), so images match the order automatically. Typing details by hand broke that link. The fix is reconciliation: in the PACS (or RIS) quality-control tool, correct the patient identifiers and attach the study to the correct order and accession, so the study appears for the ordering team and the report flows to the right chart. IHE Patient Information Reconciliation (PIR) describes this kind of correction; exact tools differ by vendor and site.",
+   "objective": "Resolve an unmatched study caused by manual demographic entry by reconciling it to the correct patient and order rather than rescanning or reading under the wrong identifier.",
+   "source": "IHE Radiology Technical Framework: Scheduled Workflow (SWF.b) and Patient Information Reconciliation (PIR) profiles; DICOM PS3.4 Modality Worklist service",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "DICOMweb services",
+   "stem": "A web-based image viewer used in the emergency department needs to show a list of a patient's previous CT studies (dates, descriptions and study identifiers) before the physician chooses which one to open. It will use DICOMweb, the family of RESTful web services defined in the DICOM standard.",
+   "figure": null,
+   "leadIn": "Which DICOMweb service should the viewer use first to find those prior studies?",
+   "choices": [
+    {
+     "text": "QIDO-RS",
+     "why": "QIDO-RS (Query based on ID for DICOM Objects) searches for studies, series or instances by attributes such as patient ID and modality."
+    },
+    {
+     "text": "UPS-RS",
+     "why": "UPS-RS manages worklist-style tasks (Unified Procedure Step), not searches of stored images."
+    },
+    {
+     "text": "STOW-RS",
+     "why": "STOW-RS stores new DICOM objects into an archive; it does not search."
+    },
+    {
+     "text": "WADO-RS",
+     "why": "WADO-RS retrieves the images or metadata once you already know which study you want."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The task is a search: list the patient's prior CT studies. In DICOMweb, search is done with QIDO-RS, which returns matching study-level attributes. After the physician picks a study, the viewer uses WADO-RS to retrieve the images. STOW-RS is for sending new objects to an archive, and UPS-RS handles procedure-step workflow.",
+   "objective": "Distinguish DICOMweb search (QIDO-RS), retrieve (WADO-RS) and store (STOW-RS) services.",
+   "source": "DICOM Standard PS3.18 (Web Services)",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Standard procedure names with the LOINC/RSNA Radiology Playbook",
+   "stem": "Two hospitals merge their radiology departments. The same exam appears under many local names, such as 'CT ABD/PEL W', 'CT A+P WITH IV CONTRAST' and 'CT ABDOMEN PELVIS CONTRAST'. As a result, prior studies are not offered for comparison, display layouts (hanging protocols) fail, and an AI tool that should run on contrast-enhanced abdominal CT misses some exams.",
+   "figure": null,
+   "leadIn": "Which standard is designed to fix this naming problem?",
+   "choices": [
+    {
+     "text": "ICD-10-CM diagnosis codes",
+     "why": "ICD-10-CM codes describe diagnoses and reasons for the exam, not the procedure performed."
+    },
+    {
+     "text": "DICOM Study Instance UIDs",
+     "why": "A Study Instance UID uniquely identifies one study; it does not say which kind of procedure it was."
+    },
+    {
+     "text": "SNOMED CT anatomical concepts",
+     "why": "SNOMED CT can describe body parts and findings, but the Playbook is the standard built for naming radiology procedures."
+    },
+    {
+     "text": "LOINC/RSNA Playbook codes",
+     "why": "The Playbook gives each orderable imaging procedure a standard name and code that local names can be mapped to."
+    },
+    {
+     "text": "HL7 v2 message type codes",
+     "why": "Message type codes (for example ORM or ORU) describe the kind of message, not the exam within it."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The problem is inconsistent procedure names for the same exam. The LOINC/RSNA Radiology Playbook, created by harmonizing the RSNA RadLex Playbook with LOINC radiology codes, defines standard procedure names and codes built from attributes such as modality, body region and contrast. Mapping each local name to a Playbook code lets comparison logic, hanging protocols and AI routing recognize the exams as the same procedure. Diagnosis codes, UIDs and message types solve different problems.",
+   "objective": "Recognize the LOINC/RSNA Radiology Playbook as the standard for harmonizing radiology procedure names across sites and systems.",
+   "source": "LOINC/RSNA Radiology Playbook (Regenstrief Institute and RSNA)",
+   "domain": "Interoperability"
+  }
+ ],
+ "article": {
+  "title": "Order, images, report: the three FHIR resources behind every imaging exam",
+  "dek": "When you order a CT, three linked FHIR records follow it from request to result, and knowing them explains why a scan can be 'done' but still 'not in the chart'.",
+  "sections": [
+   {
+    "heading": "Why this matters on a rotation",
+    "markdown": "Every imaging exam you order passes through several computer systems. The **EHR** (electronic health record) is where you place the order. The **RIS** (radiology information system) schedules the exam and manages reports. The **PACS** (picture archiving and communication system) stores and displays the images. These systems must agree on who the patient is, what was ordered, which images belong to the exam, and what the radiologist concluded.\n\nFor decades they have talked mainly through **HL7 version 2**, a text message format with lines called segments (for example, an order message and a result message). Increasingly, apps also use **FHIR** (Fast Healthcare Interoperability Resources, pronounced \"fire\"), a newer HL7 standard that represents health data as small records called **resources**, each with a web address, exchanged as JSON (a simple text format of names and values) over the web.\n\nFor imaging, three FHIR resources matter most: **ServiceRequest**, **ImagingStudy** and **DiagnosticReport**. If you understand what each holds and how they point to one another, you can make sense of questions like \"the CT is done, so why can't I see the report?\"",
+    "figure": null
+   },
+   {
+    "heading": "Three resources, three stages",
+    "markdown": "Think of an exam's life in three stages, shown in Figure 1.\n\n1. **ServiceRequest: the order.** When you click \"CT chest with contrast\" in the EHR, the request is a ServiceRequest. It names the patient, the requested procedure, who ordered it, the priority (routine or stat), and the reason (the indication). Decision support tools that check whether an exam is appropriate read this resource, because no images exist yet.\n2. **ImagingStudy: the images.** After the scan, the PACS holds a **DICOM** study. DICOM (Digital Imaging and Communications in Medicine) is the standard for the image files themselves. ImagingStudy is a FHIR summary of that study: its unique study identifier, the series (groups of images, such as axial and coronal), how many images each series holds, and where to retrieve them. It does not contain the pixels; it points to them.\n3. **DiagnosticReport: the interpretation.** When the radiologist reads the study, the report becomes a DiagnosticReport, with a status (such as preliminary or final), the conclusion and usually the full report text.\n\nThe links are what make this useful. ImagingStudy and DiagnosticReport both point back to the order through a **basedOn** reference, and the DiagnosticReport points to the images it interprets (in FHIR R4 through its imagingStudy element; the newer R5 renames this element). Follow the references and you can move from order to images to report.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "ServiceRequest",
+       "sub": "the order: procedure, reason, priority"
+      },
+      {
+       "label": "Scan performed",
+       "sub": "scanner creates DICOM images"
+      },
+      {
+       "label": "ImagingStudy",
+       "sub": "summary of series and images; basedOn the order"
+      },
+      {
+       "label": "Radiologist reads",
+       "sub": "preliminary, then final"
+      },
+      {
+       "label": "DiagnosticReport",
+       "sub": "status and conclusion; basedOn the order, linked to the study"
+      }
+     ],
+     "caption": "Figure 1. The three FHIR resources created as an imaging exam moves from order to report."
+    }
+   },
+   {
+    "heading": "Worked example: reading an ImagingStudy",
+    "markdown": "Figure 2 shows an abridged ImagingStudy for a CT pulmonary angiogram (a contrast-enhanced chest CT timed to look for clots in the lung arteries).\n\nRead it top to bottom:\n\n- `status: available` means the images can be retrieved. Other statuses include registered (the study is known but nothing is available yet) and entered-in-error.\n- `basedOn` points to `ServiceRequest/sr-4410`, the order you placed.\n- The study has 3 series: a scout (the quick low-dose image used to plan the scan) with 2 images, axial images at 1 mm with 412 images, and coronal reformats (images rebuilt from the same data in a front-to-back plane) with 160 images.\n\nNow check the arithmetic: 2 + 412 + 160 = **574**, which matches `numberOfInstances` (an instance is one DICOM object, here one image), and 3 series matches `numberOfSeries`. If a technologist later rejects the coronal series because it was reconstructed incorrectly, a correctly updated summary would show 2 series and 574 - 160 = **414** instances. In practice, how quickly each system updates after such a correction varies by vendor.\n\nNotice what is missing: there are no pixel values and no diagnosis. To view the images, a viewer uses the study identifier with **DICOMweb**, DICOM's web services for searching and retrieving images. To learn what the images show, you need the DiagnosticReport.",
+    "figure": {
+     "type": "code",
+     "lang": "fhir",
+     "text": "{\n  \"resourceType\": \"ImagingStudy\",\n  \"id\": \"is-9031\",\n  \"status\": \"available\",\n  \"subject\": {\"reference\": \"Patient/pt-55102\"},\n  \"basedOn\": [{\"reference\": \"ServiceRequest/sr-4410\"}],\n  \"started\": \"2026-12-10T22:41:00-06:00\",\n  \"numberOfSeries\": 3,\n  \"numberOfInstances\": 574,\n  \"series\": [\n    {\"number\": 1, \"modality\": {\"code\": \"CT\"}, \"description\": \"Scout\", \"numberOfInstances\": 2},\n    {\"number\": 2, \"modality\": {\"code\": \"CT\"}, \"description\": \"CTA chest axial 1 mm\", \"numberOfInstances\": 412},\n    {\"number\": 3, \"modality\": {\"code\": \"CT\"}, \"description\": \"Coronal reformat 2 mm\", \"numberOfInstances\": 160}\n  ]\n}",
+     "caption": "Figure 2. Abridged FHIR R4 ImagingStudy for a CT pulmonary angiogram; the series counts add up to numberOfInstances."
+    }
+   },
+   {
+    "heading": "Reading a report's status",
+    "markdown": "The most clinically important field in a DiagnosticReport is often **status**. A **preliminary** report is an early read, for example by a resident overnight or a teleradiology service, that has not yet been finalized. A **final** report has been verified and signed. If a final report is changed later, its status becomes **amended** or **corrected**, and a report recorded by mistake becomes **entered-in-error**.\n\nThis maps directly to rotation life. On morning rounds, a head CT may show \"No acute hemorrhage\" in an overnight preliminary read. That is useful, but the attending's final report may add findings, so check again later in the day. Many EHRs display the status as a label next to the report; in the underlying FHIR data it is one coded field.\n\nThe conclusion is the short impression, and the full narrative is often attached as formatted text or a document. Some systems also add coded findings, but how much is coded varies widely between sites.",
+    "figure": null
+   },
+   {
+    "heading": "How FHIR fits with HL7 v2 and DICOM",
+    "markdown": "FHIR has not replaced the older standards in most radiology departments; it usually sits alongside them. Figure 3 lines them up. The order may still travel from the EHR to the RIS as an HL7 v2 order message, the images still travel between scanners and PACS as DICOM, and the report may still reach the EHR as an HL7 v2 result message. FHIR resources often appear at the edges, where apps, patient portals and decision support tools need a modern web interface. Which messages a given hospital actually uses depends on its vendors and integration choices.\n\nThis layering also explains a classic \"not in PACS\" puzzle. If a technologist typed the patient's details by hand instead of pulling them from the scheduled order, the images may reach the PACS without matching the order. The order (ServiceRequest) exists and the images exist, but the link between them is broken, so the ordering team sees nothing until the PACS team reconciles the study to the correct patient and order.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Stage",
+      "FHIR resource",
+      "Traditional standard",
+      "Typical systems"
+     ],
+     "rows": [
+      [
+       "Order placed",
+       "ServiceRequest",
+       "HL7 v2 order message (for example ORM or OMI)",
+       "EHR to RIS"
+      ],
+      [
+       "Images acquired",
+       "ImagingStudy",
+       "DICOM objects and DICOMweb",
+       "Scanner to PACS"
+      ],
+      [
+       "Report signed",
+       "DiagnosticReport",
+       "HL7 v2 result message (ORU)",
+       "RIS or reporting system to EHR"
+      ]
+     ],
+     "caption": "Figure 3. The same exam described in FHIR and in the older standards; exact message types vary by site and vendor."
+    }
+   }
+  ],
+  "keyPoints": [
+   "ServiceRequest is the imaging order, ImagingStudy summarizes the acquired images, and DiagnosticReport holds the radiologist's interpretation.",
+   "ImagingStudy and DiagnosticReport point back to the order with basedOn, and the report points to the images it interprets.",
+   "ImagingStudy lists series and instance counts and identifiers but contains no pixels; viewers retrieve the images separately, often through DICOMweb.",
+   "Series instance counts in an ImagingStudy should add up to numberOfInstances, which makes a quick consistency check.",
+   "A preliminary DiagnosticReport may change; look for final, and watch for amended or corrected reports.",
+   "FHIR usually works alongside HL7 v2 messages and DICOM rather than replacing them, and the mix varies by site.",
+   "A broken link between images and order, often from manual data entry, is a common cause of a study that seems 'not in PACS'."
+  ],
+  "glossary": [
+   {
+    "term": "FHIR",
+    "definition": "An HL7 standard that represents health data as linked web records called resources, usually exchanged as JSON."
+   },
+   {
+    "term": "Resource",
+    "definition": "A single FHIR record of one kind, such as a ServiceRequest or a DiagnosticReport, with its own identifier."
+   },
+   {
+    "term": "ServiceRequest",
+    "definition": "The FHIR resource for a request to perform a service, such as an imaging order."
+   },
+   {
+    "term": "ImagingStudy",
+    "definition": "The FHIR resource that summarizes a DICOM study's identifiers, series and image counts and points to where the images are."
+   },
+   {
+    "term": "DiagnosticReport",
+    "definition": "The FHIR resource for an interpreted result, such as a radiology report, with a status and conclusion."
+   },
+   {
+    "term": "Series",
+    "definition": "A group of related images within a study, such as the axial or coronal images of a CT."
+   },
+   {
+    "term": "Instance",
+    "definition": "A single DICOM object within a series, most often one image."
+   },
+   {
+    "term": "PACS",
+    "definition": "The picture archiving and communication system that stores and displays medical images."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "An appropriateness app must review your MRI order before the patient is scheduled. Which resource does it read?",
+    "a": "ServiceRequest, because it is the order and no images or report exist yet."
+   },
+   {
+    "q": "An ImagingStudy lists series with 4, 300 and 96 images but says numberOfInstances is 304. What should you suspect?",
+    "a": "An inconsistency, since 4 + 300 + 96 = 400; a series may be missing or the summary not updated, so check the PACS."
+   },
+   {
+    "q": "A DiagnosticReport for a chest CT has status preliminary. Can you treat it as the final result?",
+    "a": "No; a preliminary report may change when the radiologist finalizes it, so check for a final or amended version."
+   }
+  ],
+  "furtherReading": [
+   "HL7 FHIR R4 (v4.0.1) specification: ServiceRequest, ImagingStudy and DiagnosticReport resource pages (hl7.org/fhir)",
+   "DICOM Standard PS3.18: Web Services (DICOMweb)",
+   "IHE Radiology Technical Framework: Scheduled Workflow (SWF.b) profile",
+   "Branstetter BF, ed. Practical Imaging Informatics: Foundations and Applications for PACS Professionals (SIIM; Springer)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "hl7",
+  "seed": 3756258478
+ }
+}

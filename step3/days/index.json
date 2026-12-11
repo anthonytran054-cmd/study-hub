@@ -306,5 +306,23 @@
    "At age 50 or older, recommend a pneumococcal conjugate vaccine and the two-dose recombinant zoster series, even after a previous episode of shingles.",
    "In sepsis from an obstructing ureteral stone, drain the collecting system urgently with a stent or nephrostomy and delay definitive stone treatment until the infection is treated."
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "themeId": "surg",
+  "themeName": "Surgery & perioperative care + Ethics",
+  "anchor": "small bowel obstruction",
+  "objectives": [
+   "Respect an informed refusal of blood products by an adult with decision-making capacity, including after she loses consciousness, and proceed with the surgery she accepts using blood-conservation strategies.",
+   "Apply the emergency exception to informed consent when a patient without capacity needs immediate life-saving surgery and no surrogate or known prior refusal is available.",
+   "Calculate a positive likelihood ratio as sensitivity divided by (1 minus specificity) and distinguish it from the prevalence-dependent positive predictive value.",
+   "Explain paradoxical aciduria in vomiting-induced metabolic alkalosis as aldosterone-driven distal hydrogen ion secretion in the setting of volume, chloride and potassium depletion, corrected by saline with potassium chloride.",
+   "Diagnose an incarcerated femoral hernia as the cause of small bowel obstruction from a nonreducible mass below the inguinal ligament and lateral to the pubic tubercle, and examine the groin in every patient with obstruction.",
+   "Manage adhesive small bowel obstruction without signs of ischemia or closed loop nonoperatively with bowel rest, nasogastric decompression, IV fluids and serial examinations.",
+   "Proceed to elevated-risk noncardiac surgery without further cardiac testing when a patient without active cardiac conditions has a functional capacity of at least 4 METs.",
+   "Start IV unfractionated heparin immediately in acute limb ischemia, then arrange urgent revascularization based on limb viability.",
+   "Evaluate fever with focal abdominal signs 5 to 7 days after bowel surgery with contrast-enhanced CT for anastomotic leak or abscess when the patient is stable without diffuse peritonitis.",
+   "Give a tetanus toxoid-containing booster (Tdap if no prior adult dose) for a contaminated wound when 5 or more years have passed since the last dose, reserving tetanus immune globulin for an incomplete or unknown primary series."
+  ]
  }
 ]
