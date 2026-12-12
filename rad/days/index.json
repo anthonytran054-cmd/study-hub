@@ -277,5 +277,22 @@
    "Distinguish DICOMweb search (QIDO-RS), retrieve (WADO-RS) and store (STOW-RS) services.",
    "Recognize the LOINC/RSNA Radiology Playbook as the standard for harmonizing radiology procedure names across sites and systems."
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "themeId": "workflow",
+  "themeName": "Imaging workflow and enterprise systems",
+  "anchor": "PACS, VNA and enterprise imaging architecture",
+  "level": "ms4",
+  "objectives": [
+   "Calculate median report turnaround time from exam-completed and report-signed timestamps, and explain why the median resists the effect of a few long delays better than the mean.",
+   "Estimate annual archive storage from daily volume, a lossless compression ratio and the number of copies kept.",
+   "Interpret an MPPS status of DISCONTINUED as a procedure that started but did not finish, distinct from completion, storage confirmation or order cancellation.",
+   "Use storage commitment results, not successful transfer alone, to decide when images can be deleted from a modality.",
+   "During RIS downtime, continue urgent imaging with downtime accession numbers and careful identifiers, then reconcile exams with orders after recovery.",
+   "Describe a VNA as a long-term, standards-based archive shared by many viewers and departments, which lets the reading PACS be replaced without migrating all priors.",
+   "Describe DICOM Modality Worklist as the step that delivers scheduled patient and order details to the scanner, preventing identification errors.",
+   "Recognize hanging protocols as header-driven display rules that arrange current and prior series automatically in the PACS viewer."
+  ]
  }
 ]

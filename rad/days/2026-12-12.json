@@ -1,0 +1,517 @@
+{
+ "kind": "day",
+ "date": "2026-12-12",
+ "theme": {
+  "id": "workflow",
+  "name": "Imaging workflow and enterprise systems",
+  "short": "Workflow & systems"
+ },
+ "anchor": "PACS, VNA and enterprise imaging architecture",
+ "source": "daily",
+ "createdAt": 1797056118534,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Report turnaround time: median vs mean",
+   "stem": "On your radiology elective, the section chief is reviewing report turnaround time (TAT) for emergency department head CTs. Here TAT means the minutes from exam completion (the technologist finishes the scan) to the final signed report, the version the ED physician can act on. The table shown lists 5 consecutive head CTs from one morning. One study waited a long time because it was read by a radiologist covering several sites.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Study",
+     "Exam completed",
+     "Final report signed"
+    ],
+    "rows": [
+     [
+      "A",
+      "08:00",
+      "08:30"
+     ],
+     [
+      "B",
+      "08:10",
+      "08:55"
+     ],
+     [
+      "C",
+      "08:20",
+      "09:10"
+     ],
+     [
+      "D",
+      "08:40",
+      "10:40"
+     ],
+     [
+      "E",
+      "09:00",
+      "14:00"
+     ]
+    ],
+    "caption": "Exam completion and final report times for 5 ED head CTs (same day)."
+   },
+   "leadIn": "What is the median completion-to-final turnaround time for these 5 studies?",
+   "choices": [
+    {
+     "text": "120 minutes",
+     "why": "This is study D's TAT, the fourth value in sorted order."
+    },
+    {
+     "text": "109 minutes",
+     "why": "This is the mean (545/5); the single 300-minute outlier pulls it far above the typical study."
+    },
+    {
+     "text": "300 minutes",
+     "why": "This is the longest TAT (study E), not a measure of the typical study."
+    },
+    {
+     "text": "50 minutes",
+     "why": "Correct: the TATs are 30, 45, 50, 120 and 300 minutes, and the middle (third) value is 50."
+    },
+    {
+     "text": "45 minutes",
+     "why": "This is study B's TAT, the second-shortest value, not the middle one."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Subtract completion time from signing time for each study: A 30, B 45, C 50, D 120 and E 300 minutes. Sorted, the middle of 5 values is the third, 50 minutes. The mean is (30 + 45 + 50 + 120 + 300) / 5 = 545 / 5 = 109 minutes, more than double the median because of one very delayed study. Departments often report the median (and a high percentile such as the 90th) for TAT because the distribution is skewed by a few long waits. Exact TAT definitions (which timestamps are used, preliminary vs final) vary by site and contract, so always check the definition before comparing numbers.",
+   "objective": "Calculate median report turnaround time from exam-completed and report-signed timestamps, and explain why the median resists the effect of a few long delays better than the mean.",
+   "source": "General descriptive statistics; ACR and SIIM operational quality resources on radiology turnaround-time metrics",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Annual archive storage with compression and a second copy",
+   "stem": "A hospital is sizing its vendor neutral archive (VNA), the long-term image store shared by several departments. Its imaging departments generate 400 GB of new images per day, every day of a 365-day year. The VNA stores images with lossless compression at an average ratio of 2.5:1, meaning the stored data are 2.5 times smaller with no loss of image information. Policy requires one full second copy at an off-site disaster recovery data center, stored the same way. Use 1 TB = 1,000 GB.",
+   "figure": null,
+   "leadIn": "How much total storage (both copies together) is needed for one year of new images?",
+   "choices": [
+    {
+     "text": "116.8 TB",
+     "why": "Correct: 400 GB x 365 = 146,000 GB; / 2.5 = 58,400 GB per copy; x 2 copies = 116,800 GB = 116.8 TB."
+    },
+    {
+     "text": "146.0 TB",
+     "why": "This is one uncompressed copy; it ignores both the compression and the second copy."
+    },
+    {
+     "text": "58.4 TB",
+     "why": "This is one compressed copy (400 x 365 / 2.5); the off-site copy doubles it."
+    },
+    {
+     "text": "292.0 TB",
+     "why": "This counts two copies but forgets to apply the 2.5:1 compression."
+    },
+    {
+     "text": "365.0 TB",
+     "why": "This multiplies by the compression ratio instead of dividing (146 x 2.5)."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Yearly raw volume: 400 GB/day x 365 days = 146,000 GB. Lossless 2.5:1 compression divides that by 2.5: 146,000 / 2.5 = 58,400 GB (58.4 TB) per copy. Two copies (primary plus disaster recovery) need 2 x 58.4 = 116.8 TB. Real planning also adds growth in study volume and size, and achieved compression ratios vary by modality and vendor, so this is a first estimate.",
+   "objective": "Estimate annual archive storage from daily volume, a lossless compression ratio and the number of copies kept.",
+   "source": "DICOM PS3.5 (lossless transfer syntaxes); general enterprise imaging storage planning principles",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Modality Performed Procedure Step status",
+   "stem": "During your rotation a patient becomes claustrophobic and the MRI technologist stops a brain MRI after only the first two sequences. Modality Performed Procedure Step (MPPS) is a DICOM message the scanner sends to the radiology information system (RIS) to report what was actually done for a scheduled exam. The final MPPS message the scanner sent for this exam is excerpted in the figure.",
+   "figure": {
+    "type": "code",
+    "lang": "dicom",
+    "text": "Message: MPPS N-SET (final update)\nAccession Number: A2026-55871\nPatient ID: MRN 448210\nScheduled Procedure: MRI brain without and with contrast\nPerformed Procedure Step Status: DISCONTINUED\nDiscontinuation Reason: Patient refused to continue\nPerformed Series: 2 (sagittal T1, axial FLAIR)\nNumber of images: 64",
+    "caption": "Excerpt of the final MPPS update for the MRI exam (attribute names shown, tags omitted)."
+   },
+   "leadIn": "What does this message tell the RIS?",
+   "choices": [
+    {
+     "text": "The 64 images are safely stored in the archive",
+     "why": "MPPS reports what was performed; confirming safe storage is the job of storage commitment."
+    },
+    {
+     "text": "The patient record was merged with another",
+     "why": "Patient merges are communicated by HL7 ADT messages, not by MPPS."
+    },
+    {
+     "text": "The order was cancelled before any scanning",
+     "why": "Images were acquired (2 series, 64 images), so the step was started; order cancellation is handled in the RIS or ordering system."
+    },
+    {
+     "text": "The exam is complete and ready to be read",
+     "why": "That would be reported with the status COMPLETED, not DISCONTINUED."
+    },
+    {
+     "text": "The exam started but was not finished",
+     "why": "Correct: DISCONTINUED means the procedure step started and ended without being completed, with the reason given."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The status DISCONTINUED, together with a discontinuation reason and only 2 performed series, shows the exam was started and then stopped early. The RIS can use this to avoid marking the exam complete for reading or billing, and to prompt rescheduling or a decision about whether the partial images should be read. MPPS is described in DICOM and used in the IHE Scheduled Workflow profile; how a given RIS acts on DISCONTINUED varies by vendor and site configuration.",
+   "objective": "Interpret an MPPS status of DISCONTINUED as a procedure that started but did not finish, distinct from completion, storage confirmation or order cancellation.",
+   "source": "DICOM PS3.4 (Modality Performed Procedure Step SOP Class); IHE Radiology Technical Framework, Scheduled Workflow (SWF.b) profile",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Storage commitment results before deleting from the scanner",
+   "stem": "A CT scanner has limited local disk space, so it is set to delete images only after the archive confirms it has taken responsibility for them. This confirmation uses DICOM storage commitment: the scanner sends a list of image identifiers and the archive replies which ones it has safely stored. A technologist asks whether she can manually delete all 4 images listed in the figure for a trauma CT, because each one was sent to PACS without a network error.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Image (SOP Instance UID ending)",
+     "Sent to PACS",
+     "Storage commitment reply"
+    ],
+    "rows": [
+     [
+      "...4401",
+      "Success",
+      "Committed"
+     ],
+     [
+      "...4402",
+      "Success",
+      "Committed"
+     ],
+     [
+      "...4403",
+      "Success",
+      "Failed"
+     ],
+     [
+      "...4404",
+      "Success",
+      "No reply yet"
+     ]
+    ],
+    "caption": "Transfer and storage commitment status for 4 images from one trauma CT."
+   },
+   "leadIn": "Which images can safely be deleted from the scanner now?",
+   "choices": [
+    {
+     "text": "Only image 4403",
+     "why": "This is the image the archive failed to commit; it is the one most at risk if deleted."
+    },
+    {
+     "text": "None of the four images",
+     "why": "Two images were committed, so keeping them all is unnecessary, though harmless."
+    },
+    {
+     "text": "Images 4401, 4402 and 4404",
+     "why": "A missing reply is not a commitment; image 4404 must be kept until the archive confirms it."
+    },
+    {
+     "text": "Only images 4401 and 4402",
+     "why": "Correct: only these two have a positive commitment reply, so the archive has accepted responsibility for them."
+    },
+    {
+     "text": "All four images",
+     "why": "A successful send only means the transfer was received; it does not guarantee the archive has stored the image safely."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A successful network send shows the PACS received the file, but storage commitment is the explicit promise that the archive has stored it safely and takes responsibility for it. Images 4401 and 4402 were committed, so deleting the local copies is safe. Image 4403 failed and should be resent; image 4404 has no reply yet and should be kept until a reply arrives. Exact automatic deletion rules and retry behavior vary by scanner vendor and site.",
+   "objective": "Use storage commitment results, not successful transfer alone, to decide when images can be deleted from a modality.",
+   "source": "DICOM PS3.4 (Storage Commitment Push Model SOP Class); IHE Radiology Technical Framework, Scheduled Workflow profile",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Scanning during planned RIS downtime",
+   "stem": "The radiology information system (RIS), which holds orders and sends the scanner its worklist, will be down for a planned 4-hour upgrade overnight. During that time the ED will still need urgent CTs. Without the RIS, the scanner cannot download patient names, medical record numbers or accession numbers (the unique number that links one exam's order, images and report). You are on call and the CT technologist asks what the downtime plan should be.",
+   "figure": null,
+   "leadIn": "Which approach best keeps patient care safe and the records linked?",
+   "choices": [
+    {
+     "text": "Type in names freely and leave the accession blank",
+     "why": "Free-typed data without an accession number creates unmatched studies that may never link to the order or report."
+    },
+    {
+     "text": "Scan everyone under one shared 'DOWNTIME' patient",
+     "why": "Putting several patients under one identity invites wrong-patient reads and is very hard to untangle."
+    },
+    {
+     "text": "Burn images to disc and hand them to the ED",
+     "why": "This bypasses PACS, so images are not archived, not available for comparison and not linked to a report."
+    },
+    {
+     "text": "Use downtime accession numbers, reconcile later",
+     "why": "Correct: pre-assigned downtime numbers and careful demographics let images be read now and matched to orders and reports once the RIS returns."
+    },
+    {
+     "text": "Postpone all CT scanning until the RIS is back",
+     "why": "Delaying urgent ED imaging for an IT upgrade endangers patients; downtime procedures exist to avoid this."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A downtime plan should let urgent imaging continue while keeping every exam traceable. Many departments keep a block of pre-assigned downtime accession numbers and use paper requisitions; the technologist enters patient identifiers carefully (ideally checked against the wristband), PACS can still receive and display the images, and after recovery the exams are reconciled with the RIS orders so reports and billing link correctly. Specific downtime procedures differ between institutions, and patient-information reconciliation is supported by the IHE PIR profile.",
+   "objective": "During RIS downtime, continue urgent imaging with downtime accession numbers and careful identifiers, then reconcile exams with orders after recovery.",
+   "source": "IHE Radiology Technical Framework, Scheduled Workflow (SWF.b) and Patient Information Reconciliation (PIR) profiles; institutional downtime policies",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Purpose of a vendor neutral archive",
+   "stem": "A health system keeps radiology, cardiology and endoscopy images in three different vendors' systems, and its last PACS replacement took a year of copying old studies into the new product. For next year's PACS replacement, the imaging director tells the committee that this time the 10 years of prior exams will stay where they are, in the new VNA, and the incoming PACS will simply be connected to it. Cardiology and endoscopy images will be moved into the same VNA. The medical student on the committee is asked to describe the VNA in plain words.",
+   "figure": null,
+   "leadIn": "Which description best fits the VNA in this plan?",
+   "choices": [
+    {
+     "text": "A speech recognition system for dictating reports",
+     "why": "Reporting software produces the report text; it does not keep the images."
+    },
+    {
+     "text": "A standards-based archive shared by many viewers",
+     "why": "Correct: a VNA stores images long term in standard formats so any compliant PACS or viewer can use them, which is why the priors need not be migrated."
+    },
+    {
+     "text": "A short-term image cache on each reading workstation",
+     "why": "A local cache speeds display of recent studies but is not the organization's long-term archive."
+    },
+    {
+     "text": "An engine that routes HL7 orders between systems",
+     "why": "An interface engine moves messages such as orders and results; it does not store images."
+    },
+    {
+     "text": "A scheduler that assigns exam accession numbers",
+     "why": "Scheduling and accession numbers belong to the RIS (or the EHR's radiology module)."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The clues are that prior exams 'stay where they are' while the PACS is replaced, and that cardiology and endoscopy images join the same store. That describes a vendor neutral archive: a long-term, standards-based (DICOM and often non-DICOM) archive that several viewers and departments can query, so the reading PACS becomes a replaceable front end and migrations shrink. 'VNA' is a market term rather than a formal standard, so real products differ in what they support, and connecting a new PACS still needs configuration and testing.",
+   "objective": "Describe a VNA as a long-term, standards-based archive shared by many viewers and departments, which lets the reading PACS be replaced without migrating all priors.",
+   "source": "DICOM standard (PS3.x); SIIM enterprise imaging resources; HIMSS-SIIM Enterprise Imaging Workgroup white papers (Journal of Digital Imaging)",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Modality worklist",
+   "stem": "A student watches an ultrasound technologist start an exam. Instead of typing the patient's name and medical record number, she selects the patient from a list on the scanner that already shows the ordered exam and its accession number. The list is supplied by the radiology information system (RIS), which received the order from the EHR's computerized provider order entry (CPOE).",
+   "figure": null,
+   "leadIn": "What is the main purpose of this scanner list?",
+   "choices": [
+    {
+     "text": "It delivers the final report to the EHR",
+     "why": "Reports usually go from the reporting system or RIS to the EHR, commonly by HL7 messages."
+    },
+    {
+     "text": "It confirms the archive has stored the images",
+     "why": "That is the role of storage commitment, after images are sent."
+    },
+    {
+     "text": "It supplies scheduled exams to the scanner",
+     "why": "Correct: DICOM Modality Worklist lets the scanner pull scheduled exams from the RIS, avoiding typing errors."
+    },
+    {
+     "text": "It arranges images on the radiologist's monitor",
+     "why": "Arranging images for reading is done by hanging protocols in the PACS viewer."
+    },
+    {
+     "text": "It reports which series were actually acquired",
+     "why": "That is the role of Modality Performed Procedure Step (MPPS), sent after scanning begins."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The scanner queries the RIS (or a worklist broker) with DICOM Modality Worklist and receives scheduled exams with patient name, ID, accession number and requested procedure. Choosing from this list copies accurate identifiers into the image headers, which is how images later match their order and report. Manual typing is a common cause of 'not in PACS' or unmatched studies.",
+   "objective": "Describe DICOM Modality Worklist as the step that delivers scheduled patient and order details to the scanner, preventing identification errors.",
+   "source": "DICOM PS3.4 (Modality Worklist Information Model); IHE Radiology Technical Framework, Scheduled Workflow (SWF.b) profile",
+   "domain": "Workflow & systems"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Hanging protocols",
+   "stem": "A radiologist opens a follow-up chest CT. Without any clicks, the PACS shows the current lung-window series on the left screen and last year's matching lung-window series on the right, both at the same slice position, with the soft-tissue series ready below. The student asks how the viewer knew how to lay out the images.",
+   "figure": null,
+   "leadIn": "Which feature produced this layout?",
+   "choices": [
+    {
+     "text": "Lossless image compression",
+     "why": "Compression affects file size, not which series appear where."
+    },
+    {
+     "text": "Storage commitment",
+     "why": "Storage commitment confirms safe archiving; it has no role in the display."
+    },
+    {
+     "text": "A modality worklist",
+     "why": "The worklist sends scheduled exam details to the scanner; it does not arrange images for reading."
+    },
+    {
+     "text": "A hanging protocol",
+     "why": "Correct: hanging protocols are display rules that use header information to choose and arrange series automatically."
+    },
+    {
+     "text": "A structured report template",
+     "why": "Structured templates organize the report text, not the image layout."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A hanging protocol is a set of display rules that matches a study by attributes in its DICOM header (such as modality, body part and series description) and then places chosen series, priors and window settings on the screens. It saves time and makes comparison with prior exams consistent. DICOM defines a Hanging Protocol object, but many PACS use their own vendor-specific rules, and inconsistent series descriptions between scanners are a common reason a protocol fails to trigger.",
+   "objective": "Recognize hanging protocols as header-driven display rules that arrange current and prior series automatically in the PACS viewer.",
+   "source": "DICOM PS3.3 and PS3.4 (Hanging Protocol IOD and SOP Class); vendor PACS documentation (behavior varies)",
+   "domain": "Workflow & systems"
+  }
+ ],
+ "article": {
+  "title": "Where do the images live? PACS, VNA and enterprise imaging",
+  "dek": "When a scan is 'not in PACS' or a prior from another hospital won't open, the cause is usually in how images are stored and moved, not in the scanner.",
+  "sections": [
+   {
+    "heading": "Why this matters on a rotation",
+    "markdown": "On your first radiology day someone will say a study is \"not in PACS yet\" or that the outside CT \"has to be pushed over.\" These phrases describe the plumbing behind every image you look at.\n\n**PACS** (picture archiving and communication system) is the system radiologists use to receive, store and display medical images. The images themselves are **DICOM** files: DICOM (Digital Imaging and Communications in Medicine) is the international standard that defines both the image file format, with a header of information such as patient name, exam date and body part, and the network rules machines use to send and query images.\n\nUnderstanding where images are stored, and how they move, helps you predict why a study is missing, why a prior is slow to load, and why radiologists care so much about correct patient identifiers.",
+    "figure": null
+   },
+   {
+    "heading": "From order to archive",
+    "markdown": "An imaging exam passes through several systems, shown in **Figure 1**:\n\n1. A clinician orders the exam in the EHR through **CPOE** (computerized provider order entry).\n2. The order goes to the **RIS** (radiology information system), which schedules the exam and assigns an **accession number**, a unique number that ties together the order, the images and the report.\n3. The scanner (the **modality**: CT, MR, ultrasound and so on) downloads the patient and order details from a **modality worklist**, so the technologist does not have to retype them.\n4. After acquisition, the scanner sends the DICOM images to **PACS**, which stores them and shows them to the radiologist.\n5. The radiologist dictates a report, and the final report is sent back to the EHR, where you read it.\n\nEach handoff is a place where things can go wrong. A typo in a manually entered name, for example, can leave images in PACS but unmatched to their order, which is a common reason a study looks \"missing.\"",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "CPOE order",
+       "sub": "EHR"
+      },
+      {
+       "label": "RIS",
+       "sub": "schedules, assigns accession"
+      },
+      {
+       "label": "Worklist",
+       "sub": "scanner pulls details"
+      },
+      {
+       "label": "Scanner",
+       "sub": "acquires DICOM images"
+      },
+      {
+       "label": "PACS",
+       "sub": "stores and displays"
+      },
+      {
+       "label": "Report to EHR",
+       "sub": "final signed report"
+      }
+     ],
+     "caption": "Figure 1. The basic path of an imaging exam from order to report."
+    }
+   },
+   {
+    "heading": "PACS versus VNA",
+    "markdown": "Traditional PACS does two jobs: it is the **viewer** radiologists read on, and it is the **archive** where images are kept for years. When a hospital changes PACS vendor, the old images often have to be copied into the new system, a slow and expensive **migration**. Other departments, such as cardiology, endoscopy and dermatology, often have their own separate image systems, so a patient's images end up scattered.\n\nA **vendor neutral archive (VNA)** separates the archive job from the viewer job. It is a single long-term store that keeps images in standard formats (DICOM, plus non-DICOM content such as photos and scanned documents) and makes them available to many viewers through standard interfaces. The reading PACS then keeps only a short-term cache of recent studies for speed, and fetches older studies from the VNA when needed.\n\n\"VNA\" is a market term, not a formal standard, so products differ in what they actually support. The goal is the same: change the viewer without moving the archive, and give the whole organization one place to find a patient's images. This broader approach is called **enterprise imaging**.",
+    "figure": null
+   },
+   {
+    "heading": "A worked example: sizing the archive",
+    "markdown": "Storage planning is simple arithmetic, and the numbers explain why archives are a major budget item. Suppose a hospital creates **400 GB** of new images per day (1 TB = 1,000 GB):\n\n1. One year of raw data: 400 GB x 365 = **146,000 GB (146 TB)**.\n2. Lossless compression (which shrinks files with no loss of image information) at an average ratio of 2.5:1: 146 TB / 2.5 = **58.4 TB** per copy.\n3. A second copy at an off-site disaster recovery center doubles it: 2 x 58.4 = **116.8 TB** per year.\n\n**Figure 2** shows how much each step matters. Real planning adds yearly growth, because study counts rise and newer scanners produce more images per exam, and the compression actually achieved varies by modality and vendor. Retention rules, which differ by state and by patient age (for example, children's and mammography images are often kept longer), decide how many years must stay online.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Raw, 1 copy",
+      "Compressed, 1 copy",
+      "Compressed, 2 copies"
+     ],
+     "series": [
+      {
+       "label": "Storage",
+       "values": [
+        146,
+        58.4,
+        116.8
+       ]
+      }
+     ],
+     "yLabel": "Terabytes per year",
+     "caption": "Figure 2. Annual storage for 400 GB/day: raw, after 2.5:1 lossless compression, and with an off-site second copy."
+    }
+   },
+   {
+    "heading": "Keeping images safe and findable",
+    "markdown": "Two checks protect images on their journey.\n\n- **Storage commitment** is a DICOM exchange in which the scanner asks the archive to confirm it has safely stored a list of images. Only after a positive reply should the scanner delete its local copies. A successful send alone is not enough.\n- **Identifiers** keep images attached to the right patient. Every study, series and image carries its own unique identifier (UID), and the study also carries the accession number and medical record number. When two patient records are merged, or an unidentified trauma patient later gets a real name, these identifiers must be updated consistently in RIS, PACS and VNA, or prior exams will seem to disappear.\n\nOn the rotation, when an image seems \"lost,\" the question to ask is usually: which system has it, and under which identifiers?",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "PACS receives, stores and displays DICOM images; the RIS manages orders, scheduling and accession numbers.",
+   "The accession number links one exam's order, images and report across systems.",
+   "Modality worklist sends order details to the scanner so identifiers are not retyped by hand.",
+   "A VNA separates long-term, standards-based storage from the reading PACS, reducing migrations and vendor lock-in.",
+   "Annual storage is daily volume x 365, divided by the compression ratio, multiplied by the number of copies kept.",
+   "Storage commitment, not a successful send, tells the scanner it is safe to delete local images.",
+   "Most 'missing study' problems are identifier or routing problems, not lost data."
+  ],
+  "glossary": [
+   {
+    "term": "DICOM",
+    "definition": "The standard defining medical image files (pixels plus a header of patient and exam information) and how devices exchange them."
+   },
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system: the system that receives, stores and displays images for reading."
+   },
+   {
+    "term": "RIS",
+    "definition": "Radiology information system: manages imaging orders, scheduling, exam status and, often, reports."
+   },
+   {
+    "term": "Accession number",
+    "definition": "A unique number assigned to one imaging exam that links its order, images and report."
+   },
+   {
+    "term": "Modality worklist",
+    "definition": "A DICOM service that lets the scanner download scheduled exams and patient details from the RIS."
+   },
+   {
+    "term": "VNA",
+    "definition": "Vendor neutral archive: a standards-based long-term image store shared by many viewers and departments."
+   },
+   {
+    "term": "Storage commitment",
+    "definition": "A DICOM exchange in which the archive confirms it has safely stored specific images."
+   },
+   {
+    "term": "Enterprise imaging",
+    "definition": "An organization-wide approach to storing, managing and viewing images from all departments in one place."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A hospital creates 200 GB of images per day, compresses losslessly at 2:1 and keeps one copy. How much storage is needed per year?",
+    "a": "200 x 365 / 2 = 36,500 GB = 36.5 TB, because daily volume times days is divided by the compression ratio."
+   },
+   {
+    "q": "A hospital is replacing its PACS viewer but keeping its VNA. Do 10 years of prior exams need to be migrated?",
+    "a": "Generally no, because the priors live in the VNA and the new viewer reads them through standard interfaces, though caches and settings still need configuration."
+   },
+   {
+    "q": "A CT was sent to PACS without error, but storage commitment has not replied. Should the scanner delete the images?",
+    "a": "No, because only a positive storage commitment reply shows the archive has taken responsibility for the images."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard, NEMA PS3 (current edition), especially PS3.4 Service Class Specifications",
+   "IHE Radiology Technical Framework: Scheduled Workflow (SWF.b) and Patient Information Reconciliation (PIR) profiles",
+   "Branstetter BF, ed. Practical Imaging Informatics: Foundations and Applications for PACS Professionals. Springer (SIIM)",
+   "HIMSS-SIIM Enterprise Imaging Workgroup white papers, Journal of Digital Imaging"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "workflow",
+  "seed": 1142710212
+ }
+}

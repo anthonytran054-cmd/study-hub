@@ -1,0 +1,1214 @@
+{
+ "kind": "day",
+ "date": "2026-12-12",
+ "theme": {
+  "id": "hemeonc",
+  "name": "Hematology & oncology + Biostatistics"
+ },
+ "anchor": "iron deficiency and anemia workup",
+ "source": "daily",
+ "createdAt": 1797055935247,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "NNT for extended anticoagulation after unprovoked VTE",
+   "stem": "A 49-year-old man has completed 6 months of anticoagulation for an unprovoked proximal deep venous thrombosis and asks whether he should continue. His physician reviews a hypothetical double-blind randomized trial in which 2,000 patients who had finished 6 months of treatment for unprovoked venous thromboembolism were assigned to 12 more months of an oral factor Xa inhibitor or to placebo. Over 12 months, recurrent venous thromboembolism occurred in 2.0% of the factor Xa inhibitor group and 9.0% of the placebo group. Major bleeding occurred in 1.0% of the factor Xa inhibitor group and 0.5% of the placebo group. Analysis was by intention to treat.",
+   "leadIn": "Based on these results, about how many patients must receive 12 more months of the factor Xa inhibitor to prevent one recurrent venous thromboembolism?",
+   "choices": [
+    {
+     "text": "200",
+     "why": "This is the number needed to harm for major bleeding (1/(0.010 - 0.005)); it answers a different question."
+    },
+    {
+     "text": "11",
+     "why": "This is the inverse of the placebo event rate (1/0.09); NNT uses the absolute difference between groups, not one group's rate."
+    },
+    {
+     "text": "15",
+     "why": "Correct: ARR = 9.0% - 2.0% = 7.0%, and NNT = 1/0.07 = 14.3, rounded up to 15."
+    },
+    {
+     "text": "78",
+     "why": "This is the relative risk reduction as a percentage ((9 - 2)/9 = 78%), not a number of patients."
+    },
+    {
+     "text": "50",
+     "why": "This is the inverse of the treatment group event rate (1/0.02), which is not a number needed to treat."
+    },
+    {
+     "text": "7",
+     "why": "This is the absolute risk reduction in percentage points (9.0 - 2.0), not the number of patients; NNT is its reciprocal."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The number needed to treat is the reciprocal of the absolute risk reduction. Recurrence fell from 9.0% with placebo to 2.0% with the factor Xa inhibitor, so ARR = 0.07 and NNT = 1/0.07 = 14.3, which is rounded up to 15 by convention. The bleeding data give a number needed to harm of 1/0.005 = 200, so in this trial about 15 patients are treated to prevent one recurrence for each 200 treated to cause one major bleed, the kind of trade-off the CHEST guideline asks clinicians to discuss when deciding on extended therapy for unprovoked VTE.",
+   "objective": "Calculate the number needed to treat as 1 divided by the absolute risk reduction, rounding up, and contrast it with the relative risk reduction and the number needed to harm.",
+   "source": "Standard evidence-based medicine methods; CHEST Guideline and Expert Panel Report, Antithrombotic Therapy for VTE Disease, Second Update (2021)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Interpreting a noninferiority trial",
+   "stem": "An oncology group reviews a hypothetical open-label randomized trial of 1,050 adults with cancer-associated venous thromboembolism. Patients received either oral drug X or subcutaneous dalteparin for 6 months. The prespecified primary hypothesis was noninferiority for recurrent venous thromboembolism, with noninferiority declared if the upper bound of the two-sided 95% confidence interval for the hazard ratio (drug X vs dalteparin) was below 1.50. Recurrence occurred in 5.6% of the drug X group and 6.6% of the dalteparin group: hazard ratio 0.85 (95% CI, 0.60 to 1.20). The p value for superiority was 0.36. Major bleeding rates did not differ significantly.",
+   "leadIn": "Which of the following is the most accurate conclusion about recurrent venous thromboembolism?",
+   "choices": [
+    {
+     "text": "Drug X is noninferior, but superiority was not shown",
+     "why": "Correct: the upper CI bound (1.20) is below the 1.50 margin, but the interval includes 1.0, so superiority is not demonstrated."
+    },
+    {
+     "text": "The trial is inconclusive since the CI includes 1.0",
+     "why": "Including 1.0 rules out a claim of superiority, but the question in a noninferiority trial is whether the upper bound excludes the margin, which it does."
+    },
+    {
+     "text": "Drug X and dalteparin are proven to be equivalent",
+     "why": "Equivalence requires the interval to fall within prespecified margins on both sides; this trial tested only one-sided noninferiority."
+    },
+    {
+     "text": "Drug X is inferior to dalteparin in this trial",
+     "why": "Inferiority would require the lower CI bound to exceed 1.0 (or the interval to lie above the margin); the point estimate actually favors drug X."
+    },
+    {
+     "text": "No conclusion is valid because the trial was unblinded",
+     "why": "Open-label design can bias subjective outcomes, but objectively confirmed VTE with blinded adjudication still supports valid conclusions."
+    },
+    {
+     "text": "Drug X is superior to dalteparin in this trial",
+     "why": "Superiority would require the whole confidence interval to lie below 1.0; this interval (0.60 to 1.20) crosses 1.0, matching p = 0.36."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "In a noninferiority trial the key comparison is between the upper bound of the confidence interval and the prespecified margin. Here the upper bound of the hazard ratio is 1.20, below the margin of 1.50, so drug X is noninferior: it is unlikely to be more than 50% worse than dalteparin. Because the interval also includes 1.0 (and the superiority p value is 0.36), the trial does not show that drug X is better. This is the reasoning behind guideline acceptance of factor Xa inhibitors as alternatives to low-molecular-weight heparin for cancer-associated VTE.",
+   "objective": "Declare noninferiority when the upper confidence bound lies below the prespecified margin, and recognize that superiority additionally requires the interval to exclude 1.0.",
+   "source": "FDA Guidance for Industry, Non-Inferiority Clinical Trials to Establish Effectiveness (2016); ASCO Guideline Update, Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer (2023)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Heparin exposure despite documented HIT",
+   "stem": "A 72-year-old man is admitted to the medical ward with community-acquired pneumonia. His allergy list documents heparin-induced thrombocytopenia diagnosed 3 years ago. He has a peripherally inserted central catheter for IV antibiotics. On the morning of hospital day 3, the day nurse notices that the night nurse flushed the catheter twice with heparin lock solution from the standard order set, which did not flag the allergy. The patient feels well. Temperature is 37.1°C (98.8°F), pulse is 82/min, respirations are 16/min, blood pressure is 128/74 mm Hg, and SpO2 is 96% on room air. There is no limb swelling or skin necrosis. Platelet count is 228,000/mm3, unchanged from admission. The catheter is now flushed with saline only.",
+   "leadIn": "In addition to monitoring the platelet count, which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Disclose the error to the patient and file a safety event report",
+     "why": "Correct: errors that reach the patient are disclosed honestly, and a report lets the institution fix the order-set gap that allowed it."
+    },
+    {
+     "text": "Ask the night nurse to disclose it without the physician present",
+     "why": "Disclosure is led by the responsible clinician with the team, who can explain what happened, the risk and the plan."
+    },
+    {
+     "text": "Do not inform the patient because no harm has occurred",
+     "why": "The error reached the patient; disclosure is expected even when harm is absent or not yet known, and he may need monitoring he should understand."
+    },
+    {
+     "text": "Remove heparin from his allergy list since he had no reaction",
+     "why": "Absence of a reaction to a small re-exposure does not clear a prior HIT diagnosis; the record should stay accurate to prevent future therapeutic heparin use."
+    },
+    {
+     "text": "Document the event only in the nursing progress note",
+     "why": "Charting the facts is appropriate, but it does not replace disclosure to the patient or a confidential safety report that drives system change."
+    },
+    {
+     "text": "Report the night nurse to the state board of nursing",
+     "why": "The failure is largely a system problem (an order set that did not check allergies); a just-culture approach reserves licensing reports for reckless conduct."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Heparin flushes were given despite a documented history of HIT because the order set did not check the allergy list, so this is a medication error that reached the patient without apparent harm. The stable platelet count, no thrombosis and the remote HIT diagnosis (antibodies usually disappear within about 3 months) make harm unlikely, but the patient still deserves prompt, honest disclosure, an apology and a monitoring plan. Filing a report through the hospital safety system allows a root-cause review of the order set, which is the real fix. Blaming an individual or concealing the event undermines trust and a just culture.",
+   "objective": "Disclose a medication error that reaches the patient even without harm, and report it through the safety event system so the system cause (here an order set that missed a HIT allergy) can be corrected.",
+   "source": "AHRQ Communication and Optimal Resolution (CANDOR) Toolkit (2016); American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Hepcidin in anemia of inflammation",
+   "stem": "A 63-year-old woman with seropositive rheumatoid arthritis comes to the office for fatigue. She has had active synovitis of both hands for 4 months after stopping methotrexate on her own. She has no melena, hematochezia or menstrual bleeding. Temperature is 37.0°C (98.6°F), pulse is 84/min, and blood pressure is 124/76 mm Hg. Several metacarpophalangeal joints are swollen and tender. Laboratory studies show hemoglobin 10.2 g/dL, mean corpuscular volume 81 fL, reticulocyte count 0.8%, serum iron 34 µg/dL (low), total iron-binding capacity 212 µg/dL (low), transferrin saturation 16%, ferritin 340 ng/mL (high) and C-reactive protein 4.8 mg/dL (high). A colonoscopy 2 years ago was normal.",
+   "leadIn": "Which of the following best explains the low serum iron in this patient?",
+   "choices": [
+    {
+     "text": "Increased hepatic transferrin synthesis in response to inflammation",
+     "why": "Transferrin is a negative acute-phase reactant, so it falls with inflammation (low TIBC); it rises in iron deficiency."
+    },
+    {
+     "text": "Reduced duodenal iron absorption from low gastric acid output",
+     "why": "Hypochlorhydria lowers iron absorption and causes true iron deficiency, with low ferritin and high TIBC, not the pattern here."
+    },
+    {
+     "text": "Antibody-mediated destruction of circulating red blood cells",
+     "why": "Autoimmune hemolysis raises the reticulocyte count and does not lower serum iron; her reticulocyte count is low."
+    },
+    {
+     "text": "Lead inhibition of ferrochelatase in erythroid precursors",
+     "why": "Lead poisoning blocks heme synthesis and causes ring sideroblasts and basophilic stippling; serum iron is normal or high."
+    },
+    {
+     "text": "Hepcidin-mediated degradation of ferroportin",
+     "why": "Correct: IL-6 raises hepatic hepcidin, which internalizes and degrades ferroportin, trapping iron in stores and blocking absorption."
+    },
+    {
+     "text": "Chronic occult gastrointestinal blood loss from the colon",
+     "why": "Blood loss depletes stores, giving low ferritin and high TIBC; her ferritin is high and TIBC is low."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Active rheumatoid arthritis (raised CRP) with low serum iron, low TIBC, low transferrin saturation and high ferritin is the iron pattern of anemia of inflammation. Inflammatory cytokines, mainly IL-6, increase hepatic hepcidin. Hepcidin binds ferroportin, the only cellular iron exporter, causing its internalization and degradation. Iron is then trapped in macrophages and duodenal enterocytes, so serum iron falls even though body stores (ferritin) are full, and erythropoiesis becomes iron-restricted. Treating the underlying inflammation is the main therapy.",
+   "objective": "Explain anemia of inflammation as IL-6-driven hepcidin production causing ferroportin degradation, which traps iron in macrophages and enterocytes (low iron, low TIBC, high ferritin).",
+   "source": "Weiss G, Ganz T, Goodnough LT. Anemia of inflammation. Blood. 2019;133(1):40-50"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Heparin-induced thrombocytopenia with thrombosis",
+   "stem": "A 74-year-old woman is on the orthopedic ward on postoperative day 7 after surgical repair of a left hip fracture. She has received subcutaneous unfractionated heparin for thromboprophylaxis since admission. Today she reports new swelling and aching of the right calf. Temperature is 37.2°C (99.0°F), pulse is 92/min, respirations are 16/min, blood pressure is 136/78 mm Hg, and SpO2 is 96% on room air. The right calf is 3 cm larger in circumference than the left. The surgical wound is clean and there is no bleeding. Platelet count was 262,000/mm3 on admission and is 96,000/mm3 today. Hemoglobin is 10.8 g/dL, creatinine 0.9 mg/dL, and liver enzymes are normal. She has received no new drugs in the last week. Compression ultrasonography shows an occlusive thrombus in the right popliteal vein.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Stop heparin and transfuse platelets",
+     "why": "HIT rarely causes bleeding, and prophylactic platelet transfusion is avoided because it may worsen thrombosis."
+    },
+    {
+     "text": "Switch to therapeutic-dose enoxaparin",
+     "why": "Low-molecular-weight heparin cross-reacts with HIT antibodies and is contraindicated in suspected HIT."
+    },
+    {
+     "text": "Stop heparin and start warfarin alone",
+     "why": "Starting warfarin during acute HIT can cause venous limb gangrene from protein C depletion; it is started only after platelet recovery, overlapping a non-heparin anticoagulant."
+    },
+    {
+     "text": "Stop heparin and place an IVC filter",
+     "why": "A filter does not treat the hypercoagulable state of HIT and is reserved for patients who cannot be anticoagulated."
+    },
+    {
+     "text": "Stop heparin and start an argatroban infusion",
+     "why": "Correct: high-probability HIT with thrombosis requires stopping all heparin and starting a non-heparin anticoagulant while the PF4 immunoassay is pending."
+    },
+    {
+     "text": "Continue heparin until antibody results return",
+     "why": "With a high pretest probability, heparin is stopped immediately; waiting for the PF4 test risks new thrombosis."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Her 4Ts score is high: a platelet fall of more than 50% (262,000 to 96,000/mm3), onset on day 7 of heparin, a new thrombosis (popliteal DVT) and no other clear cause. ASH guidelines advise stopping all heparin immediately, including flushes, and starting a non-heparin anticoagulant such as argatroban, bivalirudin, fondaparinux or a DOAC, while sending an anti-PF4/heparin immunoassay. Argatroban is a reasonable choice with normal liver function. Warfarin is withheld until platelets recover, and platelet transfusion is avoided.",
+   "objective": "In suspected HIT with a high 4Ts score and new thrombosis, stop all heparin immediately and start a non-heparin anticoagulant before antibody results return; do not start warfarin or transfuse platelets.",
+   "source": "American Society of Hematology 2018 Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Fever with neutropenia during AML induction",
+   "stem": "A 34-year-old woman is on the inpatient leukemia service on day 12 of induction chemotherapy for acute myeloid leukemia. This evening she has a fever with chills. She has mild mouth soreness but no cough, dysuria, diarrhea or abdominal pain. Temperature is 38.7°C (101.7°F), pulse is 104/min, respirations are 18/min, blood pressure is 116/70 mm Hg, and SpO2 is 97% on room air. She has a few shallow oral ulcers. Lungs are clear. The peripherally inserted central catheter exit site in the right arm shows no erythema, tenderness or drainage. Abdomen is soft and nontender. Leukocyte count is 300/mm3 with an absolute neutrophil count of 100/mm3. Creatinine is 0.7 mg/dL. Chest x-ray shows no infiltrate. She has no drug allergies.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Start empiric IV micafungin",
+     "why": "Empiric antifungal therapy is considered for fever persisting 4 to 7 days despite broad-spectrum antibiotics, not as initial therapy."
+    },
+    {
+     "text": "Remove the catheter and send the tip for culture",
+     "why": "The exit site is clean and she is stable; catheter removal is reserved for tunnel infection, septic thrombophlebitis or specific organisms."
+    },
+    {
+     "text": "Give filgrastim and recheck temperature in 4 hours",
+     "why": "Growth factors do not replace antibiotics and are not routinely added for established fever with neutropenia."
+    },
+    {
+     "text": "Draw blood cultures and withhold antibiotics until results",
+     "why": "Delaying empiric antibiotics in neutropenic fever increases mortality; treatment starts as soon as cultures are drawn."
+    },
+    {
+     "text": "Draw blood cultures and start IV cefepime",
+     "why": "Correct: high-risk febrile neutropenia needs cultures and an antipseudomonal beta-lactam within the first hour."
+    },
+    {
+     "text": "Start oral ciprofloxacin plus amoxicillin-clavulanate",
+     "why": "Oral therapy suits low-risk outpatients; prolonged profound neutropenia during AML induction is high risk and needs IV therapy."
+    },
+    {
+     "text": "Draw blood cultures and start IV vancomycin plus cefepime",
+     "why": "Vancomycin is added only for specific indications (hemodynamic instability, suspected catheter or skin infection, pneumonia, MRSA colonization), none of which are present."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "She has fever (38.7°C) with profound neutropenia (ANC 100/mm3) during AML induction, which is high risk because neutropenia is expected to be prolonged and severe. IDSA and ASCO/IDSA guidance call for blood cultures and prompt monotherapy with an antipseudomonal beta-lactam such as cefepime. She is hemodynamically stable with clear lungs, a clean catheter exit site and only mild mucositis, so there is no indication for empiric vancomycin. Antifungal therapy is added only if fever persists after several days.",
+   "objective": "Treat high-risk febrile neutropenia with blood cultures and immediate IV antipseudomonal beta-lactam monotherapy, adding vancomycin only for specific indications.",
+   "source": "IDSA Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients With Cancer (2010); ASCO/IDSA Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy (2018)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Established tumor lysis syndrome",
+   "stem": "A 19-year-old man is in the intensive care unit 30 hours after starting chemotherapy for Burkitt lymphoma with a bulky abdominal mass. Before chemotherapy he received oral allopurinol and aggressive IV isotonic fluids, which continue. Urine output has fallen to about 40 mL/h over the last 6 hours. He feels tired but has no muscle cramps, palpitations or paresthesias. Temperature is 37.0°C (98.6°F), pulse is 96/min, respirations are 16/min, blood pressure is 132/80 mm Hg, and SpO2 is 98% on room air. Lungs are clear and there is no peripheral edema. Laboratory studies show uric acid 14.2 mg/dL, potassium 5.8 mEq/L, phosphorus 8.1 mg/dL, calcium 7.6 mg/dL, and creatinine 2.0 mg/dL (0.9 mg/dL before chemotherapy). An ECG shows sinus rhythm without peaked T waves or QT prolongation. G6PD activity was normal on pretreatment testing.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Stop IV fluids and give IV furosemide",
+     "why": "Hydration is the foundation of TLS management; he is not volume overloaded, and stopping fluids would worsen kidney injury."
+    },
+    {
+     "text": "Begin urgent hemodialysis",
+     "why": "Dialysis is for refractory hyperkalemia, severe oliguria, volume overload or symptomatic electrolyte disturbances; none is present yet."
+    },
+    {
+     "text": "Give IV calcium gluconate",
+     "why": "Asymptomatic hypocalcemia in TLS is not treated, because calcium given with high phosphorus can precipitate calcium phosphate."
+    },
+    {
+     "text": "Start an IV sodium bicarbonate infusion",
+     "why": "Urine alkalinization is no longer recommended; it promotes calcium phosphate precipitation in the kidney and worsens hypocalcemia."
+    },
+    {
+     "text": "Give IV rasburicase",
+     "why": "Correct: established TLS with rising uric acid and acute kidney injury despite allopurinol calls for rasburicase, which is safe with normal G6PD."
+    },
+    {
+     "text": "Switch allopurinol to febuxostat",
+     "why": "Febuxostat, like allopurinol, only blocks new uric acid formation and does not lower existing uric acid quickly."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "He meets laboratory and clinical criteria for tumor lysis syndrome (hyperuricemia, hyperkalemia, hyperphosphatemia, hypocalcemia and creatinine more than 1.5 times baseline) despite allopurinol and fluids. Rasburicase, a recombinant urate oxidase, converts existing uric acid to soluble allantoin and lowers it within hours; normal G6PD activity removes the risk of hemolysis and methemoglobinemia. Hydration continues. The ECG is normal and he has no symptoms, so neither calcium nor dialysis is needed now, but electrolytes and urine output are rechecked frequently.",
+   "objective": "Give rasburicase (after confirming normal G6PD) for established tumor lysis syndrome with hyperuricemia and acute kidney injury despite allopurinol, continue hydration, and avoid urine alkalinization and treatment of asymptomatic hypocalcemia.",
+   "source": "Coiffier B, et al. Guidelines for the management of pediatric and adult tumor lysis syndrome: an evidence-based review. J Clin Oncol. 2008;26(16):2767-2778"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Diagnosis",
+   "topic": "Microcytosis in pregnancy without iron deficiency",
+   "stem": "A 27-year-old woman, gravida 1 para 0, at 10 weeks' gestation comes to the office for her first prenatal visit. She feels well apart from mild nausea. She has no heavy menstrual history, no pica and no prior blood transfusions. She was told years ago that her blood count was 'a little off.' Temperature is 36.8°C (98.2°F), pulse is 80/min, and blood pressure is 110/68 mm Hg. Examination is normal. Laboratory studies show hemoglobin 10.6 g/dL, mean corpuscular volume 65 fL, red blood cell count 5.7 million/mm3, red cell distribution width 13.0% (normal), platelet count 245,000/mm3 and ferritin 88 ng/mL. A peripheral smear shows microcytic cells with target cells. Hemoglobin electrophoresis shows hemoglobin A 94%, hemoglobin A2 5.2% and hemoglobin F 0.8%.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Beta-thalassemia minor",
+     "why": "Correct: marked microcytosis with a high red cell count, normal ferritin and elevated hemoglobin A2 indicates beta-thalassemia trait."
+    },
+    {
+     "text": "Alpha-thalassemia trait",
+     "why": "Alpha-thalassemia trait also causes microcytosis with a high red cell count, but hemoglobin electrophoresis is normal in adults."
+    },
+    {
+     "text": "Sideroblastic anemia",
+     "why": "Sideroblastic anemia shows ring sideroblasts and high iron indices; it does not raise hemoglobin A2."
+    },
+    {
+     "text": "Anemia of chronic inflammation",
+     "why": "This is usually normocytic or mildly microcytic with a low red cell count, and she has no inflammatory illness."
+    },
+    {
+     "text": "Physiologic dilutional anemia",
+     "why": "Plasma volume expansion lowers hemoglobin without causing marked microcytosis or an abnormal electrophoresis."
+    },
+    {
+     "text": "Iron deficiency anemia",
+     "why": "Iron deficiency gives a low ferritin, high RDW and low red cell count; her ferritin is normal and RDW is normal."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Her anemia is markedly microcytic (MCV 65 fL) yet the red cell count is high (5.7 million/mm3) and RDW is normal, giving a Mentzer index (MCV/RBC) well below 13, which points to thalassemia rather than iron deficiency. Ferritin is normal, and electrophoresis shows hemoglobin A2 above the normal range, the hallmark of beta-thalassemia minor. ACOG advises offering carrier screening to her partner, because if both partners carry beta-thalassemia the fetus has a 1-in-4 chance of beta-thalassemia major, and avoiding iron supplementation unless iron deficiency is also present.",
+   "objective": "Diagnose beta-thalassemia minor from microcytosis with a high red cell count, normal ferritin and elevated hemoglobin A2, and offer partner carrier screening in pregnancy.",
+   "source": "ACOG Practice Bulletin No. 233, Anemia in Pregnancy (2021); ACOG Practice Bulletin No. 78, Hemoglobinopathies in Pregnancy (2007, reaffirmed)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Lung cancer screening eligibility",
+   "stem": "A 58-year-old man comes to the office for a routine health maintenance visit. He smoked 1 pack of cigarettes daily from age 25 to age 50 and has not smoked since. He has hypertension controlled with amlodipine. He has no cough, hemoptysis, weight loss or dyspnea and walks 3 miles daily. He has never had chest imaging. His father died of colon cancer at age 78. Temperature is 36.7°C (98.1°F), pulse is 70/min, respirations are 14/min, blood pressure is 128/78 mm Hg, and SpO2 is 98% on room air. Lungs are clear to auscultation, and the rest of the examination is normal. A colonoscopy at age 52 was normal.",
+   "leadIn": "Which of the following is the most appropriate lung cancer screening recommendation for this patient?",
+   "choices": [
+    {
+     "text": "Annual posteroanterior chest radiograph",
+     "why": "Chest radiography has not been shown to reduce lung cancer mortality and is not a recommended screening test."
+    },
+    {
+     "text": "No screening because he has quit",
+     "why": "Former smokers remain eligible until 15 years after quitting; he quit 8 years ago."
+    },
+    {
+     "text": "One-time low-dose chest CT",
+     "why": "Screening is repeated annually while eligibility continues; a single negative scan does not end screening."
+    },
+    {
+     "text": "Annual sputum cytology",
+     "why": "Sputum cytology, alone or with radiography, does not reduce lung cancer mortality."
+    },
+    {
+     "text": "Annual low-dose chest CT",
+     "why": "Correct: age 50 to 80 with at least 20 pack-years and quitting within the past 15 years meets USPSTF criteria for annual LDCT."
+    },
+    {
+     "text": "One-time whole-body PET-CT",
+     "why": "PET-CT is used to characterize suspicious nodules or stage cancer, not to screen asymptomatic adults."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "He is 58 years old with a 25 pack-year history (1 pack daily for 25 years) and quit 8 years ago. The USPSTF (2021) recommends annual screening with low-dose CT for adults aged 50 to 80 with at least a 20 pack-year history who currently smoke or quit within the past 15 years, stopping once a person has not smoked for 15 years or develops a health problem that limits life expectancy or willingness to have curative lung surgery. He also has no symptoms that would call for diagnostic rather than screening imaging, and screening should be paired with shared decision-making.",
+   "objective": "Offer annual low-dose CT lung cancer screening to adults aged 50 to 80 with at least 20 pack-years who smoke now or quit within the past 15 years.",
+   "source": "US Preventive Services Task Force, Screening for Lung Cancer: Recommendation Statement (2021)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Anticoagulant choice for cancer-associated DVT",
+   "stem": "A 54-year-old woman with estrogen receptor-positive breast cancer metastatic to bone comes to the office because of 3 days of left leg swelling. She takes letrozole and receives a bone-modifying agent every 3 months. She has no chest pain, dyspnea, hemoptysis or bleeding, and no history of gastrointestinal or genitourinary lesions. Temperature is 36.9°C (98.4°F), pulse is 84/min, respirations are 14/min, blood pressure is 126/74 mm Hg, and SpO2 is 98% on room air. The left thigh and calf are swollen and mildly tender, with normal pulses and sensation. Compression ultrasonography shows a thrombus in the left femoral vein. Hemoglobin is 12.1 g/dL, platelet count is 214,000/mm3, creatinine is 0.8 mg/dL and liver enzymes are normal. She prefers oral treatment at home.",
+   "leadIn": "Which of the following is the most appropriate anticoagulant therapy?",
+   "choices": [
+    {
+     "text": "Daily low-dose aspirin",
+     "why": "Aspirin is not adequate treatment for acute proximal DVT."
+    },
+    {
+     "text": "Catheter-directed thrombolysis",
+     "why": "Thrombolysis is considered mainly for limb-threatening DVT (phlegmasia), which she does not have."
+    },
+    {
+     "text": "Inferior vena cava filter placement",
+     "why": "A filter is reserved for patients with acute VTE who cannot receive anticoagulation."
+    },
+    {
+     "text": "Oral dabigatran started at once",
+     "why": "Dabigatran for acute VTE requires 5 to 10 days of parenteral anticoagulation first and is not a preferred agent in cancer."
+    },
+    {
+     "text": "Warfarin with an enoxaparin bridge",
+     "why": "Vitamin K antagonists are less effective than LMWH or factor Xa inhibitors for cancer-associated VTE and are used only when those are unavailable."
+    },
+    {
+     "text": "Oral apixaban",
+     "why": "Correct: a direct factor Xa inhibitor is a guideline-endorsed first-line option for cancer-associated VTE when bleeding risk is acceptable and there are no major drug interactions."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "She has an acute proximal DVT (femoral vein) associated with active metastatic cancer, is hemodynamically stable, has normal renal function and platelet count, no luminal gastrointestinal or genitourinary cancer that would raise bleeding risk, and no strong CYP3A4/P-glycoprotein interacting drugs. ASCO (2023) and ASH (2021) guidance support LMWH or a direct factor Xa inhibitor (apixaban, edoxaban or rivaroxaban) for at least 6 months, and apixaban fits her wish for oral home therapy without a parenteral lead-in. Anticoagulation continues while the cancer is active.",
+   "objective": "Treat cancer-associated VTE with a direct factor Xa inhibitor or LMWH for at least 6 months, reserving warfarin for when these are unavailable, and check bleeding risk and drug interactions first.",
+   "source": "ASCO Guideline Update, Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer (2023); ASH 2021 Guidelines for Management of Venous Thromboembolism: Prevention and Treatment in Patients With Cancer"
+  }
+ ],
+ "article": {
+  "title": "Iron deficiency anemia: confirm it, find the cause, replace the iron",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Iron deficiency is the most common cause of anemia worldwide. Many patients have no symptoms and are found on a routine blood count. When symptoms occur they reflect both anemia and tissue iron loss: fatigue, exertional dyspnea, reduced exercise tolerance, headache and restless legs.\n\nClues on history and examination:\n- **Pica**, especially pagophagia (ice craving), is fairly specific for iron deficiency.\n- Pallor, glossitis, angular cheilitis and koilonychia (spoon nails).\n- A systolic flow murmur and resting tachycardia when the anemia is severe.\n\nThe cause is almost always blood loss or poor absorption, rarely diet alone in adults. In premenopausal women, heavy menstrual bleeding and pregnancy dominate. In men and postmenopausal women, the working assumption is **gastrointestinal blood loss until proven otherwise**, and colorectal cancer is the diagnosis you cannot miss. Absorption fails after gastric bypass, with celiac disease, with atrophic gastritis or H. pylori infection, and with long-term acid suppression. Ask about NSAIDs, aspirin and anticoagulants, blood donation, and overt bleeding."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Confirm anemia and look at the indices.** A CBC shows low hemoglobin with low MCV and MCH; the RDW is usually high, and reactive thrombocytosis is common. The reticulocyte count is inappropriately low. Early iron deficiency can still be normocytic.\n2. **Order ferritin.** Ferritin is the single best test. A very low ferritin is diagnostic. The AGA suggests a cutoff of **45 ng/mL** in anemic patients, rather than lower cutoffs, to improve sensitivity. Ferritin is an acute-phase reactant, so inflammation, liver disease or cancer can push it into the normal range despite deficiency.\n3. **Add iron, TIBC and transferrin saturation when ferritin is borderline or inflammation is present.** Iron deficiency shows low iron, high TIBC and low saturation. Anemia of inflammation shows low iron with low or normal TIBC and normal or high ferritin.\n4. **Separate the other microcytic anemias.** Thalassemia trait gives marked microcytosis with a normal or high red cell count, normal RDW and normal ferritin (Mentzer index MCV/RBC below 13). Hemoglobin electrophoresis shows a raised hemoglobin A2 in beta-thalassemia trait but is normal in alpha-thalassemia trait. Sideroblastic anemia and lead poisoning are rare.\n5. **Find the source.** In men and postmenopausal women with confirmed iron deficiency anemia, the AGA recommends **bidirectional endoscopy (EGD and colonoscopy)**, and does not support fecal occult blood testing, because a negative stool test does not exclude a lesion. It also suggests noninvasive testing for celiac disease and H. pylori. In premenopausal women with an obvious gynecologic cause, endoscopy can be individualized, but upper GI symptoms, a family history of colorectal cancer or failure to respond to iron still justify it.\n6. **If endoscopy is negative and anemia persists**, consider small-bowel evaluation (capsule endoscopy), and in some cases repeat endoscopy."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Treat the cause and replace the iron.** Iron alone without a source search is the classic error.\n\n- **Oral iron** is first line for most stable patients. Ferrous sulfate 325 mg contains 65 mg of elemental iron. Once-daily or alternate-day dosing is better tolerated than several doses a day, and absorption per dose is better because each dose raises hepcidin for about a day. Take it on an empty stomach or with vitamin C, away from tea, coffee, calcium and antacids. Warn about constipation, nausea and dark stools.\n- **Expect a response**: reticulocytes rise within about a week and hemoglobin climbs over the following weeks. Recheck the CBC in 2 to 4 weeks. Continue iron for about 3 months after hemoglobin normalizes to refill stores, then confirm with ferritin.\n- **IV iron** is preferred for intolerance or failure of oral iron, malabsorption (celiac disease, gastric bypass, inflammatory bowel disease), ongoing losses that outpace oral repletion, chronic kidney disease on erythropoiesis-stimulating agents, and the second or third trimester when time is short.\n- **Transfusion** is reserved for hemodynamic instability, active bleeding or ischemic symptoms. AABB guidance supports a restrictive threshold of 7 g/dL for most hospitalized adults and 8 g/dL with preexisting cardiovascular disease. A stable outpatient with hemoglobin of 8 g/dL needs iron, not blood.\n\n**Reading the evidence.** When comparing IV and oral iron, ask for absolute numbers. If a trial reported that transfusion was needed in 20% of patients given oral iron and 10% of those given IV iron, the absolute risk reduction is 10 percentage points and the number needed to treat is 1/0.10 = 10. The same 50% relative reduction would mean an NNT of 100 if the baseline risk were only 2%."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy**: ACOG recommends screening all pregnant patients for anemia and treating iron deficiency with oral iron, moving to IV iron when oral iron fails or late in pregnancy. Microcytosis with normal ferritin suggests a hemoglobinopathy, and partner screening follows.\n- **Chronic kidney disease**: iron status is checked before and during erythropoiesis-stimulating agent therapy, and IV iron is commonly used in patients on hemodialysis (KDIGO).\n- **Heart failure**: iron deficiency is common, and IV iron improves symptoms and exercise capacity in patients with reduced ejection fraction (ACC/AHA/HFSA)."
+   }
+  ],
+  "traps": [
+   "Starting iron in an older man without arranging EGD and colonoscopy misses colorectal cancer, the key diagnosis.",
+   "A negative fecal occult blood or FIT result does not end the workup of iron deficiency anemia.",
+   "A normal ferritin does not exclude iron deficiency during inflammation; use transferrin saturation and TIBC.",
+   "Microcytosis with a high red cell count, normal RDW and normal ferritin points to thalassemia trait, which should not be treated with iron.",
+   "Failure to respond to oral iron should prompt checks of adherence, ongoing bleeding, celiac disease, H. pylori and acid suppression before switching to IV iron.",
+   "Transfusing a stable, asymptomatic patient with hemoglobin above 7 g/dL exposes them to risk without benefit.",
+   "Thrombocytosis in a microcytic anemia is usually reactive to iron deficiency, not a myeloproliferative neoplasm."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Condition",
+    "Ferritin",
+    "TIBC / transferrin saturation",
+    "Other clues"
+   ],
+   "rows": [
+    [
+     "Iron deficiency",
+     "Low",
+     "High TIBC; low saturation",
+     "High RDW, reactive thrombocytosis, pica"
+    ],
+    [
+     "Anemia of inflammation",
+     "Normal or high",
+     "Low or normal TIBC; low saturation",
+     "Chronic infection, autoimmune disease or cancer; high CRP"
+    ],
+    [
+     "Beta-thalassemia trait",
+     "Normal",
+     "Normal",
+     "High RBC count, normal RDW, target cells, high hemoglobin A2"
+    ],
+    [
+     "Alpha-thalassemia trait",
+     "Normal",
+     "Normal",
+     "High RBC count, normal electrophoresis in adults"
+    ],
+    [
+     "Sideroblastic anemia",
+     "High",
+     "High saturation",
+     "Ring sideroblasts; causes include alcohol, isoniazid, lead"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 66-year-old woman has hemoglobin 9.4 g/dL, MCV 74 fL and ferritin 8 ng/mL. Her FIT is negative. Next step?",
+    "a": "EGD and colonoscopy, because a negative stool test does not exclude a gastrointestinal source in postmenopausal iron deficiency anemia."
+   },
+   {
+    "q": "A man with Crohn disease has iron deficiency anemia despite 3 months of adherent oral iron. Best treatment?",
+    "a": "IV iron, because inflammatory bowel disease impairs absorption and inflammation raises hepcidin."
+   },
+   {
+    "q": "A woman has MCV 63 fL, RBC 5.9 million/mm3, normal RDW and ferritin 110 ng/mL. What test confirms the likely diagnosis?",
+    "a": "Hemoglobin electrophoresis, looking for a raised hemoglobin A2 of beta-thalassemia trait."
+   }
+  ],
+  "guidelines": [
+   "American Gastroenterological Association, Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia (2020)",
+   "ACOG Practice Bulletin No. 233, Anemia in Pregnancy (2021)",
+   "AABB International Guidelines for Red Blood Cell Transfusion (2023)",
+   "KDIGO Clinical Practice Guideline for Anemia in Chronic Kidney Disease (2012)",
+   "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Fatigue and exertional dyspnea in a 61-year-old man",
+  "patient": {
+   "age": 61,
+   "sex": "M"
+  },
+  "setting": "Office",
+  "startClock": "09:00",
+  "chiefComplaint": "\"I've been worn out for months and get winded on the stairs.\"",
+  "history": "A 61-year-old man reports 4 months of progressive fatigue and shortness of breath when climbing one flight of stairs. Over the last 2 months he has craved and chewed ice. He has had no chest pain at rest, syncope, melena, hematochezia, hematemesis, change in bowel habit, abdominal pain or fever. He reports an unintentional 3-kg weight loss over 6 months. He has never had colorectal cancer screening. Past history: hypertension. Medications: lisinopril. He takes no aspirin, NSAIDs or anticoagulants. Allergies: none known. Social: retired electrician, married, never smoked, drinks 2 beers per week. Diet includes meat several times a week. Family history: mother had type 2 diabetes; no known gastrointestinal cancer or bleeding disorder.",
+  "exam": {
+   "General": "Tired-appearing man in no acute distress. BMI 25 kg/m2.",
+   "HEENT": "Conjunctival pallor. Smooth, mildly tender tongue with loss of papillae. Angular cheilitis.",
+   "Neck": "Supple, no lymphadenopathy or thyromegaly.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Regular rhythm, mild tachycardia, grade 2/6 midsystolic flow murmur at the left upper sternal border. No S3, no JVD.",
+   "Abdomen": "Soft, nontender, normal bowel sounds. No hepatosplenomegaly. No palpable mass.",
+   "Extremities": "Spoon-shaped fingernails. No edema.",
+   "Neuro": "Alert and oriented. Normal strength, sensation, vibration sense and gait.",
+   "Skin": "Pale. No petechiae, bruising or jaundice.",
+   "Genitourinary/Pelvic": "Normal male genitalia.",
+   "Rectal": "No masses. Brown stool.",
+   "Psychiatric": "Normal mood and affect."
+  },
+  "trueDiagnosis": "Iron deficiency anemia from occult blood loss due to adenocarcinoma of the cecum",
+  "states": {
+   "baseline": {
+    "label": "Stable, symptomatic anemia",
+    "status": "He is tired but comfortable in the exam room.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 96,
+     "sbp": 128,
+     "dbp": 74,
+     "rr": 16,
+     "temp": 36.8,
+     "spo2": 98
+    }
+   },
+   "improved": {
+    "label": "Improving",
+    "status": "He says his energy is better and he can climb stairs without stopping.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 80,
+     "sbp": 126,
+     "dbp": 76,
+     "rr": 14,
+     "temp": 36.7,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Worsening anemia",
+    "status": "He is more short of breath walking across a room and feels lightheaded when he stands.",
+    "terminal": false,
+    "exam": {
+     "General": "Pale, fatigued, mildly dyspneic after walking to the exam room."
+    },
+    "vitals": {
+     "hr": 112,
+     "sbp": 118,
+     "dbp": 66,
+     "rr": 20,
+     "temp": 36.8,
+     "spo2": 97
+    }
+   },
+   "critical": {
+    "label": "Severe symptomatic anemia",
+    "status": "He nearly fainted at home and now has chest tightness at rest.",
+    "terminal": false,
+    "exam": {
+     "General": "Very pale and diaphoretic, short of breath at rest.",
+     "Rectal": "Maroon-tinged stool, guaiac positive."
+    },
+    "vitals": {
+     "hr": 128,
+     "sbp": 96,
+     "dbp": 58,
+     "rr": 24,
+     "temp": 36.9,
+     "spo2": 95
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "His wife reports he collapsed at home and could not be resuscitated.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 30240,
+    "unless": [
+     "ferrous_sulfate",
+     "iv_iron",
+     "transfusion"
+    ],
+    "toState": "worse",
+    "message": "Three weeks later he calls: he is breathless walking across a room and lightheaded on standing."
+   },
+   {
+    "atMin": 50400,
+    "unless": [
+     "ferrous_sulfate",
+     "iv_iron",
+     "transfusion",
+     "consult_gi"
+    ],
+    "toState": "critical",
+    "message": "He arrives after nearly fainting at home; he has chest tightness at rest and dark maroon stools."
+   },
+   {
+    "atMin": 60480,
+    "unless": [
+     "consult_gi"
+    ],
+    "toState": "worse",
+    "message": "At 6 weeks his fatigue has returned despite iron and he has noticed intermittent dark stools; repeat hemoglobin has fallen."
+   },
+   {
+    "atMin": 64800,
+    "unless": [
+     "ferrous_sulfate",
+     "iv_iron",
+     "transfusion",
+     "consult_gi"
+    ],
+    "toState": "arrest",
+    "message": "His wife calls: he collapsed at home and could not be resuscitated."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ferrous_sulfate"
+    ],
+    "delayMin": 20160,
+    "toState": "improved",
+    "message": "Two weeks after starting oral iron he feels better; repeat hemoglobin is 9.8 g/dL and reticulocyte count has risen."
+   },
+   {
+    "after": [
+     "iv_iron"
+    ],
+    "delayMin": 10080,
+    "toState": "improved",
+    "message": "One week after IV iron his energy is better; hemoglobin is 9.9 g/dL."
+   },
+   {
+    "after": [
+     "transfusion"
+    ],
+    "delayMin": 240,
+    "toState": "improved",
+    "message": "After transfusion his tachycardia and chest tightness have resolved."
+   }
+  ],
+  "orders": [
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "WBC 6,800/mm3; hemoglobin 8.6 g/dL; hematocrit 28%; MCV 71 fL; MCH 21 pg; RDW 19.2% (high); platelets 462,000/mm3. Smear: microcytic hypochromic cells with pencil cells; no schistocytes or target cells.",
+    "stateResults": {
+     "critical": "WBC 7,100/mm3; hemoglobin 6.1 g/dL; MCV 69 fL; RDW 20.5%; platelets 488,000/mm3.",
+     "improved": "Hemoglobin 10.4 g/dL; MCV 76 fL; RDW 21% (dual population); platelets 340,000/mm3.",
+     "worse": "Hemoglobin 7.2 g/dL; MCV 70 fL; RDW 19.8%; platelets 470,000/mm3."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iron_studies",
+    "name": "Iron studies (iron, TIBC, ferritin)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Serum iron 21 µg/dL (low); TIBC 468 µg/dL (high); transferrin saturation 4%; ferritin 5 ng/mL (low).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "retic",
+    "name": "Reticulocyte count",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Reticulocyte count 0.9%; reticulocyte index low for the degree of anemia.",
+    "stateResults": {
+     "improved": "Reticulocyte count 4.1%, appropriate response to iron."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "b12_folate",
+    "name": "Vitamin B12 and folate",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Vitamin B12 512 pg/mL (normal); folate 11 ng/mL (normal).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Sodium 139, potassium 4.3, chloride 103, bicarbonate 25 mEq/L; BUN 14, creatinine 0.9 mg/dL; glucose 96 mg/dL; calcium 9.3 mg/dL; albumin 3.8 g/dL; AST 22, ALT 19 U/L; alkaline phosphatase 84 U/L; total bilirubin 0.5 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "TSH 2.1 µU/mL (normal).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "celiac_serology",
+    "name": "Tissue transglutaminase IgA with total IgA",
+    "aliases": [
+     "ttg",
+     "ttg iga",
+     "celiac serology",
+     "anti-tissue transglutaminase",
+     "celiac panel"
+    ],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Tissue transglutaminase IgA <2 U/mL (negative); total IgA normal.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "h_pylori",
+    "name": "Helicobacter pylori stool antigen",
+    "aliases": [
+     "h pylori",
+     "h pylori stool antigen",
+     "urea breath test",
+     "helicobacter"
+    ],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "H. pylori stool antigen negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Sinus rhythm at 96/min; normal axis and intervals; no ST-segment or T-wave changes.",
+    "stateResults": {
+     "critical": "Sinus tachycardia at 128/min with 1-mm diffuse ST depression; no ST elevation."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Blood type O positive; antibody screen negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_gi",
+    "name": "Gastroenterology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 10080,
+    "result": "Bidirectional endoscopy. EGD: normal esophagus, stomach and duodenum; duodenal biopsies normal; gastric biopsies negative for H. pylori. Colonoscopy: 4-cm friable, ulcerated mass in the cecum, partially obstructing; biopsy shows moderately differentiated adenocarcinoma. Two 5-mm sigmoid tubular adenomas removed. Tattoo placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ferrous_sulfate",
+    "name": "Oral ferrous sulfate",
+    "aliases": [
+     "ferrous sulfate",
+     "oral iron",
+     "iron tablets",
+     "ferrous gluconate",
+     "iron supplement",
+     "feso4"
+    ],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Ferrous sulfate 325 mg (65 mg elemental iron) by mouth once daily started.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv_iron",
+    "name": "Intravenous iron",
+    "aliases": [
+     "iv iron",
+     "iron sucrose",
+     "ferric carboxymaltose",
+     "ferumoxytol",
+     "ferric derisomaltose",
+     "parenteral iron"
+    ],
+    "category": "med",
+    "delayMin": 120,
+    "result": "IV iron infusion given in the infusion center without reaction.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_cap",
+    "name": "CT chest, abdomen and pelvis with contrast",
+    "aliases": [
+     "ct chest abdomen pelvis",
+     "staging ct",
+     "ct cap",
+     "ct torso"
+    ],
+    "category": "imaging",
+    "delayMin": 1440,
+    "result": "Cecal wall thickening with 2 enlarged pericolic lymph nodes (largest 1.2 cm). No liver or lung metastases. No ascites.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cea",
+    "name": "Carcinoembryonic antigen",
+    "aliases": [
+     "cea",
+     "carcinoembryonic antigen"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "CEA 6.8 ng/mL (elevated).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 2880,
+    "result": "Colorectal surgery: plans laparoscopic right hemicolectomy with lymph node dissection; will discuss at tumor board.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_oncology",
+    "name": "Oncology consultation",
+    "aliases": [
+     "oncology",
+     "medical oncology",
+     "heme onc consult",
+     "oncology consult"
+    ],
+    "category": "consult",
+    "delayMin": 2880,
+    "result": "Medical oncology: will review final pathology after resection to decide on adjuvant chemotherapy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "fobt",
+    "name": "Fecal occult blood test",
+    "aliases": [
+     "fobt",
+     "guaiac",
+     "fecal occult blood",
+     "fit",
+     "hemoccult",
+     "stool guaiac"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Fecal immunochemical test negative.",
+    "class": "unnecessary",
+    "why": "Stool blood testing does not change management in iron deficiency anemia; a negative result (as here) does not exclude a bleeding cancer, and endoscopy is needed regardless."
+   },
+   {
+    "key": "hb_electrophoresis",
+    "name": "Hemoglobin electrophoresis",
+    "aliases": [
+     "hb electrophoresis",
+     "hemoglobin electrophoresis",
+     "thalassemia workup"
+    ],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Hemoglobin A 97.4%, A2 2.0%, F 0.6% (normal; A2 can be falsely low in iron deficiency).",
+    "class": "unnecessary",
+    "why": "Ferritin already confirms iron deficiency, and the high RDW and low red cell count argue against thalassemia."
+   },
+   {
+    "key": "bone_marrow",
+    "name": "Bone marrow biopsy",
+    "aliases": [
+     "bone marrow",
+     "bone marrow biopsy",
+     "marrow aspirate"
+    ],
+    "category": "procedure",
+    "delayMin": 4320,
+    "result": "Hypercellular marrow with absent stainable iron; no dysplasia or malignancy.",
+    "class": "unnecessary",
+    "why": "A ferritin of 5 ng/mL establishes iron deficiency; marrow sampling is invasive and adds nothing."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 2880,
+    "result": "Normal left ventricular size and function; ejection fraction 60%; no valvular disease; hyperdynamic flow.",
+    "class": "unnecessary",
+    "why": "The murmur is a flow murmur from anemia and does not need echocardiography."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "He has no neurologic findings."
+   },
+   {
+    "key": "transfusion",
+    "name": "Transfuse packed red blood cells",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 180,
+    "result": "1 unit of packed red blood cells transfused without reaction.",
+    "stateResults": {
+     "critical": "2 units of packed red blood cells transfused; post-transfusion hemoglobin 8.0 g/dL."
+    },
+    "class": "unnecessary",
+    "why": "At baseline he is hemodynamically stable with hemoglobin above 7 g/dL and no ischemic symptoms; oral iron is safer. Transfusion is appropriate only if he becomes critically symptomatic."
+   },
+   {
+    "key": "aspirin",
+    "name": "Aspirin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Aspirin 81 mg daily started.",
+    "class": "harmful",
+    "why": "Aspirin increases gastrointestinal blood loss and has no indication here."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Ibuprofen started.",
+    "class": "harmful",
+    "why": "NSAIDs increase gastrointestinal bleeding in a patient with unexplained iron deficiency."
+   },
+   {
+    "key": "apixaban",
+    "name": "Apixaban",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Apixaban started.",
+    "class": "harmful",
+    "why": "Anticoagulation without an indication will worsen occult gastrointestinal bleeding."
+   },
+   {
+    "key": "pantoprazole",
+    "name": "Pantoprazole, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Pantoprazole started.",
+    "class": "neutral",
+    "why": "No upper GI source is identified; proton pump inhibitors also reduce oral iron absorption."
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Counseled to take iron once daily on an empty stomach or with vitamin C, apart from tea, coffee, calcium and antacids; to expect dark stools and possible constipation; and that iron alone does not treat the cause.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Discussed iron-rich foods and that diet alone will not correct established deficiency.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Advised to seek emergency care for chest pain, fainting, black or bloody stools, or worsening shortness of breath.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_family_screening",
+    "name": "Counsel on family colorectal cancer screening",
+    "aliases": [
+     "family screening",
+     "counsel family",
+     "screen relatives",
+     "first degree relatives colonoscopy"
+    ],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Explained that his children and siblings should begin colonoscopy at age 40, or 10 years before his age at diagnosis, whichever is earlier, and repeat every 5 years.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_exercise",
+    "name": "Counsel: exercise",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Advised to pace activity until hemoglobin improves.",
+    "class": "neutral",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "CBC with indices",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Confirms anemia and shows microcytosis with high RDW."
+   },
+   {
+    "keys": [
+     "iron_studies"
+    ],
+    "label": "Ferritin and iron studies",
+    "deadlineMin": 1440,
+    "points": 15,
+    "why": "A ferritin below 45 ng/mL confirms iron deficiency."
+   },
+   {
+    "keys": [
+     "ferrous_sulfate",
+     "iv_iron"
+    ],
+    "label": "Start iron replacement",
+    "deadlineMin": 10080,
+    "points": 15,
+    "why": "Replaces stores and corrects the anemia; oral iron once daily or on alternate days is first line."
+   },
+   {
+    "keys": [
+     "consult_gi"
+    ],
+    "label": "Bidirectional endoscopy",
+    "deadlineMin": 20160,
+    "points": 20,
+    "why": "Iron deficiency anemia in a man needs EGD and colonoscopy to find the source, which may be cancer."
+   },
+   {
+    "keys": [
+     "ct_cap"
+    ],
+    "label": "Staging CT after cancer found",
+    "deadlineMin": 30240,
+    "points": 10,
+    "why": "CT chest, abdomen and pelvis stages newly diagnosed colon cancer."
+   },
+   {
+    "keys": [
+     "consult_surgery"
+    ],
+    "label": "Surgical referral",
+    "deadlineMin": 30240,
+    "points": 10,
+    "why": "Resection (right hemicolectomy) is the primary treatment for nonmetastatic colon cancer."
+   },
+   {
+    "keys": [
+     "celiac_serology"
+    ],
+    "label": "Celiac serology",
+    "deadlineMin": 20160,
+    "points": 5,
+    "why": "AGA suggests noninvasive celiac testing in iron deficiency anemia."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "aspirin"
+    ],
+    "penalty": 10,
+    "why": "Increases occult gastrointestinal bleeding without an indication."
+   },
+   {
+    "keys": [
+     "ibuprofen"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs worsen gastrointestinal blood loss."
+   },
+   {
+    "keys": [
+     "apixaban"
+    ],
+    "penalty": 20,
+    "why": "Anticoagulation without an indication in a patient with occult GI bleeding."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "How to take iron",
+    "points": 5,
+    "why": "Adherence and correct dosing improve absorption and response."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Return precautions",
+    "points": 5,
+    "why": "Overt bleeding or ischemic symptoms need urgent care."
+   },
+   {
+    "keys": [
+     "counsel_family_screening"
+    ],
+    "label": "Screening for relatives",
+    "points": 5,
+    "why": "First-degree relatives of a person with colorectal cancer need earlier, more frequent colonoscopy."
+   }
+  ],
+  "disposition": {
+   "location": "Home",
+   "byMin": 240,
+   "points": 5,
+   "why": "He is hemodynamically stable and can be managed as an outpatient with expedited endoscopy."
+  },
+  "idealManagement": [
+   "Visit 1 (0 to 2 h): CBC with indices and smear, reticulocyte count and comprehensive metabolic panel; recognize microcytic anemia with high RDW and thrombocytosis.",
+   "Same day: ferritin and iron studies; ferritin 5 ng/mL confirms iron deficiency.",
+   "Start oral ferrous sulfate once daily (or on alternate days) and counsel on how to take it and its side effects.",
+   "Send celiac serology and noninvasive H. pylori testing.",
+   "Refer for expedited bidirectional endoscopy (EGD and colonoscopy) within 1 to 2 weeks; do not rely on stool blood testing.",
+   "Avoid aspirin, NSAIDs and anticoagulants; do not transfuse a stable patient with hemoglobin above 7 g/dL.",
+   "Give return precautions for chest pain, syncope or overt bleeding; send him home.",
+   "After colonoscopy shows cecal adenocarcinoma: CT chest, abdomen and pelvis and CEA for staging.",
+   "Refer to colorectal surgery for right hemicolectomy and to medical oncology.",
+   "Recheck CBC in 2 to 4 weeks to confirm response; continue iron about 3 months after hemoglobin normalizes to refill stores.",
+   "Counsel that first-degree relatives need colonoscopy starting at age 40 or 10 years before his age at diagnosis."
+  ],
+  "maxSimMin": 86400
+ }
+}

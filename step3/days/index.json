@@ -324,5 +324,23 @@
    "Evaluate fever with focal abdominal signs 5 to 7 days after bowel surgery with contrast-enhanced CT for anastomotic leak or abscess when the patient is stable without diffuse peritonitis.",
    "Give a tetanus toxoid-containing booster (Tdap if no prior adult dose) for a contaminated wound when 5 or more years have passed since the last dose, reserving tetanus immune globulin for an incomplete or unknown primary series."
   ]
+ },
+ {
+  "date": "2026-12-12",
+  "themeId": "hemeonc",
+  "themeName": "Hematology & oncology + Biostatistics",
+  "anchor": "iron deficiency and anemia workup",
+  "objectives": [
+   "Calculate the number needed to treat as 1 divided by the absolute risk reduction, rounding up, and contrast it with the relative risk reduction and the number needed to harm.",
+   "Declare noninferiority when the upper confidence bound lies below the prespecified margin, and recognize that superiority additionally requires the interval to exclude 1.0.",
+   "Disclose a medication error that reaches the patient even without harm, and report it through the safety event system so the system cause (here an order set that missed a HIT allergy) can be corrected.",
+   "Explain anemia of inflammation as IL-6-driven hepcidin production causing ferroportin degradation, which traps iron in macrophages and enterocytes (low iron, low TIBC, high ferritin).",
+   "In suspected HIT with a high 4Ts score and new thrombosis, stop all heparin immediately and start a non-heparin anticoagulant before antibody results return; do not start warfarin or transfuse platelets.",
+   "Treat high-risk febrile neutropenia with blood cultures and immediate IV antipseudomonal beta-lactam monotherapy, adding vancomycin only for specific indications.",
+   "Give rasburicase (after confirming normal G6PD) for established tumor lysis syndrome with hyperuricemia and acute kidney injury despite allopurinol, continue hydration, and avoid urine alkalinization and treatment of asymptomatic hypocalcemia.",
+   "Diagnose beta-thalassemia minor from microcytosis with a high red cell count, normal ferritin and elevated hemoglobin A2, and offer partner carrier screening in pregnancy.",
+   "Offer annual low-dose CT lung cancer screening to adults aged 50 to 80 with at least 20 pack-years who smoke now or quit within the past 15 years.",
+   "Treat cancer-associated VTE with a direct factor Xa inhibitor or LMWH for at least 6 months, reserving warfarin for when these are unavailable, and check bleeding risk and drug interactions first."
+  ]
  }
 ]
