@@ -342,5 +342,23 @@
    "Offer annual low-dose CT lung cancer screening to adults aged 50 to 80 with at least 20 pack-years who smoke now or quit within the past 15 years.",
    "Treat cancer-associated VTE with a direct factor Xa inhibitor or LMWH for at least 6 months, reserving warfarin for when these are unavailable, and check bleeding risk and drug interactions first."
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "themeId": "neuro",
+  "themeName": "Neurology + Ethics",
+  "anchor": "status epilepticus",
+  "objectives": [
+   "If the apnea test cannot be completed safely during a brain death evaluation, perform an ancillary cerebral blood flow study (not EEG) before declaring death by neurologic criteria.",
+   "Treat dyspnea after compassionate extubation with opioids titrated to comfort, which is ethically permissible under the principle of double effect, and never use paralytics to mask distress.",
+   "Calculate the odds ratio from a case-control 2 × 2 table as ad/bc and recognize that relative risk cannot be computed directly when subjects are sampled by outcome.",
+   "Explain time-dependent benzodiazepine resistance in status epilepticus as internalization of synaptic GABA-A receptors (with increased synaptic NMDA receptors), which is why first-line treatment must be given early and followed promptly by a second-line agent.",
+   "Give intramuscular midazolam without delay for convulsive status epilepticus when intravenous access is not available, rather than delaying treatment to obtain access.",
+   "Treat eclampsia with magnesium sulfate to prevent recurrent seizures, together with urgent antihypertensive therapy and planning for delivery after maternal stabilization.",
+   "Diagnose Guillain-Barré syndrome from subacute ascending symmetric weakness with areflexia after an infection and CSF albuminocytologic dissociation, and monitor vital capacity and autonomic function.",
+   "When noncontrast CT is normal but was obtained more than 6 hours after a thunderclap headache, perform lumbar puncture (or CT angiography) to exclude subarachnoid hemorrhage before discharge.",
+   "Lower blood pressure below 185/110 mm Hg with IV labetalol (or nicardipine) before giving thrombolysis for acute ischemic stroke, and reserve permissive hypertension for patients not receiving reperfusion therapy.",
+   "Do not screen asymptomatic adults for carotid artery stenosis (USPSTF grade D); focus on blood pressure, lipid, tobacco and exercise interventions instead."
+  ]
  }
 ]

@@ -1,0 +1,565 @@
+{
+ "kind": "day",
+ "date": "2026-12-13",
+ "theme": {
+  "id": "privacy",
+  "name": "Privacy, de-identification and security",
+  "short": "Privacy & security"
+ },
+ "anchor": "HIPAA Safe Harbor versus Expert Determination",
+ "source": "daily",
+ "createdAt": 1797142553251,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Concept",
+   "topic": "Choosing a HIPAA de-identification pathway",
+   "stem": "A radiology AI group wants to share 4,000 chest CT scans with a university partner to train a model that measures how lung nodules grow between scans. The model needs the exact number of days between each patient's scans, and the team would prefer to keep the real calendar dates so they can study changes in scanner software over time. The hospital's privacy office says the data set must be de-identified under HIPAA (meaning it is no longer protected health information, or PHI) rather than shared as PHI under a special agreement. Under the Safe Harbor method, all elements of dates (except the year) directly related to a patient, such as scan dates, must be removed.",
+   "figure": null,
+   "leadIn": "Which approach could allow the shared data to qualify as de-identified under HIPAA while still keeping exact scan dates?",
+   "choices": [
+    {
+     "text": "A limited data set with a data use agreement",
+     "why": "A limited data set may keep dates, but it is still PHI, not de-identified data; it would be right if the privacy office allowed sharing PHI under an agreement."
+    },
+    {
+     "text": "Expert Determination",
+     "why": "Correct: a qualified expert may conclude that, in this recipient's context, retaining dates leaves a very small risk of re-identification, and must document the methods and results."
+    },
+    {
+     "text": "Encrypting the dates with a hospital-held key",
+     "why": "Encryption protects data in storage or transit but does not make the information de-identified; the dates are still present and recoverable."
+    },
+    {
+     "text": "Safe Harbor",
+     "why": "Safe Harbor requires removing all date elements except the year, so exact scan dates cannot be kept."
+    },
+    {
+     "text": "Removing only names and medical record numbers",
+     "why": "Removing a few direct identifiers does not meet either HIPAA de-identification method."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "HIPAA offers two de-identification methods. Safe Harbor is a checklist: remove 18 listed identifier types (including all date elements except year) and have no actual knowledge that the rest could identify someone. That rules out exact dates. Expert Determination lets a person with appropriate statistical and scientific expertise judge that the risk of identifying an individual is very small, given what the anticipated recipient could reasonably access, and document the analysis; this can justify keeping fields such as dates, often with conditions (for example, contractual limits on the recipient). A limited data set can also retain dates, but it remains PHI and requires a data use agreement, so it does not meet the requirement that the data be de-identified.",
+   "objective": "Distinguish Safe Harbor (fixed identifier removal, including dates other than year) from Expert Determination (documented, context-specific risk analysis that can retain some fields) and from a limited data set, which remains PHI.",
+   "source": "HIPAA Privacy Rule, 45 CFR 164.514(b) and (e); HHS Office for Civil Rights, Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule, 2012",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Date shifting preserves intervals",
+   "stem": "To keep the time between scans while hiding real dates, a de-identification pipeline approved through Expert Determination moves every date for a given patient by the same random number of days. For one patient the offset is minus 47 days. Her original baseline chest CT was on 10 March 2025 and her follow-up CT for a lung nodule was on 8 June 2025. In the shared data set the scans now appear as 22 January 2025 and 22 April 2025. A medical student on a research rotation is asked to report the interval between the two scans from the shared data.",
+   "figure": null,
+   "leadIn": "What interval, in days, will the student calculate from the shifted dates?",
+   "choices": [
+    {
+     "text": "90 days",
+     "why": "Correct: both dates moved by the same amount, so the 90-day interval is unchanged."
+    },
+    {
+     "text": "43 days",
+     "why": "This subtracts the 47-day offset from the interval; a consistent shift applies to both dates and cancels out."
+    },
+    {
+     "text": "It cannot be calculated from shifted dates",
+     "why": "A consistent per-patient shift is designed precisely so intervals can still be calculated."
+    },
+    {
+     "text": "137 days",
+     "why": "This adds the offset to the interval, as if only one date had been shifted."
+    },
+    {
+     "text": "47 days",
+     "why": "This is the size of the offset, not the interval between scans."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Original interval: 10 March to 10 April is 31 days, 10 April to 10 May is 30 days, and 10 May to 8 June is 29 days, for 90 days. Shifted interval: 22 January to 22 February is 31 days, 22 February to 22 March is 28 days (2025 is not a leap year), and 22 March to 22 April is 31 days, also 90 days. Because the same offset is applied to every date for the patient, subtracting one shifted date from another cancels the offset. If the pipeline instead used a different offset for each study, intervals would be corrupted, which is why the offset must be fixed per patient.",
+   "objective": "Apply a consistent per-patient date shift so that intervals between imaging studies are preserved while real calendar dates are hidden.",
+   "source": "DICOM PS3.15 Annex E, Retain Longitudinal Temporal Information With Modified Dates Option; HHS Office for Civil Rights, de-identification guidance, 2012",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Re-identification risk from equivalence classes",
+   "stem": "An expert reviewing a mammography research data set groups the 110 records by the fields an outsider might know or link (age band, sex and three-digit ZIP code). Records that share all three values form an equivalence class, shown in the table. A common way to estimate each record's chance of being re-identified is 1 divided by the size of its class: if 4 people look identical on these fields, an attacker who knows those values has at most a 1-in-4 chance of picking the right one.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Age band",
+     "Sex",
+     "3-digit ZIP",
+     "Records in class"
+    ],
+    "rows": [
+     [
+      "60–69",
+      "F",
+      "Prefix A",
+      "48"
+     ],
+     [
+      "60–69",
+      "M",
+      "Prefix A",
+      "31"
+     ],
+     [
+      "70–79",
+      "F",
+      "Prefix A",
+      "9"
+     ],
+     [
+      "70–79",
+      "M",
+      "Prefix B",
+      "4"
+     ],
+     [
+      "50–59",
+      "F",
+      "Prefix B",
+      "18"
+     ]
+    ],
+    "caption": "Equivalence classes in a 110-record data set (hypothetical)."
+   },
+   "leadIn": "Using this method, what is the highest re-identification probability for any single record in the data set?",
+   "choices": [
+    {
+     "text": "0.11",
+     "why": "This is 1/9, from the second-smallest class."
+    },
+    {
+     "text": "0.02",
+     "why": "This is 1/48, the risk for the largest class, which is the lowest risk, not the highest."
+    },
+    {
+     "text": "0.036",
+     "why": "This is 4/110, the share of records in the smallest class, not a per-record risk."
+    },
+    {
+     "text": "0.25",
+     "why": "Correct: the smallest class has 4 records, so each of those records has a 1/4 = 0.25 risk."
+    },
+    {
+     "text": "0.04",
+     "why": "This is roughly the number of classes divided by records (5/110), an average-style measure, not the maximum."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The maximum per-record risk comes from the smallest equivalence class. The 70–79, male, Prefix B class has only 4 records, so each has a risk of 1/4 = 0.25. The largest class (48) gives 1/48 ≈ 0.02. An expert who judged 0.25 too high could generalize the fields (wider age bands, merging ZIP prefixes) or suppress the small class until every class is large enough for the chosen threshold.",
+   "objective": "Estimate the maximum per-record re-identification risk as 1 divided by the size of the smallest equivalence class, and recognize generalization or suppression as ways to lower it.",
+   "source": "HHS Office for Civil Rights, Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule, 2012 (Expert Determination section)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Residual PHI in a cleaned DICOM header",
+   "stem": "Every medical image file in DICOM format (the standard used by scanners and the picture archiving and communication system, or PACS) carries a header: labeled fields describing the patient, study and scanner. A student helping a research team opens one CT file after it has run through the department's de-identification tool. The tool applied a standard profile, kept shifted dates, and replaced names and IDs with study codes. Part of the header is shown.",
+   "figure": {
+    "type": "code",
+    "lang": "dicom",
+    "text": "(0008,0020) Study Date              DA  20250122\n(0008,0050) Accession Number        SH  (empty)\n(0008,0080) Institution Name        LO  (empty)\n(0008,0090) Referring Physician     PN  (empty)\n(0008,1030) Study Description       LO  CT CHEST WITH CONTRAST\n(0010,0010) Patient's Name          PN  ANON^0042\n(0010,0020) Patient ID              LO  RSCH-0042\n(0010,0030) Patient's Birth Date    DA  (empty)\n(0010,0040) Patient's Sex           CS  F\n(0010,1010) Patient's Age           AS  061Y\n(0012,0063) De-identification Method LO  BASIC PROFILE; MODIFIED DATES\n(0020,000D) Study Instance UID      UI  2.25.301179465207712294093380916452\n(0020,4000) Image Comments          LT  F/U RUL NODULE - PT MARIA DELGADO, CALL 555-0142",
+    "caption": "Excerpt of a DICOM header after automated de-identification (fictional values)."
+   },
+   "leadIn": "Which element shown still contains information that identifies the patient?",
+   "choices": [
+    {
+     "text": "Image Comments",
+     "why": "Correct: this free-text field still holds the patient's name and a telephone number, both HIPAA identifiers."
+    },
+    {
+     "text": "Patient's Sex",
+     "why": "Sex is not one of the HIPAA identifiers and is needed for many analyses."
+    },
+    {
+     "text": "Study Description",
+     "why": "A procedure name such as CT chest with contrast does not identify a person."
+    },
+    {
+     "text": "Study Instance UID",
+     "why": "The UID has been replaced with a new random-style value (the 2.25 prefix denotes a UUID-derived UID), so it cannot be traced to the hospital's original."
+    },
+    {
+     "text": "Patient's Age",
+     "why": "An age of 61 is allowed; only ages over 89 must be grouped as 90 or older under Safe Harbor."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Structured fields such as name, ID, birth date and referring physician were handled, but Image Comments is a free-text field that a technologist filled in by hand, and it contains 'MARIA DELGADO' and a phone number. Free-text fields (comments, descriptions, protocol names) are a classic leak because automated tools may keep or miss them depending on configuration; the DICOM confidentiality profiles call for removing or cleaning such text. Age 61 is permitted, sex is not an identifier, and the UID has already been replaced.",
+   "objective": "Inspect free-text DICOM fields after automated de-identification, because manually entered comments can still contain names, phone numbers or other identifiers.",
+   "source": "DICOM PS3.15 Annex E, Attribute Confidentiality Profiles (Basic Application Level Confidentiality Profile and Clean Descriptors Option); 45 CFR 164.514(b)(2)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q5",
+   "skill": "Interpretation",
+   "topic": "Three-digit ZIP codes under Safe Harbor",
+   "stem": "A team preparing a Safe Harbor de-identified data set of screening mammograms wants to keep the first three digits of each patient's ZIP code to study access to imaging. Under Safe Harbor, the first three digits may be kept only if the area formed by all ZIP codes sharing those three digits contains more than 20,000 people according to current Census data; otherwise the three digits must be replaced with 000. The populations for the five prefixes in the data set are shown.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "3-digit prefix",
+     "Population of all ZIP codes sharing the prefix"
+    ],
+    "rows": [
+     [
+      "Prefix A",
+      "312,000"
+     ],
+     [
+      "Prefix B",
+      "20,000"
+     ],
+     [
+      "Prefix C",
+      "20,001"
+     ],
+     [
+      "Prefix D",
+      "8,750"
+     ],
+     [
+      "Prefix E",
+      "64,200"
+     ]
+    ],
+    "caption": "Hypothetical Census populations for five three-digit ZIP prefixes."
+   },
+   "leadIn": "How many of the five prefixes may be kept as they are?",
+   "choices": [
+    {
+     "text": "5",
+     "why": "Prefix D clearly falls below the threshold and must become 000."
+    },
+    {
+     "text": "2",
+     "why": "This wrongly drops Prefix C; 20,001 is more than 20,000."
+    },
+    {
+     "text": "4",
+     "why": "This wrongly keeps Prefix B; the rule requires more than 20,000, and 20,000 is not more."
+    },
+    {
+     "text": "0",
+     "why": "Safe Harbor does allow three-digit ZIP prefixes for sufficiently populous areas."
+    },
+    {
+     "text": "3",
+     "why": "Correct: A, C and E exceed 20,000 people; B (exactly 20,000) and D must become 000."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Prefix A (312,000), Prefix C (20,001) and Prefix E (64,200) each contain more than 20,000 people and can be kept. Prefix B has exactly 20,000, which is not more than 20,000, and Prefix D has 8,750, so both must be changed to 000. Small areas are protected because a rare combination of a small town plus age and sex can single someone out.",
+   "objective": "Apply the Safe Harbor rule that a three-digit ZIP prefix may be kept only when its combined area has more than 20,000 residents, and is otherwise replaced with 000.",
+   "source": "HIPAA Privacy Rule, 45 CFR 164.514(b)(2)(i)(B)",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Burned-in annotations",
+   "stem": "A PACS analyst exports 2,500 obstetric ultrasound images for an AI project. The de-identification tool has cleaned every header field and confirmed that names, IDs and birth dates are gone from the headers. When the student reviewing a sample opens several images, the patient's name and medical record number are visible as text across the top of the picture itself, because the ultrasound machine draws them into the image pixels when it saves the image. Several header fields indicate that annotation is burned in.",
+   "figure": null,
+   "leadIn": "What is the most appropriate next step before the images are released?",
+   "choices": [
+    {
+     "text": "Release the images because the headers are already clean",
+     "why": "Header cleaning does nothing to text that is part of the picture."
+    },
+    {
+     "text": "Change the Burned In Annotation field to NO",
+     "why": "Changing a flag only mislabels the image; the name is still visible in the pixels."
+    },
+    {
+     "text": "Encrypt the files for transfer to the partner",
+     "why": "Encryption protects data in transit but the recipient still sees the identifiers after decryption."
+    },
+    {
+     "text": "Mask the burned-in text in the pixels and spot-check",
+     "why": "Correct: identifiers drawn into pixel data must be removed from the image itself (or the image excluded), followed by human verification."
+    },
+    {
+     "text": "Convert the images to JPEG format before sending",
+     "why": "Format conversion keeps the visible text and may drop useful metadata."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Ultrasound, secondary captures, scanned documents and some radiographs can have identifiers rendered into the pixel data. Header de-identification cannot touch these, so the pipeline must detect the text (by known screen layouts for each device model, optical character recognition, or manual review) and black it out, or exclude the images, then verify a sample by eye. DICOM's Clean Pixel Data option describes this step. Changing the Burned In Annotation flag, converting formats or encrypting the files leaves the name visible.",
+   "objective": "Recognize that identifiers burned into pixel data survive header de-identification and must be masked or excluded, with visual verification, before release.",
+   "source": "DICOM PS3.15 Annex E, Clean Pixel Data Option; HHS Office for Civil Rights de-identification guidance, 2012",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Faces in head imaging",
+   "stem": "A neurology research group wants to post 300 brain MRI scans from a dementia study to a public repository. The scans are three-dimensional T1-weighted volumes, meaning the scanner records the entire head as a stack of thin slices that software can render as a 3D surface. All header identifiers have been removed and dates shifted. A reviewer points out that when the volume is rendered as a surface, the patient's face, including the nose, lips and eyes, can be reconstructed, and published work has shown that such reconstructions can sometimes be matched to photographs with face-recognition software.",
+   "figure": null,
+   "leadIn": "Which additional step best addresses this specific risk?",
+   "choices": [
+    {
+     "text": "Replacing every instance UID with a new value",
+     "why": "UID replacement prevents lookup in the source system but leaves the face reconstructable."
+    },
+    {
+     "text": "Removing patient sex from the header",
+     "why": "Sex is not the source of the risk and is often needed for analysis."
+    },
+    {
+     "text": "Halving the number of slices in each volume",
+     "why": "Moderate downsampling usually still allows a recognizable surface rendering and degrades the brain images."
+    },
+    {
+     "text": "Defacing the image volumes",
+     "why": "Correct: removing or blurring facial features from the volume addresses the identifiable face while keeping the brain for analysis."
+    },
+    {
+     "text": "Shifting all dates by a larger offset",
+     "why": "Date shifting does nothing about a recognizable face in the pixels."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Safe Harbor lists full-face photographs and any comparable images as identifiers, and a 3D head MRI or CT can produce a face-like surface. Defacing (removing voxels of the face, or masking or blurring them) is the targeted fix; DICOM's Clean Recognizable Visual Features option addresses the same problem. Defacing can affect some downstream analyses (for example, tools that need the whole head), so teams check their algorithms on defaced data.",
+   "objective": "Recognize that 3D head CT and MRI can reconstruct a recognizable face, and use defacing in addition to header de-identification before sharing.",
+   "source": "45 CFR 164.514(b)(2)(i)(Q); DICOM PS3.15 Annex E, Clean Recognizable Visual Features Option; Schwarz CG, et al. Identification of anonymous MRI research participants with face-recognition software. N Engl J Med, 2019",
+   "domain": "Privacy & security"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Federated learning",
+   "stem": "Four hospitals want to build a chest radiograph model that detects pneumothorax (collapsed lung). Their legal teams are reluctant to send images to any outside party. An engineer proposes federated learning: a coordinating server sends the current model to each hospital, each hospital trains it for a while on its own images inside its own network, and the server combines what the hospitals send back into an improved shared model. The cycle repeats many times.",
+   "figure": null,
+   "leadIn": "Which best describes what leaves each hospital in this approach?",
+   "choices": [
+    {
+     "text": "Updated model parameters",
+     "why": "Correct: only model weights or weight updates are sent to be combined; images and labels stay on site."
+    },
+    {
+     "text": "A list of patients with pneumothorax",
+     "why": "Patient-level outcomes are not shared; doing so would disclose PHI."
+    },
+    {
+     "text": "Encrypted copies of the radiographs",
+     "why": "Encrypted images still leave the hospital; federated learning avoids moving images at all."
+    },
+    {
+     "text": "The radiology reports used as labels",
+     "why": "Labels stay local along with the images; they are used only in local training."
+    },
+    {
+     "text": "De-identified radiographs",
+     "why": "Sending de-identified images to a central server is centralized training, not federated learning."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "In federated learning the data stay where they were created; what travels is the model, out to each site and back as updated weights (or gradients), which the server averages. This reduces the need for data-sharing agreements, but model updates are not automatically anonymous: research has shown that some information about training data can sometimes be inferred from updates, so projects add safeguards such as secure aggregation, differential privacy and strict access control. Sites also need consistent labeling and preprocessing, because differences between hospitals make training harder.",
+   "objective": "Describe federated learning as training a shared model by exchanging model updates rather than images, and recognize that updates still need privacy safeguards.",
+   "source": "Rieke N, et al. The future of digital health with federated learning. npj Digital Medicine, 2020; Sheller MJ, et al. Federated learning in medicine: facilitating multi-institutional collaborations without sharing patient data. Scientific Reports, 2020",
+   "domain": "Privacy & security"
+  }
+ ],
+ "article": {
+  "title": "Safe Harbor or Expert Determination: two roads to de-identified imaging data",
+  "dek": "Every time a radiology department shares scans for research or AI, someone must decide which HIPAA method makes the data no longer protected health information, and the choice shapes what the data can be used for.",
+  "sections": [
+   {
+    "heading": "Why a radiology department cares",
+    "markdown": "On a radiology rotation you may hear that a fellow is \"pulling a data set\" for a research project or that a vendor wants scans to train an AI tool. Those images come from **PACS** (the picture archiving and communication system, the server and viewer that store every scan) and carry **protected health information (PHI)**: anything that links health information to an identifiable person.\n\nThe HIPAA Privacy Rule says data are **de-identified**, and therefore no longer PHI, only if one of two methods is followed: **Safe Harbor** or **Expert Determination**. Once data are de-identified, HIPAA no longer restricts how they are used or shared, which is why the choice matters. A third option, the **limited data set**, keeps some identifiers such as dates and ZIP codes but is still PHI and requires a data use agreement.",
+    "figure": null
+   },
+   {
+    "heading": "Safe Harbor: the checklist",
+    "markdown": "Safe Harbor is a rule you can apply without statistics. You remove 18 categories of identifiers about the patient and their relatives, employers or household members, and the organization must have no **actual knowledge** that what remains could identify someone.\n\nThe list includes names, street addresses and most geographic units smaller than a state, telephone and fax numbers, email addresses, Social Security, medical record, health plan and account numbers, device identifiers and serial numbers, URLs and IP addresses, biometric identifiers, **full-face photographs and comparable images**, and any other unique number or code. Two rules trip people up:\n\n- **Dates.** All parts of dates except the year must go (birth, admission, discharge, death and, in imaging, scan dates). Ages over 89 must be grouped as 90 or older.\n- **ZIP codes.** The first three digits may stay only if all ZIP codes sharing them cover more than 20,000 people; otherwise they become 000.\n\nSafe Harbor is predictable and easy to audit. Its cost is lost detail: a study of how fast a nodule grows needs the time between scans, and Safe Harbor removes the dates. Figure 1 compares the two methods.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "",
+      "Safe Harbor",
+      "Expert Determination"
+     ],
+     "rows": [
+      [
+       "How it works",
+       "Remove 18 listed identifier types",
+       "Qualified expert analyzes risk for this data set and recipient"
+      ],
+      [
+       "Dates",
+       "Year only",
+       "Can keep shifted or real dates if risk is very small"
+      ],
+      [
+       "Statistics needed",
+       "None",
+       "Yes, documented methods and results"
+      ],
+      [
+       "Depends on recipient",
+       "No",
+       "Yes; may require contract controls"
+      ],
+      [
+       "Main strength",
+       "Simple and auditable",
+       "Keeps more useful detail"
+      ]
+     ],
+     "caption": "Figure 1. The two HIPAA de-identification methods compared."
+    }
+   },
+   {
+    "heading": "Expert Determination: measuring the risk",
+    "markdown": "Under Expert Determination, a person with appropriate knowledge of statistical and scientific methods analyzes the specific data set and the specific recipient, and concludes that the risk of identifying anyone is **very small**. The expert documents the methods and results. HIPAA does not give a numeric threshold; experts choose and justify one.\n\nA common tool is the **equivalence class**: the group of records that look identical on the fields an outsider might know, called **quasi-identifiers** (for example age band, sex and three-digit ZIP). If a record shares those values with k – 1 others, an attacker who knows them has at most a 1-in-k chance of picking the right one.\n\n**Worked example.** A mammography data set of 110 records splits into five classes of 48, 31, 18, 9 and 4 records (Figure 2). The maximum per-record risk is 1/4 = 0.25, from the smallest class. Suppose the expert has set a maximum of 0.1. The expert can **generalize** (widen the age band from 10 to 20 years, merging the 4-record class with a neighbor) or **suppress** the 4 records. If merging the 9- and 4-record classes gives a class of 13, the maximum risk falls to 1/13 ≈ 0.08, under the threshold. The expert may also require **controls**, such as a contract forbidding re-identification attempts, because the risk depends on who receives the data.\n\nThe payoff is flexibility: Expert Determination can justify keeping fields that Safe Harbor forbids, such as shifted or even real dates, if the overall risk stays very small.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "60–69 F A",
+      "60–69 M A",
+      "50–59 F B",
+      "70–79 F A",
+      "70–79 M B"
+     ],
+     "series": [
+      {
+       "label": "Records",
+       "values": [
+        48,
+        31,
+        18,
+        9,
+        4
+       ]
+      }
+     ],
+     "yLabel": "Records in class",
+     "caption": "Figure 2. Equivalence class sizes in a 110-record data set; the 4-record class sets the maximum risk at 1/4."
+    }
+   },
+   {
+    "heading": "Where imaging data leak",
+    "markdown": "Choosing a method is the policy step; the engineering step is finding every identifier in an imaging file. A **DICOM** file (the standard format for medical images) has a **header** of labeled fields plus the pixel data. DICOM PS3.15 defines confidentiality profiles that list which header fields to remove, replace or keep, with options for special cases. The usual leaks are:\n\n- **Free text.** Comment and description fields typed by technologists can hold names or phone numbers.\n- **Burned-in text.** Ultrasound images and screen captures often have the name drawn into the pixels, which header cleaning cannot touch.\n- **Faces.** A 3D head CT or MRI can be rendered into a recognizable face, so research releases are often **defaced**.\n- **UIDs.** Every study, series and image has a globally unique identifier (UID) that can be looked up in the source PACS. Tools replace them with new UIDs, using the same mapping across the whole export so that series and priors still link together.\n- **Dates.** A fixed per-patient **date shift** hides calendar dates but keeps intervals between scans, which suits Expert Determination projects.",
+    "figure": null
+   },
+   {
+    "heading": "How it runs in practice",
+    "markdown": "Most departments use a repeatable pipeline (Figure 3). A researcher's request goes through the institutional review board and privacy office, which decide whether the project uses Safe Harbor, Expert Determination or a limited data set. The PACS team exports the studies, a de-identification tool applies the chosen DICOM profile and options, and someone reviews a sample by eye before release. Keep the link between original and new identifiers (the **crosswalk**) locked inside the hospital if it is kept at all.\n\nAs a student, the practical lesson is simple: never copy images from PACS to a personal device or slide deck without going through this process, and remember that a scan can identify someone even when the name field is blank.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Request",
+       "sub": "IRB and privacy office review"
+      },
+      {
+       "label": "Choose method",
+       "sub": "Safe Harbor, Expert Determination or limited data set"
+      },
+      {
+       "label": "Export from PACS",
+       "sub": "Selected studies only"
+      },
+      {
+       "label": "De-identify",
+       "sub": "DICOM profile, UID remap, date shift"
+      },
+      {
+       "label": "Pixels and faces",
+       "sub": "Mask burned-in text; deface 3D head scans"
+      },
+      {
+       "label": "Human QA",
+       "sub": "Sample review before release"
+      },
+      {
+       "label": "Release",
+       "sub": "With any contract controls"
+      }
+     ],
+     "caption": "Figure 3. A typical imaging de-identification pipeline."
+    }
+   }
+  ],
+  "keyPoints": [
+   "HIPAA recognizes two de-identification methods: Safe Harbor and Expert Determination; data meeting either are no longer PHI.",
+   "Safe Harbor removes 18 identifier types, including all date elements except year, and requires no actual knowledge that the rest could identify someone.",
+   "Expert Determination is a documented, context-specific risk analysis that can justify keeping fields such as dates when the risk is very small.",
+   "A limited data set keeps dates and ZIP codes but remains PHI and needs a data use agreement.",
+   "The maximum re-identification risk in a simple equivalence-class model is 1 divided by the size of the smallest class.",
+   "Imaging leaks hide in free-text header fields, burned-in pixel text, reconstructable faces and traceable UIDs.",
+   "Header cleaning is necessary but not sufficient; check the pixels and review a sample by eye."
+  ],
+  "glossary": [
+   {
+    "term": "Protected health information (PHI)",
+    "definition": "Individually identifiable health information held by a covered entity or its business associate."
+   },
+   {
+    "term": "Safe Harbor",
+    "definition": "The HIPAA de-identification method that removes 18 listed identifier types and requires no actual knowledge of identifiability."
+   },
+   {
+    "term": "Expert Determination",
+    "definition": "The HIPAA de-identification method in which a qualified expert documents that the risk of identification is very small."
+   },
+   {
+    "term": "Limited data set",
+    "definition": "PHI stripped of direct identifiers but allowed to keep dates and some geography, shared only under a data use agreement."
+   },
+   {
+    "term": "Quasi-identifier",
+    "definition": "A field such as age, sex or ZIP code that is not identifying alone but can identify someone in combination."
+   },
+   {
+    "term": "Equivalence class",
+    "definition": "The set of records that share the same values for all quasi-identifiers."
+   },
+   {
+    "term": "Date shifting",
+    "definition": "Moving all of a patient's dates by the same random offset to hide calendar dates while preserving intervals."
+   },
+   {
+    "term": "Defacing",
+    "definition": "Removing or blurring facial features from 3D head images so the face cannot be reconstructed."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A tumor-growth study needs the exact days between CT scans, and the data must be de-identified. Which HIPAA method fits?",
+    "a": "Expert Determination, because Safe Harbor removes all date elements except year."
+   },
+   {
+    "q": "After header de-identification, ultrasound images still show the patient's name across the top. Are they de-identified?",
+    "a": "No; burned-in pixel text must be masked or the images excluded."
+   },
+   {
+    "q": "The smallest equivalence class in a data set has 5 records. What is the maximum per-record re-identification risk?",
+    "a": "1/5 = 0.2, since each of those 5 records has a 1-in-5 chance of being picked."
+   }
+  ],
+  "furtherReading": [
+   "HHS Office for Civil Rights. Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule (2012).",
+   "HIPAA Privacy Rule, 45 CFR 164.514 (de-identification and limited data sets).",
+   "DICOM Standard PS3.15, Annex E: Attribute Confidentiality Profiles.",
+   "Schwarz CG, et al. Identification of Anonymous MRI Research Participants with Face-Recognition Software. N Engl J Med (2019)."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "deid",
+  "seed": 2784516320
+ }
+}

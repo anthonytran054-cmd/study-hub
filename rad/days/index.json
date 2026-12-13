@@ -294,5 +294,22 @@
    "Describe DICOM Modality Worklist as the step that delivers scheduled patient and order details to the scanner, preventing identification errors.",
    "Recognize hanging protocols as header-driven display rules that arrange current and prior series automatically in the PACS viewer."
   ]
+ },
+ {
+  "date": "2026-12-13",
+  "themeId": "privacy",
+  "themeName": "Privacy, de-identification and security",
+  "anchor": "HIPAA Safe Harbor versus Expert Determination",
+  "level": "ms4",
+  "objectives": [
+   "Distinguish Safe Harbor (fixed identifier removal, including dates other than year) from Expert Determination (documented, context-specific risk analysis that can retain some fields) and from a limited data set, which remains PHI.",
+   "Apply a consistent per-patient date shift so that intervals between imaging studies are preserved while real calendar dates are hidden.",
+   "Estimate the maximum per-record re-identification risk as 1 divided by the size of the smallest equivalence class, and recognize generalization or suppression as ways to lower it.",
+   "Inspect free-text DICOM fields after automated de-identification, because manually entered comments can still contain names, phone numbers or other identifiers.",
+   "Apply the Safe Harbor rule that a three-digit ZIP prefix may be kept only when its combined area has more than 20,000 residents, and is otherwise replaced with 000.",
+   "Recognize that identifiers burned into pixel data survive header de-identification and must be masked or excluded, with visual verification, before release.",
+   "Recognize that 3D head CT and MRI can reconstruct a recognizable face, and use defacing in addition to header de-identification before sharing.",
+   "Describe federated learning as training a shared model by exchanging model updates rather than images, and recognize that updates still need privacy safeguards."
+  ]
  }
 ]

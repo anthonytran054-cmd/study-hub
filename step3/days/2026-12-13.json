@@ -1,0 +1,1488 @@
+{
+ "kind": "day",
+ "date": "2026-12-13",
+ "theme": {
+  "id": "neuro",
+  "name": "Neurology + Ethics"
+ },
+ "anchor": "status epilepticus",
+ "source": "daily",
+ "createdAt": 1797142552852,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Brain death: apnea test cannot be completed",
+   "stem": "A 52-year-old man is in the neurosciences ICU 4 days after admission for aneurysmal subarachnoid hemorrhage complicated by rebleeding before the aneurysm could be secured. Propofol was stopped 72 hours ago, he has received no other sedatives or neuromuscular blocking agents, and he has no hepatic or renal dysfunction. Temperature is 36.9°C (98.4°F), pulse is 96/min, and blood pressure is 118/72 mm Hg on a low-dose norepinephrine infusion; he is mechanically ventilated. Serum sodium is 143 mEq/L and glucose is 134 mg/dL. CT of the head shows diffuse cerebral edema with effacement of the basal cisterns. On examination, he has no motor or facial response to noxious stimuli applied centrally or to all four limbs, and pupils are midposition and nonreactive. Corneal, oculocephalic, oculovestibular, gag and cough reflexes are absent. An apnea test is begun after preoxygenation; after 4 minutes his SpO2 falls to 81% and blood pressure to 78/46 mm Hg, so he is reconnected to the ventilator. An arterial blood gas drawn at that moment shows PaCO2 47 mm Hg (baseline 40 mm Hg) and pH 7.33.",
+   "leadIn": "Which of the following is the most appropriate next step in determining whether this patient meets criteria for death by neurologic criteria?",
+   "choices": [
+    {
+     "text": "Electroencephalography",
+     "why": "The 2023 adult and pediatric consensus guideline no longer accepts EEG as an ancillary test for brain death because it assesses cortical rather than brainstem function and is confounded in the ICU."
+    },
+    {
+     "text": "Repeat noncontrast CT of the head",
+     "why": "The cause of catastrophic injury is already established; repeat CT does not satisfy any criterion for the determination."
+    },
+    {
+     "text": "Somatosensory evoked potential testing",
+     "why": "Evoked potentials are prognostic tools after cardiac arrest, not accepted ancillary tests for death by neurologic criteria."
+    },
+    {
+     "text": "Declaration of death on the clinical examination alone",
+     "why": "The apnea test did not reach its target (PaCO2 at least 60 mm Hg and at least 20 mm Hg above baseline), so the clinical determination is incomplete."
+    },
+    {
+     "text": "MRI of the brain with diffusion-weighted imaging",
+     "why": "Structural imaging shows the cause of injury but cannot establish absent brain function or absent cerebral blood flow."
+    },
+    {
+     "text": "Radionuclide cerebral perfusion scan",
+     "why": "Correct: when the apnea test cannot be safely completed, a cerebral blood flow ancillary study is needed to complete the determination."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "This patient meets the prerequisites (an established catastrophic cause, no confounding sedatives or paralytics, temperature at least 36°C, adequate blood pressure, no severe metabolic derangement) and has a complete coma and brainstem examination showing absent function. The apnea test had to be aborted for hypoxemia and hypotension before PaCO2 reached the target (it was only 47 mm Hg, 7 above baseline), so apnea was not demonstrated. When the apnea test cannot be performed or completed safely, the 2023 AAN/AAP/CNS/SCCM consensus guideline calls for an ancillary test, and only tests of cerebral blood flow (radionuclide perfusion scintigraphy, digital subtraction angiography, or transcranial Doppler in adults) are accepted; EEG and evoked potentials are no longer recommended.",
+   "objective": "If the apnea test cannot be completed safely during a brain death evaluation, perform an ancillary cerebral blood flow study (not EEG) before declaring death by neurologic criteria.",
+   "source": "American Academy of Neurology, American Academy of Pediatrics, Child Neurology Society and Society of Critical Care Medicine: Pediatric and Adult Brain Death/Death by Neurologic Criteria Determination consensus practice guideline, 2023"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Symptom management after compassionate extubation",
+   "stem": "An 81-year-old woman has been intubated in the ICU for 4 days after a large left middle cerebral artery infarction with hemorrhagic transformation. She remains unresponsive except to pain, and the neurology team has explained that meaningful recovery is not expected. Her son, who is her designated health care agent, provides her written advance directive stating that she would not want life-sustaining treatment if she were unlikely to regain the ability to communicate. After a family meeting, the son and the care team agree to withdraw mechanical ventilation and focus on comfort. Twenty minutes after extubation, she is restless and grimacing, with nasal flaring and use of accessory muscles. Temperature is 37.4°C (99.3°F), pulse is 118/min, respirations are 34/min, blood pressure is 152/88 mm Hg, and SpO2 is 86% on 2 L/min of oxygen by nasal cannula. There are minimal oral secretions and no gurgling with breathing. The son asks the team to keep her comfortable.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous morphine titrated to comfort",
+     "why": "Correct: opioids titrated to relieve signs of respiratory distress are the standard treatment of dyspnea at the end of life."
+    },
+    {
+     "text": "Intravenous glycopyrrolate",
+     "why": "Anticholinergics reduce terminal respiratory secretions, which this patient does not have; they do not relieve air hunger."
+    },
+    {
+     "text": "Intravenous neuromuscular blocking agent",
+     "why": "Paralysis masks distress without relieving it and is not acceptable during withdrawal of ventilation."
+    },
+    {
+     "text": "Reintubation and resumption of ventilation",
+     "why": "This contradicts her advance directive and the agreed goals of care conveyed by her health care agent."
+    },
+    {
+     "text": "Withholding opioids because they may hasten death",
+     "why": "Under the principle of double effect, opioids given in doses titrated to symptom relief are ethically permissible even if a hastened death is foreseen."
+    },
+    {
+     "text": "High-flow oxygen titrated to SpO2 above 92%",
+     "why": "Correcting the saturation number is not the goal of comfort care, and oxygen does not treat the air hunger she is showing."
+    },
+    {
+     "text": "Intravenous haloperidol",
+     "why": "Antipsychotics treat terminal delirium, not respiratory distress."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Ventilation was withdrawn in keeping with the patient's written advance directive and the decision of her health care agent. She now shows behavioral and physiologic signs of respiratory distress (restlessness, grimacing, nasal flaring, accessory muscle use, tachypnea, tachycardia) with minimal secretions, so the goal is relief of dyspnea. Opioids titrated to effect are first-line. The principle of double effect makes this permissible because the intent and dose are aimed at symptom relief, not at causing death. Glycopyrrolate would help gurgling secretions, which are absent; paralytics are never appropriate because they hide suffering; reintubation violates her stated wishes.",
+   "objective": "Treat dyspnea after compassionate extubation with opioids titrated to comfort, which is ethically permissible under the principle of double effect, and never use paralytics to mask distress.",
+   "source": "American College of Physicians Ethics Manual, 7th edition, 2019; National Consensus Project for Quality Palliative Care, Clinical Practice Guidelines for Quality Palliative Care, 4th edition, 2018"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Odds ratio in a case-control study",
+   "stem": "Investigators study whether migraine with aura is associated with ischemic stroke in young adults. They enroll 200 patients aged 18 to 45 years who were hospitalized with a first ischemic stroke and 400 people of similar age and sex without stroke, recruited from the same communities. Using a structured interview, they find that 40 of the 200 patients with stroke and 40 of the 400 people without stroke report a history of migraine with aura. The investigators want to report the measure of association appropriate to this study design.",
+   "leadIn": "Which of the following is the odds ratio for ischemic stroke associated with migraine with aura in this study?",
+   "choices": [
+    {
+     "text": "4.00",
+     "why": "This does not correspond to a valid calculation from the 2 × 2 table."
+    },
+    {
+     "text": "2.25",
+     "why": "Correct: (40 × 360) / (160 × 40) = 2.25."
+    },
+    {
+     "text": "10.00",
+     "why": "This is the difference in the percentage exposed (20% minus 10%), not a ratio measure."
+    },
+    {
+     "text": "1.00",
+     "why": "An odds ratio of 1.00 would mean the same odds of exposure in cases and controls, which is not the case here."
+    },
+    {
+     "text": "0.44",
+     "why": "This is the inverse of the correct value (160 × 40) / (40 × 360); it results from placing the unexposed cells in the numerator."
+    },
+    {
+     "text": "2.00",
+     "why": "This is the ratio of the proportions exposed (20% vs 10%), which is not the odds ratio; a risk ratio also cannot be calculated from a case-control design."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Patients were selected by outcome (stroke vs no stroke), so this is a case-control study and the odds ratio is the appropriate measure. The 2 × 2 table is: cases exposed a = 40, cases unexposed b = 160, controls exposed c = 40, controls unexposed d = 360. Odds ratio = ad / bc = (40 × 360) / (160 × 40) = 14,400 / 6,400 = 2.25. Because the investigators fixed the numbers of cases and controls, incidence and therefore relative risk cannot be computed directly; the odds ratio approximates the relative risk only when the outcome is rare.",
+   "objective": "Calculate the odds ratio from a case-control 2 × 2 table as ad/bc and recognize that relative risk cannot be computed directly when subjects are sampled by outcome.",
+   "source": "Standard epidemiologic method (case-control study design and odds ratio); Centers for Disease Control and Prevention, Principles of Epidemiology in Public Health Practice, 3rd edition"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Mechanism",
+   "topic": "Benzodiazepine resistance in prolonged status epilepticus",
+   "stem": "A 29-year-old man is brought to the emergency department by his roommate, who found him having a generalized tonic-clonic seizure about 40 minutes ago that has not stopped. He has epilepsy treated with lamotrigine and has never taken benzodiazepines. There was no prehospital treatment because emergency medical services were delayed. Temperature is 38.4°C (101.1°F), pulse is 132/min, respirations are 26/min, blood pressure is 168/94 mm Hg, and SpO2 is 90% on a nonrebreather mask. Fingerstick glucose is 108 mg/dL. Intravenous lorazepam is given and repeated after 5 minutes at full doses, but rhythmic generalized convulsions continue. The resident notes that the same lorazepam dose usually stops seizures in patients treated within the first several minutes.",
+   "leadIn": "Which of the following best explains the reduced effectiveness of lorazepam in this patient?",
+   "choices": [
+    {
+     "text": "Reduced blood-brain barrier penetration",
+     "why": "Seizure activity tends to increase, not reduce, blood-brain barrier permeability."
+    },
+    {
+     "text": "Increased reuptake of GABA from the synaptic cleft",
+     "why": "Benzodiazepines enhance the effect of GABA at the receptor; altered reuptake is not the recognized mechanism of time-dependent resistance."
+    },
+    {
+     "text": "Pharmacodynamic tolerance from chronic use",
+     "why": "Tolerance would require prior regular benzodiazepine exposure, which he has never had."
+    },
+    {
+     "text": "Blockade of voltage-gated sodium channels by lamotrigine",
+     "why": "Sodium channel blockade is lamotrigine's antiseizure mechanism and does not antagonize benzodiazepines."
+    },
+    {
+     "text": "Induction of hepatic lorazepam glucuronidation",
+     "why": "Lorazepam is cleared by glucuronidation, but seizures do not acutely induce this pathway; lamotrigine is not a meaningful inducer here."
+    },
+    {
+     "text": "Internalization of synaptic GABA-A receptors",
+     "why": "Correct: prolonged seizures drive endocytosis of synaptic GABA-A receptors, removing the target of benzodiazepines."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Benzodiazepines are positive allosteric modulators of synaptic GABA-A receptors. As a seizure continues, synaptic GABA-A receptors are internalized (endocytosed), while NMDA glutamate receptors move to the synaptic membrane. This shift lessens inhibition, increases excitation and makes benzodiazepines progressively less effective, which is why this patient, untreated for about 40 minutes, does not respond to full repeated doses. He has never used benzodiazepines, so chronic tolerance does not apply. The practical lesson is to give an adequate benzodiazepine dose early (at 5 minutes) and to move promptly to a second-line agent with a different mechanism, such as levetiracetam, fosphenytoin or valproate.",
+   "objective": "Explain time-dependent benzodiazepine resistance in status epilepticus as internalization of synaptic GABA-A receptors (with increased synaptic NMDA receptors), which is why first-line treatment must be given early and followed promptly by a second-line agent.",
+   "source": "American Epilepsy Society: Evidence-Based Guideline for Treatment of Convulsive Status Epilepticus in Children and Adults, 2016; Neurocritical Care Society: Guidelines for the Evaluation and Management of Status Epilepticus, 2012"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Status epilepticus without intravenous access",
+   "stem": "A 37-year-old man is brought to the emergency department by ambulance because of a generalized tonic-clonic seizure that began 7 minutes ago at a grocery store and is ongoing on arrival. Bystanders report that he fell without striking his head. Paramedics were unable to place an intravenous line in the ambulance, and two further attempts by the emergency department nurse have failed. He weighs about 80 kg (176 lb). Temperature is 37.8°C (100.0°F), pulse is 128/min, respirations are 24/min and irregular, blood pressure is 164/92 mm Hg, and SpO2 is 92% on a nonrebreather mask. Fingerstick glucose is 116 mg/dL. He has rhythmic jerking of all four limbs, his eyes are deviated to the right, and he does not respond to voice. His airway is maintained with a jaw thrust.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intramuscular midazolam",
+     "why": "Correct: IM midazolam is a first-line benzodiazepine for status epilepticus when there is no IV access and works as well as IV lorazepam."
+    },
+    {
+     "text": "Observation for spontaneous termination",
+     "why": "A convulsive seizure lasting more than 5 minutes is status epilepticus and requires immediate treatment."
+    },
+    {
+     "text": "Continued peripheral IV attempts before any medication",
+     "why": "Delaying a benzodiazepine while seeking IV access prolongs the seizure and increases benzodiazepine resistance."
+    },
+    {
+     "text": "Rectal diazepam",
+     "why": "Rectal diazepam is an alternative first-line option only when IM midazolam, IV lorazepam and IV diazepam are all unavailable; it is less reliable in adults."
+    },
+    {
+     "text": "Rapid sequence intubation with propofol",
+     "why": "Anesthetic agents are reserved for refractory status epilepticus after first- and second-line agents fail; he is oxygenating with basic airway support."
+    },
+    {
+     "text": "Noncontrast CT of the head",
+     "why": "Imaging may be needed after the seizure is controlled; it should not delay treatment of ongoing status epilepticus."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "A convulsive seizure lasting longer than 5 minutes is status epilepticus, and a benzodiazepine should be given at once. He has no IV access after repeated attempts, so the best first-line option is intramuscular midazolam, which the 2016 American Epilepsy Society guideline lists alongside IV lorazepam and IV diazepam as an initial therapy of choice (the RAMPART trial showed IM midazolam was at least as effective as IV lorazepam in the prehospital setting). Glucose is normal, so dextrose is not needed. If the seizure continues after an adequate benzodiazepine dose, a second-line agent (levetiracetam, fosphenytoin or valproate) follows, which will require IV or intraosseous access.",
+   "objective": "Give intramuscular midazolam without delay for convulsive status epilepticus when intravenous access is not available, rather than delaying treatment to obtain access.",
+   "source": "American Epilepsy Society: Evidence-Based Guideline for Treatment of Convulsive Status Epilepticus in Children and Adults, 2016"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Pharmacotherapy",
+   "topic": "Seizure in the third trimester",
+   "stem": "A 23-year-old woman, gravida 1, para 0, at 34 weeks' gestation is brought to the labor and delivery unit after her partner saw her have a generalized tonic-clonic seizure at home that stopped on its own after about 1 minute. She had complained of a severe headache and blurred vision since the morning. She has no history of seizures and takes only a prenatal vitamin. On arrival she is drowsy but arousable and protecting her airway. Temperature is 37.0°C (98.6°F), pulse is 104/min, respirations are 18/min, blood pressure is 172/114 mm Hg on repeat measurement, and SpO2 is 97% on room air. There is a small laceration of the lateral tongue. Deep tendon reflexes are 3+ bilaterally. Fetal heart rate tracing shows a baseline of 150/min with moderate variability. Urine dipstick shows 3+ protein. Platelet count is 142,000/mm3, serum creatinine is 0.8 mg/dL, and AST is 38 U/L.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to prevent further seizures?",
+   "choices": [
+    {
+     "text": "Fosphenytoin",
+     "why": "Phenytoin is less effective than magnesium sulfate at preventing recurrent eclamptic seizures."
+    },
+    {
+     "text": "Levetiracetam",
+     "why": "Levetiracetam is a second-line agent for status epilepticus but is not the treatment for eclampsia."
+    },
+    {
+     "text": "Phenobarbital",
+     "why": "Phenobarbital is not indicated for eclampsia and causes maternal and neonatal sedation."
+    },
+    {
+     "text": "Valproic acid",
+     "why": "Valproate is not used for eclampsia and carries fetal risks."
+    },
+    {
+     "text": "Magnesium sulfate",
+     "why": "Correct: magnesium sulfate is the drug of choice to prevent recurrent eclamptic seizures and is superior to other antiseizure drugs for this purpose."
+    },
+    {
+     "text": "Lorazepam",
+     "why": "Benzodiazepines may be used to stop an ongoing seizure if magnesium is unavailable, but her seizure has ended and they do not prevent recurrence in eclampsia."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A new-onset generalized seizure in a woman at 34 weeks with severe-range blood pressure (172/114 mm Hg), proteinuria, headache, visual symptoms and hyperreflexia is eclampsia. ACOG recommends magnesium sulfate both to treat eclampsia and to prevent recurrent seizures; it is more effective than phenytoin or diazepam in randomized trials. She also needs urgent treatment of severe-range hypertension (for example IV labetalol, IV hydralazine or oral immediate-release nifedipine), maternal and fetal stabilization, and planning for delivery once she is stable. Magnesium is monitored with reflexes, respiratory rate and urine output, and calcium gluconate is kept available for toxicity.",
+   "objective": "Treat eclampsia with magnesium sulfate to prevent recurrent seizures, together with urgent antihypertensive therapy and planning for delivery after maternal stabilization.",
+   "source": "American College of Obstetricians and Gynecologists, Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia, 2020"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Acute progressive symmetric weakness",
+   "stem": "A 34-year-old woman is admitted to the medical ward because of weakness that has progressed over 5 days. It began with tingling in her toes and fingertips, followed by difficulty climbing stairs and then trouble lifting her arms to brush her hair. Two weeks ago she had several days of crampy abdominal pain and watery diarrhea after a barbecue, which resolved without treatment. She has no double vision, difficulty swallowing, or change in bladder or bowel control. Temperature is 37.0°C (98.6°F), pulse is 108/min, respirations are 18/min, blood pressure is 146/90 mm Hg (on recheck 112/70 mm Hg), and SpO2 is 98% on room air. Pupils are equal and reactive and extraocular movements are full. Strength is 3/5 in the hip flexors and 4/5 in the shoulder abductors, symmetric. Deep tendon reflexes are absent at the ankles and knees and trace at the biceps. Vibration sense is mildly reduced at the toes, with no sensory level on the trunk. A careful skin and scalp examination shows no attached tick. Serum potassium is 4.1 mEq/L and creatine kinase is 92 U/L. Cerebrospinal fluid shows 3 leukocytes/mm3, protein 118 mg/dL and glucose 62 mg/dL. Forced vital capacity is 2.9 L.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Guillain-Barré syndrome",
+     "why": "Correct: subacute ascending symmetric weakness with areflexia after a diarrheal illness and albuminocytologic dissociation in CSF is classic acute inflammatory polyneuropathy."
+    },
+    {
+     "text": "Acute transverse myelitis",
+     "why": "Myelitis produces a sensory level and bladder dysfunction, typically with hyperreflexia below the lesion once spinal shock resolves; she has neither."
+    },
+    {
+     "text": "Foodborne botulism",
+     "why": "Botulism causes descending paralysis beginning with cranial nerves (diplopia, dysphagia, dilated pupils) without sensory symptoms."
+    },
+    {
+     "text": "Myasthenia gravis",
+     "why": "Myasthenia causes fatigable weakness, often with ptosis and diplopia, and preserved reflexes and normal CSF."
+    },
+    {
+     "text": "Hypokalemic periodic paralysis",
+     "why": "Periodic paralysis causes episodic weakness with low potassium and normal CSF; her potassium is normal."
+    },
+    {
+     "text": "Chronic inflammatory demyelinating polyneuropathy",
+     "why": "CIDP progresses for more than 8 weeks; her course is 5 days."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Key clues are an antecedent diarrheal illness (Campylobacter jejuni is the most common trigger), distal paresthesias followed by symmetric ascending weakness over days, areflexia, and CSF with high protein but a normal cell count (albuminocytologic dissociation). Absence of a sensory level and sphincter involvement argues against myelopathy; full eye movements and reactive pupils argue against botulism and myasthenia; normal potassium excludes periodic paralysis; no tick was found. Labile blood pressure and tachycardia reflect dysautonomia. Management includes serial forced vital capacity and negative inspiratory force, cardiac monitoring, and IVIG or plasma exchange for patients who cannot walk independently.",
+   "objective": "Diagnose Guillain-Barré syndrome from subacute ascending symmetric weakness with areflexia after an infection and CSF albuminocytologic dissociation, and monitor vital capacity and autonomic function.",
+   "source": "American Academy of Neurology: Evidence-based guideline update on immunotherapy for Guillain-Barré syndrome, 2003 (reaffirmed); Brighton Collaboration case definition for Guillain-Barré syndrome, 2011"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Thunderclap headache with a normal CT",
+   "stem": "A 44-year-old woman comes to the emergency department because of a severe headache that began suddenly 14 hours ago while she was lifting weights. She says it reached maximal intensity within a minute and is the worst headache of her life. She vomited once. She has no history of migraine and takes no medications. She smokes half a pack of cigarettes daily. Temperature is 37.1°C (98.8°F), pulse is 88/min, respirations are 16/min, blood pressure is 148/86 mm Hg, and SpO2 is 99% on room air. She is alert and oriented. There is mild discomfort with neck flexion. Pupils are equal and reactive, fundi show no papilledema, and the neurologic examination is otherwise normal. Noncontrast CT of the head obtained on a modern scanner and read by a neuroradiologist shows no hemorrhage, mass or hydrocephalus. Her headache has improved to 5/10 after acetaminophen.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Carotid duplex ultrasonography",
+     "why": "Carotid ultrasound evaluates extracranial stenosis and does not detect subarachnoid hemorrhage or intracranial aneurysm."
+    },
+    {
+     "text": "Oral sumatriptan and observation",
+     "why": "Triptans treat migraine; she has no migraine history, and vasoconstrictors are undesirable until aneurysmal hemorrhage and vasoconstriction syndromes are excluded."
+    },
+    {
+     "text": "Repeat noncontrast CT of the head in 24 hours",
+     "why": "CT sensitivity for subarachnoid blood falls further with time, so a delayed repeat CT is less useful."
+    },
+    {
+     "text": "Discharge with outpatient neurology follow-up",
+     "why": "Discharge would be appropriate only if subarachnoid hemorrhage had been reliably excluded, which a CT at 14 hours cannot do."
+    },
+    {
+     "text": "Electroencephalography",
+     "why": "She has had no seizure or altered consciousness; EEG does not evaluate thunderclap headache."
+    },
+    {
+     "text": "Lumbar puncture",
+     "why": "Correct: a normal CT more than 6 hours after onset does not reliably exclude subarachnoid hemorrhage, so CSF should be examined for red cells and xanthochromia."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "A sudden headache reaching maximal intensity within a minute (thunderclap), during exertion, with vomiting and mild meningismus, is subarachnoid hemorrhage until proven otherwise. A normal noncontrast CT reliably excludes SAH only when done within 6 hours of headache onset in a neurologically intact patient. Her CT was done at 14 hours, so further evaluation is required; lumbar puncture looking for red blood cells that do not clear and xanthochromia is the standard next step (CT angiography is an acceptable alternative per the 2023 AHA/ASA guideline). If either is positive, CT angiography and neurosurgical consultation follow.",
+   "objective": "When noncontrast CT is normal but was obtained more than 6 hours after a thunderclap headache, perform lumbar puncture (or CT angiography) to exclude subarachnoid hemorrhage before discharge.",
+   "source": "American Heart Association/American Stroke Association: 2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Blood pressure before thrombolysis in acute ischemic stroke",
+   "stem": "A 66-year-old man is brought to the emergency department by his wife because of sudden difficulty speaking and weakness of his right arm that began while they were eating dinner 90 minutes ago. He has hypertension and type 2 diabetes mellitus treated with lisinopril and metformin. He takes no anticoagulants. Temperature is 36.8°C (98.2°F), pulse is 84/min and regular, respirations are 16/min, blood pressure is 198/112 mm Hg on two measurements 5 minutes apart, and SpO2 is 97% on room air. He has expressive aphasia, a right facial droop sparing the forehead, and right arm and leg drift; the NIH Stroke Scale score is 9. Fingerstick glucose is 142 mg/dL. Noncontrast CT of the head shows no hemorrhage and no early ischemic changes. Platelet count is 228,000/mm3. The stroke team plans intravenous thrombolysis.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Immediate intravenous alteplase",
+     "why": "Thrombolysis with blood pressure above 185/110 mm Hg increases the risk of symptomatic intracranial hemorrhage; the pressure must be lowered first."
+    },
+    {
+     "text": "Sublingual nifedipine",
+     "why": "Sublingual immediate-release nifedipine causes unpredictable, precipitous falls in blood pressure and is avoided in acute stroke."
+    },
+    {
+     "text": "Intravenous labetalol",
+     "why": "Correct: blood pressure must be lowered below 185/110 mm Hg before thrombolysis, and IV labetalol is a recommended agent."
+    },
+    {
+     "text": "Permissive hypertension without treatment",
+     "why": "Permissive hypertension (up to 220/120 mm Hg) applies only to patients who are not receiving reperfusion therapy."
+    },
+    {
+     "text": "Oral aspirin",
+     "why": "Aspirin is withheld for 24 hours after thrombolysis and should not delay reperfusion therapy."
+    },
+    {
+     "text": "Subcutaneous unfractionated heparin",
+     "why": "Anticoagulation has no role in the acute treatment of ischemic stroke and is contraindicated around thrombolysis."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "He has a disabling acute ischemic stroke (NIHSS 9) within the 4.5-hour window with no hemorrhage on CT, so he is a candidate for IV thrombolysis. His blood pressure (198/112 mm Hg) exceeds the 185/110 mm Hg threshold required before thrombolysis, so it must be lowered first with IV labetalol or nicardipine, and kept below 180/105 mm Hg for 24 hours afterward. Thrombolysis should follow as soon as the target is reached. Vessel imaging for possible thrombectomy should proceed in parallel without delaying treatment.",
+   "objective": "Lower blood pressure below 185/110 mm Hg with IV labetalol (or nicardipine) before giving thrombolysis for acute ischemic stroke, and reserve permissive hypertension for patients not receiving reperfusion therapy.",
+   "source": "American Heart Association/American Stroke Association: Guidelines for the Early Management of Patients With Acute Ischemic Stroke, 2019 update to the 2018 guidelines"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Screening for asymptomatic carotid artery stenosis",
+   "stem": "A 68-year-old man comes to the office for a routine health maintenance visit. His neighbor recently had a stroke, and he asks whether he should have an ultrasound of his neck arteries. He has hypertension and hyperlipidemia treated with amlodipine and atorvastatin. He smoked 1 pack of cigarettes daily for 30 years and quit 8 years ago. He has never had transient weakness, numbness, speech difficulty, or loss of vision. He walks 30 minutes most days. Temperature is 36.7°C (98.1°F), pulse is 72/min, respirations are 14/min, blood pressure is 128/78 mm Hg, and BMI is 27 kg/m2. Cardiac examination shows a regular rhythm with no murmurs. Neurologic examination is normal. LDL cholesterol measured last month was 82 mg/dL.",
+   "leadIn": "Which of the following is the most appropriate recommendation regarding carotid artery evaluation?",
+   "choices": [
+    {
+     "text": "Auscultation for a bruit, with duplex ultrasonography if one is heard",
+     "why": "Neck auscultation has poor accuracy and does not change the recommendation against screening asymptomatic adults."
+    },
+    {
+     "text": "CT angiography of the head and neck",
+     "why": "CTA adds radiation and contrast exposure and is not used to screen asymptomatic adults."
+    },
+    {
+     "text": "No screening for carotid stenosis",
+     "why": "Correct: the USPSTF recommends against screening asymptomatic adults for carotid artery stenosis because harms outweigh benefits."
+    },
+    {
+     "text": "Magnetic resonance angiography of the neck",
+     "why": "MRA is not a screening test for asymptomatic stenosis and would lead to the same downstream harms."
+    },
+    {
+     "text": "Duplex ultrasonography every 5 years",
+     "why": "There is no recommended interval for screening because screening is not recommended at all in asymptomatic adults."
+    },
+    {
+     "text": "Carotid duplex ultrasonography now",
+     "why": "Duplex ultrasound would be appropriate after a TIA or stroke, not for screening an asymptomatic adult."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "He has no symptoms of TIA or stroke. The USPSTF (2021) recommends against screening for asymptomatic carotid artery stenosis in the general adult population (grade D), because the low prevalence of significant stenosis, false-positive ultrasounds and the risks of confirmatory angiography, endarterectomy or stenting outweigh any benefit. The best way to lower his stroke risk is to continue what he is doing: blood pressure control, statin therapy, remaining tobacco-free and regular exercise. Imaging of the carotids is indicated if he develops focal neurologic symptoms.",
+   "objective": "Do not screen asymptomatic adults for carotid artery stenosis (USPSTF grade D); focus on blood pressure, lipid, tobacco and exercise interventions instead.",
+   "source": "US Preventive Services Task Force: Screening for Asymptomatic Carotid Artery Stenosis, Recommendation Statement, 2021"
+  }
+ ],
+ "article": {
+  "title": "Status epilepticus: treat by the clock",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Status epilepticus is a seizure that fails to stop on its own. For **generalized convulsive status epilepticus**, the operational definition is continuous convulsive activity for **5 minutes or longer**, or two or more seizures without return to baseline in between. Five minutes is the point at which treatment should start; about 30 minutes is the point after which lasting neuronal injury becomes likely. The definition is deliberately short because seizures become harder to stop the longer they last.\n\nCommon triggers in adults are low antiseizure drug levels (missed doses, ran out, new interacting drug), alcohol withdrawal, acute stroke or intracranial hemorrhage, CNS infection, head trauma, toxins and drugs, and metabolic derangements (hypoglycemia, hyponatremia, hypocalcemia). In children, fever and CNS infection are common causes. In a pregnant or recently postpartum patient, a new seizure is **eclampsia** until proven otherwise.\n\nNot every status is obvious. **Nonconvulsive status epilepticus** presents as persistent confusion or coma, sometimes with subtle twitching of the face or eyes, often after a convulsive seizure has been \"stopped.\" A patient who is not improving within a reasonable time after convulsions end needs EEG. Psychogenic nonepileptic events can mimic convulsive status; clues include eyes forcefully closed, side-to-side head movements and preserved awareness, but the diagnosis should not delay benzodiazepines when it is uncertain."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "Diagnostic steps run in parallel with treatment, never before it.\n\n1. **Minutes 0–5: stabilize.** Airway positioning, oxygen, pulse oximetry, cardiac monitor, vital signs including temperature, and IV access (intraosseous if IV fails). Check a **fingerstick glucose** immediately.\n2. If glucose is low, give **thiamine before or with dextrose** in adults (malnutrition or alcohol use is often unknown).\n3. Send labs: basic metabolic panel, calcium, magnesium, phosphorus, CBC, hepatic panel, antiseizure drug levels when relevant, urine toxicology and alcohol level, pregnancy test in women of childbearing age, and creatine kinase. An arterial or venous blood gas often shows lactic acidosis that clears without bicarbonate once the seizure stops.\n4. ECG to look for arrhythmia or toxic effects (for example QRS widening from tricyclic overdose).\n5. **After the seizure is controlled**, obtain noncontrast CT of the head for a first seizure, focal findings, trauma, anticoagulation, or failure to return to baseline.\n6. Perform lumbar puncture when fever, meningismus or immunosuppression suggests CNS infection; start empiric antimicrobials before LP if it will be delayed.\n7. Obtain **continuous EEG** if the patient does not return toward baseline, if paralytics were used for intubation, or if the patient is on an anesthetic infusion."
+   },
+   {
+    "heading": "Management",
+    "markdown": "The American Epilepsy Society guideline organizes treatment into time-based phases.\n\n- **Initial therapy (by 5 minutes): a benzodiazepine.** Options of equal standing are IV lorazepam, IM midazolam, or IV diazepam, given at full weight-based doses; one repeat dose is allowed. IM midazolam is the right choice when there is no IV access. Rectal diazepam or intranasal or buccal midazolam are alternatives outside the hospital. Underdosing benzodiazepines is a common error.\n- **Second therapy (about 20–40 minutes): if seizures continue,** give one IV loading dose of **fosphenytoin, valproate or levetiracetam**. A large randomized trial (ESETT) found these three similarly effective, so choose based on the patient: avoid valproate in pregnancy, liver disease and suspected mitochondrial disorders; fosphenytoin can cause hypotension and arrhythmia, so infuse with cardiac monitoring. Phenobarbital is an alternative if none is available.\n- **Refractory status (seizing after a benzodiazepine and a second agent):** intubate and start a continuous infusion of **midazolam, propofol or pentobarbital** in the ICU, titrated to EEG seizure suppression. Use a short-acting paralytic, if any, for intubation, since prolonged paralysis hides convulsions.\n- **Treat the cause.** Restart maintenance antiseizure drugs, correct hyponatremia with hypertonic saline when it is the cause, treat infection, and give **pyridoxine** for isoniazid toxicity.\n\nFor **eclampsia**, the drug is **magnesium sulfate**, together with control of severe-range blood pressure and planning for delivery; benzodiazepines are a backup only.\n\nAfter recovery, counsel on adherence, seizure precautions (no swimming or bathing alone, care with heights and heavy machinery), and driving: report as required by state law and advise no driving until cleared under local rules."
+   },
+   {
+    "heading": "Special populations and goals of care",
+    "markdown": "Children follow the same sequence with weight-based dosing; febrile status needs evaluation for meningitis. In older adults, nonconvulsive status is a frequently missed cause of unexplained confusion.\n\n**Super-refractory status** (continuing despite anesthetic infusion for 24 hours or more) can last weeks and carries high morbidity. Families need early, honest prognostic conversations with a named surrogate, focused on the patient's known values. Remember that a determination of **death by neurologic criteria cannot be made while sedative infusions are still exerting an effect**; confounders must be cleared first, and an ancillary blood flow study is used when they cannot."
+   }
+  ],
+  "traps": [
+   "A convulsive seizure lasting 5 minutes is status epilepticus; do not wait for 30 minutes before treating.",
+   "With no IV access, give IM midazolam rather than delaying the benzodiazepine for line placement.",
+   "Check a fingerstick glucose first, and in adults give thiamine with dextrose if hypoglycemia is found.",
+   "After a benzodiazepine fails, choose one second-line agent (levetiracetam, fosphenytoin or valproate); do not give a third or fourth benzodiazepine dose.",
+   "A patient who stops convulsing but does not wake up may be in nonconvulsive status and needs EEG, not more observation.",
+   "A seizure in late pregnancy or postpartum with hypertension is eclampsia, and magnesium sulfate is the treatment.",
+   "Avoid valproate in pregnancy and liver disease, and infuse fosphenytoin with cardiac monitoring.",
+   "A long-acting paralytic for intubation masks ongoing seizures; get continuous EEG."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Phase",
+    "Timing",
+    "Treatment",
+    "Key point"
+   ],
+   "rows": [
+    [
+     "Stabilization",
+     "0–5 minutes",
+     "ABCs, oxygen, monitor, IV, fingerstick glucose",
+     "Thiamine with dextrose if hypoglycemic"
+    ],
+    [
+     "Initial therapy",
+     "By 5 minutes",
+     "IV lorazepam, IM midazolam or IV diazepam",
+     "Full dose; one repeat allowed"
+    ],
+    [
+     "Second therapy",
+     "About 20–40 minutes",
+     "Fosphenytoin, valproate or levetiracetam",
+     "Similar efficacy; choose by patient factors"
+    ],
+    [
+     "Refractory",
+     "After two failed agents",
+     "Intubation and midazolam, propofol or pentobarbital infusion",
+     "ICU and continuous EEG"
+    ],
+    [
+     "Eclampsia",
+     "Any time in late pregnancy or postpartum",
+     "Magnesium sulfate plus blood pressure control",
+     "Plan delivery after stabilization"
+    ],
+    [
+     "Not waking up",
+     "After convulsions stop",
+     "Continuous EEG",
+     "Rule out nonconvulsive status"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 30-year-old man has been seizing for 6 minutes; two IV attempts fail. What do you give?",
+    "a": "IM midazolam, because benzodiazepine treatment should not wait for IV access."
+   },
+   {
+    "q": "After IV lorazepam given twice, a 50-year-old woman with liver cirrhosis is still seizing. Which second-line agent is least suitable?",
+    "a": "Valproate, because it is hepatotoxic; levetiracetam or fosphenytoin is preferred."
+   },
+   {
+    "q": "Convulsions stop after lorazepam and levetiracetam, but 90 minutes later the patient still responds only to pain with intermittent eye twitching. Next step?",
+    "a": "Continuous EEG, to detect nonconvulsive status epilepticus."
+   }
+  ],
+  "guidelines": [
+   "American Epilepsy Society: Evidence-Based Guideline for Treatment of Convulsive Status Epilepticus in Children and Adults, 2016",
+   "Neurocritical Care Society: Guidelines for the Evaluation and Management of Status Epilepticus, 2012",
+   "International League Against Epilepsy: A definition and classification of status epilepticus, 2015",
+   "Kapur J, et al. Randomized trial of three anticonvulsant medications for status epilepticus (ESETT). N Engl J Med, 2019",
+   "American College of Obstetricians and Gynecologists, Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia, 2020",
+   "AAN/AAP/CNS/SCCM: Pediatric and Adult Brain Death/Death by Neurologic Criteria Determination consensus practice guideline, 2023"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Unresponsive 38-year-old man in the emergency department",
+  "patient": {
+   "age": 38,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "14:20",
+  "chiefComplaint": "Seizure at home, not fully awake; now seizing again in the emergency department",
+  "history": "A 38-year-old man was driven to the emergency department by his wife after he had a generalized seizure at home about 40 minutes ago and has been drowsy and confused since. While being moved from triage to a bed, he began a second generalized tonic-clonic seizure that has now lasted about 4 minutes. His wife reports generalized epilepsy diagnosed at age 16, controlled on levetiracetam twice daily with his last seizure 3 years ago. He ran out of levetiracetam 4 days ago because of a lapse in insurance coverage. No recent illness, fever, headache, or head injury before today; he struck the back of his head on the kitchen floor during the first seizure. Past history: none other than epilepsy. Medications: levetiracetam (not taken for 4 days). Allergies: none known. Social: works as an electrician; drinks 2 to 3 beers on weekends; no tobacco or drug use. Family history: noncontributory.",
+  "exam": {
+   "General": "Unresponsive man with ongoing generalized tonic-clonic movements; diaphoretic. Weight about 80 kg.",
+   "HEENT": "2-cm boggy occipital scalp hematoma without laceration. Bitten lateral tongue with small amount of blood. Pupils 4 mm and sluggishly reactive; gaze deviated to the left.",
+   "Neck": "Cannot be fully assessed during convulsions; no obvious rigidity between movements.",
+   "Chest/Lungs": "Coarse breath sounds bilaterally with snoring respirations; no stridor.",
+   "Cardiac": "Tachycardic, regular rhythm; no murmurs.",
+   "Abdomen": "Soft; no distention.",
+   "Extremities": "No edema; no deformity.",
+   "Neuro": "Unresponsive to voice and pain; rhythmic jerking of all four limbs; reflexes not assessable.",
+   "Skin": "Diaphoretic; no rash or petechiae; no needle marks.",
+   "Genitourinary/Pelvic": "Urinary incontinence.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Unable to assess."
+  },
+  "trueDiagnosis": "Generalized convulsive status epilepticus due to abrupt discontinuation of levetiracetam",
+  "states": {
+   "baseline": {
+    "label": "Seizing",
+    "status": "He is still having a generalized convulsion and is not responding.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 132,
+     "sbp": 172,
+     "dbp": 96,
+     "rr": 26,
+     "temp": 37.6,
+     "spo2": 89
+    }
+   },
+   "hypoxic": {
+    "label": "Prolonged seizure with hypoxemia",
+    "status": "He is still convulsing, his lips look dusky and his saturation is falling.",
+    "terminal": false,
+    "exam": {
+     "General": "Continuous generalized convulsions; cyanotic lips; profuse sweating.",
+     "Chest/Lungs": "Gurgling, irregular respirations."
+    },
+    "vitals": {
+     "hr": 148,
+     "sbp": 186,
+     "dbp": 104,
+     "rr": 32,
+     "temp": 38.4,
+     "spo2": 82
+    }
+   },
+   "paused": {
+    "label": "Convulsions stopped",
+    "status": "The jerking has stopped; he is snoring and doesn't open his eyes to voice.",
+    "terminal": false,
+    "exam": {
+     "General": "No convulsive movements; unresponsive to voice.",
+     "Neuro": "Withdraws all four limbs to pain; no rhythmic movements; gaze midline."
+    },
+    "vitals": {
+     "hr": 112,
+     "sbp": 150,
+     "dbp": 88,
+     "rr": 18,
+     "temp": 37.8,
+     "spo2": 95
+    }
+   },
+   "recurrent": {
+    "label": "Ongoing seizures",
+    "status": "He is having generalized convulsions again.",
+    "terminal": false,
+    "exam": {
+     "General": "Generalized tonic-clonic movements; unresponsive.",
+     "Neuro": "Rhythmic jerking of all four limbs; gaze deviated to the left."
+    },
+    "vitals": {
+     "hr": 140,
+     "sbp": 178,
+     "dbp": 98,
+     "rr": 28,
+     "temp": 38.2,
+     "spo2": 86
+    }
+   },
+   "controlled": {
+    "label": "Seizures controlled, postictal",
+    "status": "No more seizures. He groans and pushes my hand away when I rub his sternum.",
+    "terminal": false,
+    "exam": {
+     "General": "Lying quietly, no convulsive movements.",
+     "Neuro": "Opens eyes briefly to pain, localizes to sternal rub, moves all limbs symmetrically; no rhythmic twitching."
+    },
+    "vitals": {
+     "hr": 98,
+     "sbp": 142,
+     "dbp": 84,
+     "rr": 16,
+     "temp": 37.5,
+     "spo2": 97
+    }
+   },
+   "recovering": {
+    "label": "Awake",
+    "status": "He's awake, knows where he is, and is asking for water.",
+    "terminal": false,
+    "exam": {
+     "General": "Awake, tired, conversant.",
+     "Neuro": "Alert and oriented to person, place and time; follows commands; no focal weakness; sore tongue.",
+     "Psychiatric": "Appropriate mood and affect."
+    },
+    "vitals": {
+     "hr": 84,
+     "sbp": 132,
+     "dbp": 80,
+     "rr": 14,
+     "temp": 37.1,
+     "spo2": 98
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "Code blue: he is pulseless after prolonged seizures and hypoxemia.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38.9,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 15,
+    "unless": [
+     "lorazepam",
+     "midazolam_im"
+    ],
+    "toState": "hypoxic",
+    "message": "Nurse: he's still seizing after more than 15 minutes, and his saturation is down to 82%."
+   },
+   {
+    "atMin": 35,
+    "unless": [
+     "levetiracetam",
+     "fosphenytoin",
+     "valproate"
+    ],
+    "toState": "recurrent",
+    "message": "Nurse: he's having generalized convulsions again."
+   },
+   {
+    "atMin": 50,
+    "unless": [
+     "levetiracetam",
+     "fosphenytoin",
+     "valproate",
+     "lorazepam",
+     "midazolam_im"
+    ],
+    "toState": "hypoxic",
+    "message": "Nurse: he has been convulsing nonstop, he's dusky and his temperature is climbing."
+   },
+   {
+    "atMin": 90,
+    "unless": [
+     "levetiracetam",
+     "fosphenytoin",
+     "valproate",
+     "anesthetic_infusion"
+    ],
+    "toState": "arrest",
+    "message": "Code blue: after prolonged uncontrolled seizures he has become bradycardic and now pulseless."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "lorazepam"
+    ],
+    "delayMin": 3,
+    "toState": "paused",
+    "message": "Nurse: the jerking has stopped after the lorazepam. He's snoring and not opening his eyes."
+   },
+   {
+    "after": [
+     "midazolam_im"
+    ],
+    "delayMin": 5,
+    "toState": "paused",
+    "message": "Nurse: the convulsions stopped a few minutes after the IM midazolam. He's breathing but not responding."
+   },
+   {
+    "after": [
+     "levetiracetam"
+    ],
+    "delayMin": 10,
+    "toState": "controlled",
+    "message": "Nurse: no further seizure activity since the levetiracetam load. He withdraws and groans to pain."
+   },
+   {
+    "after": [
+     "fosphenytoin"
+    ],
+    "delayMin": 10,
+    "toState": "controlled",
+    "message": "Nurse: no further seizure activity since the fosphenytoin load. He withdraws and groans to pain."
+   },
+   {
+    "after": [
+     "valproate"
+    ],
+    "delayMin": 10,
+    "toState": "controlled",
+    "message": "Nurse: no further seizure activity since the valproate load. He withdraws and groans to pain."
+   },
+   {
+    "after": [
+     "intubation",
+     "anesthetic_infusion"
+    ],
+    "delayMin": 20,
+    "toState": "controlled",
+    "message": "Nurse: on the infusion there are no visible convulsions; he is sedated on the ventilator."
+   },
+   {
+    "after": [
+     "levetiracetam"
+    ],
+    "delayMin": 240,
+    "toState": "recovering",
+    "message": "Nurse: he's awake now, oriented, and asking what happened."
+   },
+   {
+    "after": [
+     "fosphenytoin"
+    ],
+    "delayMin": 240,
+    "toState": "recovering",
+    "message": "Nurse: he's awake now, oriented, and asking what happened."
+   },
+   {
+    "after": [
+     "valproate"
+    ],
+    "delayMin": 240,
+    "toState": "recovering",
+    "message": "Nurse: he's awake now, oriented, and asking what happened."
+   }
+  ],
+  "orders": [
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "Continuous cardiac monitoring: sinus tachycardia, no ectopy.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "SpO2 89% on room air.",
+    "stateResults": {
+     "hypoxic": "SpO2 82%.",
+     "controlled": "SpO2 97% on oxygen.",
+     "recovering": "SpO2 98% on room air."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Nonrebreather mask oxygen applied; head positioned with jaw thrust and suctioning of oral secretions.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 3,
+    "result": "18-gauge IV placed in the left antecubital vein on the first attempt.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2,
+    "result": "Fingerstick glucose 104 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Lorazepam 4 mg IV given (0.1 mg/kg, maximum 4 mg per dose).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "midazolam_im",
+    "name": "Midazolam intramuscular",
+    "aliases": [
+     "midazolam",
+     "im midazolam",
+     "versed",
+     "midazolam im"
+    ],
+    "category": "med",
+    "delayMin": 3,
+    "result": "Midazolam 10 mg IM given in the lateral thigh.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "levetiracetam",
+    "name": "Levetiracetam IV load",
+    "aliases": [
+     "keppra",
+     "levetiracetam",
+     "levetiracetam load"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Levetiracetam 4,500 mg IV (60 mg/kg, maximum dose) infused over 10 minutes.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "fosphenytoin",
+    "name": "Fosphenytoin IV load",
+    "aliases": [
+     "phenytoin",
+     "cerebyx",
+     "dilantin",
+     "fosphenytoin load"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Fosphenytoin 1,500 mg PE IV (20 mg PE/kg, maximum dose) infused with cardiac and blood pressure monitoring; transient BP drop to 118/70 mm Hg.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "valproate",
+    "name": "Valproate IV load",
+    "aliases": [
+     "valproic acid",
+     "depakote",
+     "depacon",
+     "valproate sodium"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Valproate 3,000 mg IV (40 mg/kg, maximum dose) infused over 10 minutes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "phenobarbital",
+    "name": "Phenobarbital IV load",
+    "aliases": [
+     "phenobarb",
+     "luminal"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Phenobarbital IV load given; respirations slow to 10/min and he becomes more sedated.",
+    "class": "neutral",
+    "why": "Phenobarbital is an acceptable second-line option when fosphenytoin, valproate and levetiracetam are unavailable, but it causes more respiratory depression and hypotension."
+   },
+   {
+    "key": "anesthetic_infusion",
+    "name": "Continuous midazolam or propofol infusion",
+    "aliases": [
+     "midazolam infusion",
+     "propofol",
+     "propofol infusion",
+     "midazolam drip",
+     "pentobarbital"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Continuous anesthetic infusion started and titrated.",
+    "class": "neutral",
+    "why": "Anesthetic infusions with intubation and continuous EEG are for refractory status after a benzodiazepine and a second-line agent fail."
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Rapid sequence intubation with etomidate and rocuronium; endotracheal tube position confirmed by end-tidal CO2 and chest x-ray.",
+    "class": "neutral",
+    "why": "Intubation is needed if he cannot oxygenate or protect his airway or for refractory status; prompt benzodiazepine and second-line therapy usually avoid it."
+   },
+   {
+    "key": "thiamine",
+    "name": "Thiamine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Thiamine 100 mg IV given.",
+    "class": "neutral",
+    "why": "Thiamine is important before dextrose in hypoglycemic or malnourished patients; his glucose is normal and he drinks lightly."
+   },
+   {
+    "key": "dextrose",
+    "name": "Dextrose 50% IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Dextrose 50% IV given; repeat glucose 238 mg/dL.",
+    "class": "unnecessary",
+    "why": "His fingerstick glucose is 104 mg/dL; dextrose is only for hypoglycemia."
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 20,
+    "result": "1 L normal saline infused.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 138, K 4.4, Cl 101, HCO3 16 mEq/L (anion gap 21); BUN 14 mg/dL, creatinine 1.1 mg/dL, glucose 128 mg/dL, calcium 9.2 mg/dL.",
+    "stateResults": {
+     "recovering": "Na 139, K 4.1, Cl 104, HCO3 24 mEq/L; BUN 13 mg/dL, creatinine 0.9 mg/dL, glucose 102 mg/dL, calcium 9.0 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 40,
+    "result": "Na 138, K 4.4, Cl 101, HCO3 16 mEq/L; BUN 14, creatinine 1.1, glucose 128 mg/dL; calcium 9.2 mg/dL; AST 36 U/L, ALT 29 U/L, alkaline phosphatase 74 U/L, total bilirubin 0.6 mg/dL, albumin 4.3 g/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Magnesium 2.0 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "phos",
+    "name": "Phosphorus, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Phosphorus 2.6 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "WBC 13,400/mm3 (no bands), hemoglobin 15.1 g/dL, platelets 252,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 7.6 mmol/L.",
+    "stateResults": {
+     "controlled": "Lactate 3.1 mmol/L.",
+     "recovering": "Lactate 1.3 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ck",
+    "name": "Creatine kinase",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Creatine kinase 640 U/L.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uds",
+    "name": "Urine drug screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Urine drug screen negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "etoh",
+    "name": "Ethanol level, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Serum ethanol undetectable.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "vbg",
+    "name": "Venous blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "Venous pH 7.19, PCO2 52 mm Hg, HCO3 17 mEq/L.",
+    "stateResults": {
+     "controlled": "Venous pH 7.33, PCO2 44 mm Hg, HCO3 22 mEq/L.",
+     "recovering": "Venous pH 7.38, PCO2 43 mm Hg, HCO3 25 mEq/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.20, PaCO2 50 mm Hg, PaO2 64 mm Hg on nonrebreather, HCO3 17 mEq/L.",
+    "stateResults": {
+     "controlled": "pH 7.34, PaCO2 41 mm Hg, PaO2 112 mm Hg, HCO3 22 mEq/L.",
+     "recovering": "pH 7.40, PaCO2 40 mm Hg, PaO2 94 mm Hg on room air, HCO3 24 mEq/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "Sinus tachycardia 128/min; PR 150 ms, QRS 90 ms, QTc 440 ms; no ST changes.",
+    "stateResults": {
+     "recovering": "Sinus rhythm 84/min; normal intervals; no ST changes."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lev_level",
+    "name": "Levetiracetam serum level",
+    "aliases": [
+     "keppra level",
+     "levetiracetam level",
+     "antiepileptic drug level",
+     "aed level"
+    ],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Levetiracetam level below the limit of detection (send-out).",
+    "class": "neutral",
+    "why": "A send-out level confirms nonadherence but does not change acute management; the history already explains the trigger."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Noncontrast CT of the head: left occipital scalp soft-tissue swelling without skull fracture; no intracranial hemorrhage, mass, or acute infarct; ventricles normal.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "eeg",
+    "name": "Continuous EEG monitoring",
+    "aliases": [
+     "eeg",
+     "electroencephalogram",
+     "video eeg",
+     "ceeg",
+     "continuous eeg"
+    ],
+    "category": "monitor",
+    "delayMin": 60,
+    "result": "Continuous EEG: diffuse background slowing consistent with a postictal state; no electrographic seizures.",
+    "stateResults": {
+     "recurrent": "Continuous EEG: generalized rhythmic spike-and-wave discharges consistent with ongoing seizures.",
+     "hypoxic": "Continuous EEG: generalized rhythmic spike-and-wave discharges consistent with ongoing seizures.",
+     "recovering": "Continuous EEG: normal awake background; no epileptiform discharges."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Portable chest x-ray: clear lungs; no aspiration infiltrate.",
+    "class": "neutral",
+    "why": "Reasonable if aspiration is suspected or after intubation; not essential otherwise."
+   },
+   {
+    "key": "lp",
+    "name": "Lumbar puncture",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 60,
+    "result": "Opening pressure 16 cm H2O; CSF 2 leukocytes/mm3, protein 38 mg/dL, glucose 72 mg/dL; Gram stain negative.",
+    "class": "unnecessary",
+    "why": "He has known epilepsy with a clear trigger (stopping levetiracetam), no fever or meningismus and no immunosuppression, so CSF examination is not indicated."
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "MRI of the brain: transient diffusion signal in the left hippocampus consistent with recent seizures; no structural lesion.",
+    "class": "unnecessary",
+    "why": "Emergency MRI adds nothing in established epilepsy with a clear trigger and a normal CT; it delays care and needs a stable patient."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT pulmonary angiography: no pulmonary embolism; dependent atelectasis.",
+    "class": "unnecessary",
+    "why": "Hypoxemia during a convulsion is from impaired ventilation and resolves when the seizure stops; there is no reason to suspect pulmonary embolism."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer 0.9 mcg/mL FEU (reference below 0.5).",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecific after a convulsion and there is no clinical suspicion of thromboembolism."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 32 U/L.",
+    "class": "unnecessary",
+    "why": "There are no abdominal findings to suggest pancreatitis."
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 1.8 microU/mL.",
+    "class": "unnecessary",
+    "why": "Thyroid testing does not inform management of status epilepticus with a clear trigger."
+   },
+   {
+    "key": "haloperidol",
+    "name": "Haloperidol",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Haloperidol given IV.",
+    "class": "harmful",
+    "why": "Haloperidol does not stop seizures, can lower the seizure threshold and prolong the QT interval, and delays effective treatment."
+   },
+   {
+    "key": "flumazenil",
+    "name": "Flumazenil",
+    "aliases": [
+     "romazicon",
+     "benzodiazepine reversal"
+    ],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Flumazenil given IV; within minutes he has another generalized convulsion.",
+    "class": "harmful",
+    "why": "Reversing benzodiazepines in a patient with status epilepticus can precipitate recurrent seizures."
+   },
+   {
+    "key": "bite_block",
+    "name": "Insert tongue blade or bite block between teeth",
+    "aliases": [
+     "tongue blade",
+     "bite block",
+     "padded tongue depressor",
+     "oral airway during seizure"
+    ],
+    "category": "nursing",
+    "delayMin": 1,
+    "result": "An object is forced between his clenched teeth; a front tooth chips and he has fresh oral bleeding.",
+    "class": "harmful",
+    "why": "Forcing objects into the mouth of a convulsing patient breaks teeth and causes aspiration and injury; position the head, use a jaw thrust or nasal airway and suction instead."
+   },
+   {
+    "key": "consult_neuro",
+    "name": "Neurology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 30,
+    "result": "Neurology: agrees with diagnosis of convulsive status epilepticus from levetiracetam withdrawal; recommends continuous EEG until he returns to baseline, resume levetiracetam maintenance after the load, and ICU monitoring.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Social work: enrolled him in a pharmacy assistance program and arranged an affordable supply of levetiracetam before discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on taking levetiracetam every day, never stopping abruptly, and calling before running out; refill plan in place.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_driving",
+    "name": "Counsel on driving restrictions after seizure",
+    "aliases": [
+     "driving",
+     "no driving",
+     "driving counseling",
+     "seizure driving restriction"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Advised not to drive until cleared according to state law, and to discuss reporting requirements with his neurologist.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_seizure_safety",
+    "name": "Counsel on seizure safety precautions",
+    "aliases": [
+     "seizure precautions",
+     "seizure safety",
+     "safety counseling",
+     "water safety"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to avoid swimming or bathing alone, working at heights or on live electrical circuits until cleared, and taught his wife first aid for seizures.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed limiting alcohol, which can lower the seizure threshold and interfere with sleep.",
+    "class": "neutral",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "monitor",
+     "pulse_ox"
+    ],
+    "label": "Cardiac monitoring and pulse oximetry",
+    "deadlineMin": 5,
+    "points": 5,
+    "why": "A convulsing patient needs continuous monitoring of rhythm and oxygenation."
+   },
+   {
+    "keys": [
+     "oxygen"
+    ],
+    "label": "Airway positioning and supplemental oxygen",
+    "deadlineMin": 5,
+    "points": 5,
+    "why": "He is hypoxemic during the convulsion."
+   },
+   {
+    "keys": [
+     "glucose_poc"
+    ],
+    "label": "Fingerstick glucose",
+    "deadlineMin": 10,
+    "points": 10,
+    "why": "Hypoglycemia is a rapidly reversible cause of seizures and must be excluded at once."
+   },
+   {
+    "keys": [
+     "lorazepam",
+     "midazolam_im"
+    ],
+    "label": "Benzodiazepine as initial therapy",
+    "deadlineMin": 10,
+    "points": 20,
+    "why": "A convulsion lasting 5 minutes is status epilepticus; an adequate benzodiazepine dose should be given immediately."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "IV access is needed for second-line loading doses and fluids."
+   },
+   {
+    "keys": [
+     "levetiracetam",
+     "fosphenytoin",
+     "valproate"
+    ],
+    "label": "Second-line antiseizure load",
+    "deadlineMin": 40,
+    "points": 20,
+    "why": "A second agent is needed when seizures persist or recur after a benzodiazepine, and here to replace the drug he stopped."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Electrolytes and renal function",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Hyponatremia, hypocalcemia and other metabolic causes must be excluded."
+   },
+   {
+    "keys": [
+     "consult_neuro"
+    ],
+    "label": "Neurology consultation",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Neurology guides EEG monitoring and the maintenance antiseizure regimen."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "flumazenil"
+    ],
+    "penalty": 20,
+    "why": "Flumazenil can provoke recurrent seizures in a patient with status epilepticus."
+   },
+   {
+    "keys": [
+     "haloperidol"
+    ],
+    "penalty": 15,
+    "why": "Antipsychotics do not treat seizures, may lower the seizure threshold, and delay effective therapy."
+   },
+   {
+    "keys": [
+     "bite_block"
+    ],
+    "penalty": 10,
+    "why": "Objects forced into the mouth during a seizure cause dental injury and aspiration."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds",
+     "consult_social"
+    ],
+    "label": "Medication adherence and access",
+    "points": 5,
+    "why": "Running out of levetiracetam caused this episode; a reliable supply prevents recurrence."
+   },
+   {
+    "keys": [
+     "counsel_driving"
+    ],
+    "label": "Driving restriction",
+    "points": 5,
+    "why": "Patients with a recent seizure must not drive until cleared under state law."
+   },
+   {
+    "keys": [
+     "counsel_seizure_safety"
+    ],
+    "label": "Seizure safety precautions",
+    "points": 5,
+    "why": "Avoiding swimming or bathing alone and hazardous work (he is an electrician) prevents injury and drowning."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 180,
+   "points": 10,
+   "why": "After convulsive status epilepticus requiring a second-line agent, with persistently impaired consciousness, he needs ICU-level airway monitoring and continuous EEG."
+  },
+  "idealManagement": [
+   "Minute 0: position the airway with jaw thrust, suction, give oxygen, and start cardiac monitoring and pulse oximetry.",
+   "Minute 0–2: check a fingerstick glucose (104 mg/dL, so no dextrose is needed).",
+   "Minute 1–5: give lorazepam 4 mg IV (or midazolam 10 mg IM if IV access fails) at full dose; repeat once if convulsions continue.",
+   "Minute 5: send BMP or CMP, magnesium, phosphorus, CBC, lactate, CK, blood gas, urine drug screen and ethanol level; obtain an ECG.",
+   "Minute 5–20: load a second-line agent (levetiracetam, fosphenytoin or valproate) without waiting for recurrence, since his trigger is stopping levetiracetam.",
+   "Do not use flumazenil, haloperidol or a bite block.",
+   "After seizures stop: noncontrast CT of the head because he struck his head; consult neurology.",
+   "If he does not return toward baseline: continuous EEG to exclude nonconvulsive status.",
+   "If seizures persist after the second agent: intubate and start a midazolam or propofol infusion with continuous EEG.",
+   "Admit to the ICU; resume maintenance levetiracetam, arrange affordable supply, and counsel on adherence, driving and seizure safety before discharge."
+  ],
+  "maxSimMin": 480
+ }
+}
