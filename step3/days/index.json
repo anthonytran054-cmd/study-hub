@@ -360,5 +360,23 @@
    "Lower blood pressure below 185/110 mm Hg with IV labetalol (or nicardipine) before giving thrombolysis for acute ischemic stroke, and reserve permissive hypertension for patients not receiving reperfusion therapy.",
    "Do not screen asymptomatic adults for carotid artery stenosis (USPSTF grade D); focus on blood pressure, lipid, tobacco and exercise interventions instead."
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "themeId": "msk",
+  "themeName": "Rheumatology, MSK & dermatology + Patient safety",
+  "anchor": "septic arthritis",
+  "objectives": [
+   "Recognize search satisficing when a first positive finding (urate crystals) ends the workup, and always send Gram stain and culture from a hot joint because gout and septic arthritis can coexist.",
+   "Offer naloxone with overdose education when prescribing opioids to a patient who also takes a benzodiazepine, and start with a short supply of an immediate-release opioid.",
+   "Calculate negative predictive value as true negatives divided by all negative results and distinguish it from sensitivity, specificity and positive predictive value.",
+   "Explain that allopurinol blocks xanthine oxidase inactivation of 6-mercaptopurine, so adding it to azathioprine without a dose reduction can cause severe myelosuppression.",
+   "In a febrile child who will not bear weight and has a hip effusion with high inflammatory markers, aspirate the hip urgently to diagnose septic arthritis rather than treating presumed transient synovitis.",
+   "Start high-dose glucocorticoids immediately when giant cell arteritis is suspected, and arrange temporal artery biopsy or vascular imaging without delaying treatment.",
+   "Treat a gout flare with glucocorticoids when advanced CKD rules out NSAIDs and a strong CYP3A4/P-glycoprotein inhibitor makes colchicine unsafe.",
+   "Diagnose spinal epidural abscess from back pain with fever, focal spinal tenderness and new neurologic deficits in a person who injects drugs.",
+   "Screen all women 65 and older for osteoporosis with central DXA, without needing a prior risk assessment tool.",
+   "Perform a narrow-margin excisional biopsy of a lesion suspicious for melanoma, including during pregnancy, before planning wide excision or nodal staging."
+  ]
  }
 ]

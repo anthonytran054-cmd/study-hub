@@ -1,0 +1,576 @@
+{
+ "kind": "day",
+ "date": "2026-12-14",
+ "theme": {
+  "id": "display",
+  "name": "Image display, storage and networks",
+  "short": "Display & infrastructure"
+ },
+ "anchor": "storage sizing and image volumes by modality",
+ "source": "daily",
+ "createdAt": 1797228892384,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Size of a CT study from matrix and bit depth",
+   "stem": "On your radiology rotation, the PACS administrator (the person who runs the picture archiving and communication system, the server that stores and shows images) asks you to estimate how much space one chest-abdomen-pelvis CT takes before compression. Each CT image is a 512 × 512 matrix of pixels. Each pixel is stored in 2 bytes (16 bits) so it can hold a wide range of CT numbers. The thin-slice series has 1,200 images. Ignore the DICOM header (the small block of text describing the image) and any compression, and use 1 MB = 1,000,000 bytes.",
+   "figure": null,
+   "leadIn": "Approximately how large is this series?",
+   "choices": [
+    {
+     "text": "About 5,033 MB",
+     "why": "This multiplies by 16 (the bits) instead of 2 (the bytes), overstating the size eightfold."
+    },
+    {
+     "text": "About 315 MB",
+     "why": "This assumes 1 byte per pixel and halves the true size."
+    },
+    {
+     "text": "About 629 MB",
+     "why": "Correct: 512 × 512 × 2 bytes × 1,200 images ≈ 629 million bytes."
+    },
+    {
+     "text": "About 0.5 MB",
+     "why": "This is the size of a single image (512 × 512 × 2 = 524,288 bytes), not the whole series."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Bytes per image = 512 × 512 pixels × 2 bytes = 524,288 bytes (about 0.52 MB). For 1,200 images: 524,288 × 1,200 = 629,145,600 bytes ≈ 629 MB. The common mistakes are using bits instead of bytes (8 times too large), using 1 byte per pixel (half the size) or forgetting to multiply by the number of images. Lossless compression would shrink the stored size somewhat, by an amount that varies with the image content and the compression method.",
+   "objective": "Estimate the uncompressed size of an image series as rows × columns × bytes per pixel × number of images.",
+   "source": "DICOM PS3.3 (Image Pixel Module: Rows, Columns, Bits Allocated)",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Transfer time from study size and bandwidth",
+   "stem": "A small outpatient imaging center sends finished CT studies to the hospital PACS over a network link with a usable bandwidth of 100 megabits per second (Mbit/s). Bandwidth is how much data a link can carry each second, and network speeds are usually quoted in bits, while file sizes are usually quoted in bytes (1 byte = 8 bits). An emergency physician is waiting for a 400-megabyte (MB) CT study. Assume the full bandwidth is available and ignore protocol overhead and delays.",
+   "figure": null,
+   "leadIn": "About how long will the transfer take?",
+   "choices": [
+    {
+     "text": "About 32 seconds",
+     "why": "Correct: 400 MB × 8 = 3,200 megabits, and 3,200 ÷ 100 Mbit/s = 32 seconds."
+    },
+    {
+     "text": "About 320 seconds",
+     "why": "This is ten times too long, as if the link carried only 10 Mbit/s."
+    },
+    {
+     "text": "About 4 seconds",
+     "why": "This divides 400 by 100 without converting bytes to bits, underestimating by a factor of 8."
+    },
+    {
+     "text": "About 50 seconds",
+     "why": "This divides by 8 instead of multiplying, then mistakes the units."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Convert the study size to bits: 400 MB × 8 bits per byte = 3,200 megabits. Divide by the link speed: 3,200 Mbit ÷ 100 Mbit/s = 32 seconds. In practice transfers take longer because of protocol overhead, latency (the delay before each exchange starts) and other traffic sharing the link, so this is a best-case estimate.",
+   "objective": "Convert bytes to bits before dividing a study's size by a network bandwidth to estimate transfer time.",
+   "source": "General networking units (bits versus bytes); DICOM PS3.8 (network communication support)",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Which modality drives storage growth",
+   "stem": "A hospital is planning next year's archive budget. The PACS team lists the average number of exams per day and the average stored size per exam for each modality at their site, shown in the table. These are illustrative local values; real sizes vary with scanner, protocol, slice thickness and compression. A medical student guesses that radiographs (x-rays) must use the most storage because they are the most common exam.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Modality",
+     "Exams per day",
+     "Average size per exam"
+    ],
+    "rows": [
+     [
+      "Radiography",
+      "400",
+      "30 MB"
+     ],
+     [
+      "CT",
+      "150",
+      "600 MB"
+     ],
+     [
+      "MRI",
+      "60",
+      "300 MB"
+     ],
+     [
+      "Digital breast tomosynthesis",
+      "80",
+      "500 MB"
+     ],
+     [
+      "Ultrasound",
+      "100",
+      "50 MB"
+     ]
+    ],
+    "caption": "Illustrative daily exam volume and average stored size per exam at one hospital"
+   },
+   "leadIn": "Based on the table, which modality adds the most data to the archive each day?",
+   "choices": [
+    {
+     "text": "Ultrasound",
+     "why": "Ultrasound adds 100 × 50 MB = 5 GB per day."
+    },
+    {
+     "text": "CT",
+     "why": "Correct: 150 × 600 MB = 90 GB per day, far more than any other modality."
+    },
+    {
+     "text": "MRI",
+     "why": "MRI adds 60 × 300 MB = 18 GB per day."
+    },
+    {
+     "text": "Digital breast tomosynthesis",
+     "why": "Tomosynthesis adds 80 × 500 MB = 40 GB per day, second to CT here."
+    },
+    {
+     "text": "Radiography",
+     "why": "Radiography has the most exams but adds only 400 × 30 MB = 12 GB per day."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Daily storage is exams per day × size per exam. Radiography 400 × 30 MB = 12 GB; CT 150 × 600 MB = 90 GB; MRI 60 × 300 MB = 18 GB; tomosynthesis 80 × 500 MB = 40 GB; ultrasound 100 × 50 MB = 5 GB. CT dominates because each exam contains hundreds to thousands of images, even though there are fewer CT exams than radiographs. Exam count alone is a poor guide to storage.",
+   "objective": "Estimate each modality's storage contribution as exam volume × size per exam, recognizing that cross-sectional imaging dominates despite fewer exams.",
+   "source": "ACR–AAPM–SIIM Technical Standard for Electronic Practice of Medical Imaging; illustrative local data",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Display QA: maximum luminance drift",
+   "stem": "Diagnostic monitors in a reading room are checked every 6 months with a calibrated light meter. Luminance is the brightness of the screen, measured in candela per square meter (cd/m²). The department's QA policy requires a maximum luminance (the brightness of a full-white test pattern) of at least 350 cd/m² for diagnostic reading. The measurements for two monitors are shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Months since installation",
+    "yLabel": "Maximum luminance (cd/m²)",
+    "series": [
+     {
+      "label": "Monitor A",
+      "points": [
+       [
+        0,
+        420
+       ],
+       [
+        6,
+        412
+       ],
+       [
+        12,
+        405
+       ],
+       [
+        18,
+        398
+       ],
+       [
+        24,
+        392
+       ]
+      ]
+     },
+     {
+      "label": "Monitor B",
+      "points": [
+       [
+        0,
+        400
+       ],
+       [
+        6,
+        380
+       ],
+       [
+        12,
+        362
+       ],
+       [
+        18,
+        344
+       ],
+       [
+        24,
+        330
+       ]
+      ]
+     },
+     {
+      "label": "Policy minimum",
+      "points": [
+       [
+        0,
+        350
+       ],
+       [
+        24,
+        350
+       ]
+      ]
+     }
+    ],
+    "marks": [],
+    "caption": "Measured maximum luminance of two diagnostic monitors at each 6-month QA check"
+   },
+   "leadIn": "Which conclusion is best supported by the figure?",
+   "choices": [
+    {
+     "text": "Both monitors are losing brightness at the same rate",
+     "why": "B loses about 3 to 4 cd/m² per month; A loses about 1 cd/m² per month."
+    },
+    {
+     "text": "Both monitors still meet the policy at 24 months",
+     "why": "Monitor B measures 344 cd/m² at 18 months and 330 at 24 months, both below 350."
+    },
+    {
+     "text": "Monitor B first fell below policy at 18 months",
+     "why": "Correct: B fell from 362 cd/m² at 12 months to 344 at 18 months, below the 350 minimum."
+    },
+    {
+     "text": "Monitor B first fell below policy at 12 months",
+     "why": "At 12 months Monitor B measured 362 cd/m², still above 350."
+    },
+    {
+     "text": "Monitor A failed the policy at the 24-month check",
+     "why": "Monitor A measures 392 cd/m² at 24 months, well above the minimum."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Read each point against the 350 cd/m² line. Monitor B: 400, 380, 362 (still passing at 12 months), then 344 at 18 months (first failure) and 330 at 24 months. Monitor A stays above 390 throughout. Backlights dim with age at rates that vary by device, which is why displays are measured on a schedule; B should be recalibrated or replaced, and its readings reviewed, before further diagnostic use.",
+   "objective": "Read periodic display QA measurements against a policy threshold to identify when a diagnostic monitor falls out of tolerance.",
+   "source": "AAPM On-line Report No. 03 (TG18), Assessment of Display Performance for Medical Imaging Systems, 2005; ACR–AAPM–SIIM Technical Standard for Electronic Practice of Medical Imaging",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Purpose of the DICOM Grayscale Standard Display Function",
+   "stem": "A radiology resident notices that a subtle low-attenuation liver lesion is easy to see on the reading-room monitor but almost invisible on an uncalibrated office monitor showing the same image. A physicist explains that the reading-room monitors are calibrated to the DICOM Grayscale Standard Display Function (GSDF), defined in DICOM Part 14.",
+   "figure": null,
+   "leadIn": "What does calibrating a monitor to the GSDF primarily achieve?",
+   "choices": [
+    {
+     "text": "It compresses images so they load faster on slow networks",
+     "why": "Compression is a storage and transfer topic unrelated to display calibration."
+    },
+    {
+     "text": "It makes equal value steps look equally different",
+     "why": "Correct: the GSDF maps pixel values to luminance in steps based on just-noticeable differences, so displays render grayscale consistently."
+    },
+    {
+     "text": "It removes patient identifiers burned into displayed pixels",
+     "why": "De-identification is unrelated to grayscale display calibration."
+    },
+    {
+     "text": "It sets the monitor to the highest brightness it can reach",
+     "why": "Maximum brightness is chosen separately; GSDF defines the shape of the curve between minimum and maximum luminance."
+    },
+    {
+     "text": "It converts CT numbers into a fixed window width and level",
+     "why": "Windowing is a viewer setting applied before display; GSDF describes how displayed values become light."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The human eye does not perceive brightness linearly. DICOM Part 14 defines a curve, based on a model of human contrast sensitivity, built from just-noticeable differences (the smallest luminance change an average observer can detect). A display calibrated to this curve spends its available brightness range so that equal steps in pixel value are about equally visible, from dark to bright, and different calibrated monitors show the same image similarly. An uncalibrated consumer monitor may crush subtle differences in some gray ranges, hiding low-contrast findings.",
+   "objective": "Explain that the DICOM GSDF perceptually linearizes a display so grayscale differences are equally visible and consistent across monitors.",
+   "source": "DICOM PS3.14, Grayscale Standard Display Function",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Ambient light and display contrast",
+   "stem": "A new emergency radiology workstation is placed next to a window in a brightly lit hallway. Radiologists complain that dark regions of chest radiographs, such as subtle lung nodules over the dark lung fields, are harder to see there than in the dim reading room, even though both monitors pass the same calibration test in a dark room.",
+   "figure": null,
+   "leadIn": "Which explanation best accounts for the difference?",
+   "choices": [
+    {
+     "text": "Hallway networks deliver images at a lower bit depth",
+     "why": "Network location does not alter image bit depth; the problem is the viewing environment."
+    },
+    {
+     "text": "Reflected room light raises the screen's black level",
+     "why": "Correct: ambient light reflecting off the screen adds to the black level, shrinking contrast in dark parts of the image."
+    },
+    {
+     "text": "Sunlight changes the pixel values stored in the DICOM file",
+     "why": "Stored pixel data are unaffected by the display environment."
+    },
+    {
+     "text": "Bright rooms reduce the monitor's maximum luminance output",
+     "why": "Room light does not change the backlight output; it adds reflected light the viewer sees."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "What the reader sees is the monitor's own light plus ambient light reflected from the screen. Reflected light raises the effective minimum luminance, so the ratio of brightest to darkest falls and small differences among dark grays become hard to detect. That is why reading rooms are kept dim and why calibration can account for expected ambient light. Recommended ambient levels and QA methods are described in AAPM TG18 and ACR–AAPM–SIIM guidance; exact targets vary by site policy and display type.",
+   "objective": "Recognize that ambient light reflected from a display raises its effective black level and reduces visible contrast in dark image regions.",
+   "source": "AAPM On-line Report No. 03 (TG18), 2005; DICOM PS3.14",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Backup versus disaster recovery",
+   "stem": "A community hospital stores all images on one PACS storage array in its basement data center. The array uses RAID, which spreads data across multiple disks so that the system keeps working if one disk fails. The hospital is in a flood zone. The chief information officer asks the PACS team what is most needed so that radiologists could still read new and prior studies if the entire data center were flooded.",
+   "figure": null,
+   "leadIn": "Which measure best meets this goal?",
+   "choices": [
+    {
+     "text": "Nightly copies to tapes kept in the basement",
+     "why": "Backups stored in the same flood-prone room are lost with the primary system."
+    },
+    {
+     "text": "A tested off-site or cloud copy with failover",
+     "why": "Correct: a geographically separate copy with a rehearsed switch-over plan survives loss of the primary site."
+    },
+    {
+     "text": "Add more disks to the existing RAID array",
+     "why": "More disks in the same room add capacity and tolerance to disk failure, but a flood destroys them all."
+    },
+    {
+     "text": "Uninterruptible power supply for the PACS servers",
+     "why": "A UPS covers brief power loss, not physical destruction of the data center."
+    },
+    {
+     "text": "Lossy compression of older studies to save space",
+     "why": "Compression reduces storage size but provides no protection against site loss."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "RAID protects against the failure of individual disks; it is not a backup and does nothing if the whole site is lost. Disaster recovery requires a copy in a separate location (a second data center or a cloud service) plus a plan to switch readers to it, tested before it is needed. How quickly service is restored and how much recent data could be lost depend on the design, which varies by vendor and budget. The HIPAA Security Rule requires covered entities to have data backup and disaster recovery plans.",
+   "objective": "Distinguish RAID (disk-failure tolerance) from disaster recovery, which needs a tested, geographically separate copy of the images.",
+   "source": "HIPAA Security Rule, 45 CFR 164.308(a)(7) (contingency plan); NIST SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems",
+   "domain": "Display & infrastructure"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Lossless versus lossy compression",
+   "stem": "To save archive space, a hospital is choosing how to compress stored images. One vendor offers lossless JPEG 2000 compression and another offers lossy JPEG 2000 compression. A student asks what 'lossless' guarantees for an image that will later be used for a comparison read.",
+   "figure": null,
+   "leadIn": "Which statement correctly describes lossless compression?",
+   "choices": [
+    {
+     "text": "It achieves a higher compression ratio than lossy methods",
+     "why": "Lossy methods achieve much higher ratios because they discard information; lossless savings are more modest."
+    },
+    {
+     "text": "It restores every original pixel value exactly",
+     "why": "Correct: lossless methods reconstruct every pixel value exactly, so diagnostic content is unchanged."
+    },
+    {
+     "text": "It discards only details the eye cannot see on screen",
+     "why": "That describes visually lossless lossy compression, which still changes pixel values."
+    },
+    {
+     "text": "It reduces the matrix size from 512 to 256 pixels",
+     "why": "Downsampling discards spatial detail and is not compression in the lossless sense."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Lossless compression encodes redundancy in the data more efficiently and reconstructs the exact original pixel values, so it is always acceptable for diagnostic archives. Lossy compression discards some information to achieve higher ratios; whether a given lossy setting is acceptable for diagnosis depends on modality, ratio, regulations and local policy. DICOM defines transfer syntaxes for both lossless and lossy JPEG 2000 so the receiving system knows which was used.",
+   "objective": "Define lossless compression as exact reconstruction of pixel values, in contrast to lossy compression, which trades fidelity for higher compression ratios.",
+   "source": "DICOM PS3.5, Data Structures and Encoding (transfer syntaxes)",
+   "domain": "Display & infrastructure"
+  }
+ ],
+ "article": {
+  "title": "How big is a scan? Storage sizing by modality",
+  "dek": "Knowing why a CT weighs hundreds of times more than a chest x-ray explains slow image loads, archive budgets and why some studies are 'not in PACS yet.'",
+  "sections": [
+   {
+    "heading": "Why storage size matters on the wards",
+    "markdown": "Every image you look at on a radiology rotation lives on a **PACS** (picture archiving and communication system): the servers and software that receive images from scanners, store them and display them. Images are stored as **DICOM** files, the medical imaging standard that packages pixel data together with a header describing the patient, the exam and how the image was acquired.\n\nSize shows up in everyday ways. A chest radiograph appears almost instantly, while a thin-slice CT from an outside hospital may take minutes to arrive, and a study can be 'not in PACS' simply because it is still transferring. Behind the scenes, the PACS team has to predict how much disk space the department will fill each year, and every extra copy for safety multiplies that number. A few simple multiplications explain most of it.",
+    "figure": null
+   },
+   {
+    "heading": "The building blocks: pixels, bytes and images",
+    "markdown": "A digital image is a grid (matrix) of **pixels**, each holding a number. Three things set the size of one image:\n\n- **Matrix size**: rows × columns, for example 512 × 512 for a typical CT slice.\n- **Bytes per pixel**: how much memory each number takes. CT values span roughly −1,000 to over +3,000 Hounsfield units, so most CT and MR pixels are stored in 2 bytes (16 bits). Color ultrasound frames usually use 3 bytes per pixel, one each for red, green and blue.\n- **Number of images**: one for a single radiograph view, hundreds or thousands for a CT or MR series, and many frames for an ultrasound cine clip.\n\nSo: **size ≈ rows × columns × bytes per pixel × number of images**. Figure 1 shows typical values. The exact matrix and image counts vary by vendor, scanner model and protocol, so treat these as orders of magnitude rather than fixed rules.\n\nTwo modalities surprise students. A single radiograph or mammogram has a much larger matrix than a CT slice (thousands of pixels per side, because fine detail like microcalcifications matters), so one view is several megabytes. Digital breast tomosynthesis, a mammography technique that reconstructs the breast into many thin slices, multiplies that large matrix by dozens of slices per view, which is why it can rival CT in storage.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Modality",
+      "Typical matrix",
+      "Bytes per pixel",
+      "Images per exam"
+     ],
+     "rows": [
+      [
+       "CT",
+       "512 × 512",
+       "2",
+       "Hundreds to thousands"
+      ],
+      [
+       "MRI",
+       "256 × 256 to 512 × 512",
+       "2",
+       "Hundreds to thousands"
+      ],
+      [
+       "Radiograph",
+       "About 2,000 to 3,000 per side",
+       "2",
+       "1 to 4 views"
+      ],
+      [
+       "Mammography",
+       "Several thousand per side",
+       "2",
+       "About 4 views"
+      ],
+      [
+       "Breast tomosynthesis",
+       "Several thousand per side",
+       "2",
+       "Dozens of slices per view"
+      ],
+      [
+       "Ultrasound",
+       "About 600 to 1,000 per side",
+       "1 to 3",
+       "Dozens of frames plus cine clips"
+      ]
+     ],
+     "caption": "Figure 1. Typical image characteristics by modality (orders of magnitude; values vary by vendor and protocol)"
+    }
+   },
+   {
+    "heading": "Worked example: one CT, then a year of CT",
+    "markdown": "Take a chest CT reconstructed into 1,000 thin images.\n\n1. One image: 512 × 512 pixels × 2 bytes = 524,288 bytes, about **0.52 MB**.\n2. One exam: 0.52 MB × 1,000 images ≈ **524 MB**, about half a gigabyte, before compression.\n3. Lossless compression (which reconstructs every pixel exactly) shrinks this by an amount that depends on the image content and method. For planning, assume a ratio of 2:1, which gives about 262 MB stored.\n4. Suppose the hospital performs 150 CT exams per day: 150 × 262 MB ≈ 39 GB per day.\n5. Over 365 days: 39 GB × 365 ≈ 14,300 GB, about **14 TB per year** of CT alone, for a single copy.\n\nCompare one two-view chest radiograph. Each view might be about 2,500 × 3,000 pixels × 2 bytes = 15 MB, so the exam is about 30 MB, around one twentieth of the CT. That ratio explains why the radiograph opens instantly and the CT takes longer.\n\nAs Figure 2 shows for an illustrative hospital, exam counts and storage do not line up: radiographs are the most numerous exams, but CT fills the most space.",
+    "figure": null
+   },
+   {
+    "heading": "Where the volume comes from",
+    "markdown": "Daily storage for each modality is simply **exams per day × size per exam**. Thin-slice reconstructions are the biggest driver: reconstructing one CT acquisition at 0.625-mm and 5-mm slice thickness, plus sagittal and coronal reformats, can multiply the image count several times over. Many departments decide which reconstructions to keep long-term and which to discard after a set period; that policy varies by site.\n\nOther drivers include ultrasound cine clips, multiphase CT and perfusion studies, cardiac MR, and tomosynthesis. Growth is not only from more exams; newer scanners and protocols tend to make each exam larger.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Radiography",
+      "CT",
+      "MRI",
+      "Breast tomosynthesis",
+      "Ultrasound"
+     ],
+     "series": [
+      {
+       "label": "Compressed GB per day",
+       "values": [
+        6,
+        39,
+        9,
+        20,
+        2.5
+       ]
+      }
+     ],
+     "yLabel": "Stored data per day (GB)",
+     "caption": "Figure 2. Illustrative hospital, one copy at 2:1 lossless compression. Exams per day: radiography 400, CT 150, MRI 60, tomosynthesis 80, ultrasound 100"
+    }
+   },
+   {
+    "heading": "Copies multiply the total",
+    "markdown": "The 14 TB in the worked example is for **one** copy. A real department keeps more:\n\n- A fast short-term cache on the PACS for recent studies, so they open quickly.\n- A long-term archive, often a **VNA** (vendor neutral archive, a standards-based store shared across departments).\n- At least one off-site or cloud copy for **disaster recovery**, so images survive a flood or fire at the main data center.\n\nThree copies turn 14 TB into roughly 42 TB a year, before adding other modalities. Retention rules also matter: medical records laws set minimum retention periods, which differ by state and are longer for mammography and for children. Figure 3 shows a typical path a study takes through storage tiers.\n\nOn a rotation, this explains things you will notice. An outside study may be pushed to PACS only after someone requests it. Old priors may load more slowly because they are fetched from the long-term archive rather than the fast cache.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Scanner",
+       "sub": "Creates DICOM images"
+      },
+      {
+       "label": "PACS cache",
+       "sub": "Fast disk, recent studies"
+      },
+      {
+       "label": "Long-term archive",
+       "sub": "VNA or PACS archive"
+      },
+      {
+       "label": "Off-site or cloud copy",
+       "sub": "Disaster recovery"
+      }
+     ],
+     "caption": "Figure 3. A typical path for a study through storage tiers; each tier holds its own copy"
+    }
+   }
+  ],
+  "keyPoints": [
+   "Uncompressed image size is rows × columns × bytes per pixel × number of images.",
+   "CT and MR pixels are usually stored in 2 bytes because their values span a wide range.",
+   "A single CT exam with 1,000 thin slices is about half a gigabyte before compression, many times larger than a chest radiograph.",
+   "Exam count is a poor guide to storage; CT and breast tomosynthesis dominate because of their image counts.",
+   "Lossless compression reconstructs pixels exactly, and the space it saves varies with image content and method.",
+   "Every extra copy (cache, archive, disaster recovery) multiplies the total storage needed.",
+   "Slow-loading studies are often large or are being fetched from long-term or off-site storage."
+  ],
+  "glossary": [
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system: the servers and software that receive, store and display medical images."
+   },
+   {
+    "term": "DICOM",
+    "definition": "The international standard for medical image files and the network protocols that move them between systems."
+   },
+   {
+    "term": "Matrix",
+    "definition": "The grid of rows and columns of pixels that make up one image."
+   },
+   {
+    "term": "Bit depth",
+    "definition": "How many bits are used to store each pixel value, which sets how many different values a pixel can hold."
+   },
+   {
+    "term": "Lossless compression",
+    "definition": "Compression that shrinks the file while allowing every original pixel value to be restored exactly."
+   },
+   {
+    "term": "VNA",
+    "definition": "Vendor neutral archive: a standards-based long-term image store that many viewers and departments can share."
+   },
+   {
+    "term": "Disaster recovery",
+    "definition": "Plans and off-site copies that let a department restore images and keep working after losing its main data center."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "An MR series has 200 images, each 256 × 256 pixels at 2 bytes per pixel. About how large is it uncompressed?",
+    "a": "About 26 MB: 256 × 256 × 2 = 131,072 bytes per image, × 200 ≈ 26.2 million bytes."
+   },
+   {
+    "q": "Your hospital performs four times as many radiographs as CT exams. Should radiographs use most of the archive?",
+    "a": "No: each CT exam is many times larger than a radiograph, so CT usually dominates storage despite fewer exams."
+   },
+   {
+    "q": "The PACS team estimates 20 TB per year for one copy and keeps a cache copy, an archive copy and a cloud copy. How much should they budget?",
+    "a": "About 60 TB per year, because each of the three copies stores the full volume."
+   }
+  ],
+  "furtherReading": [
+   "DICOM PS3.3, Information Object Definitions (Image Pixel Module)",
+   "DICOM PS3.5, Data Structures and Encoding (transfer syntaxes and compression)",
+   "ACR–AAPM–SIIM Technical Standard for Electronic Practice of Medical Imaging",
+   "Dreyer KJ, Hirschorn DS, Thrall JH, Mehta A, eds. PACS: A Guide to the Digital Revolution, 2nd ed. Springer, 2006"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "window",
+  "seed": 854691171
+ }
+}

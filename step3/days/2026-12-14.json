@@ -1,0 +1,1282 @@
+{
+ "kind": "day",
+ "date": "2026-12-14",
+ "theme": {
+  "id": "msk",
+  "name": "Rheumatology, MSK & dermatology + Patient safety"
+ },
+ "anchor": "septic arthritis",
+ "source": "daily",
+ "createdAt": 1797228892011,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Search satisficing in acute monoarthritis",
+   "stem": "A 61-year-old man with a 10-year history of recurrent gout comes to the emergency department because of 2 days of pain and swelling of the right wrist. He has diabetes mellitus treated with insulin. Temperature is 38.4°C (101.1°F), pulse is 104/min, respirations are 18/min, and blood pressure is 128/76 mm Hg. The wrist is warm, swollen and exquisitely painful with any motion. The emergency physician aspirates the joint; polarized light microscopy shows needle-shaped, negatively birefringent crystals. The physician documents 'acute gout flare,' prescribes prednisone, and discharges the patient without sending the remaining synovial fluid for Gram stain or culture. He returns 3 days later with worsening pain and rigors; blood cultures and a repeat aspirate grow methicillin-susceptible Staphylococcus aureus.",
+   "leadIn": "Which of the following cognitive errors best explains the delay in diagnosis?",
+   "choices": [
+    {
+     "text": "Search satisficing",
+     "why": "Correct: the search stopped once one satisfying finding (urate crystals) was found, so a coexisting infection was never looked for."
+    },
+    {
+     "text": "Availability heuristic",
+     "why": "Availability is judging likelihood by how easily recent or memorable cases come to mind; nothing suggests a recent memorable case drove the decision."
+    },
+    {
+     "text": "Base-rate neglect",
+     "why": "Base-rate neglect ignores the true prevalence of a disease; here the problem was stopping the workup, not misjudging prevalence."
+    },
+    {
+     "text": "Omission bias",
+     "why": "Omission bias is a preference for inaction over action that might cause harm; the physician acted by prescribing a glucocorticoid."
+    },
+    {
+     "text": "Sunk cost fallacy",
+     "why": "Sunk cost is persisting with a plan because of prior investment in it; there was no prior investment to protect."
+    },
+    {
+     "text": "Framing effect",
+     "why": "Framing is being swayed by how information is presented (for example, by a referral label); the physician made the finding personally."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Search satisficing is the tendency to call off a search once something has been found. Crystals in synovial fluid do not exclude septic arthritis, which can coexist with gout. Fever (38.4°C), tachycardia and diabetes made infection plausible, yet the Gram stain and culture were never sent. The safeguard is to keep asking 'what else could this be?' after a first finding, and to send cell count, Gram stain, culture and crystal analysis on every aspirate from a hot joint.",
+   "objective": "Recognize search satisficing when a first positive finding (urate crystals) ends the workup, and always send Gram stain and culture from a hot joint because gout and septic arthritis can coexist.",
+   "source": "National Academies of Sciences, Engineering, and Medicine, Improving Diagnosis in Health Care, 2015; Croskerry P, The importance of cognitive errors in diagnosis and strategies to minimize them, Acad Med 2003"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Opioid overdose risk with concurrent benzodiazepine",
+   "stem": "A 74-year-old woman comes to the office 3 days after an emergency department visit for an acute T12 osteoporotic compression fracture sustained while lifting a box. She has no neurologic symptoms. Pain is 8/10 despite scheduled acetaminophen. She has taken lorazepam 1 mg nightly for insomnia for 6 years and has chronic kidney disease with an eGFR of 48 mL/min/1.73 m2. Temperature is 36.8°C (98.2°F), pulse is 82/min, respirations are 14/min, and blood pressure is 136/80 mm Hg. There is midline tenderness at the thoracolumbar junction, and strength, sensation and reflexes in the lower extremities are normal. A short course of immediate-release oxycodone at the lowest effective dose is prescribed.",
+   "leadIn": "Which of the following additional measures is most appropriate to reduce this patient's risk of a fatal opioid overdose?",
+   "choices": [
+    {
+     "text": "Stop the lorazepam abruptly today",
+     "why": "Abrupt discontinuation of a long-term benzodiazepine can cause withdrawal, including seizures; any taper should be gradual."
+    },
+    {
+     "text": "Prescribe a 30-day supply to limit office visits",
+     "why": "Acute pain usually needs only a few days of opioids; a larger supply increases risk of misuse and overdose."
+    },
+    {
+     "text": "Prescribe naloxone with overdose education",
+     "why": "Correct: concurrent benzodiazepine use and older age raise overdose risk, so naloxone should be offered with education."
+    },
+    {
+     "text": "Order a urine drug test before the first dose",
+     "why": "Testing can inform care in long-term therapy but does nothing here to reduce the risk of respiratory depression."
+    },
+    {
+     "text": "Switch to extended-release oxycodone twice daily",
+     "why": "CDC advises immediate-release rather than extended-release or long-acting opioids when starting therapy, especially for acute pain."
+    },
+    {
+     "text": "Add gabapentin at bedtime for pain control",
+     "why": "Gabapentinoids add respiratory depression when combined with opioids and benzodiazepines, raising rather than lowering overdose risk."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The CDC 2022 opioid prescribing guideline recommends offering naloxone when factors increase the risk of opioid overdose, including concurrent benzodiazepine use. This patient takes nightly lorazepam, is 74 years old and has reduced kidney function. Teaching household members to recognize overdose and give naloxone addresses the immediate risk while the opioid is needed. Long-acting opioids, gabapentinoids and large supplies all increase risk, and stopping a long-term benzodiazepine abruptly is itself dangerous.",
+   "objective": "Offer naloxone with overdose education when prescribing opioids to a patient who also takes a benzodiazepine, and start with a short supply of an immediate-release opioid.",
+   "source": "CDC Clinical Practice Guideline for Prescribing Opioids for Pain — United States, 2022"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Negative predictive value of a synovial fluid test",
+   "stem": "Investigators evaluate a new rapid synovial fluid biomarker in 200 consecutive adults who present to an emergency department with an acute hot, swollen joint. The reference standard is synovial fluid culture combined with clinical follow-up. Septic arthritis is confirmed in 40 patients, and the biomarker is positive in 26 of them. Among the 160 patients without septic arthritis, the biomarker is positive in 10.",
+   "leadIn": "In this population, what is the probability that a patient with a negative biomarker result does not have septic arthritis?",
+   "choices": [
+    {
+     "text": "72%",
+     "why": "72% is the positive predictive value (26 of 36 positive results are true positives)."
+    },
+    {
+     "text": "80%",
+     "why": "80% is the proportion of patients without septic arthritis (160 of 200), not the predictive value of a negative test."
+    },
+    {
+     "text": "65%",
+     "why": "65% is the sensitivity (26 of 40 patients with septic arthritis test positive)."
+    },
+    {
+     "text": "94%",
+     "why": "94% is the specificity (150 of 160 patients without septic arthritis test negative)."
+    },
+    {
+     "text": "91%",
+     "why": "Correct: 150 true negatives divided by 164 negative results is about 91%."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Build the 2 × 2 table. True positives = 26; false negatives = 40 − 26 = 14; false positives = 10; true negatives = 160 − 10 = 150. Negative results total 14 + 150 = 164. Negative predictive value = 150/164 ≈ 0.915, or about 91%. Sensitivity (26/40 = 65%), specificity (150/160 ≈ 94%) and positive predictive value (26/36 ≈ 72%) answer different questions. Note that 14 of 164 patients with a negative result (about 9%) still have septic arthritis, which is why a negative result alone should not stop cultures.",
+   "objective": "Calculate negative predictive value as true negatives divided by all negative results and distinguish it from sensitivity, specificity and positive predictive value.",
+   "source": "Standard diagnostic test accuracy definitions (2 × 2 table); hypothetical study data"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Allopurinol–azathioprine interaction",
+   "stem": "A 58-year-old man with autoimmune hepatitis that has been in remission for 3 years on azathioprine is treated for a second gout flare this year. Serum urate is 9.4 mg/dL. His physician starts allopurinol for urate-lowering therapy and does not change the azathioprine dose. Five weeks later he presents with fever and mouth ulcers. Temperature is 38.6°C (101.5°F), pulse is 110/min, respirations are 18/min, and blood pressure is 112/68 mm Hg. Leukocyte count is 900/mm3 with an absolute neutrophil count of 200/mm3, hemoglobin is 8.9 g/dL, and platelet count is 41,000/mm3.",
+   "leadIn": "Which of the following mechanisms best explains this patient's pancytopenia?",
+   "choices": [
+    {
+     "text": "Less xanthine oxidase breakdown of 6-mercaptopurine",
+     "why": "Correct: allopurinol blocks the xanthine oxidase pathway that inactivates 6-mercaptopurine, shunting it toward cytotoxic thioguanine nucleotides."
+    },
+    {
+     "text": "Competition for renal tubular secretion of allopurinol",
+     "why": "Oxypurinol is renally cleared, but the toxicity here comes from accumulation of active thiopurine metabolites, not allopurinol itself."
+    },
+    {
+     "text": "Immune-mediated destruction of peripheral blood cells",
+     "why": "Allopurinol hypersensitivity causes rash, eosinophilia and organ injury, not isolated marrow suppression timed to a thiopurine."
+    },
+    {
+     "text": "Direct inhibition of thiopurine methyltransferase",
+     "why": "Low TPMT activity also causes thiopurine toxicity, but it is usually genetic; allopurinol acts on xanthine oxidase, not TPMT."
+    },
+    {
+     "text": "Inhibition of hepatic CYP3A4 metabolism of azathioprine",
+     "why": "Azathioprine and 6-mercaptopurine are not mainly cleared by CYP3A4, and allopurinol is not a strong CYP3A4 inhibitor."
+    },
+    {
+     "text": "Folate depletion from impaired dihydrofolate reductase",
+     "why": "Dihydrofolate reductase inhibition explains methotrexate toxicity, not the allopurinol–azathioprine interaction."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Azathioprine is converted to 6-mercaptopurine, which is inactivated partly by xanthine oxidase (to 6-thiouric acid) and partly by thiopurine methyltransferase. Allopurinol inhibits xanthine oxidase, so more 6-mercaptopurine is converted to thioguanine nucleotides that suppress the bone marrow. The timing (weeks after allopurinol was added with no change in azathioprine dose) and the pancytopenia with febrile neutropenia fit this interaction. The azathioprine label advises a substantial dose reduction when allopurinol must be used, or choosing a different urate-lowering strategy.",
+   "objective": "Explain that allopurinol blocks xanthine oxidase inactivation of 6-mercaptopurine, so adding it to azathioprine without a dose reduction can cause severe myelosuppression.",
+   "source": "Azathioprine (Imuran) FDA prescribing information; American College of Rheumatology Guideline for the Management of Gout, 2020"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Pediatric septic arthritis of the hip",
+   "stem": "A 6-year-old boy is brought to the emergency department because he has refused to walk since yesterday. His mother says he had a runny nose last week and has felt hot since last night. He holds his right leg flexed, abducted and externally rotated and cries with any passive movement of the right hip. Temperature is 39.2°C (102.6°F), pulse is 132/min, respirations are 24/min, and blood pressure is 102/64 mm Hg. The knee, ankle and spine are normal on examination. Leukocyte count is 17,800/mm3 with 82% neutrophils, erythrocyte sedimentation rate is 64 mm/h, and C-reactive protein is 9.8 mg/dL (reference, <1). Radiographs of the pelvis are normal. Point-of-care sonography shows a moderate right hip joint effusion. Blood cultures have been drawn.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Three-phase technetium bone scan",
+     "why": "Bone scintigraphy is slow, uses radiation and adds nothing when an effusion is already confirmed."
+    },
+    {
+     "text": "MRI of the pelvis with contrast",
+     "why": "MRI helps when osteomyelitis or pyomyositis is suspected after aspiration, but it should not delay joint decompression."
+    },
+    {
+     "text": "Skin traction and strict bed rest",
+     "why": "Traction does not treat infection and delays diagnosis of a surgical emergency."
+    },
+    {
+     "text": "Ibuprofen and reassessment in 24 hours",
+     "why": "Appropriate for transient synovitis in a well-appearing afebrile child, not for a febrile child meeting all four Kocher criteria."
+    },
+    {
+     "text": "Arthrocentesis of the right hip",
+     "why": "Correct: fever, refusal to bear weight, leukocytosis and a high ESR make septic arthritis likely, so the joint must be aspirated urgently before definitive treatment."
+    },
+    {
+     "text": "Oral cephalexin and outpatient follow-up",
+     "why": "Outpatient oral antibiotics without a joint specimen risk cartilage destruction and leave the organism unknown."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This child meets all four Kocher criteria (non–weight bearing, temperature above 38.5°C, ESR above 40 mm/h, leukocyte count above 12,000/mm3) and has a hip effusion, so septic arthritis is highly likely. The next step is urgent aspiration of the hip, typically image-guided by orthopedics, for cell count, Gram stain and culture, followed by empiric intravenous antibiotics and surgical drainage if pus is confirmed. Delay risks avascular necrosis of the femoral head and growth plate damage. Transient synovitis is the main alternative but is usually afebrile with near-normal markers.",
+   "objective": "In a febrile child who will not bear weight and has a hip effusion with high inflammatory markers, aspirate the hip urgently to diagnose septic arthritis rather than treating presumed transient synovitis.",
+   "source": "Kocher MS, Zurakowski D, Kasser JR. Differentiating between septic arthritis and transient synovitis of the hip in children: an evidence-based clinical prediction algorithm, J Bone Joint Surg Am 1999"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Suspected giant cell arteritis",
+   "stem": "A 74-year-old woman comes to the office because of a new right-sided headache for 3 weeks. She has pain in the jaw after chewing for a few minutes, which resolves with rest, and her scalp is sore when she brushes her hair. She has had no visual symptoms. She has hypertension treated with amlodipine. Temperature is 37.6°C (99.7°F), pulse is 84/min, respirations are 16/min, and blood pressure is 142/82 mm Hg. The right temporal artery is tender and thickened with a diminished pulse. Visual acuity, visual fields and funduscopic examination are normal. Erythrocyte sedimentation rate is 88 mm/h and C-reactive protein is 6.2 mg/dL (reference, <1).",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Low-dose prednisone (10 to 20 mg daily)",
+     "why": "Low doses suit isolated polymyalgia rheumatica but are not adequate to protect vision in suspected cranial arteritis."
+    },
+    {
+     "text": "MRI of the brain with gadolinium",
+     "why": "The headache has a clear vascular explanation and a normal neurologic examination; brain imaging delays treatment."
+    },
+    {
+     "text": "Naproxen and repeat ESR in 2 weeks",
+     "why": "NSAIDs do not treat vasculitis, and waiting exposes her to irreversible ischemic optic neuropathy."
+    },
+    {
+     "text": "Immediate high-dose oral prednisone",
+     "why": "Correct: start high-dose glucocorticoids right away to prevent vision loss, then confirm with temporal artery biopsy or vascular imaging."
+    },
+    {
+     "text": "Methotrexate as single-agent therapy",
+     "why": "Methotrexate may be a glucocorticoid-sparing adjunct but is never initial monotherapy for active GCA."
+    },
+    {
+     "text": "Temporal artery biopsy before any therapy",
+     "why": "Biopsy is needed for confirmation, but treatment should not wait for it; findings persist for at least 1 to 2 weeks on glucocorticoids."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "New headache after age 50, jaw claudication, scalp tenderness, an abnormal temporal artery and markedly raised ESR and CRP make giant cell arteritis very likely. The 2021 ACR/Vasculitis Foundation guideline supports prompt high-dose glucocorticoids and confirmation by temporal artery biopsy (or vascular imaging), with biopsy arranged soon after treatment starts rather than before. The main risk of delay is sudden, permanent vision loss from arteritic anterior ischemic optic neuropathy. Tocilizumab can later be added to spare glucocorticoids.",
+   "objective": "Start high-dose glucocorticoids immediately when giant cell arteritis is suspected, and arrange temporal artery biopsy or vascular imaging without delaying treatment.",
+   "source": "2021 American College of Rheumatology/Vasculitis Foundation Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Acute gout with CKD and a CYP3A4 inhibitor",
+   "stem": "A 68-year-old man is hospitalized with community-acquired pneumonia and is treated with intravenous ceftriaxone and oral clarithromycin. On hospital day 3 he is afebrile and his cough is improving, but he develops severe pain and swelling of the left knee. He has had 2 prior podagra attacks. He has chronic kidney disease with an eGFR of 24 mL/min/1.73 m2 and no other chronic illnesses. Temperature is 37.4°C (99.3°F), pulse is 88/min, respirations are 18/min, blood pressure is 134/78 mm Hg, and SpO2 is 95% on room air. The left knee is warm, swollen and tender. Arthrocentesis yields cloudy fluid with a leukocyte count of 18,000/mm3 (85% neutrophils) and needle-shaped, negatively birefringent intracellular crystals; Gram stain shows no organisms and culture is pending.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy for this patient's knee?",
+   "choices": [
+    {
+     "text": "Oral indomethacin",
+     "why": "NSAIDs are a first-line option in patients with normal kidney function but should be avoided with an eGFR this low."
+    },
+    {
+     "text": "Oral allopurinol",
+     "why": "Urate-lowering therapy may be started during a flare, but it does not treat the acute inflammation and must be paired with anti-inflammatory therapy."
+    },
+    {
+     "text": "Oral colchicine",
+     "why": "Colchicine is contraindicated with a strong CYP3A4/P-glycoprotein inhibitor such as clarithromycin in a patient with renal impairment because of fatal toxicity."
+    },
+    {
+     "text": "Oral probenecid",
+     "why": "Probenecid is a uricosuric for long-term urate lowering, is ineffective at this eGFR and does not treat a flare."
+    },
+    {
+     "text": "Intravenous ketorolac",
+     "why": "Ketorolac is an NSAID with the same nephrotoxicity as indomethacin and is not appropriate in advanced CKD."
+    },
+    {
+     "text": "Oral prednisone",
+     "why": "Correct: systemic glucocorticoids are effective for a gout flare and avoid the renal and drug-interaction risks of the alternatives."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The synovial fluid shows monosodium urate crystals with a moderately inflammatory count and a negative Gram stain in an afebrile patient, consistent with an acute gout flare. The 2020 ACR gout guideline lists colchicine, NSAIDs and glucocorticoids as first-line flare treatments, chosen by comorbidity. An eGFR of 24 rules out NSAIDs, and colchicine is contraindicated with clarithromycin (a strong CYP3A4 and P-glycoprotein inhibitor) in renal impairment. Oral prednisone (or an intra-articular glucocorticoid once infection is excluded) is the safest effective choice; the pending culture should still be followed.",
+   "objective": "Treat a gout flare with glucocorticoids when advanced CKD rules out NSAIDs and a strong CYP3A4/P-glycoprotein inhibitor makes colchicine unsafe.",
+   "source": "2020 American College of Rheumatology Guideline for the Management of Gout; colchicine FDA prescribing information"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Emergency medicine",
+   "task": "Diagnosis",
+   "topic": "Back pain red flags: spinal infection",
+   "stem": "A 42-year-old man comes to the emergency department because of worsening low back pain for 6 days. Since this morning he has had difficulty climbing stairs and tingling in both thighs. He injects heroin daily. Temperature is 38.7°C (101.7°F), pulse is 112/min, respirations are 20/min, and blood pressure is 118/70 mm Hg. There are track marks on both forearms. There is exquisite point tenderness over the L2 spinous process. Hip flexion strength is 4/5 bilaterally, patellar reflexes are reduced, and sensation to light touch is decreased over the anterior thighs. Rectal tone is normal. Leukocyte count is 15,600/mm3, erythrocyte sedimentation rate is 96 mm/h and C-reactive protein is 14 mg/dL (reference, <1). Urinalysis is normal.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Metastatic spinal cord compression",
+     "why": "Possible with known cancer, but fever, injection drug use and a short course point to infection."
+    },
+    {
+     "text": "Ankylosing spondylitis",
+     "why": "Axial spondyloarthritis causes chronic inflammatory back pain with morning stiffness, not acute fever and neurologic deficits."
+    },
+    {
+     "text": "Lumbar disc herniation",
+     "why": "Disc herniation causes radicular pain and deficits but not fever, leukocytosis or a markedly elevated ESR."
+    },
+    {
+     "text": "Lumbar spinal stenosis",
+     "why": "Stenosis causes neurogenic claudication in older adults that improves with flexion, not fever and acute weakness."
+    },
+    {
+     "text": "Acute pyelonephritis",
+     "why": "Pyelonephritis causes fever and flank pain but not spinous process tenderness or lower extremity deficits, and the urinalysis is normal."
+    },
+    {
+     "text": "Vertebral compression fracture",
+     "why": "Compression fractures cause focal pain in older adults with osteoporosis or trauma, without fever or inflammatory markers."
+    },
+    {
+     "text": "Spinal epidural abscess",
+     "why": "Correct: back pain, fever, injection drug use, focal spinal tenderness and new neurologic deficits are the classic progression of an epidural abscess."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "The classic triad of spinal epidural abscess is back pain, fever and neurologic deficit, though all three are present in a minority of patients at first presentation. Injection drug use is a major risk factor (hematogenous spread, usually Staphylococcus aureus). Focal spinous tenderness, fever, leukocytosis, very high ESR and CRP, and new L2–L4 weakness and sensory loss mark progression toward cord or cauda equina compression. Management is emergency MRI of the whole spine with gadolinium, blood cultures, empiric vancomycin plus an agent active against gram-negative bacilli, and urgent spine surgery consultation.",
+   "objective": "Diagnose spinal epidural abscess from back pain with fever, focal spinal tenderness and new neurologic deficits in a person who injects drugs.",
+   "source": "Darouiche RO. Spinal epidural abscess, N Engl J Med 2006; American College of Physicians, Diagnosis and treatment of low back pain, 2007 (red flags)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Osteoporosis screening in women 65 and older",
+   "stem": "A 66-year-old woman comes to the office for a health maintenance visit. She feels well and has no history of fractures. She reached menopause at age 51 and never took hormone therapy. She takes no medications, walks 30 minutes most days and drinks 2 glasses of wine per week. She has never had bone density testing. Height is 163 cm (5 ft 4 in), and weight is 64 kg (141 lb). Temperature is 36.7°C (98.1°F), pulse is 72/min, and blood pressure is 124/76 mm Hg. Examination shows no kyphosis or spinal tenderness.",
+   "leadIn": "Which of the following is the most appropriate test for this patient at this time?",
+   "choices": [
+    {
+     "text": "Dual-energy x-ray absorptiometry",
+     "why": "Correct: USPSTF recommends bone density screening for all women 65 and older, and central DXA is the standard test."
+    },
+    {
+     "text": "Lateral thoracolumbar spine radiographs",
+     "why": "Radiographs detect existing vertebral fractures but cannot measure bone density reliably for screening."
+    },
+    {
+     "text": "Urine N-telopeptide measurement",
+     "why": "Resorption markers vary widely and are not validated for screening or diagnosis."
+    },
+    {
+     "text": "Serum bone-specific alkaline phosphatase",
+     "why": "Bone turnover markers can monitor treatment but are not used to screen for osteoporosis."
+    },
+    {
+     "text": "Serum 25-hydroxyvitamin D level",
+     "why": "Routine vitamin D testing is not recommended in asymptomatic adults and does not diagnose osteoporosis."
+    },
+    {
+     "text": "Quantitative CT of the lumbar spine",
+     "why": "QCT can measure density but has higher radiation and is not the standard screening test on which treatment thresholds are based."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The USPSTF (2025) recommends screening for osteoporosis to prevent fractures in all women 65 years and older (grade B), and in postmenopausal women younger than 65 who are at increased risk as judged by a formal risk tool. At 66 she qualifies on age alone, without a preliminary risk calculation. Central DXA of the hip and lumbar spine is the standard test, and its T-scores (with FRAX) guide treatment decisions. Bone turnover markers and vitamin D levels do not diagnose osteoporosis.",
+   "objective": "Screen all women 65 and older for osteoporosis with central DXA, without needing a prior risk assessment tool.",
+   "source": "US Preventive Services Task Force, Screening for Osteoporosis to Prevent Fractures: Recommendation Statement, 2025"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Skin",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Suspected melanoma during pregnancy",
+   "stem": "A 31-year-old woman, gravida 2, para 1, at 22 weeks' gestation comes to the office because her partner noticed that a mole on her upper back has grown over the past 4 months. She has fair skin and had several blistering sunburns as a teenager. Her pregnancy has been uncomplicated. Temperature is 36.9°C (98.4°F), pulse is 88/min, and blood pressure is 112/68 mm Hg. Fundal height is 22 cm. On the left upper back there is a 7-mm pigmented macule with an irregular, notched border and areas of dark brown, black and gray. Dermoscopy shows an atypical network with regression structures. Other nevi are uniform. There is no palpable axillary or cervical lymphadenopathy.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Sentinel lymph node biopsy",
+     "why": "Nodal staging is considered only after histologic confirmation and thickness are known."
+    },
+    {
+     "text": "Superficial shave biopsy",
+     "why": "A superficial shave may transect the lesion's base and make Breslow thickness impossible to measure."
+    },
+    {
+     "text": "Narrow-margin excisional biopsy",
+     "why": "Correct: a full-thickness excision with 1- to 3-mm margins gives accurate Breslow depth and can be done safely under local anesthesia in pregnancy."
+    },
+    {
+     "text": "Wide local excision with 2-cm margins",
+     "why": "Definitive margins are chosen after histology gives tumor thickness, so wide excision before diagnosis is premature."
+    },
+    {
+     "text": "Punch biopsy of the lesion's edge",
+     "why": "Partial sampling is reserved for very large lesions or cosmetically sensitive sites and risks missing the thickest area."
+    },
+    {
+     "text": "Liquid nitrogen cryotherapy",
+     "why": "Destroying a suspicious pigmented lesion leaves no tissue for diagnosis or staging."
+    },
+    {
+     "text": "Reexamination after delivery",
+     "why": "Pregnancy does not justify delaying biopsy of a suspicious lesion; local excision is safe at any trimester."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "An enlarging lesion with border irregularity, color variegation, a diameter over 6 mm and atypical dermoscopic features is suspicious for melanoma. The AAD guideline recommends a narrow excisional biopsy (complete removal with 1- to 3-mm margins) so the pathologist can measure Breslow depth, which determines definitive margins and whether sentinel node biopsy is considered. Biopsy under local anesthesia is safe during pregnancy, and delaying it until after delivery risks a worse stage.",
+   "objective": "Perform a narrow-margin excisional biopsy of a lesion suspicious for melanoma, including during pregnancy, before planning wide excision or nodal staging.",
+   "source": "American Academy of Dermatology, Guidelines of care for the management of primary cutaneous melanoma, J Am Acad Dermatol 2019"
+  }
+ ],
+ "article": {
+  "title": "Septic arthritis: the hot joint you must tap",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Bacterial septic arthritis is a joint emergency. Bacteria and the neutrophils that pour in to fight them release proteases that can destroy articular cartilage within days, and untreated infection can seed the bloodstream. The typical adult has an **acute, single hot, swollen joint** with pain on any passive motion, most often the knee, then the hip, shoulder, wrist and ankle.\n\nFever is common but not universal; older adults, patients on glucocorticoids and people with chronic kidney disease may be afebrile. Blood cultures are positive in only a portion of cases, so negative cultures do not reassure.\n\nRisk factors to look for in the stem:\n- Age over 80, diabetes mellitus, rheumatoid arthritis or other preexisting joint damage\n- A prosthetic joint or recent joint surgery or injection\n- Skin infection or ulcers, injection drug use, and immunosuppression\n- Recent sexual exposure in a young adult (gonococcal arthritis)\n\n*Staphylococcus aureus* is the most common cause in adults. Streptococci are next. Gram-negative bacilli matter in older, immunocompromised and injection drug–using patients, and *Neisseria gonorrhoeae* in sexually active young adults. Disseminated gonococcal infection often presents as migratory polyarthralgia, tenosynovitis of the wrists and hands, and a few painless pustules on the extremities, rather than one hot knee.\n\nIn children, the hip is the classic site. Refusal to bear weight with fever separates septic arthritis from transient synovitis, which usually follows a viral illness in a well-appearing, afebrile child."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Suspect it in every acute monoarthritis.** Gout and pseudogout look the same at the bedside and can coexist with infection.\n2. **Aspirate the joint before antibiotics** whenever this can be done promptly. Send fluid for leukocyte count with differential, Gram stain, culture and crystal analysis. Use imaging guidance for the hip, sacroiliac joint or a prosthetic joint.\n3. Draw **blood cultures** (two sets) and order a CBC, ESR, CRP and basic metabolic panel. Inflammatory markers support the diagnosis and are useful for tracking response, but normal values do not exclude infection.\n4. Interpret the fluid. Purulent fluid with a synovial leukocyte count above about 50,000/mm3 and a neutrophil predominance strongly suggests infection, but lower counts occur, especially early, with partial antibiotic treatment, in immunosuppression and with prosthetic joints. **A positive Gram stain is diagnostic; a negative one does not exclude infection.**\n5. **Crystals do not end the workup.** Finding urate or calcium pyrophosphate crystals does not rule out infection; if the clinical picture fits, treat for both until cultures return.\n6. For suspected gonococcal infection, add nucleic acid amplification testing of urine and of pharyngeal and rectal sites, since synovial cultures are often negative.\n7. Obtain plain radiographs as a baseline and to look for fracture, foreign body or osteomyelitis. Order MRI when osteomyelitis, a deep abscess, or a sacroiliac or spinal focus is suspected."
+   },
+   {
+    "heading": "Management",
+    "markdown": "1. **Start empiric intravenous antibiotics as soon as fluid and blood cultures are obtained.** Choose by Gram stain and risk:\n   - Gram-positive cocci or no organisms seen: vancomycin, to cover MRSA.\n   - Gram-negative bacilli, or a patient who is elderly, immunocompromised or injects drugs: add a third-generation cephalosporin (ceftriaxone, or cefepime if *Pseudomonas* is a concern).\n   - Suspected gonococcal arthritis: ceftriaxone 1 g IV every 24 hours (CDC 2021), with treatment of chlamydia unless excluded, and partner treatment.\n2. **Drain the joint.** Options are repeated needle aspiration, arthroscopic lavage or open arthrotomy. The hip, shoulder and prosthetic joints generally need surgical drainage, so involve orthopedics early.\n3. Narrow therapy once culture and susceptibility results are back. Treatment typically lasts several weeks; the route switch and total duration depend on the organism, the joint and the response.\n4. Give analgesia and splint briefly for comfort, then begin early range-of-motion exercises with physical therapy to limit stiffness.\n5. Reassess daily: fever, pain, effusion and CRP should improve. Failure to improve suggests inadequate drainage, a resistant organism or adjacent osteomyelitis."
+   },
+   {
+    "heading": "Special populations and safety",
+    "markdown": "**Prosthetic joints.** Infection may present with pain alone, a sinus tract or early wound problems. Aspirate before antibiotics when the patient is stable, since organism identification drives the surgical plan (debridement with implant retention versus one- or two-stage exchange). The 2013 IDSA prosthetic joint infection guideline covers this decision.\n\n**Children.** Use the four Kocher criteria (non–weight bearing, fever above 38.5°C, ESR above 40 mm/h, leukocyte count above 12,000/mm3) to estimate risk. A febrile child with a hip effusion needs urgent aspiration, because delay can cause avascular necrosis of the femoral head.\n\n**Patient safety link: diagnostic error.** The common error is stopping too early: a patient with known gout and a hot joint is labeled 'gout flare,' crystals are seen, and Gram stain and culture are never sent. This is search satisficing, stopping once one explanation is found. Two safeguards help: an order set or habit that always sends the full synovial panel, and a deliberate pause to ask 'what else could this be?' before discharge. Another trap is injecting a glucocorticoid into a joint before infection is excluded."
+   }
+  ],
+  "traps": [
+   "Synovial urate or CPPD crystals do not exclude septic arthritis; send Gram stain and culture on every aspirate from a hot joint.",
+   "Aspirate before giving antibiotics when it can be done promptly, but do not delay antibiotics in a septic, unstable patient to wait for a procedure.",
+   "Absence of fever or a synovial leukocyte count below 50,000/mm3 does not exclude infection, especially in older, immunosuppressed or partially treated patients.",
+   "Never inject a glucocorticoid into a joint until infection has been ruled out.",
+   "A sexually active young adult with tenosynovitis, migratory arthralgia and pustules has disseminated gonococcal infection; test mucosal sites with NAAT and treat with ceftriaxone.",
+   "A febrile child who will not bear weight and has a hip effusion needs urgent aspiration, not NSAIDs for presumed transient synovitis.",
+   "Septic arthritis needs drainage as well as antibiotics; the hip and prosthetic joints usually need orthopedic surgery."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Clinical setting",
+    "Likely organism",
+    "Key test",
+    "Initial treatment"
+   ],
+   "rows": [
+    [
+     "Adult, native joint, no special risk",
+     "Staphylococcus aureus, streptococci",
+     "Synovial Gram stain and culture",
+     "IV vancomycin plus drainage"
+    ],
+    [
+     "Older, immunocompromised or injects drugs",
+     "S. aureus or gram-negative bacilli",
+     "Synovial and blood cultures",
+     "Vancomycin plus ceftriaxone or cefepime"
+    ],
+    [
+     "Sexually active young adult, tenosynovitis, pustules",
+     "Neisseria gonorrhoeae",
+     "NAAT of urine, pharynx and rectum",
+     "Ceftriaxone 1 g IV daily"
+    ],
+    [
+     "Prosthetic joint",
+     "Coagulase-negative staphylococci, S. aureus",
+     "Aspiration before antibiotics",
+     "Orthopedic surgery, then culture-directed therapy"
+    ],
+    [
+     "Child with fever and hip pain",
+     "S. aureus, Kingella kingae in young children",
+     "Image-guided hip aspiration",
+     "Urgent drainage and IV antibiotics"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 70-year-old man with known gout has a hot knee and a temperature of 38.5°C. Aspirated fluid shows urate crystals and 60,000 leukocytes/mm3. Gram stain is negative. What next?",
+    "a": "Send culture and start empiric IV vancomycin while awaiting results, because crystals and a negative Gram stain do not exclude coexisting infection."
+   },
+   {
+    "q": "A 22-year-old woman has tenosynovitis of the right wrist, polyarthralgia and three small pustules on her forearm. Synovial culture is negative. Which test is most useful?",
+    "a": "NAAT for N. gonorrhoeae from urine or cervix, pharynx and rectum, because synovial cultures are often negative in disseminated gonococcal infection."
+   },
+   {
+    "q": "On day 4 of IV antibiotics for MSSA knee arthritis drained once by needle, the patient is still febrile with a reaccumulated effusion. What next?",
+    "a": "Repeat drainage, ideally arthroscopic, and look for osteomyelitis, because persistent fever with reaccumulation means inadequate source control."
+   }
+  ],
+  "guidelines": [
+   "Mathews CJ, Weston VC, Jones A, Field M, Coakley G. Bacterial septic arthritis in adults, Lancet 2010",
+   "CDC Sexually Transmitted Infections Treatment Guidelines, 2021 (disseminated gonococcal infection)",
+   "IDSA Clinical Practice Guidelines for the Diagnosis and Management of Prosthetic Joint Infection, 2013",
+   "Kocher MS et al. Differentiating between septic arthritis and transient synovitis of the hip in children, J Bone Joint Surg Am 1999",
+   "National Academies of Sciences, Engineering, and Medicine, Improving Diagnosis in Health Care, 2015"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Knee pain and fever in a 58-year-old man",
+  "patient": {
+   "age": 58,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "14:00",
+  "chiefComplaint": "My left knee is swollen and I can't put weight on it.",
+  "history": "A 58-year-old man has had 2 days of increasing pain and swelling of the left knee, chills last night and inability to bear weight since this morning. Three weeks ago he received an intra-articular glucocorticoid injection in the same knee at an outside clinic for osteoarthritis. No trauma, no other joints involved, no rash, no urethral discharge. Past history: type 2 diabetes mellitus (last HbA1c 9.1% six months ago), obesity, hypertension, osteoarthritis of both knees. No prior gout. Medications: metformin, lisinopril, acetaminophen as needed. Allergies: none known. Social: married, monogamous for 25 years, works as a bus driver, drinks 2 beers on weekends, never smoked, no drug use. Family history: father with coronary artery disease.",
+  "exam": {
+   "General": "Obese man in moderate distress from knee pain, flushed, alert and oriented.",
+   "HEENT": "Dry mucous membranes; no oral lesions.",
+   "Neck": "Supple; no lymphadenopathy.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Tachycardic, regular rhythm; no murmurs.",
+   "Abdomen": "Obese, soft, nontender; normal bowel sounds.",
+   "Extremities": "Left knee warm, erythematous and markedly swollen with a large effusion; held in slight flexion; severe pain with any passive range of motion. No skin breaks. Right knee has crepitus without effusion or warmth. Other joints normal. Calves soft and nontender.",
+   "Neuro": "Alert; strength and sensation normal except limited by pain in the left leg.",
+   "Skin": "No rash, pustules or ulcers; healed injection site over the left knee.",
+   "Genitourinary/Pelvic": "Normal male genitalia; no urethral discharge.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Anxious but cooperative; normal thought process."
+  },
+  "trueDiagnosis": "Septic arthritis of the left knee due to methicillin-susceptible Staphylococcus aureus after an intra-articular glucocorticoid injection, in a patient with poorly controlled diabetes",
+  "states": {
+   "baseline": {
+    "label": "Febrile, painful knee",
+    "status": "He's hot and shivering and says the knee is killing him.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 108,
+     "sbp": 132,
+     "dbp": 78,
+     "rr": 18,
+     "temp": 38.6,
+     "spo2": 97
+    }
+   },
+   "improved": {
+    "label": "Improving",
+    "status": "Fever is down and he says the knee feels much better after the washout.",
+    "terminal": false,
+    "exam": {
+     "Extremities": "Left knee postoperative dressing clean; swelling and warmth reduced; tolerates gentle passive motion."
+    },
+    "vitals": {
+     "hr": 86,
+     "sbp": 128,
+     "dbp": 76,
+     "rr": 16,
+     "temp": 37.4,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Sepsis",
+    "status": "He's rigoring, his pressure is dropping and he seems more confused.",
+    "terminal": false,
+    "exam": {
+     "General": "Ill-appearing, rigoring, mildly confused.",
+     "Extremities": "Left knee tense, hot and red; erythema now extends above the patella."
+    },
+    "vitals": {
+     "hr": 124,
+     "sbp": 96,
+     "dbp": 56,
+     "rr": 24,
+     "temp": 39.4,
+     "spo2": 95
+    }
+   },
+   "critical": {
+    "label": "Septic shock",
+    "status": "His pressure is 76 systolic, he's barely responding and his hands are cold.",
+    "terminal": false,
+    "exam": {
+     "General": "Obtunded, mottled extremities.",
+     "Neuro": "Responds only to painful stimuli."
+    },
+    "vitals": {
+     "hr": 138,
+     "sbp": 76,
+     "dbp": 40,
+     "rr": 30,
+     "temp": 39.8,
+     "spo2": 90
+    }
+   },
+   "death": {
+    "label": "Cardiac arrest",
+    "status": "He's in cardiac arrest; resuscitation was unsuccessful.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38.9,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 240,
+    "unless": [
+     "vancomycin",
+     "cefazolin",
+     "ceftriaxone"
+    ],
+    "toState": "worse",
+    "message": "Without antibiotics the patient is now rigoring, hypotensive and confused."
+   },
+   {
+    "atMin": 600,
+    "unless": [
+     "vancomycin",
+     "cefazolin",
+     "ceftriaxone"
+    ],
+    "toState": "critical",
+    "message": "The patient is in septic shock with mottled skin and minimal response."
+   },
+   {
+    "atMin": 900,
+    "unless": [
+     "vancomycin",
+     "cefazolin",
+     "ceftriaxone",
+     "norepinephrine"
+    ],
+    "toState": "death",
+    "message": "The patient has had a pulseless arrest and could not be resuscitated."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ns_bolus",
+     "vancomycin"
+    ],
+    "delayMin": 120,
+    "toState": "baseline",
+    "message": "After fluids and antibiotics his blood pressure has recovered, though the knee remains very painful."
+   },
+   {
+    "after": [
+     "vancomycin",
+     "consult_ortho"
+    ],
+    "delayMin": 720,
+    "toState": "improved",
+    "message": "Orthopedics performed arthroscopic irrigation and debridement; he is now afebrile with less knee pain."
+   }
+  ],
+  "orders": [
+   {
+    "key": "arthrocentesis",
+    "name": "Arthrocentesis of the left knee with synovial fluid analysis",
+    "aliases": [
+     "knee aspiration",
+     "joint aspiration",
+     "tap knee",
+     "synovial fluid analysis",
+     "joint fluid cell count",
+     "arthrocentesis"
+    ],
+    "category": "procedure",
+    "delayMin": 60,
+    "result": "Aspirated 60 mL of turbid yellow fluid. Leukocyte count 92,000/mm3 with 94% neutrophils; glucose 22 mg/dL (serum 248 mg/dL). Gram stain: many neutrophils and gram-positive cocci in clusters. Polarized microscopy: no crystals.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "synovial_cx",
+    "name": "Synovial fluid culture",
+    "aliases": [
+     "joint fluid culture",
+     "synovial culture",
+     "culture of joint fluid"
+    ],
+    "category": "lab",
+    "delayMin": 2160,
+    "result": "Heavy growth of Staphylococcus aureus, susceptible to oxacillin (methicillin-susceptible), cefazolin and vancomycin.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Two sets: no growth at 48 hours.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Leukocytes 16,800/mm3 (84% neutrophils, 8% bands); hemoglobin 13.6 g/dL; platelets 312,000/mm3.",
+    "stateResults": {
+     "worse": "Leukocytes 21,400/mm3 with 15% bands; hemoglobin 13.1 g/dL; platelets 198,000/mm3.",
+     "critical": "Leukocytes 24,900/mm3 with 22% bands; hemoglobin 12.4 g/dL; platelets 96,000/mm3."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 134 mEq/L, K 4.4 mEq/L, Cl 98 mEq/L, HCO3 23 mEq/L, BUN 24 mg/dL, creatinine 1.1 mg/dL, glucose 248 mg/dL.",
+    "stateResults": {
+     "worse": "Na 133 mEq/L, K 4.8 mEq/L, HCO3 19 mEq/L, BUN 32 mg/dL, creatinine 1.7 mg/dL, glucose 296 mg/dL.",
+     "critical": "Na 132 mEq/L, K 5.3 mEq/L, HCO3 15 mEq/L, BUN 41 mg/dL, creatinine 2.6 mg/dL, glucose 318 mg/dL."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "esr",
+    "name": "Erythrocyte sedimentation rate",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Erythrocyte sedimentation rate 82 mm/h.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "crp",
+    "name": "C-reactive protein",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "C-reactive protein 18.4 mg/dL (reference, <1).",
+    "stateResults": {
+     "improved": "C-reactive protein 9.6 mg/dL (reference, <1), down from 18.4."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 1.7 mmol/L.",
+    "stateResults": {
+     "worse": "Lactate 3.4 mmol/L.",
+     "critical": "Lactate 5.6 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Point-of-care glucose 251 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "a1c",
+    "name": "Hemoglobin A1c",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Hemoglobin A1c 9.6%.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uric_acid",
+    "name": "Uric acid, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum urate 6.1 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "PT 12.8 s, INR 1.1, aPTT 31 s.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "procalcitonin",
+    "name": "Procalcitonin",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 90,
+    "result": "Procalcitonin 0.9 ng/mL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "gc_ct",
+    "name": "Gonorrhea/chlamydia NAAT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Urine NAAT negative for Neisseria gonorrhoeae and Chlamydia trachomatis.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Glucose 2+, no leukocyte esterase, no nitrite, no blood; 0–2 WBC/hpf.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "xr_knee",
+    "name": "Radiograph of the left knee",
+    "aliases": [
+     "knee x-ray",
+     "x-ray knee",
+     "knee radiograph",
+     "plain film knee"
+    ],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Large suprapatellar effusion. Mild medial joint space narrowing with small osteophytes. No fracture, gas, foreign body or periosteal reaction.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mri_knee",
+    "name": "MRI of the left knee",
+    "aliases": [
+     "knee mri",
+     "mri knee"
+    ],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Large joint effusion with synovial thickening and enhancement and periarticular soft-tissue edema. No marrow signal abnormality to suggest osteomyelitis.",
+    "class": "unnecessary",
+    "why": "MRI does not distinguish septic from inflammatory effusion and delays diagnosis; aspiration answers the question."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "There are no neurologic findings to justify head imaging."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer 1.9 µg/mL FEU (reference, <0.5).",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecifically raised in infection and there are no signs of venous thromboembolism."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Lipase 28 U/L (normal).",
+    "class": "unnecessary",
+    "why": "There are no abdominal symptoms or signs."
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 2.1 µU/mL (normal).",
+    "class": "unnecessary",
+    "why": "Thyroid function is irrelevant to an acute monoarthritis."
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Two large-bore peripheral IV lines placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "Continuous cardiac monitoring: sinus tachycardia.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Normal saline bolus infused.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "vancomycin",
+    "name": "Vancomycin, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV vancomycin started (dosed by weight and renal function, with pharmacy-guided level monitoring).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV ceftriaxone started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cefazolin",
+    "name": "Cefazolin IV",
+    "aliases": [
+     "cefazolin",
+     "ancef",
+     "kefzol"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV cefazolin started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "norepinephrine",
+    "name": "Norepinephrine infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Norepinephrine infusion started and titrated to mean arterial pressure of at least 65 mm Hg.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen given; pain modestly improved.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "IV morphine given; pain improved from 9/10 to 5/10.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "IV ketorolac given; pain improved slightly.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "insulin_sc",
+    "name": "Insulin, subcutaneous",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Basal-bolus subcutaneous insulin with correction scale started; metformin held.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Prophylactic-dose enoxaparin given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ia_steroid",
+    "name": "Intra-articular glucocorticoid injection",
+    "aliases": [
+     "steroid injection knee",
+     "intra-articular steroid",
+     "triamcinolone injection",
+     "inject knee with steroid",
+     "kenalog injection"
+    ],
+    "category": "procedure",
+    "delayMin": 30,
+    "result": "Triamcinolone injected into the left knee.",
+    "class": "harmful",
+    "why": "Injecting a glucocorticoid into an infected joint worsens infection and cartilage destruction."
+   },
+   {
+    "key": "prednisone",
+    "name": "Prednisone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Prednisone given.",
+    "class": "harmful",
+    "why": "Systemic glucocorticoids for a presumed crystal flare blunt the host response to bacterial infection and worsen hyperglycemia."
+   },
+   {
+    "key": "colchicine",
+    "name": "Colchicine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Colchicine given; no change in knee pain.",
+    "class": "unnecessary",
+    "why": "No crystals were found, so colchicine treats a diagnosis the patient does not have."
+   },
+   {
+    "key": "consult_ortho",
+    "name": "Orthopedic surgery consult",
+    "aliases": [
+     "orthopedics consult",
+     "ortho consult",
+     "consult orthopedic surgery",
+     "orthopedic surgery"
+    ],
+    "category": "consult",
+    "delayMin": 90,
+    "result": "Orthopedics evaluated the patient and plans arthroscopic irrigation and debridement of the left knee tonight.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 90,
+    "result": "General surgery recommends orthopedic consultation for joint drainage.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_pt",
+    "name": "Physical therapy consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 1440,
+    "result": "Physical therapy begins progressive range-of-motion and weight-bearing exercises after washout.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled on diabetes control, diet and how hyperglycemia raises infection risk.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled on completing the full antibiotic course and on line care if discharged with IV therapy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient told to return for fever, recurrent swelling or wound drainage after discharge.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "A febrile, tachycardic patient needs IV access for fluids and antibiotics."
+   },
+   {
+    "keys": [
+     "arthrocentesis"
+    ],
+    "label": "Aspirate the knee",
+    "deadlineMin": 90,
+    "points": 20,
+    "why": "Synovial fluid cell count, Gram stain and crystal analysis are the key diagnostic test for an acute hot joint."
+   },
+   {
+    "keys": [
+     "synovial_cx"
+    ],
+    "label": "Synovial fluid culture",
+    "deadlineMin": 90,
+    "points": 10,
+    "why": "Culture identifies the organism and its susceptibilities to guide definitive therapy."
+   },
+   {
+    "keys": [
+     "blood_cx"
+    ],
+    "label": "Blood cultures before antibiotics",
+    "deadlineMin": 90,
+    "points": 10,
+    "why": "Bacteremia changes treatment duration and the need for endocarditis evaluation."
+   },
+   {
+    "keys": [
+     "cbc",
+     "crp",
+     "esr"
+    ],
+    "label": "Inflammatory markers and CBC",
+    "deadlineMin": 90,
+    "points": 5,
+    "why": "Baseline values support the diagnosis and track response to treatment."
+   },
+   {
+    "keys": [
+     "vancomycin"
+    ],
+    "label": "Empiric anti-MRSA antibiotic",
+    "deadlineMin": 180,
+    "points": 20,
+    "why": "Gram-positive cocci in clusters require empiric MRSA coverage until susceptibilities return."
+   },
+   {
+    "keys": [
+     "consult_ortho"
+    ],
+    "label": "Orthopedics for joint drainage",
+    "deadlineMin": 360,
+    "points": 15,
+    "why": "Septic arthritis requires drainage of the joint in addition to antibiotics."
+   },
+   {
+    "keys": [
+     "morphine",
+     "acetaminophen"
+    ],
+    "label": "Analgesia",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Severe joint pain should be treated promptly."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "ia_steroid"
+    ],
+    "penalty": 20,
+    "why": "Injecting a glucocorticoid into a septic joint accelerates infection and cartilage destruction."
+   },
+   {
+    "keys": [
+     "prednisone"
+    ],
+    "penalty": 10,
+    "why": "Treating a presumed crystal flare with systemic glucocorticoids before infection is excluded can worsen sepsis and hyperglycemia."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_diet",
+     "a1c"
+    ],
+    "label": "Diabetes control",
+    "points": 5,
+    "why": "Poor glycemic control is a modifiable risk factor for joint and wound infections."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Antibiotic adherence",
+    "points": 5,
+    "why": "Completing several weeks of culture-directed therapy prevents relapse."
+   },
+   {
+    "keys": [
+     "consult_pt"
+    ],
+    "label": "Early mobilization",
+    "points": 5,
+    "why": "Early range-of-motion therapy limits stiffness and loss of function after septic arthritis."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 480,
+   "points": 10,
+   "why": "He needs inpatient IV antibiotics and surgical drainage; ICU only if he progresses to septic shock."
+  },
+  "idealManagement": [
+   "0–15 min: IV access, monitor, point-of-care glucose, analgesia.",
+   "Within 60 min: aspirate the left knee and send cell count with differential, Gram stain, crystal analysis and culture.",
+   "Within 60 min: two sets of blood cultures, CBC, BMP, ESR, CRP, lactate and a plain radiograph of the knee.",
+   "Immediately after cultures: start IV vancomycin (adding ceftriaxone is reasonable in a diabetic patient until the Gram stain is reviewed); give an IV fluid bolus for tachycardia.",
+   "Within 2 hours: recognize gram-positive cocci and no crystals; consult orthopedics for arthroscopic irrigation and debridement.",
+   "Avoid intra-articular or systemic glucocorticoids until infection is excluded.",
+   "Admit to the ward; start basal-bolus insulin and hold metformin; DVT prophylaxis.",
+   "Day 2: when cultures show MSSA, narrow vancomycin to cefazolin; trend CRP and fever.",
+   "Begin physical therapy for range of motion; counsel on glucose control, antibiotic adherence and return precautions."
+  ],
+  "maxSimMin": 2880
+ }
+}

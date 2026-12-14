@@ -311,5 +311,22 @@
    "Recognize that 3D head CT and MRI can reconstruct a recognizable face, and use defacing in addition to header de-identification before sharing.",
    "Describe federated learning as training a shared model by exchanging model updates rather than images, and recognize that updates still need privacy safeguards."
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "themeId": "display",
+  "themeName": "Image display, storage and networks",
+  "anchor": "storage sizing and image volumes by modality",
+  "level": "ms4",
+  "objectives": [
+   "Estimate the uncompressed size of an image series as rows × columns × bytes per pixel × number of images.",
+   "Convert bytes to bits before dividing a study's size by a network bandwidth to estimate transfer time.",
+   "Estimate each modality's storage contribution as exam volume × size per exam, recognizing that cross-sectional imaging dominates despite fewer exams.",
+   "Read periodic display QA measurements against a policy threshold to identify when a diagnostic monitor falls out of tolerance.",
+   "Explain that the DICOM GSDF perceptually linearizes a display so grayscale differences are equally visible and consistent across monitors.",
+   "Recognize that ambient light reflected from a display raises its effective black level and reduces visible contrast in dark image regions.",
+   "Distinguish RAID (disk-failure tolerance) from disaster recovery, which needs a tested, geographically separate copy of the images.",
+   "Define lossless compression as exact reconstruction of pixel values, in contrast to lossy compression, which trades fidelity for higher compression ratios."
+  ]
  }
 ]
