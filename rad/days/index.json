@@ -328,5 +328,22 @@
    "Distinguish RAID (disk-failure tolerance) from disaster recovery, which needs a tested, geographically separate copy of the images.",
    "Define lossless compression as exact reconstruction of pixel values, in contrast to lossy compression, which trades fidelity for higher compression ratios."
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "themeId": "design",
+  "themeName": "Study design and data pitfalls: leakage, bias and reporting standards",
+  "anchor": "external validation and generalizability",
+  "level": "ms4",
+  "objectives": [
+   "Calculate PPV from an external-site confusion matrix and distinguish it from sensitivity, specificity, accuracy and NPV.",
+   "Estimate the number of AI flags per day as true positives plus false positives using local exam volume, prevalence, sensitivity and specificity.",
+   "Interpret subgroup results to recognize hidden stratification and shortcut learning that an overall sensitivity can mask.",
+   "Read a calibration plot to recognize systematic overestimation of risk after a model is moved to a lower-prevalence site.",
+   "Plan a silent local evaluation on consecutive cases before deploying an imaging AI tool, rather than relying on vendor or regulatory performance figures.",
+   "Recognize spectrum bias when a model is tested on clear-cut cases and healthy controls rather than the full range of patients it will meet in practice.",
+   "Recognize partial verification bias when only test-positive patients receive the reference standard, and explain why it inflates sensitivity.",
+   "Prevent data leakage by splitting imaging datasets at the patient level so that no patient's images appear in both training and test sets."
+  ]
  }
 ]

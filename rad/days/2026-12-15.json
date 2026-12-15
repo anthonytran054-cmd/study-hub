@@ -1,0 +1,620 @@
+{
+ "kind": "day",
+ "date": "2026-12-15",
+ "theme": {
+  "id": "design",
+  "name": "Study design and data pitfalls: leakage, bias and reporting standards",
+  "short": "Study design"
+ },
+ "anchor": "external validation and generalizability",
+ "source": "daily",
+ "createdAt": 1797315321032,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "PPV on an external test set",
+   "stem": "A pneumothorax-detection model was developed at Hospital A. Before buying it, Hospital B runs it on 1,000 consecutive chest radiographs from its own emergency department, with each radiograph's reference label set by two attending radiologists (the \"ground truth\" the model is judged against). The results at the vendor's recommended threshold are shown in the figure.",
+   "figure": {
+    "type": "confusion",
+    "tp": 40,
+    "fp": 60,
+    "fn": 10,
+    "tn": 890,
+    "caption": "External test at Hospital B: 1,000 consecutive ED chest radiographs"
+   },
+   "leadIn": "When the model flags a radiograph at Hospital B as showing a pneumothorax, what is the probability that a pneumothorax is actually present?",
+   "choices": [
+    {
+     "text": "93%",
+     "why": "This is accuracy, (40 + 890) / 1,000, which is dominated by the many easy true negatives."
+    },
+    {
+     "text": "80%",
+     "why": "This is sensitivity, TP / (TP + FN) = 40/50; it answers how many pneumothoraces are caught, not how often a flag is right."
+    },
+    {
+     "text": "99%",
+     "why": "This is negative predictive value, TN / (TN + FN) = 890/900, the probability that an unflagged radiograph is truly negative."
+    },
+    {
+     "text": "94%",
+     "why": "This is specificity, TN / (TN + FP) = 890/950, which describes radiographs without pneumothorax."
+    },
+    {
+     "text": "40%",
+     "why": "PPV = TP / (TP + FP) = 40 / (40 + 60) = 40%."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The question asks for positive predictive value (PPV): of all flagged radiographs, the fraction that truly show a pneumothorax. From the figure, TP = 40 and FP = 60, so PPV = 40 / (40 + 60) = 0.40, or 40%. Sensitivity (40/50 = 80%) and specificity (890/950 ≈ 94%) look reassuring, but only 50 of 1,000 radiographs (5%) had a pneumothorax, so false positives outnumber true positives. This is why an external, consecutive-case test at the deploying site matters: it shows what clinicians will actually experience.",
+   "objective": "Calculate PPV from an external-site confusion matrix and distinguish it from sensitivity, specificity, accuracy and NPV.",
+   "source": "STARD 2015 (Standards for Reporting Diagnostic Accuracy Studies); standard 2 × 2 table definitions",
+   "domain": "Study design"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Expected daily alert volume",
+   "stem": "An emergency department performs about 500 noncontrast head CT scans per day, and about 4% of them show intracranial hemorrhage. The radiology department plans to deploy a triage tool that flags suspected hemorrhage and moves flagged scans to the top of the radiologists' worklist (the queue of studies waiting to be read). A local validation study at the site's chosen threshold measured a sensitivity of 90% and a specificity of 90%. The vendor's marketing material describes testing on an enriched dataset in which half of the scans had hemorrhage.",
+   "figure": null,
+   "leadIn": "About how many head CT scans per day should the department expect the tool to flag?",
+   "choices": [
+    {
+     "text": "18",
+     "why": "This counts only true positives (90% of the 20 hemorrhages) and ignores false positives."
+    },
+    {
+     "text": "66",
+     "why": "18 true positives plus 48 false positives gives 66 flagged scans per day."
+    },
+    {
+     "text": "48",
+     "why": "This counts only false positives (10% of the 480 scans without hemorrhage)."
+    },
+    {
+     "text": "70",
+     "why": "This adds all 20 hemorrhages to 10% of all 500 scans, double-counting and ignoring sensitivity."
+    },
+    {
+     "text": "50",
+     "why": "This assumes 10% of all 500 scans are flagged, mixing up specificity with the overall flag rate."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Hemorrhages per day = 4% × 500 = 20; scans without hemorrhage = 480. True positives = 90% × 20 = 18. False positives = (1 − 0.90) × 480 = 48. Total flagged = 18 + 48 = 66 per day. Only 18 of 66 (about 27%) of flags will be real, far lower than the PPV seen on the vendor's enriched 50%-prevalence dataset. Estimating alert volume with the local prevalence helps the department plan staffing and anticipate alert fatigue.",
+   "objective": "Estimate the number of AI flags per day as true positives plus false positives using local exam volume, prevalence, sensitivity and specificity.",
+   "source": "Standard 2 × 2 table arithmetic; STARD 2015",
+   "domain": "Study design"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Hidden stratification and shortcut learning",
+   "stem": "A research group tests a pneumothorax-detection model on 200 chest radiographs that contain a pneumothorax. Many of these patients had already been treated, so a chest tube (a drain placed through the chest wall, clearly visible on the radiograph) is present. The group reports sensitivity by subgroup, as shown in the table.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Subgroup",
+     "Pneumothoraces",
+     "Detected by model",
+     "Sensitivity"
+    ],
+    "rows": [
+     [
+      "Chest tube present",
+      "150",
+      "147",
+      "98%"
+     ],
+     [
+      "No chest tube",
+      "50",
+      "31",
+      "62%"
+     ],
+     [
+      "All pneumothoraces",
+      "200",
+      "178",
+      "89%"
+     ]
+    ],
+    "caption": "Sensitivity of a pneumothorax model by presence of a chest tube"
+   },
+   "leadIn": "Which conclusion is best supported by these results?",
+   "choices": [
+    {
+     "text": "Overall sensitivity hides poor detection of untreated pneumothoraces",
+     "why": "Sensitivity is 98% with a chest tube but 62% without one, so the 89% average masks failure in the cases that most need detection."
+    },
+    {
+     "text": "The test set is too small to estimate subgroup sensitivity",
+     "why": "Fifty cases give an imprecise estimate, but a drop from 98% to 62% is large enough to matter."
+    },
+    {
+     "text": "The model's specificity is too low for clinical deployment",
+     "why": "No radiographs without pneumothorax were tested, so specificity cannot be judged from these data."
+    },
+    {
+     "text": "The model is ready for triage because overall sensitivity is 89%",
+     "why": "An acceptable average can hide a clinically important subgroup in which the model fails."
+    },
+    {
+     "text": "Chest tubes in the images cause the model's false-positive detections",
+     "why": "The table includes only radiographs with pneumothorax, so it says nothing about false positives."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "From the table: 147/150 = 98% sensitivity with a chest tube and 31/50 = 62% without one; together 178/200 = 89%. A model that detects pneumothorax mostly when a chest tube is visible may have learned the tube as a shortcut, a visible clue that correlates with the label rather than the disease itself. Untreated pneumothoraces, the ones a triage tool exists to find, are the subgroup where it fails. This is hidden stratification: an important subgroup is invisible in the overall metric and appears only when results are broken down by clinically meaningful subgroups.",
+   "objective": "Interpret subgroup results to recognize hidden stratification and shortcut learning that an overall sensitivity can mask.",
+   "source": "Oakden-Rayner L, et al. Hidden stratification causes clinically meaningful failures in machine learning for medical imaging. ACM Conference on Health, Inference, and Learning, 2020",
+   "domain": "Study design"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Calibration at an external site",
+   "stem": "A model reads chest CT scans and outputs a probability (0 to 1) that a lung nodule is malignant. It was developed at a referral cancer center. At a community hospital with a lower proportion of malignant nodules, the team groups nodules by predicted probability and compares each group's average prediction with the fraction that proved malignant on pathology or follow-up. The resulting calibration plot is shown.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Predicted probability of malignancy",
+    "yLabel": "Observed fraction malignant",
+    "series": [
+     {
+      "label": "Perfect calibration",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.2
+       ],
+       [
+        0.4,
+        0.4
+       ],
+       [
+        0.6,
+        0.6
+       ],
+       [
+        0.8,
+        0.8
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "label": "Community hospital",
+      "points": [
+       [
+        0.1,
+        0.05
+       ],
+       [
+        0.3,
+        0.12
+       ],
+       [
+        0.5,
+        0.25
+       ],
+       [
+        0.7,
+        0.4
+       ],
+       [
+        0.9,
+        0.6
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.5,
+      "y": 0.25,
+      "label": "Predicted 0.5, observed 0.25"
+     }
+    ],
+    "caption": "Calibration of a nodule malignancy model at an external community hospital"
+   },
+   "leadIn": "Which statement best describes the model's behavior at the community hospital?",
+   "choices": [
+    {
+     "text": "It underestimates malignancy risk across the range of scores",
+     "why": "Underestimation would place the curve above the diagonal."
+    },
+    {
+     "text": "It is well calibrated but has weak discrimination",
+     "why": "A well-calibrated model would follow the diagonal; a calibration plot alone does not measure discrimination."
+    },
+    {
+     "text": "It overestimates malignancy risk across the range of scores",
+     "why": "The curve lies below the diagonal everywhere: nodules given 0.5 are malignant only 25% of the time."
+    },
+    {
+     "text": "Its sensitivity at a threshold of 0.5 is about 25%",
+     "why": "The 25% is the observed malignancy rate among nodules scored near 0.5, not the fraction of cancers above the threshold."
+    },
+    {
+     "text": "It ranks malignant nodules below benign nodules",
+     "why": "The observed fraction still rises with the score, so ranking (discrimination) is preserved."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Calibration asks whether predicted probabilities match observed frequencies. Points on the diagonal mean a prediction of 0.5 corresponds to 50% malignancy. Here every point lies below the diagonal; at the marked point, nodules predicted at 0.5 were malignant only 25% of the time. The model therefore overestimates risk at this site, which is expected when a model built at a high-prevalence referral center is used where malignancy is less common. Because the observed fraction still rises with the score, the model may still rank nodules well; recalibrating on local data can fix the probabilities before they are used for management decisions.",
+   "objective": "Read a calibration plot to recognize systematic overestimation of risk after a model is moved to a lower-prevalence site.",
+   "source": "Van Calster B, et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine, 2019; TRIPOD+AI statement, BMJ, 2024",
+   "domain": "Study design"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Local validation before go-live",
+   "stem": "A hospital radiology department has purchased an FDA-cleared tool that flags suspected intracranial hemorrhage on head CT. The vendor's documentation reports high accuracy on data from other institutions. The department's scanners come from a different manufacturer than most of the vendor's test data, and its patients include many older adults on anticoagulants. The informatics team, which manages the PACS (picture archiving and communication system, where images are stored and viewed), asks how to prepare for go-live.",
+   "figure": null,
+   "leadIn": "Which step is the best way to estimate how the tool will perform in this department?",
+   "choices": [
+    {
+     "text": "Rely on the performance reported in the FDA clearance summary",
+     "why": "Clearance data come from other sites and may not reflect local scanners, protocols or patient mix."
+    },
+    {
+     "text": "Run it silently on consecutive local scans versus final reports",
+     "why": "A silent (shadow) trial on consecutive local cases measures performance on this department's scanners, protocols and patients without affecting care."
+    },
+    {
+     "text": "Retrain the vendor model on local data before any local evaluation",
+     "why": "Retraining is usually not possible for a cleared product and would itself need validation."
+    },
+    {
+     "text": "Test it on a curated set of obvious bleeds and clearly normal scans",
+     "why": "A curated set of easy cases introduces spectrum bias and overestimates performance."
+    },
+    {
+     "text": "Turn it on for all users and track radiologist complaints",
+     "why": "Complaints are an unsystematic, biased signal and expose patients to an unvalidated tool."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "FDA clearance shows the device met regulatory requirements on the submitted data; it does not guarantee the same performance at every site. Differences in scanner manufacturer, reconstruction settings and patient population (dataset shift) can change accuracy. Running the tool in silent mode, where it processes consecutive local scans but its output is not shown to clinicians, and comparing results with radiologists' reports gives a local estimate of sensitivity, specificity and alert volume before patients are affected. Consecutive cases avoid the spectrum bias of a hand-picked test set. How such a trial is set up (for example routing images from PACS to the AI server) varies by vendor and site.",
+   "objective": "Plan a silent local evaluation on consecutive cases before deploying an imaging AI tool, rather than relying on vendor or regulatory performance figures.",
+   "source": "ACR Data Science Institute resources on AI evaluation and monitoring; CLAIM (Checklist for Artificial Intelligence in Medical Imaging), Radiology: Artificial Intelligence, 2020 with 2024 update",
+   "domain": "Study design"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Spectrum bias",
+   "stem": "A start-up evaluates its pulmonary embolism detection model on CT pulmonary angiograms (contrast CT scans timed to show the pulmonary arteries). The 200 positive scans were taken from a teaching file of large, central emboli, and the 200 negative scans came from young adults whose scans were read as entirely normal. The company reports very high sensitivity and specificity. After deployment in a busy emergency department, radiologists notice the model misses many small peripheral emboli and flags many scans with motion artifact or poor contrast timing.",
+   "figure": null,
+   "leadIn": "Which source of bias best explains the gap between the reported and observed performance?",
+   "choices": [
+    {
+     "text": "Publication bias",
+     "why": "Publication bias concerns which studies get published, not how this single test set was built."
+    },
+    {
+     "text": "Train-test leakage",
+     "why": "Leakage means test data overlapped with training data, which is not described here."
+    },
+    {
+     "text": "Verification bias",
+     "why": "Verification bias arises when only some patients receive the reference test, which is not described here."
+    },
+    {
+     "text": "Spectrum bias",
+     "why": "Testing only clear-cut positives and very healthy negatives omits the hard cases seen in practice and inflates both sensitivity and specificity."
+    },
+    {
+     "text": "Automation bias",
+     "why": "Automation bias is a human tendency to over-trust a tool's output; it does not affect the reported test metrics."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The test set contained only the easiest positives (large central emboli from a teaching file) and the easiest negatives (normal scans in young adults). Real emergency department scans include small subsegmental emboli, artifacts and coexisting lung disease. When a test set does not reflect the full spectrum of disease severity and confounding conditions in the intended population, sensitivity and specificity are overestimated. Diagnostic accuracy studies should enroll consecutive or representative patients from the intended-use setting.",
+   "objective": "Recognize spectrum bias when a model is tested on clear-cut cases and healthy controls rather than the full range of patients it will meet in practice.",
+   "source": "Ransohoff DF, Feinstein AR. Problems of spectrum and bias in evaluating the efficacy of diagnostic tests. N Engl J Med, 1978; STARD 2015",
+   "domain": "Study design"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Partial verification bias",
+   "stem": "A research team evaluates an AI tool for screening mammography (low-dose breast radiographs in women without symptoms). Women whose mammograms were flagged by the AI or recalled by the radiologist went on to diagnostic imaging and, when indicated, biopsy, which served as the reference standard. Women with negative screens received no further follow-up, and the team counted all of them as cancer-free when calculating the tool's accuracy.",
+   "figure": null,
+   "leadIn": "How does this design most likely affect the reported sensitivity of the tool?",
+   "choices": [
+    {
+     "text": "Sensitivity is unbiased; only prevalence is affected",
+     "why": "Prevalence is understated, but this change also feeds directly into the sensitivity calculation."
+    },
+    {
+     "text": "Sensitivity cannot be calculated from this design",
+     "why": "It can be calculated, but the estimate is biased."
+    },
+    {
+     "text": "Sensitivity is unbiased; specificity alone is affected",
+     "why": "Misclassifying missed cancers as negatives changes the false-negative count, which directly affects sensitivity."
+    },
+    {
+     "text": "Sensitivity is overestimated",
+     "why": "Cancers missed by both the AI and the radiologist are counted as true negatives instead of false negatives, inflating sensitivity."
+    },
+    {
+     "text": "Sensitivity is underestimated",
+     "why": "Missing cancers among unverified negatives removes false negatives from the count, which raises rather than lowers sensitivity."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This is partial verification bias: only patients with positive results received the reference standard. Cancers missed by the screen were never discovered, so they were counted as true negatives rather than false negatives. Since sensitivity = TP / (TP + FN), removing false negatives from the denominator inflates sensitivity. In screening mammography, the usual remedy is to follow screen-negative women, for example through a cancer registry, for an interval (often 1 year) so interval cancers are counted.",
+   "objective": "Recognize partial verification bias when only test-positive patients receive the reference standard, and explain why it inflates sensitivity.",
+   "source": "STARD 2015 (Standards for Reporting Diagnostic Accuracy Studies); ACR BI-RADS Atlas, 5th edition (follow-up and audit)",
+   "domain": "Study design"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Patient-level data splitting",
+   "stem": "A team builds a model to detect wrist fractures using 20,000 radiographs from 5,000 patients; most patients have several views and follow-up radiographs. They shuffle all 20,000 images and randomly assign 70% to training, 15% to validation (used to tune the model) and 15% to testing (used once for the final report). The internal test result is excellent, but performance falls sharply when the model is tried at another hospital.",
+   "figure": null,
+   "leadIn": "Which change to the study design best addresses the main flaw in the internal evaluation?",
+   "choices": [
+    {
+     "text": "Increase the proportion of images assigned to the test set",
+     "why": "A larger test set gives tighter confidence intervals but still lets images from the same patient fall in both sets."
+    },
+    {
+     "text": "Train the model for more epochs until validation loss stops falling",
+     "why": "Longer training does not fix test data that overlaps with training patients."
+    },
+    {
+     "text": "Augment training images with random rotations and flips",
+     "why": "Augmentation can improve robustness but does not remove leakage between sets."
+    },
+    {
+     "text": "Split by patient so no patient appears in more than one set",
+     "why": "Assigning all of a patient's images to one set prevents the model from being tested on patients it has already seen."
+    },
+    {
+     "text": "Oversample fracture cases so the two classes are balanced",
+     "why": "Class balancing addresses class imbalance, not overlap of patients between sets."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Because the split was done at the image level, views of the same wrist (and follow-up radiographs of the same fracture) ended up in both training and test sets. The model can recognize patient-specific features such as anatomy, hardware or positioning rather than the fracture, so the test set no longer measures performance on new patients. This data leakage inflates internal results. Splitting by patient (and ideally by time or site as well) gives an honest internal estimate, and external validation at another hospital is still needed to judge generalizability.",
+   "objective": "Prevent data leakage by splitting imaging datasets at the patient level so that no patient's images appear in both training and test sets.",
+   "source": "CLAIM (Checklist for Artificial Intelligence in Medical Imaging), Radiology: Artificial Intelligence, 2020 with 2024 update",
+   "domain": "Study design"
+  }
+ ],
+ "article": {
+  "title": "External validation: will this AI model work at our hospital?",
+  "dek": "A model that shines where it was built can stumble at the next hospital, and external validation is how a radiology department finds out before patients are affected.",
+  "sections": [
+   {
+    "heading": "Why it matters on your rotation",
+    "markdown": "Imagine you are on a radiology rotation and a chest radiograph comes up in the worklist (the queue of studies waiting to be read) with an AI flag saying \"possible pneumothorax.\" The attending glances at it, sees a skin fold, and moves on. Later that day a second flag is wrong too. By the end of the week the residents have stopped trusting the tool.\n\nThe vendor's paper reported excellent accuracy. So what went wrong? Very often the answer is that the model was tested only on data that looked like its training data. **External validation** means testing a finished model on data from a different setting: another hospital, other scanners, a different patient population or a later time period. It is the closest thing to a dress rehearsal for deployment.\n\nRadiology is especially sensitive to this problem because images carry a \"fingerprint\" of where they were made: the scanner manufacturer, the acquisition protocol (the settings used to take the image), the patient positioning and even text labels burned into the corner of the picture.",
+    "figure": null
+   },
+   {
+    "heading": "Internal, external and temporal testing",
+    "markdown": "Model development usually follows the pipeline in Figure 1.\n\n- **Training set:** the images the model learns from.\n- **Validation (tuning) set:** images used to choose settings and decide when to stop training.\n- **Internal test set:** held-out images from the *same* source, used once at the end.\n- **External test set:** images from a *different* source that played no part in development.\n\nAn internal test can still be misleading. If images were split one by one rather than by patient, the same person's radiographs can land in both training and test sets, a form of **data leakage** that inflates results. Even a clean, patient-level internal split only tells you how the model performs on more patients like the ones it trained on.\n\nExternal validation comes in flavors. **Geographic** validation uses another institution. **Temporal** validation uses later data from the same institution, which catches changes such as a new scanner or a new CT protocol. The strongest pre-deployment check is a **silent (shadow) trial**: the model runs on consecutive local studies in real time, but its output is hidden from clinicians and compared afterward with the final reports.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Training",
+       "sub": "model learns"
+      },
+      {
+       "label": "Validation",
+       "sub": "tune settings"
+      },
+      {
+       "label": "Internal test",
+       "sub": "same source, held out"
+      },
+      {
+       "label": "External test",
+       "sub": "new site or time"
+      },
+      {
+       "label": "Silent trial",
+       "sub": "local, consecutive"
+      },
+      {
+       "label": "Deploy and monitor",
+       "sub": "track drift"
+      }
+     ],
+     "caption": "Figure 1. From development to deployment: each step tests the model on data further from what it learned"
+    }
+   },
+   {
+    "heading": "What changes between hospitals",
+    "markdown": "When a model moves to a new site, several things can shift at once (together called **dataset shift**):\n\n- **Equipment and protocol:** different CT reconstruction kernels (the math that turns raw scanner data into an image, which changes how sharp or noisy it looks), MR field strengths, radiograph exposure settings and post-processing.\n- **Population:** older patients, more devices and lines, different disease severity, different body habitus.\n- **Prevalence:** a referral center sees more disease than a community emergency department or a screening program.\n- **Labels:** what counts as \"positive\" depends on who read the study and how; one site's ground truth may be a single resident's report, another's a consensus of experts.\n- **Shortcuts:** a model may learn clues that travel with the label at one hospital, such as a portable-radiograph marker or a chest tube, rather than the disease itself. When the clue disappears at a new site, performance falls.\n\nSome of these shifts reduce **discrimination** (how well the model separates diseased from healthy). Others mainly damage **calibration** (whether a predicted 30% risk really means 30%).",
+    "figure": null
+   },
+   {
+    "heading": "A worked example",
+    "markdown": "A pneumothorax model was tested internally at Site A on 1,000 radiographs with a prevalence of 20%. At its operating threshold, sensitivity was 92% and specificity 90%:\n\n- 200 pneumothoraces: 184 true positives, 16 false negatives.\n- 800 without: 720 true negatives, 80 false positives.\n- PPV = 184 / (184 + 80) = **70%**.\n\nSite B, a community emergency department, ran the same model on 1,000 consecutive radiographs with a prevalence of 5%. Sensitivity fell to 80% and specificity to 86%, partly because of a different radiography system:\n\n- 50 pneumothoraces: 40 true positives, 10 false negatives.\n- 950 without: 817 true negatives, 133 false positives.\n- PPV = 40 / (40 + 133) = **23%**.\n\nFigure 2 compares the two sites. Two separate effects combine here. The modest drop in sensitivity and specificity reflects true dataset shift. The large drop in PPV comes mostly from the lower prevalence: even a perfectly unchanged model would have a much lower PPV at Site B, because healthy patients vastly outnumber sick ones. A clinician at Site B would see roughly three false alarms for every true one, which is exactly the experience that erodes trust.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Sensitivity",
+      "Specificity",
+      "PPV"
+     ],
+     "series": [
+      {
+       "label": "Site A (internal, 20% prevalence)",
+       "values": [
+        92,
+        90,
+        70
+       ]
+      },
+      {
+       "label": "Site B (external, 5% prevalence)",
+       "values": [
+        80,
+        86,
+        23
+       ]
+      }
+     ],
+     "yLabel": "Percent",
+     "caption": "Figure 2. The same pneumothorax model at its development site and at an external community hospital"
+    }
+   },
+   {
+    "heading": "Calibration, monitoring and reporting",
+    "markdown": "Many models output a probability rather than a yes/no flag. At a new site, those probabilities can be systematically too high or too low. A **calibration plot** (Figure 3) groups cases by predicted probability and plots the fraction that truly had disease. Points below the diagonal mean the model overestimates risk, which is common when a model from a high-prevalence referral center is used in a lower-prevalence setting. Recalibration on local data can correct the probabilities without retraining the whole model.\n\nValidation is not one-and-done. Scanners are replaced, protocols are updated and referral patterns change, so performance can **drift** over time. Departments increasingly track flag rates and agreement with final reports after go-live; how this is done varies by vendor and site.\n\nWhen you read an AI paper, look for:\n\n1. Was there a truly external test set, and how different was it?\n2. Were cases consecutive or hand-picked?\n3. Were data split by patient?\n4. Are results reported by subgroup (scanner, age, sex, disease severity)?\n5. Is calibration reported, not just AUC?\n\nReporting checklists such as **CLAIM** (for AI in medical imaging), **STARD** (for diagnostic accuracy studies) and **TRIPOD+AI** (for prediction models) list these items so readers can judge generalizability.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Predicted probability",
+     "yLabel": "Observed fraction with disease",
+     "series": [
+      {
+       "label": "Perfect calibration",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         0.25,
+         0.25
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.75,
+         0.75
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      },
+      {
+       "label": "External site",
+       "points": [
+        [
+         0.1,
+         0.04
+        ],
+        [
+         0.3,
+         0.13
+        ],
+        [
+         0.5,
+         0.26
+        ],
+        [
+         0.7,
+         0.42
+        ],
+        [
+         0.9,
+         0.62
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 0.5,
+       "y": 0.26,
+       "label": "Predicted 50%, observed 26%"
+      }
+     ],
+     "caption": "Figure 3. Calibration at an external site: the model overestimates risk across the range"
+    }
+   }
+  ],
+  "keyPoints": [
+   "External validation tests a finished model on data from a different hospital, scanner fleet, population or time period that played no part in its development.",
+   "Internal test results can be inflated by data leakage, especially when images are split one by one instead of by patient.",
+   "Dataset shift between sites includes differences in equipment, protocols, patient mix, prevalence and how ground-truth labels were defined.",
+   "PPV falls sharply when prevalence falls, even if sensitivity and specificity are unchanged, so alert burden must be estimated with local prevalence.",
+   "Calibration can fail at a new site even when ranking is preserved; check a calibration plot, not just AUC.",
+   "A silent trial on consecutive local studies is the most practical pre-deployment check, followed by ongoing monitoring for drift.",
+   "Checklists such as CLAIM, STARD and TRIPOD+AI help readers judge whether reported results are likely to generalize."
+  ],
+  "glossary": [
+   {
+    "term": "External validation",
+    "definition": "Testing a finished model on data from a setting that was not used in any part of its development."
+   },
+   {
+    "term": "Dataset shift",
+    "definition": "A difference between the data a model was built on and the data it meets in use, such as new scanners, patients or disease prevalence."
+   },
+   {
+    "term": "Data leakage",
+    "definition": "Information from the test set reaching the model during training, for example the same patient's images appearing in both sets, which inflates performance."
+   },
+   {
+    "term": "Calibration",
+    "definition": "Agreement between a model's predicted probabilities and the observed frequency of disease."
+   },
+   {
+    "term": "Silent (shadow) trial",
+    "definition": "Running a model on live clinical studies with its output hidden from clinicians, to measure local performance without affecting care."
+   },
+   {
+    "term": "Shortcut learning",
+    "definition": "A model relying on a clue that travels with the label at one site, such as a chest tube or image marker, rather than the disease itself."
+   },
+   {
+    "term": "Reconstruction kernel",
+    "definition": "The mathematical filter a CT scanner uses to build an image from raw data, which trades sharpness against noise."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A fracture model has 0.97 AUC on an internal test set built by randomly splitting images, with several images per patient. What should you suspect first?",
+    "a": "Data leakage: the same patients' images likely appear in both training and test sets, so the result overstates performance on new patients."
+   },
+   {
+    "q": "A model's sensitivity and specificity are unchanged at a screening clinic where disease prevalence is one-fifth that of the development site. What happens to PPV?",
+    "a": "PPV falls substantially, because false positives from the large healthy population now outnumber the true positives."
+   },
+   {
+    "q": "At a new site, a risk model predicts 40% malignancy for a group of nodules, but only 15% are malignant. What is this, and what is a fix?",
+    "a": "Poor calibration (overestimation); recalibrate the model on local data before using its probabilities."
+   }
+  ],
+  "furtherReading": [
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): a guide for authors and reviewers. Radiology: Artificial Intelligence, 2020 (updated 2024)",
+   "Bossuyt PM, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. BMJ, 2015",
+   "Collins GS, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ, 2024",
+   "Zech JR, et al. Variable generalization performance of a deep learning model to detect pneumonia in chest radiographs: a cross-sectional study. PLOS Medicine, 2018",
+   "Van Calster B, et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine, 2019"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "leakage",
+  "seed": 720241951
+ }
+}

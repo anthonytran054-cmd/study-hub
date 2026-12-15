@@ -378,5 +378,23 @@
    "Screen all women 65 and older for osteoporosis with central DXA, without needing a prior risk assessment tool.",
    "Perform a narrow-margin excisional biopsy of a lesion suspicious for melanoma, including during pregnancy, before planning wide excision or nodal staging."
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "themeId": "cardio",
+  "themeName": "Cardiology + Biostatistics",
+  "anchor": "atrial fibrillation",
+  "objectives": [
+   "Calculate post-test probability by converting pretest probability to odds, multiplying by the positive likelihood ratio (sensitivity / [1 − specificity]) and converting back to probability.",
+   "Recognize that positive predictive value falls as prevalence falls, and calculate it from sensitivity, specificity and prevalence using a 2 × 2 table.",
+   "Choose a forcing function (such as an order-entry hard stop) over education, reminders or discipline to prevent recurrent duplicate anticoagulation, the most effective level in the hierarchy of error-prevention strategies.",
+   "Explain that amiodarone raises the INR in patients taking warfarin by inhibiting CYP2C9 (and CYP3A4/1A2) metabolism, so the warfarin dose should be reduced and the INR monitored closely.",
+   "Perform immediate synchronized cardioversion for atrial fibrillation with rapid ventricular response that causes hemodynamic instability, rather than pharmacologic rate control.",
+   "Prescribe a direct oral anticoagulant, rather than aspirin or warfarin, for paroxysmal nonvalvular atrial fibrillation in a woman with a CHA2DS2-VASc score of 3.",
+   "Diagnose peripartum cardiomyopathy in a previously healthy woman who develops heart failure with LVEF below 45% in the months after delivery once preeclampsia, infarction, pulmonary embolism and valvular disease are excluded.",
+   "Treat hypotension in inferior STEMI with right ventricular involvement (hypotension, distended neck veins, clear lungs) with an intravenous fluid bolus and avoid nitrates and other preload-reducing drugs.",
+   "Confirm an elevated office blood pressure with out-of-office measurement, preferably ambulatory blood pressure monitoring, before diagnosing and treating hypertension.",
+   "Add an SGLT2 inhibitor to complete four-drug guideline-directed therapy for HFrEF in a patient already taking an ARNI, beta-blocker and mineralocorticoid receptor antagonist, regardless of diabetes status."
+  ]
  }
 ]

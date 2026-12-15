@@ -1,0 +1,1292 @@
+{
+ "kind": "day",
+ "date": "2026-12-15",
+ "theme": {
+  "id": "cardio",
+  "name": "Cardiology + Biostatistics"
+ },
+ "anchor": "atrial fibrillation",
+ "source": "daily",
+ "createdAt": 1797315138937,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Likelihood ratio and post-test probability",
+   "stem": "A primary care practice is evaluating a handheld single-lead ECG device with an automated algorithm that detects atrial fibrillation during routine visits. In a validation study against 12-lead ECG, the algorithm has a sensitivity of 90% and a specificity of 95%. A 74-year-old man with hypertension comes to the office for a routine visit. He has no palpitations, dyspnea or lightheadedness. Pulse is 78/min and blood pressure is 138/84 mm Hg. Based on his age and risk factors, his physician estimates a 10% pretest probability that he has atrial fibrillation. The device result is positive for atrial fibrillation.",
+   "leadIn": "Which of the following is closest to the probability that this patient has atrial fibrillation?",
+   "choices": [
+    {
+     "text": "90%",
+     "why": "This is the sensitivity, the probability of a positive result in a patient who has the disease, not the probability of disease after a positive result."
+    },
+    {
+     "text": "10%",
+     "why": "This is the pretest probability; a positive result with a likelihood ratio well above 1 must raise it."
+    },
+    {
+     "text": "67%",
+     "why": "Pretest odds of 1:9 multiplied by a positive likelihood ratio of 18 give post-test odds of 2:1, a probability of about 67%."
+    },
+    {
+     "text": "18%",
+     "why": "18 is the positive likelihood ratio, not a probability; it must be applied to the pretest odds."
+    },
+    {
+     "text": "95%",
+     "why": "This is the specificity, which describes patients without the disease and ignores the low pretest probability."
+    },
+    {
+     "text": "50%",
+     "why": "This would require a positive likelihood ratio of 9 at a 10% pretest probability, half the actual value."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The positive likelihood ratio is sensitivity / (1 − specificity) = 0.90 / 0.05 = 18. Convert the 10% pretest probability to odds: 0.10 / 0.90 = 1:9. Post-test odds = 1/9 × 18 = 2 (2:1). Convert back to probability: 2 / (1 + 2) ≈ 0.67, or 67%. Even with an excellent specificity, a positive screen in a patient with a modest pretest probability leaves a meaningful chance of a false positive, so the result should be confirmed with a 12-lead ECG or rhythm recording before starting anticoagulation.",
+   "objective": "Calculate post-test probability by converting pretest probability to odds, multiplying by the positive likelihood ratio (sensitivity / [1 − specificity]) and converting back to probability.",
+   "source": "US Preventive Services Task Force, Screening for Atrial Fibrillation: Recommendation Statement, 2022; standard Bayesian likelihood-ratio method for diagnostic tests"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Positive predictive value and prevalence",
+   "stem": "A hospital is evaluating a new rapid point-of-care assay to identify heart failure as the cause of dyspnea. In validation studies, the assay has a sensitivity of 80% and a specificity of 90%. In the emergency department, where about 20% of tested patients with dyspnea have heart failure, physicians report that most positive results are confirmed by echocardiography. An outpatient clinic now plans to use the same assay to screen 1,000 asymptomatic adults, in whom the prevalence of heart failure is 2%.",
+   "leadIn": "Which of the following is closest to the positive predictive value of the assay in the outpatient screening population?",
+   "choices": [
+    {
+     "text": "67%",
+     "why": "This is the positive predictive value at the emergency department prevalence of 20% (160/240), not at 2%."
+    },
+    {
+     "text": "90%",
+     "why": "This is the specificity, the proportion of people without heart failure who test negative."
+    },
+    {
+     "text": "33%",
+     "why": "This would require far fewer false positives than a 90% specificity produces in 980 adults without heart failure."
+    },
+    {
+     "text": "8%",
+     "why": "This does not correspond to any correct calculation from the given values."
+    },
+    {
+     "text": "80%",
+     "why": "This is the sensitivity, which does not depend on prevalence and does not describe how often a positive result is correct."
+    },
+    {
+     "text": "14%",
+     "why": "With 16 true positives and 98 false positives among 1,000 screened adults, the positive predictive value is 16/114, about 14%."
+    },
+    {
+     "text": "2%",
+     "why": "This is the prevalence (pretest probability), not the positive predictive value."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Among 1,000 adults with 2% prevalence, 20 have heart failure and 980 do not. True positives = 0.80 × 20 = 16. False positives = (1 − 0.90) × 980 = 98. Positive predictive value = 16 / (16 + 98) = 16/114 ≈ 14%. In the emergency department (20% prevalence), the same assay gives 160 true positives and 80 false positives per 1,000, a PPV of about 67%. Sensitivity and specificity are properties of the test, but predictive values depend on prevalence, so a test that performs well in a high-prevalence setting yields mostly false positives when used to screen a low-prevalence population.",
+   "objective": "Recognize that positive predictive value falls as prevalence falls, and calculate it from sensitivity, specificity and prevalence using a 2 × 2 table.",
+   "source": "Standard epidemiologic definitions of predictive values (2 × 2 table method); 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure (natriuretic peptides support diagnosis in patients with dyspnea)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Duplicate anticoagulation and system fixes",
+   "stem": "A 79-year-old woman with atrial fibrillation who takes apixaban is admitted to the hospital for community-acquired pneumonia. The admission order set includes a default order for subcutaneous enoxaparin for venous thromboembolism prophylaxis, which is accepted without changes. Medication reconciliation lists apixaban as an active home medication, and both drugs are given for 3 days. On hospital day 4, she has melena, and her hemoglobin concentration has decreased from 12.1 g/dL to 8.4 g/dL. She is stabilized, both anticoagulants are held, the error is disclosed to her and her family, and the event is reported. A root cause analysis finds that the electronic order set does not check for active therapeutic anticoagulants and that no warning appeared when both drugs were ordered.",
+   "leadIn": "Which of the following interventions is most likely to prevent this error from recurring?",
+   "choices": [
+    {
+     "text": "Post reminder signs about anticoagulants at nursing stations",
+     "why": "Reminders and signs are low-leverage interventions that are quickly ignored."
+    },
+    {
+     "text": "Discipline the resident who accepted the default order set",
+     "why": "Blaming an individual for a system design flaw discourages reporting and leaves the hazard in place."
+    },
+    {
+     "text": "Present this case at the next morbidity and mortality conference",
+     "why": "Case review raises awareness but relies on individual memory and does not change the system that allowed the error."
+    },
+    {
+     "text": "Add an order-entry hard stop for duplicate anticoagulants",
+     "why": "A forcing function built into order entry removes reliance on memory and vigilance, the strongest class of error-prevention strategy."
+    },
+    {
+     "text": "Send a hospital-wide email about duplicate anticoagulation",
+     "why": "A memo is a weak, one-time intervention that depends on people reading and remembering it."
+    },
+    {
+     "text": "Require annual anticoagulation training for admitting residents",
+     "why": "Education is a weak, person-focused strategy whose effect fades and does not reach every prescriber."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The root cause analysis identified a system flaw: the order set offered default enoxaparin prophylaxis without checking for an active therapeutic anticoagulant (apixaban), and nothing stopped the duplicate order. In the hierarchy of error-prevention strategies, forcing functions and automation (for example, a hard stop that blocks prophylactic heparin when a therapeutic anticoagulant is active) are the most effective, followed by standardization and checklists; education, reminders, memos and policies are the weakest because they depend on human vigilance. Individual discipline is inappropriate in a just culture when the error stems from system design. Anticoagulants are high-alert medications, and The Joint Commission's National Patient Safety Goal on anticoagulant therapy specifically targets this type of harm.",
+   "objective": "Choose a forcing function (such as an order-entry hard stop) over education, reminders or discipline to prevent recurrent duplicate anticoagulation, the most effective level in the hierarchy of error-prevention strategies.",
+   "source": "Institute for Safe Medication Practices (ISMP), hierarchy of effectiveness of risk-reduction strategies; The Joint Commission National Patient Safety Goal NPSG.03.05.01 (reduce harm associated with anticoagulant therapy)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Amiodarone–warfarin interaction",
+   "stem": "A 71-year-old man comes to the office because of bleeding gums and easy bruising for 1 week. He has atrial fibrillation with rheumatic moderate mitral stenosis and has taken warfarin for 2 years, with INR values consistently between 2.0 and 3.0. Because of recurrent symptomatic episodes of atrial fibrillation, amiodarone was started 4 weeks ago. He has made no other medication changes, takes no supplements and has not changed his diet or alcohol intake. Pulse is 64/min and regular; blood pressure is 126/74 mm Hg. Several ecchymoses are present on the forearms. INR is 5.8. Liver enzymes and serum creatinine are within reference ranges, and TSH is normal.",
+   "leadIn": "Which of the following best explains the change in this patient's INR?",
+   "choices": [
+    {
+     "text": "Displacement of warfarin from plasma albumin binding",
+     "why": "Protein-binding displacement causes at most a brief rise in free drug because clearance increases; it does not explain a sustained interaction."
+    },
+    {
+     "text": "Direct inhibition of vitamin K epoxide reductase",
+     "why": "This is warfarin's own mechanism; amiodarone does not directly inhibit this enzyme."
+    },
+    {
+     "text": "Inhibition of intestinal P-glycoprotein efflux of warfarin",
+     "why": "P-glycoprotein inhibition by amiodarone raises digoxin and dabigatran levels; warfarin is not a clinically important P-glycoprotein substrate."
+    },
+    {
+     "text": "Decreased intestinal absorption of dietary vitamin K",
+     "why": "Reduced vitamin K absorption occurs with antibiotics or malabsorption, and his diet and bowel function are unchanged."
+    },
+    {
+     "text": "Inhibition of hepatic CYP2C9 metabolism of warfarin",
+     "why": "Amiodarone inhibits CYP2C9, the main enzyme that clears the more potent S-enantiomer of warfarin, raising warfarin levels and the INR."
+    },
+    {
+     "text": "Reduced renal clearance of active warfarin drug",
+     "why": "Warfarin is cleared by hepatic metabolism, and his creatinine is normal."
+    },
+    {
+     "text": "Induction of hepatic CYP3A4 metabolism of warfarin",
+     "why": "Enzyme induction (for example by rifampin or carbamazepine) speeds warfarin clearance and would lower the INR."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The INR rose from a stable therapeutic range to 5.8 within weeks of starting amiodarone, with no change in diet, alcohol, other drugs, liver function or thyroid function. Amiodarone (and its metabolite desethylamiodarone) inhibits CYP2C9, which metabolizes S-warfarin, and also inhibits CYP3A4 and CYP1A2, which handle R-warfarin. Because amiodarone has a very long half-life, the interaction builds over several weeks and persists after the drug is stopped. The warfarin dose is usually reduced when amiodarone is started, with close INR monitoring. Warfarin rather than a direct oral anticoagulant is appropriate here because he has atrial fibrillation with rheumatic moderate mitral stenosis.",
+   "objective": "Explain that amiodarone raises the INR in patients taking warfarin by inhibiting CYP2C9 (and CYP3A4/1A2) metabolism, so the warfarin dose should be reduced and the INR monitored closely.",
+   "source": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation; amiodarone FDA prescribing information (drug interactions)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Unstable atrial fibrillation with rapid ventricular response",
+   "stem": "A 66-year-old man is brought to the emergency department by ambulance because of palpitations and lightheadedness that began 2 hours ago. He has hypertension treated with amlodipine. He is diaphoretic and confused and answers questions slowly. Temperature is 36.9°C (98.4°F), pulse is 168/min and irregularly irregular, respirations are 24/min, blood pressure is 74/48 mm Hg, and SpO2 is 93% on room air. Crackles are heard at both lung bases. Extremities are cool. ECG shows atrial fibrillation with a rapid ventricular response and narrow QRS complexes, without ST-segment elevation. IV access has been established.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Unsynchronized defibrillation",
+     "why": "Unsynchronized shocks are for pulseless ventricular tachycardia or ventricular fibrillation; in an organized rhythm with a pulse they risk inducing ventricular fibrillation."
+    },
+    {
+     "text": "Synchronized electrical cardioversion",
+     "why": "Atrial fibrillation with rapid ventricular response causing hypotension, altered mental status and pulmonary congestion requires immediate synchronized cardioversion."
+    },
+    {
+     "text": "Intravenous adenosine bolus",
+     "why": "Adenosine terminates AV node–dependent reentrant tachycardias but does not convert atrial fibrillation."
+    },
+    {
+     "text": "Transesophageal echocardiography first",
+     "why": "TEE to exclude left atrial thrombus guides elective cardioversion in stable patients; instability should not wait for imaging."
+    },
+    {
+     "text": "Intravenous heparin, then elective cardioversion",
+     "why": "Anticoagulation should be started, but delaying cardioversion in a patient with shock is dangerous."
+    },
+    {
+     "text": "Intravenous diltiazem bolus",
+     "why": "Calcium channel blockers are first-line rate control for stable patients but can worsen hypotension in this unstable patient."
+    },
+    {
+     "text": "Intravenous metoprolol bolus",
+     "why": "Beta-blockers are appropriate for rate control when the patient is hemodynamically stable, not in shock."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This patient has atrial fibrillation with a ventricular rate of 168/min and signs of hemodynamic instability: blood pressure 74/48 mm Hg, confusion, diaphoresis, cool extremities and pulmonary crackles. When atrial fibrillation with rapid ventricular response causes hypotension, ongoing ischemia, acute heart failure or altered mentation, immediate synchronized cardioversion is recommended, without waiting for prolonged anticoagulation or imaging. Anticoagulation should be started as soon as possible and continued afterward according to stroke risk. Nodal blockers are reserved for stable patients.",
+   "objective": "Perform immediate synchronized cardioversion for atrial fibrillation with rapid ventricular response that causes hemodynamic instability, rather than pharmacologic rate control.",
+   "source": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation; 2020 AHA Guidelines for CPR and ECC (adult tachyarrhythmia with a pulse)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Stroke prevention in atrial fibrillation",
+   "stem": "A 72-year-old woman comes to the office 2 weeks after an urgent care visit for palpitations, where an ECG showed atrial fibrillation that converted spontaneously to sinus rhythm. An ambulatory ECG monitor worn since then recorded two further episodes of atrial fibrillation lasting several hours each. She has hypertension treated with losartan. She has no history of stroke, transient ischemic attack, heart failure, diabetes mellitus, vascular disease or bleeding, and she does not drink alcohol. Pulse is 72/min and regular; blood pressure is 132/78 mm Hg. Hemoglobin is 13.4 g/dL, platelet count is 240,000/mm³ and serum creatinine is 0.8 mg/dL. Echocardiography shows normal left ventricular size and function and no significant valvular disease.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to reduce her risk of stroke?",
+   "choices": [
+    {
+     "text": "Apixaban",
+     "why": "A direct oral anticoagulant is recommended over warfarin for nonvalvular atrial fibrillation with a CHA2DS2-VASc score of 3 in a woman."
+    },
+    {
+     "text": "Aspirin",
+     "why": "Aspirin alone is not recommended for stroke prevention in atrial fibrillation; it is less effective than anticoagulation and still causes bleeding."
+    },
+    {
+     "text": "Subcutaneous enoxaparin",
+     "why": "Low-molecular-weight heparin is used for bridging or in special situations, not for long-term stroke prevention."
+    },
+    {
+     "text": "No antithrombotic therapy",
+     "why": "Paroxysmal atrial fibrillation carries stroke risk similar to persistent AF, and her estimated risk warrants anticoagulation."
+    },
+    {
+     "text": "Warfarin with a target INR of 2.0–3.0",
+     "why": "Warfarin is effective but is reserved for patients with a mechanical valve or moderate-to-severe mitral stenosis; otherwise a DOAC is preferred."
+    },
+    {
+     "text": "Aspirin plus clopidogrel",
+     "why": "Dual antiplatelet therapy is inferior to oral anticoagulation for stroke prevention with similar bleeding risk."
+    },
+    {
+     "text": "Clopidogrel",
+     "why": "Single antiplatelet therapy does not provide adequate stroke prevention in atrial fibrillation."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Her CHA2DS2-VASc score is 3: age 65–74 years (1), female sex (1) and hypertension (1). The 2023 ACC/AHA/ACCP/HRS guideline recommends oral anticoagulation for patients with an estimated annual thromboembolic risk of at least 2%, which corresponds to a CHA2DS2-VASc score of 2 or more in men and 3 or more in women. Stroke risk depends on risk factors, not on whether the atrial fibrillation is paroxysmal or persistent. A direct oral anticoagulant such as apixaban is recommended over warfarin unless the patient has a mechanical heart valve or moderate-to-severe mitral stenosis; she has neither, and her renal function and blood counts permit standard therapy.",
+   "objective": "Prescribe a direct oral anticoagulant, rather than aspirin or warfarin, for paroxysmal nonvalvular atrial fibrillation in a woman with a CHA2DS2-VASc score of 3.",
+   "source": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Diagnosis",
+   "topic": "Heart failure after delivery",
+   "stem": "A 31-year-old woman comes to the emergency department 5 weeks after an uncomplicated vaginal delivery because of progressive shortness of breath, orthopnea and leg swelling for 2 weeks. She had no medical problems before or during pregnancy, and her blood pressures throughout pregnancy and at delivery were normal. Temperature is 37.0°C (98.6°F), pulse is 112/min and regular, respirations are 24/min, blood pressure is 118/76 mm Hg, and SpO2 is 92% on room air. Jugular venous pressure is elevated. Crackles are heard at both lung bases, an S3 is present and there is 2+ pitting edema to the knees. Urinalysis shows no protein. ECG shows sinus tachycardia without ST-segment changes, and serum troponin is within the reference range. CT pulmonary angiography shows no pulmonary embolism. Echocardiography shows a dilated left ventricle with global hypokinesis, a left ventricular ejection fraction of 30% and no significant valvular disease.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Amniotic fluid embolism",
+     "why": "Amniotic fluid embolism causes sudden collapse during labor or immediately after delivery, not progressive symptoms weeks later."
+    },
+    {
+     "text": "Rheumatic mitral stenosis",
+     "why": "Mitral stenosis can decompensate in pregnancy, but echocardiography shows no significant valvular disease and a dilated, poorly contracting ventricle."
+    },
+    {
+     "text": "Stress (takotsubo) cardiomyopathy",
+     "why": "Takotsubo usually follows an acute stressor and causes regional apical ballooning with chest pain and ECG changes, not global hypokinesis over weeks."
+    },
+    {
+     "text": "Acute myocardial infarction",
+     "why": "There are no ischemic ECG changes, troponin is normal and the dysfunction is global rather than regional."
+    },
+    {
+     "text": "Hypertrophic cardiomyopathy",
+     "why": "HCM causes a thickened, hyperdynamic ventricle with preserved ejection fraction rather than a dilated ventricle with LVEF of 30%."
+    },
+    {
+     "text": "Peripartum cardiomyopathy",
+     "why": "New systolic heart failure with LVEF below 45% toward the end of pregnancy or in the months after delivery, with no other cause, defines peripartum cardiomyopathy."
+    },
+    {
+     "text": "Postpartum preeclampsia",
+     "why": "Preeclampsia can cause pulmonary edema, but it requires new hypertension, and her blood pressure is normal without proteinuria."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Peripartum cardiomyopathy is heart failure with reduced ejection fraction (LVEF below 45%) that develops toward the end of pregnancy or in the months after delivery in a woman without prior heart disease and without another identifiable cause. The key clues are the timing (5 weeks postpartum), signs of volume overload (elevated JVP, S3, crackles, edema), a dilated left ventricle with global hypokinesis and LVEF 30%, and exclusion of the main alternatives: normal blood pressure and no proteinuria (against preeclampsia), normal troponin and no ischemic ECG changes (against infarction), no pulmonary embolism on CT and no valvular lesion. Management follows guideline-directed therapy for heart failure with reduced ejection fraction, adjusted for breastfeeding, with consideration of anticoagulation when LVEF is severely reduced.",
+   "objective": "Diagnose peripartum cardiomyopathy in a previously healthy woman who develops heart failure with LVEF below 45% in the months after delivery once preeclampsia, infarction, pulmonary embolism and valvular disease are excluded.",
+   "source": "ACOG Practice Bulletin No. 212, Pregnancy and Heart Disease, 2019; 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Hypotension in inferior STEMI",
+   "stem": "A 63-year-old man comes to the emergency department because of crushing substernal chest pain and nausea that began 1 hour ago. Emergency medical services gave him chewable aspirin. After one dose of sublingual nitroglycerin in the emergency department, he became lightheaded. Temperature is 36.8°C (98.2°F), pulse is 64/min and regular, respirations are 18/min, blood pressure is 78/50 mm Hg, and SpO2 is 97% on room air. His neck veins are distended to the angle of the jaw. The lungs are clear to auscultation, and there are no murmurs. ECG shows sinus rhythm with ST-segment elevation in leads II, III and aVF; a right-sided precordial lead (V4R) shows 1 mm of ST-segment elevation. The cardiac catheterization laboratory has been activated.",
+   "leadIn": "Which of the following is the most appropriate next step while awaiting catheterization?",
+   "choices": [
+    {
+     "text": "Intravenous dobutamine infusion",
+     "why": "Inotropic support is considered if hypotension persists after adequate volume loading, not as the first step."
+    },
+    {
+     "text": "Repeat sublingual nitroglycerin",
+     "why": "Nitrates reduce preload and already caused hypotension; they should be avoided in RV infarction and hypotension."
+    },
+    {
+     "text": "Intravenous morphine",
+     "why": "Morphine causes venodilation and can worsen hypotension in a preload-dependent patient."
+    },
+    {
+     "text": "Intravenous furosemide",
+     "why": "Diuresis would further reduce right ventricular preload and worsen hypotension; the lungs are clear."
+    },
+    {
+     "text": "Intravenous metoprolol",
+     "why": "Beta-blockers are contraindicated with hypotension or signs of low cardiac output in acute MI."
+    },
+    {
+     "text": "Intravenous normal saline bolus",
+     "why": "Right ventricular infarction is preload dependent; with hypotension and clear lungs, an IV fluid bolus is the first step."
+    },
+    {
+     "text": "Intravenous nitroglycerin infusion",
+     "why": "Continuous nitrates would worsen hypotension in right ventricular infarction."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "ST elevation in II, III and aVF indicates an inferior STEMI, and ST elevation in V4R indicates right ventricular involvement. The triad of hypotension, distended neck veins and clear lungs, along with marked hypotension after one dose of nitroglycerin, is typical of right ventricular infarction, in which cardiac output depends on adequate right ventricular preload. While primary PCI is arranged, hypotension should be treated with an intravenous fluid bolus. Nitrates, morphine, diuretics and beta-blockers reduce preload or contractility and should be avoided; inotropes are added only if hypotension persists after volume loading.",
+   "objective": "Treat hypotension in inferior STEMI with right ventricular involvement (hypotension, distended neck veins, clear lungs) with an intravenous fluid bolus and avoid nitrates and other preload-reducing drugs.",
+   "source": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes; 2013 ACCF/AHA Guideline for the Management of ST-Elevation Myocardial Infarction"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Confirming elevated office blood pressure",
+   "stem": "A 46-year-old man comes to the office for a health maintenance visit. He feels well and takes no medications. He does not smoke and drinks 2 beers on weekends. His father had a myocardial infarction at age 68 years. BMI is 27 kg/m². After 5 minutes of seated rest, with an appropriately sized cuff, blood pressure is 146/92 mm Hg in the right arm and 144/94 mm Hg on a repeat measurement. Pulse is 76/min. Physical examination shows no abnormalities. His blood pressure has never been recorded as elevated before. Serum electrolytes, creatinine and urinalysis obtained last year were normal.",
+   "leadIn": "Which of the following is the most appropriate next step in evaluation?",
+   "choices": [
+    {
+     "text": "Renal artery duplex ultrasonography",
+     "why": "Renovascular evaluation is reserved for suggestive features such as abrupt onset, resistant hypertension or flash pulmonary edema."
+    },
+    {
+     "text": "Repeat office blood pressure in 1 year",
+     "why": "Two elevated readings at this level need prompt confirmation rather than a delay of a year."
+    },
+    {
+     "text": "24-hour urine fractionated metanephrines",
+     "why": "Testing for pheochromocytoma is for paroxysmal symptoms or episodic severe hypertension."
+    },
+    {
+     "text": "Ambulatory blood pressure monitoring",
+     "why": "Out-of-office measurement, preferably ambulatory monitoring, is recommended to confirm hypertension before diagnosis and treatment."
+    },
+    {
+     "text": "Plasma aldosterone-to-renin ratio",
+     "why": "Screening for primary aldosteronism is indicated for resistant hypertension, hypokalemia or other specific features, not before hypertension is confirmed."
+    },
+    {
+     "text": "Coronary artery calcium scoring",
+     "why": "Calcium scoring can refine cardiovascular risk estimates but does not confirm or exclude hypertension."
+    },
+    {
+     "text": "Transthoracic echocardiography",
+     "why": "Echocardiography is not part of routine evaluation of newly elevated blood pressure without signs of heart disease."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "USPSTF recommends screening adults 18 years or older for hypertension with office blood pressure measurement and obtaining blood pressure measurements outside the clinical setting to confirm the diagnosis before starting treatment. Ambulatory blood pressure monitoring is the reference standard; home blood pressure monitoring is an acceptable alternative. Confirmation identifies white coat hypertension, which avoids unnecessary lifelong treatment. This patient has two elevated office readings at a single visit, no symptoms and no features of secondary hypertension, so secondary workup and imaging are not indicated.",
+   "objective": "Confirm an elevated office blood pressure with out-of-office measurement, preferably ambulatory blood pressure monitoring, before diagnosing and treating hypertension.",
+   "source": "US Preventive Services Task Force, Hypertension in Adults: Screening, 2021"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Optimizing therapy for HFrEF at discharge",
+   "stem": "A 58-year-old man is hospitalized for acute decompensated heart failure. He has ischemic cardiomyopathy with a left ventricular ejection fraction of 30% measured 6 months ago. His medications are sacubitril-valsartan, metoprolol succinate, spironolactone and furosemide, all taken as prescribed. He does not have diabetes mellitus. After 4 days of intravenous diuresis, he is euvolemic and walking in the hallway with mild dyspnea on moderate exertion. Pulse is 64/min and regular, blood pressure is 108/68 mm Hg, and SpO2 is 97% on room air. There is no jugular venous distention, the lungs are clear and there is no peripheral edema. Serum sodium is 137 mEq/L, potassium is 4.7 mEq/L, creatinine is 1.3 mg/dL and estimated GFR is 58 mL/min/1.73 m². ECG shows sinus rhythm with a QRS duration of 104 ms.",
+   "leadIn": "Which of the following is the most appropriate addition to his medication regimen before discharge?",
+   "choices": [
+    {
+     "text": "Lisinopril",
+     "why": "An ACE inhibitor must not be combined with sacubitril-valsartan because of the risk of angioedema."
+    },
+    {
+     "text": "Dapagliflozin",
+     "why": "SGLT2 inhibitors reduce heart failure hospitalization and cardiovascular death in HFrEF regardless of diabetes status and are a core component of guideline-directed therapy."
+    },
+    {
+     "text": "Ivabradine",
+     "why": "Ivabradine is considered only when resting sinus rate remains 70/min or more on a maximally tolerated beta-blocker; his rate is 64/min."
+    },
+    {
+     "text": "Amlodipine",
+     "why": "Amlodipine is neutral in HFrEF and is used only for hypertension uncontrolled despite guideline-directed therapy; his blood pressure is low-normal."
+    },
+    {
+     "text": "Diltiazem",
+     "why": "Nondihydropyridine calcium channel blockers have negative inotropic effects and are harmful in HFrEF."
+    },
+    {
+     "text": "Hydralazine plus isosorbide dinitrate",
+     "why": "This combination is added for self-identified African American patients with persistent symptoms on optimal therapy or for those who cannot take an ARNI, ACE inhibitor or ARB."
+    },
+    {
+     "text": "Digoxin",
+     "why": "Digoxin may reduce hospitalizations in patients who remain symptomatic despite full guideline-directed therapy, but it does not reduce mortality and he is not yet on all four core drug classes."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Guideline-directed medical therapy for heart failure with reduced ejection fraction rests on four drug classes: an ARNI (or ACE inhibitor/ARB), an evidence-based beta-blocker, a mineralocorticoid receptor antagonist and an SGLT2 inhibitor. This patient takes the first three but not an SGLT2 inhibitor, which reduces heart failure hospitalization and cardiovascular death in HFrEF whether or not diabetes is present. His eGFR of 58 and potassium of 4.7 mEq/L allow it, and hospitalization is an ideal time to start it. His heart rate of 64/min does not meet the threshold for ivabradine, and his narrow QRS makes cardiac resynchronization irrelevant.",
+   "objective": "Add an SGLT2 inhibitor to complete four-drug guideline-directed therapy for HFrEF in a patient already taking an ARNI, beta-blocker and mineralocorticoid receptor antagonist, regardless of diabetes status.",
+   "source": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  }
+ ],
+ "article": {
+  "title": "Atrial fibrillation: stabilize, control the rate, prevent the stroke",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Atrial fibrillation (AF) is the most common sustained arrhythmia in adults, and its prevalence rises steeply with age. Patients may report palpitations, fatigue, exertional dyspnea, lightheadedness or reduced exercise tolerance. Many have no symptoms, and AF is first found on a routine pulse check, a preoperative ECG, a wearable device alert or after an embolic stroke.\n\nOn examination the pulse is **irregularly irregular**, S1 varies in intensity and there are no a waves in the jugular venous pulse. The ECG shows no organized P waves, fibrillatory baseline activity and irregular R-R intervals.\n\nLook for drivers and complications in every patient: hypertension, heart failure, valvular disease (especially mitral stenosis), coronary disease, hyperthyroidism, alcohol use, obesity, obstructive sleep apnea, recent surgery, sepsis and pulmonary embolism.\n\nThe 2023 ACC/AHA/ACCP/HRS guideline describes AF in stages, from at-risk and pre-AF through paroxysmal (terminates within 7 days), persistent (longer than 7 days), long-standing persistent (longer than 12 months) and permanent (a joint decision to stop pursuing rhythm control). Stroke risk depends on risk factors, not on whether AF is paroxysmal or persistent."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Is the patient unstable?** Hypotension, shock, ongoing ischemia, acute pulmonary edema or altered mentation caused by a rapid rate calls for immediate synchronized cardioversion. Do not wait for anticoagulation or imaging.\n2. Confirm the rhythm with a 12-lead ECG and look for pre-excitation (wide, bizarre, very fast irregular complexes suggest AF with an accessory pathway).\n3. Send CBC, electrolytes including magnesium, creatinine, liver tests and TSH. Add troponin, natriuretic peptide or chest radiograph when symptoms suggest ischemia or heart failure.\n4. Order transthoracic echocardiography to assess left ventricular function, valve disease and atrial size. This determines which rate-control drugs are safe and whether warfarin rather than a direct oral anticoagulant is required.\n5. Estimate the time since onset. If AF has lasted more than 48 hours or the onset is unknown, the left atrial appendage may already contain thrombus.\n6. Calculate stroke risk with CHA2DS2-VASc and assess bleeding risk factors that can be modified (uncontrolled hypertension, NSAIDs or antiplatelet drugs, alcohol, labile INR).\n7. Screen for contributors such as sleep apnea, alcohol use and obesity, because treating them reduces AF burden.\n\nA quick biostatistics link: AF detection by wearables or single-lead devices is a test like any other. With high specificity, the **positive likelihood ratio** is large, but in a low-risk asymptomatic person (low pretest probability) a positive alert can still be a false positive. Confirm with a 12-lead ECG or rhythm recording before committing anyone to lifelong anticoagulation. USPSTF (2022) found insufficient evidence to recommend screening asymptomatic adults 50 years or older."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Rate control** for stable patients:\n- LVEF above 40%: a beta-blocker or a nondihydropyridine calcium channel blocker (diltiazem, verapamil).\n- LVEF 40% or less, or decompensated heart failure: a beta-blocker cautiously; avoid diltiazem and verapamil. Digoxin or IV amiodarone can be added for acute rate control.\n- Pre-excited AF (Wolff-Parkinson-White): avoid AV nodal blockers, including adenosine, diltiazem, verapamil, beta-blockers, digoxin and amiodarone. Use procainamide or ibutilide, or cardiovert if unstable.\n\n**Anticoagulation:**\n- Recommended when estimated annual stroke risk is 2% or higher, which corresponds to CHA2DS2-VASc of 2 or more in men and 3 or more in women. It is reasonable at an intermediate score (1 in men, 2 in women).\n- Prefer a direct oral anticoagulant over warfarin. Use **warfarin** for a mechanical heart valve or moderate-to-severe (usually rheumatic) mitral stenosis.\n- Do not use aspirin alone, or aspirin plus clopidogrel, as a substitute for anticoagulation.\n- In stable coronary disease more than a year after revascularization, oral anticoagulant monotherapy is preferred over adding an antiplatelet drug.\n- Left atrial appendage occlusion is an option for patients with a clear contraindication to long-term anticoagulation.\n\n**Rhythm control:**\n- Before elective cardioversion of AF that has lasted 48 hours or more (or for an unknown time), give at least 3 weeks of therapeutic anticoagulation **or** exclude thrombus with TEE. Continue anticoagulation for at least 4 weeks afterward, then according to stroke risk.\n- Early rhythm control is reasonable in selected patients, and catheter ablation is an option for symptomatic paroxysmal AF and for many patients with HFrEF.\n- Avoid flecainide and propafenone after myocardial infarction or with structural heart disease. Amiodarone is effective but has thyroid, lung, liver and drug-interaction toxicities, including raising the INR with warfarin.\n\n**Risk-factor modification** is part of treatment: weight loss, reduced alcohol intake, blood pressure control, treatment of sleep apnea and regular exercise all lower AF recurrence."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Postoperative AF** (especially after cardiac surgery) often resolves; rate control is usually enough, and decisions about anticoagulation weigh stroke risk against surgical bleeding risk.\n- **Hyperthyroidism:** a beta-blocker controls the rate while the thyroid disease is treated; anticoagulation follows the usual risk-based approach.\n- **Pregnancy:** beta-blockers are generally used for rate control. Warfarin and direct oral anticoagulants are avoided in pregnancy, so heparins are used when anticoagulation is needed."
+   }
+  ],
+  "traps": [
+   "Hypotension, pulmonary edema or confusion with rapid AF means immediate synchronized cardioversion, not another dose of diltiazem.",
+   "AF of more than 48 hours or unknown duration needs 3 weeks of anticoagulation or a TEE before elective cardioversion, and at least 4 weeks of anticoagulation afterward.",
+   "Stroke risk is the same for paroxysmal and persistent AF; base anticoagulation on CHA2DS2-VASc, not on AF pattern or current rhythm.",
+   "Aspirin is not an acceptable substitute for anticoagulation in a patient who meets the CHA2DS2-VASc threshold.",
+   "Mechanical valves and moderate-to-severe mitral stenosis require warfarin; direct oral anticoagulants are contraindicated with mechanical valves.",
+   "Wide, very rapid, irregular complexes suggest pre-excited AF; AV nodal blockers can precipitate ventricular fibrillation.",
+   "Diltiazem and verapamil are avoided in heart failure with reduced ejection fraction, and flecainide is contraindicated after myocardial infarction.",
+   "Always check TSH in new AF, and ask about alcohol and sleep apnea."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Preferred approach",
+    "Avoid"
+   ],
+   "rows": [
+    [
+     "Unstable rapid AF",
+     "Immediate synchronized cardioversion",
+     "Delaying for anticoagulation or TEE"
+    ],
+    [
+     "Stable AF, LVEF above 40%",
+     "Beta-blocker or diltiazem/verapamil",
+     "Adenosine to convert the rhythm"
+    ],
+    [
+     "Stable AF, LVEF 40% or less",
+     "Beta-blocker; digoxin or amiodarone as adjuncts",
+     "Diltiazem and verapamil"
+    ],
+    [
+     "Pre-excited AF (WPW)",
+     "Procainamide or ibutilide; cardiovert if unstable",
+     "All AV nodal blockers"
+    ],
+    [
+     "CHA2DS2-VASc ≥2 (men) or ≥3 (women)",
+     "Direct oral anticoagulant",
+     "Aspirin alone or dual antiplatelet therapy"
+    ],
+    [
+     "Mechanical valve or moderate-severe mitral stenosis",
+     "Warfarin",
+     "Direct oral anticoagulants"
+    ],
+    [
+     "Elective cardioversion, AF ≥48 h",
+     "3 weeks of anticoagulation or TEE first; 4 weeks after",
+     "Cardioversion without either"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 70-year-old man with hypertension has stable AF of unknown duration, rate 132/min, LVEF 55%. He wants cardioversion today. What must happen first?",
+    "a": "Exclude left atrial thrombus with TEE (with anticoagulation started) or give at least 3 weeks of anticoagulation, because the duration is unknown."
+   },
+   {
+    "q": "A 24-year-old has an irregular, wide-complex tachycardia at 250/min, blood pressure 118/72 mm Hg, and a known delta wave on a prior ECG. Which drug is appropriate?",
+    "a": "Procainamide (or ibutilide); AV nodal blockers such as diltiazem or adenosine can accelerate conduction down the accessory pathway."
+   },
+   {
+    "q": "A 67-year-old man with paroxysmal AF has hypertension and diabetes. Should he be anticoagulated?",
+    "a": "Yes: CHA2DS2-VASc is 3 (age 65–74, hypertension, diabetes), above the threshold of 2 for men, so a direct oral anticoagulant is recommended."
+   }
+  ],
+  "guidelines": [
+   "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+   "US Preventive Services Task Force, Screening for Atrial Fibrillation, 2022",
+   "2020 AHA Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care (adult tachyarrhythmia with a pulse)",
+   "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Palpitations in a 69-year-old woman",
+  "patient": {
+   "age": 69,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "14:20",
+  "chiefComplaint": "My heart has been racing on and off for 3 days, and now it won't stop.",
+  "history": "A 69-year-old woman comes to the emergency department because of palpitations. Three days ago she began to notice intermittent episodes of a fast, irregular heartbeat; since yesterday morning it has been constant. She feels mildly short of breath walking up stairs and more tired than usual. She has no chest pain, syncope, focal weakness, speech difficulty, fever, cough or leg swelling. Past history: hypertension; type 2 diabetes mellitus; coronary artery disease with an inferior myocardial infarction treated with a drug-eluting stent 4 years ago, with no angina since. She has never been told she has an irregular heartbeat. Medications: lisinopril, metformin, atorvastatin and low-dose aspirin. No known drug allergies. Social history: retired teacher, lives with her husband, never smoker; drinks 2 to 3 glasses of wine most evenings. Her husband says she snores loudly and sometimes stops breathing during sleep. Family history: mother had a stroke in her 70s.",
+  "exam": {
+   "General": "Overweight woman (BMI 33 kg/m²) sitting upright, mildly anxious, speaking in full sentences.",
+   "HEENT": "No conjunctival pallor; oropharynx crowded; no exophthalmos or lid lag.",
+   "Neck": "Jugular venous pressure not elevated; no thyromegaly or thyroid nodules; no carotid bruits.",
+   "Chest/Lungs": "Clear to auscultation bilaterally; no crackles or wheezes.",
+   "Cardiac": "Irregularly irregular tachycardia with variable intensity of S1; no murmurs, rubs or gallops.",
+   "Abdomen": "Obese, soft, nontender; no hepatomegaly.",
+   "Extremities": "Warm; no edema; pulses irregular but palpable in all extremities; no calf tenderness.",
+   "Neuro": "Alert and oriented; speech fluent; cranial nerves intact; strength and sensation normal and symmetric.",
+   "Skin": "Warm and dry; no rash or bruising.",
+   "Genitourinary/Pelvic": "Deferred.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Anxious but appropriate; normal thought process."
+  },
+  "trueDiagnosis": "New-onset atrial fibrillation with rapid ventricular response, duration more than 48 hours, CHA2DS2-VASc score 5",
+  "states": {
+   "baseline": {
+    "label": "AF with rapid rate",
+    "status": "She says her heart is still pounding and she feels a little winded.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 138,
+     "sbp": 132,
+     "dbp": 84,
+     "rr": 20,
+     "temp": 36.9,
+     "spo2": 96
+    }
+   },
+   "improved": {
+    "label": "Rate controlled",
+    "status": "She says the pounding has settled and she feels much more comfortable.",
+    "terminal": false,
+    "exam": {
+     "Cardiac": "Irregularly irregular rhythm at a rate in the 80s; no murmurs or gallops."
+    },
+    "vitals": {
+     "hr": 88,
+     "sbp": 126,
+     "dbp": 76,
+     "rr": 16,
+     "temp": 36.9,
+     "spo2": 97
+    }
+   },
+   "worse": {
+    "label": "Rapid AF with congestion",
+    "status": "Her heart rate is in the 150s and she's getting more short of breath lying back.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Fine crackles at both lung bases.",
+     "Neck": "Jugular venous pressure elevated to 10 cm H2O."
+    },
+    "vitals": {
+     "hr": 156,
+     "sbp": 104,
+     "dbp": 66,
+     "rr": 26,
+     "temp": 36.9,
+     "spo2": 91
+    }
+   },
+   "critical": {
+    "label": "Hypotension and pulmonary edema",
+    "status": "Her pressure is 82 over 50, she's gasping and she's getting confused.",
+    "terminal": false,
+    "exam": {
+     "General": "Diaphoretic, confused, using accessory muscles.",
+     "Chest/Lungs": "Crackles to the mid-lung fields bilaterally.",
+     "Extremities": "Cool and mottled."
+    },
+    "vitals": {
+     "hr": 168,
+     "sbp": 82,
+     "dbp": 50,
+     "rr": 32,
+     "temp": 36.8,
+     "spo2": 85
+    }
+   },
+   "death": {
+    "label": "Cardiac arrest",
+    "status": "She has lost her pulse; resuscitation was unsuccessful.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 120,
+    "unless": [
+     "diltiazem",
+     "metoprolol_iv",
+     "amiodarone",
+     "cardioversion"
+    ],
+    "toState": "worse",
+    "message": "Without rate control, her ventricular rate has climbed to the 150s and she has developed crackles and hypoxemia."
+   },
+   {
+    "atMin": 300,
+    "unless": [
+     "diltiazem",
+     "metoprolol_iv",
+     "amiodarone",
+     "cardioversion"
+    ],
+    "toState": "critical",
+    "message": "She is now hypotensive, confused and in pulmonary edema from sustained rapid atrial fibrillation."
+   },
+   {
+    "atMin": 480,
+    "unless": [
+     "diltiazem",
+     "metoprolol_iv",
+     "amiodarone",
+     "cardioversion"
+    ],
+    "toState": "death",
+    "message": "She became pulseless and could not be resuscitated."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "diltiazem"
+    ],
+    "delayMin": 30,
+    "toState": "improved",
+    "message": "After IV diltiazem her ventricular rate has fallen to the high 80s and her breathing is easier."
+   },
+   {
+    "after": [
+     "metoprolol_iv"
+    ],
+    "delayMin": 30,
+    "toState": "improved",
+    "message": "After IV metoprolol her ventricular rate has fallen to about 90/min and she feels better."
+   },
+   {
+    "after": [
+     "amiodarone"
+    ],
+    "delayMin": 90,
+    "toState": "improved",
+    "message": "On IV amiodarone her ventricular rate has slowed to about 90/min."
+   },
+   {
+    "after": [
+     "cardioversion"
+    ],
+    "delayMin": 5,
+    "toState": "improved",
+    "message": "After synchronized cardioversion she is in sinus rhythm at 84/min."
+   }
+  ],
+  "orders": [
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Atrial fibrillation with ventricular rate 138/min; narrow QRS; Q waves in II, III and aVF; no acute ST-segment elevation or depression; QTc 440 ms.",
+    "stateResults": {
+     "improved": "Atrial fibrillation with ventricular rate 88/min; old inferior Q waves; no acute ST changes."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous cardiac monitoring shows irregularly irregular narrow-complex rhythm without P waves.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous pulse oximetry in place.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV catheter placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Hemoglobin 13.1 g/dL, leukocyte count 7,400/mm³, platelet count 228,000/mm³.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 139 mEq/L, potassium 4.2 mEq/L, chloride 103 mEq/L, bicarbonate 24 mEq/L, BUN 16 mg/dL, creatinine 0.9 mg/dL, glucose 168 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 139 mEq/L, potassium 4.2 mEq/L, bicarbonate 24 mEq/L, BUN 16 mg/dL, creatinine 0.9 mg/dL, glucose 168 mg/dL, albumin 4.0 g/dL, AST 24 U/L, ALT 22 U/L, total bilirubin 0.6 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 2.0 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 1.8 μU/mL (within reference range).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ft4",
+    "name": "Free T4",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Free T4 1.2 ng/dL (within reference range).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin I below the 99th percentile upper reference limit; repeat value 2 hours later unchanged.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "BNP 310 pg/mL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "PT 12.4 seconds, INR 1.0, aPTT 29 seconds.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "a1c",
+    "name": "Hemoglobin A1c",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Hemoglobin A1c 7.4%.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lipid",
+    "name": "Lipid panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Total cholesterol 158 mg/dL, LDL cholesterol 78 mg/dL, HDL cholesterol 46 mg/dL, triglycerides 170 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Mild cardiomegaly; clear lungs; no effusion or edema.",
+    "stateResults": {
+     "worse": "Cardiomegaly with pulmonary vascular congestion and small bilateral effusions.",
+     "critical": "Cardiomegaly with diffuse bilateral alveolar edema."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Left ventricular ejection fraction 50% with inferior wall hypokinesis; moderately enlarged left atrium; no significant valvular stenosis or regurgitation; no pericardial effusion. Transthoracic imaging cannot exclude left atrial appendage thrombus.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "tee",
+    "name": "Echocardiogram, transesophageal",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 360,
+    "result": "No thrombus in the left atrium or left atrial appendage; spontaneous echo contrast in the appendage.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer mildly elevated.",
+    "class": "unnecessary",
+    "why": "With no clinical features of pulmonary embolism, a D-dimer adds nothing and its nonspecific elevation prompts needless imaging."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "No pulmonary embolism; mild cardiomegaly; enlarged left atrium.",
+    "class": "unnecessary",
+    "why": "Pulmonary embolism is not suspected, so CT angiography adds contrast and radiation exposure without benefit."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "She has no neurologic symptoms or deficits, so head imaging is not indicated before anticoagulation."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 32 U/L (within reference range).",
+    "class": "unnecessary",
+    "why": "She has no abdominal symptoms, and lipase does not inform the evaluation of atrial fibrillation."
+   },
+   {
+    "key": "adenosine",
+    "name": "Adenosine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Transient slowing of the ventricular rate for several seconds, revealing fibrillatory waves; atrial fibrillation with rapid response resumes.",
+    "class": "unnecessary",
+    "why": "Adenosine does not terminate atrial fibrillation; the irregularly irregular rhythm is already diagnostic on the ECG."
+   },
+   {
+    "key": "diltiazem",
+    "name": "Diltiazem, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Diltiazem given as an IV bolus followed by an infusion; ventricular rate falling.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "metoprolol_iv",
+    "name": "Metoprolol, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Metoprolol given as IV boluses; ventricular rate falling.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "metoprolol_po",
+    "name": "Metoprolol, oral",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Oral metoprolol started for maintenance rate control.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "amiodarone",
+    "name": "Amiodarone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "IV amiodarone infusion started.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cardioversion",
+    "name": "Synchronized cardioversion",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Synchronized cardioversion delivered; sinus rhythm restored.",
+    "class": "unnecessary",
+    "why": "Elective cardioversion of stable atrial fibrillation lasting more than 48 hours without 3 weeks of anticoagulation or TEE exclusion of thrombus risks stroke; urgent cardioversion is reserved for instability."
+   },
+   {
+    "key": "apixaban",
+    "name": "Apixaban",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Apixaban 5 mg orally twice daily started (no dose-reduction criteria met).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "heparin",
+    "name": "Heparin, unfractionated IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Unfractionated heparin infusion started per weight-based protocol.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Therapeutic-dose enoxaparin given subcutaneously.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "warfarin",
+    "name": "Warfarin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Warfarin started; INR monitoring arranged.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flecainide",
+    "name": "Flecainide",
+    "aliases": [
+     "flecainide",
+     "tambocor",
+     "class ic antiarrhythmic",
+     "pill in the pocket"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Flecainide given orally.",
+    "class": "harmful",
+    "why": "Class IC antiarrhythmics increase mortality in patients with prior myocardial infarction or structural heart disease."
+   },
+   {
+    "key": "tenecteplase",
+    "name": "Fibrinolytic (tenecteplase/alteplase)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Tenecteplase given IV.",
+    "class": "harmful",
+    "why": "There is no ST-elevation myocardial infarction or acute stroke; fibrinolysis offers no benefit and carries a high bleeding risk."
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "1 L normal saline infused.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_cardiology",
+    "name": "Cardiology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Cardiology agrees with rate control and anticoagulation; recommends outpatient follow-up to discuss rhythm control, including catheter ablation, once anticoagulated for at least 3 weeks.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "sleep_study",
+    "name": "Sleep study (polysomnography)",
+    "aliases": [
+     "polysomnography",
+     "sleep study",
+     "osa evaluation",
+     "home sleep apnea test"
+    ],
+    "category": "other",
+    "delayMin": 10080,
+    "result": "Moderate obstructive sleep apnea.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled on apixaban adherence, bleeding warning signs and avoiding NSAIDs; aspirin stopped because oral anticoagulant monotherapy is preferred for stable coronary disease more than 1 year after stenting.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled that reducing or stopping alcohol lowers atrial fibrillation recurrence and bleeding risk.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_weight",
+    "name": "Counsel: weight loss",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled that weight loss and risk-factor control reduce atrial fibrillation burden.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "12-lead ECG",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "An ECG confirms atrial fibrillation, measures the ventricular rate and screens for ischemia."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "A patient with rapid atrial fibrillation needs continuous rhythm monitoring."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "IV access is needed for rate-control medications."
+   },
+   {
+    "keys": [
+     "diltiazem",
+     "metoprolol_iv"
+    ],
+    "label": "IV rate control",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "A nondihydropyridine calcium channel blocker or beta-blocker is first-line rate control in stable atrial fibrillation with LVEF above 40%."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Electrolytes and renal function",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Electrolytes and creatinine identify triggers and guide anticoagulant dosing."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Blood count",
+    "deadlineMin": 240,
+    "points": 5,
+    "why": "Baseline hemoglobin and platelets are needed before starting anticoagulation."
+   },
+   {
+    "keys": [
+     "tsh"
+    ],
+    "label": "Thyroid function",
+    "deadlineMin": 240,
+    "points": 5,
+    "why": "Hyperthyroidism is a reversible cause of new atrial fibrillation."
+   },
+   {
+    "keys": [
+     "apixaban",
+     "heparin",
+     "enoxaparin",
+     "warfarin"
+    ],
+    "label": "Start anticoagulation",
+    "deadlineMin": 720,
+    "points": 15,
+    "why": "A CHA2DS2-VASc score of 5 warrants oral anticoagulation, and AF of more than 48 hours requires anticoagulation before any rhythm control."
+   },
+   {
+    "keys": [
+     "echo"
+    ],
+    "label": "Echocardiogram",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "Echocardiography assesses ventricular function, valve disease and atrial size, which guide drug choice and rhythm strategy."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "flecainide"
+    ],
+    "penalty": 15,
+    "why": "Flecainide is contraindicated after myocardial infarction because of proarrhythmic mortality."
+   },
+   {
+    "keys": [
+     "tenecteplase"
+    ],
+    "penalty": 20,
+    "why": "Fibrinolysis has no indication here and risks major bleeding, including intracranial hemorrhage."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Anticoagulant and aspirin counseling",
+    "points": 5,
+    "why": "Patients need to recognize bleeding, avoid NSAIDs and stop aspirin when anticoagulation replaces it for stable coronary disease."
+   },
+   {
+    "keys": [
+     "counsel_alcohol"
+    ],
+    "label": "Reduce alcohol",
+    "points": 5,
+    "why": "Alcohol reduction lowers recurrence of atrial fibrillation and bleeding risk."
+   },
+   {
+    "keys": [
+     "counsel_weight",
+     "sleep_study"
+    ],
+    "label": "Weight loss and sleep apnea",
+    "points": 5,
+    "why": "Obesity and untreated obstructive sleep apnea drive atrial fibrillation, and treating them reduces AF burden."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 480,
+   "points": 10,
+   "why": "New symptomatic atrial fibrillation with rapid rate in a patient with coronary disease warrants admission to a telemetry bed to titrate rate control and start anticoagulation; ICU care is not needed once the rate is controlled."
+  },
+  "idealManagement": [
+   "Within 5–15 minutes: place on cardiac monitor and pulse oximetry, obtain IV access and a 12-lead ECG confirming atrial fibrillation with rapid ventricular response.",
+   "Recognize hemodynamic stability and duration of more than 48 hours, so avoid early cardioversion.",
+   "Within 60 minutes: give IV diltiazem (or IV metoprolol) for rate control, targeting relief of symptoms and a resting rate below about 110/min.",
+   "Within 60 minutes: send CBC, basic metabolic panel, magnesium, troponin, coagulation studies and chest radiograph.",
+   "Send TSH to exclude hyperthyroidism.",
+   "Calculate CHA2DS2-VASc (5) and start anticoagulation, preferably apixaban 5 mg twice daily, the same day.",
+   "Stop aspirin because oral anticoagulant monotherapy is preferred for stable coronary disease more than 1 year after stenting.",
+   "Obtain transthoracic echocardiography within 24 hours; LVEF 50% permits continued diltiazem or a beta-blocker.",
+   "Transition to oral rate control and admit to a telemetry ward bed.",
+   "Counsel on anticoagulant safety, alcohol reduction and weight loss; arrange a sleep study for suspected obstructive sleep apnea.",
+   "Arrange cardiology follow-up to discuss rhythm control, including catheter ablation, after at least 3 weeks of anticoagulation."
+  ],
+  "maxSimMin": 2880
+ }
+}
