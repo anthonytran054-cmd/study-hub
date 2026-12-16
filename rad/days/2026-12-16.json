@@ -1,0 +1,781 @@
+{
+ "kind": "day",
+ "date": "2026-12-16",
+ "theme": {
+  "id": "train",
+  "name": "Training dynamics: overfitting, regularization and augmentation",
+  "short": "Training dynamics"
+ },
+ "anchor": "learning rate, optimizers and schedules",
+ "source": "daily",
+ "createdAt": 1797401708546,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Interpretation",
+   "topic": "Loss curves and early stopping",
+   "stem": "A radiology research team is training a deep learning model to detect pneumothorax (air between the lung and chest wall) on chest radiographs. After each epoch (one full pass through the training images), the software records the loss, a number that falls as the model's predictions get closer to the correct labels. Loss is measured on the training images the model learns from and on a separate validation set of patients the model never trains on. The curves for 30 epochs are shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Epoch",
+    "yLabel": "Loss",
+    "series": [
+     {
+      "label": "Training loss",
+      "points": [
+       [
+        3,
+        0.7
+       ],
+       [
+        6,
+        0.52
+       ],
+       [
+        9,
+        0.4
+       ],
+       [
+        12,
+        0.31
+       ],
+       [
+        15,
+        0.24
+       ],
+       [
+        18,
+        0.18
+       ],
+       [
+        21,
+        0.13
+       ],
+       [
+        24,
+        0.09
+       ],
+       [
+        27,
+        0.06
+       ],
+       [
+        30,
+        0.04
+       ]
+      ]
+     },
+     {
+      "label": "Validation loss",
+      "points": [
+       [
+        3,
+        0.72
+       ],
+       [
+        6,
+        0.56
+       ],
+       [
+        9,
+        0.46
+       ],
+       [
+        12,
+        0.41
+       ],
+       [
+        15,
+        0.39
+       ],
+       [
+        18,
+        0.4
+       ],
+       [
+        21,
+        0.44
+       ],
+       [
+        24,
+        0.49
+       ],
+       [
+        27,
+        0.55
+       ],
+       [
+        30,
+        0.61
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 15,
+      "y": 0.39,
+      "label": "Lowest validation loss"
+     }
+    ],
+    "caption": "Training and validation loss over 30 epochs for a pneumothorax classifier."
+   },
+   "leadIn": "Which interpretation and action is most appropriate?",
+   "choices": [
+    {
+     "text": "Overfitting after epoch 15; keep the epoch-15 weights",
+     "why": "Training loss keeps falling while validation loss rises after its minimum at epoch 15, so the model is memorizing the training images and the epoch-15 checkpoint generalizes best (early stopping)."
+    },
+    {
+     "text": "Good fit; keep the epoch-30 weights, which have the lowest training loss",
+     "why": "The lowest training loss does not mean the best model; at epoch 30 validation loss is at its worst."
+    },
+    {
+     "text": "Underfitting throughout; train for another 30 epochs",
+     "why": "Underfitting shows high training and validation loss together; here training loss is very low, and longer training would worsen the gap."
+    },
+    {
+     "text": "Validation images leaked into training; reshuffle the split",
+     "why": "Leakage typically makes validation loss look too good and track training loss closely, not diverge from it."
+    },
+    {
+     "text": "Learning rate too low; raise it tenfold and restart",
+     "why": "A too-low learning rate makes both curves fall slowly; it does not create a widening gap with rising validation loss."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Both curves fall together until about epoch 15, when validation loss reaches its lowest value (0.39). After that, training loss keeps dropping toward 0.04 while validation loss climbs to 0.61. A widening gap with rising validation loss is the classic sign of overfitting: the model is learning details specific to the training images that do not carry over to new patients. Early stopping means saving the weights from the epoch with the best validation loss (epoch 15) and using those, often together with regularization or augmentation. Final performance should still be reported on a separate test set, because the validation set was used to choose the epoch.",
+   "objective": "Recognize overfitting on loss curves as falling training loss with rising validation loss, and apply early stopping by keeping the checkpoint with the lowest validation loss.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 7, Regularization for Deep Learning)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q2",
+   "skill": "Interpretation",
+   "topic": "Learning rate too high",
+   "stem": "A fourth-year student joins a project training a model to classify knee radiographs as normal or showing a fracture. The learning rate is a setting that controls how big a step the model takes each time it adjusts its internal weights to reduce the loss. Two runs were started from the same starting weights, data and model, differing only in learning rate. The training loss for each run is shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Epoch",
+    "yLabel": "Training loss",
+    "series": [
+     {
+      "label": "Run A (learning rate 0.5)",
+      "points": [
+       [
+        1,
+        2.3
+       ],
+       [
+        2,
+        1.9
+       ],
+       [
+        3,
+        2.6
+       ],
+       [
+        4,
+        2.1
+       ],
+       [
+        5,
+        3
+       ],
+       [
+        6,
+        2.4
+       ],
+       [
+        7,
+        3.4
+       ],
+       [
+        8,
+        4.1
+       ]
+      ]
+     },
+     {
+      "label": "Run B (learning rate 0.001)",
+      "points": [
+       [
+        1,
+        2.3
+       ],
+       [
+        2,
+        2
+       ],
+       [
+        3,
+        1.7
+       ],
+       [
+        4,
+        1.45
+       ],
+       [
+        5,
+        1.25
+       ],
+       [
+        6,
+        1.1
+       ],
+       [
+        7,
+        0.98
+       ],
+       [
+        8,
+        0.9
+       ]
+      ]
+     }
+    ],
+    "marks": [],
+    "caption": "Training loss for two runs that differ only in learning rate."
+   },
+   "leadIn": "Which of the following best explains the behavior of Run A?",
+   "choices": [
+    {
+     "text": "Its model is too small to learn the task",
+     "why": "A model with too little capacity gives a smooth curve that plateaus at a high value, not a jagged rising one; Run B shows the same model can learn."
+    },
+    {
+     "text": "Its weight updates overshoot the minimum",
+     "why": "Erratic, rising training loss with a large learning rate means each update jumps past the low point of the loss, so training becomes unstable or diverges."
+    },
+    {
+     "text": "Its validation set contains mislabeled images",
+     "why": "These are training-loss curves, and both runs used the same data, so labels cannot explain the difference between them."
+    },
+    {
+     "text": "It has not yet trained for enough epochs",
+     "why": "More epochs help when loss is still falling steadily; Run A's loss is rising, so more epochs will not help."
+    },
+    {
+     "text": "It is overfitting the training images",
+     "why": "Overfitting shows low and falling training loss with rising validation loss; Run A cannot even fit the training data."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The two runs are identical except for the learning rate, so the learning rate explains the difference. Run B, with a small learning rate (0.001), shows the expected smooth fall in training loss. Run A, with a learning rate 500 times larger (0.5), bounces up and down and trends upward from 2.3 to 4.1. Picture walking downhill in fog with giant strides: each step carries you past the valley floor and up the other side. The fix is to lower the learning rate, add a warmup period, or use a schedule that starts smaller.",
+   "objective": "Recognize an erratic or rising training loss as a sign that the learning rate is too high, causing updates that overshoot the loss minimum.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 8, Optimization for Training Deep Models)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Batches, epochs and update steps",
+   "stem": "A team trains a model on 12,000 chest radiographs. The images are fed to the model in batches (small groups processed together), and the model updates its weights once after each batch. The batch size is 32 images, and the team trains for 20 epochs; one epoch means every training image is used once. The number of images divides evenly into batches.",
+   "figure": null,
+   "leadIn": "How many weight updates does the model make during the full training run?",
+   "choices": [
+    {
+     "text": "7,500",
+     "why": "12,000 ÷ 32 = 375 updates per epoch, and 375 × 20 epochs = 7,500 updates."
+    },
+    {
+     "text": "375",
+     "why": "This is the number of updates in a single epoch; it forgets to multiply by 20 epochs."
+    },
+    {
+     "text": "384,000",
+     "why": "This multiplies images by batch size (12,000 × 32), which has no meaning here."
+    },
+    {
+     "text": "600",
+     "why": "This divides the images by the number of epochs (12,000 ÷ 20) instead of by the batch size."
+    },
+    {
+     "text": "240,000",
+     "why": "This multiplies images by epochs (12,000 × 20), which counts image presentations, not batch updates."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Each epoch passes all 12,000 images through the model in batches of 32, so there are 12,000 ÷ 32 = 375 batches, and therefore 375 weight updates, per epoch. Over 20 epochs that is 375 × 20 = 7,500 updates. Counting updates (also called iterations or steps) matters because learning rate schedules and warmup periods are often defined in steps rather than epochs.",
+   "objective": "Calculate the number of weight updates as (training images ÷ batch size) × number of epochs.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 8, Optimization for Training Deep Models)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "Step-decay learning rate schedule",
+   "stem": "A team training a model to detect intracranial hemorrhage on head CT uses a step-decay learning rate schedule. Training starts with a learning rate of 0.01. At the end of every 10 epochs, the learning rate is multiplied by 0.1 (so it drops after epoch 10 and again after epoch 20). Training runs for 30 epochs.",
+   "figure": null,
+   "leadIn": "What is the learning rate during epoch 25?",
+   "choices": [
+    {
+     "text": "0.00001",
+     "why": "This applies three drops; the third would only happen after epoch 30, when training ends."
+    },
+    {
+     "text": "0.001",
+     "why": "This applies only one drop, which is the learning rate during epochs 11 to 20."
+    },
+    {
+     "text": "0.0025",
+     "why": "This divides 0.01 by 4, an arithmetic slip that does not match multiplying by 0.1 at each step."
+    },
+    {
+     "text": "0.0001",
+     "why": "Two drops have occurred (after epochs 10 and 20): 0.01 × 0.1 × 0.1 = 0.0001."
+    },
+    {
+     "text": "0.01",
+     "why": "This is the starting learning rate, used only during epochs 1 to 10."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The learning rate is 0.01 for epochs 1 to 10. After epoch 10 it is multiplied by 0.1, giving 0.001 for epochs 11 to 20. After epoch 20 it is multiplied by 0.1 again, giving 0.0001 for epochs 21 to 30. Epoch 25 falls in the third block, so the learning rate is 0.01 × 0.1 × 0.1 = 0.0001. Shrinking the step size later in training lets the model settle into a minimum instead of bouncing around it.",
+   "objective": "Calculate the learning rate at a given epoch under a step-decay schedule by applying each scheduled multiplication in turn.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 8, Optimization for Training Deep Models)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Class imbalance and the accuracy paradox",
+   "stem": "A hospital assembles 10,000 emergency department chest radiographs to train a pneumothorax detector; 200 of them (2%) show a pneumothorax. After training, the model labels every image as 'no pneumothorax' and the team reports an accuracy of 98%, meaning the share of all images labeled correctly.",
+   "figure": null,
+   "leadIn": "Which of the following best explains why this result is misleading?",
+   "choices": [
+    {
+     "text": "Accuracy rewards always predicting the common class",
+     "why": "With 98% of images negative, a model that never flags a pneumothorax is 98% accurate yet has 0% sensitivity, so accuracy hides complete failure on the rare class."
+    },
+    {
+     "text": "Accuracy cannot be calculated without a validation set",
+     "why": "Accuracy can be calculated on any labeled set; the problem is what it measures when one class dominates."
+    },
+    {
+     "text": "Accuracy is only defined for balanced datasets",
+     "why": "Accuracy is defined for any dataset; it is simply uninformative when classes are imbalanced."
+    },
+    {
+     "text": "A 98% accuracy is too low to be clinically useful",
+     "why": "The figure itself is high; the issue is that a useless model can achieve it."
+    },
+    {
+     "text": "The model has overfit the 200 positive images",
+     "why": "Overfitting the positives would produce many positive predictions on training data, not none at all."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Accuracy counts correct labels out of all images. With 9,800 negatives and 200 positives, labeling everything negative gets 9,800 of 10,000 right (98%) while missing all 200 pneumothoraces, a sensitivity of 0%. This accuracy paradox is common in radiology, where important findings are rare. Teams address it by reporting sensitivity, specificity and positive predictive value or a precision-recall curve, and during training by weighting the rare class more heavily in the loss, oversampling positive cases, or collecting more positive examples.",
+   "objective": "Explain why accuracy is misleading for rare findings, because a model that always predicts the common class can score highly while detecting no positive cases.",
+   "source": "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM). Radiology: Artificial Intelligence, 2020",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Weight decay (L2 regularization)",
+   "stem": "A model that classifies screening mammograms as normal or suspicious fits the training images almost perfectly but performs noticeably worse on the validation set. A team member suggests adding weight decay, also called L2 regularization, which adds a penalty to the loss that grows with the size of the model's weights (the numbers the model learns).",
+   "figure": null,
+   "leadIn": "How does this change most directly help the problem?",
+   "choices": [
+    {
+     "text": "It rebalances the number of normal and suspicious images",
+     "why": "Class imbalance is handled by class weighting or resampling, not by penalizing weight size."
+    },
+    {
+     "text": "It discourages large weights, favoring simpler models",
+     "why": "Penalizing large weights pushes the model toward smoother functions that rely less on quirks of individual training images, which reduces overfitting."
+    },
+    {
+     "text": "It raises the learning rate so training finishes sooner",
+     "why": "Weight decay does not change the learning rate, and faster training does not address overfitting."
+    },
+    {
+     "text": "It standardizes pixel brightness across scanner vendors",
+     "why": "Intensity normalization is a preprocessing step; weight decay acts on the model's parameters."
+    },
+    {
+     "text": "It adds new labeled mammograms to the training set",
+     "why": "Weight decay changes the loss, not the data; collecting or augmenting images is a separate strategy."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The pattern described, near-perfect training performance with weaker validation performance, is overfitting. Weight decay adds a term to the loss proportional to the sum of the squared weights, so the optimizer is rewarded for keeping weights small. Models with smaller weights tend to produce smoother decision boundaries and depend less on noise or incidental details in particular training images, so they usually generalize better. The strength of the penalty is a setting chosen with the validation set; too much causes underfitting. Other regularizers include dropout, data augmentation and early stopping.",
+   "objective": "Explain that weight decay (L2 regularization) penalizes large weights to favor simpler models and reduce overfitting.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 7, Regularization for Deep Learning)",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Choosing safe data augmentation",
+   "stem": "A radiology AI team has 3,000 frontal chest radiographs, already split by patient into training, validation and test sets, to train a pneumonia detector. To reduce overfitting they plan data augmentation: creating altered copies of images (for example rotated or brightened) so the model sees more variety. A resident proposes several plans.",
+   "figure": null,
+   "leadIn": "Which plan is most appropriate?",
+   "choices": [
+    {
+     "text": "Adding augmented copies to the test set to make it larger",
+     "why": "The test set should reflect real, unaltered patient images; copies of the same images inflate its apparent size without adding independent cases."
+    },
+    {
+     "text": "Augmenting the whole dataset first and then splitting it again",
+     "why": "Re-splitting after augmentation can place altered copies of the same patient's image in both training and test sets, causing data leakage."
+    },
+    {
+     "text": "Random crops that can remove the lung bases and costophrenic angles",
+     "why": "Aggressive crops can cut out the very regions where pneumonia or effusion appears, so the label may no longer match the image."
+    },
+    {
+     "text": "Mild rotations and contrast changes to training images only",
+     "why": "Mild, realistic variations applied only during training add variety without creating impossible images or contaminating evaluation."
+    },
+    {
+     "text": "Random upside-down flips applied to the training images",
+     "why": "Chest radiographs are never acquired upside down, so these images teach the model patterns it will never see in practice."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Good augmentation mimics variation that really occurs in clinical images, such as slight patient rotation and differences in exposure and contrast, and is applied only to the training set, usually on the fly as each batch is loaded. Validation and test images stay unaltered so they estimate performance on real patients. Implausible changes (upside-down chest films) and changes that can remove the finding (crops through the lung bases) can hurt the model or make labels wrong. Left-right flips also need care in chest imaging because heart position and side markers carry meaning. Augmenting before splitting risks putting near-copies of one image on both sides of the split.",
+   "objective": "Choose realistic, label-preserving augmentations applied only to training images, avoiding implausible transforms and augmentation that leaks into validation or test sets.",
+   "source": "Shorten C, Khoshgoftaar TM. A survey on Image Data Augmentation for Deep Learning. Journal of Big Data, 2019",
+   "domain": "Training dynamics"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "k-fold cross-validation",
+   "stem": "A small academic group has head CT scans from 500 patients to develop a model that flags acute stroke. Because the dataset is small, they set aside 100 patients as a final test set and use 5-fold cross-validation on the remaining 400 patients to compare model settings. The 400 patients are divided into 5 groups (folds) of 80 patients each, and the model is trained 5 times.",
+   "figure": null,
+   "leadIn": "Which statement best describes how 5-fold cross-validation works here?",
+   "choices": [
+    {
+     "text": "Images from one patient are spread across all five folds",
+     "why": "Splitting should be by patient, so all of a patient's images belong to a single fold and do not leak between training and validation."
+    },
+    {
+     "text": "Five different models are combined to replace the test set",
+     "why": "Cross-validation estimates performance and guides choices; it does not remove the need for an independent test set."
+    },
+    {
+     "text": "Each fold validates once while the other four train",
+     "why": "Every patient is used for validation exactly once and for training four times, and the 5 results are averaged for a more stable estimate."
+    },
+    {
+     "text": "The 100 test patients are rotated into each of the five folds",
+     "why": "The held-out test set should stay untouched until the final evaluation; mixing it in would bias the final estimate."
+    },
+    {
+     "text": "The model is trained on one fold and tested on the other four",
+     "why": "This reverses the usual arrangement and would train on only 80 patients each time."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "In 5-fold cross-validation the 400 development patients are split into 5 folds of 80. The model is trained 5 times; each time one fold (80 patients) is held out for validation and the other four (320 patients) are used for training. Every patient is used for validation exactly once, and averaging the 5 validation results gives a steadier estimate than a single split, which is valuable when data are scarce. The 100-patient test set is kept separate and used only once, after settings are chosen, to estimate performance on new patients.",
+   "objective": "Describe k-fold cross-validation as rotating each fold through the validation role once while training on the rest, keeping a separate untouched test set for the final estimate.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 5, Machine Learning Basics)",
+   "domain": "Training dynamics"
+  }
+ ],
+ "article": {
+  "title": "Learning rate, optimizers and schedules: how an imaging model actually learns",
+  "dek": "One setting, the learning rate, decides whether a radiology AI model learns well, learns slowly, or never learns at all.",
+  "sections": [
+   {
+    "heading": "Why this matters in a radiology department",
+    "markdown": "On a rotation you may hear that a hospital is 'training a model' to flag pneumothorax on chest radiographs or bleeding on head CT. Training means showing a computer program thousands of labeled images and letting it adjust millions of internal numbers, called **weights**, until its answers match the labels.\n\nThe program measures how wrong it is with a single number called the **loss**. Lower loss means predictions closer to the truth. Training is simply a repeated loop: look at a small batch of images, compute the loss, nudge every weight in the direction that lowers the loss, and repeat.\n\nHow big each nudge is depends on one setting, the **learning rate**. Get it wrong and a well-designed model trained on excellent data can still fail. That is why research teams spend so much time on it, and why papers describing imaging AI are expected to report it.",
+    "figure": null
+   },
+   {
+    "heading": "Building intuition: walking downhill in fog",
+    "markdown": "Imagine standing on a foggy hillside and wanting to reach the valley floor. You can only feel the slope under your feet. The slope is the **gradient**: it tells you which direction goes downhill for each weight. The learning rate is your stride length.\n\n- **Too large:** you overshoot the valley and land on the opposite slope, sometimes higher than where you started. The loss jumps around or climbs.\n- **Too small:** you shuffle forward in tiny steps. You do reach the bottom, but training takes far longer than your compute budget allows.\n- **About right:** the loss falls quickly at first and then levels off.\n\nFigure 1 shows these three patterns for the same chest radiograph model trained three times, changing only the learning rate. The run with a learning rate of 0.5 bounces and rises; the run at 0.00001 barely moves; the run at 0.001 falls smoothly. In practice, teams try a few values spaced by factors of about 10 and keep the one whose **validation loss** (loss on patients the model does not train on) falls best.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Epoch",
+     "yLabel": "Training loss",
+     "series": [
+      {
+       "label": "Learning rate 0.5 (too large)",
+       "points": [
+        [
+         1,
+         2.3
+        ],
+        [
+         2,
+         1.9
+        ],
+        [
+         3,
+         2.6
+        ],
+        [
+         4,
+         2.1
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         6,
+         2.5
+        ],
+        [
+         7,
+         3.3
+        ],
+        [
+         8,
+         3.8
+        ]
+       ]
+      },
+      {
+       "label": "Learning rate 0.001 (about right)",
+       "points": [
+        [
+         1,
+         2.3
+        ],
+        [
+         2,
+         1.8
+        ],
+        [
+         3,
+         1.4
+        ],
+        [
+         4,
+         1.1
+        ],
+        [
+         5,
+         0.9
+        ],
+        [
+         6,
+         0.8
+        ],
+        [
+         7,
+         0.75
+        ],
+        [
+         8,
+         0.72
+        ]
+       ]
+      },
+      {
+       "label": "Learning rate 0.00001 (too small)",
+       "points": [
+        [
+         1,
+         2.3
+        ],
+        [
+         2,
+         2.28
+        ],
+        [
+         3,
+         2.26
+        ],
+        [
+         4,
+         2.24
+        ],
+        [
+         5,
+         2.22
+        ],
+        [
+         6,
+         2.2
+        ],
+        [
+         7,
+         2.18
+        ],
+        [
+         8,
+         2.16
+        ]
+       ]
+      }
+     ],
+     "marks": [],
+     "caption": "Figure 1. Training loss for one chest radiograph model trained three times with different learning rates (illustrative values)."
+    }
+   },
+   {
+    "heading": "Optimizers: different ways of taking each step",
+    "markdown": "The **optimizer** is the rule that turns the gradient into an actual weight update. Three are worth knowing.\n\n- **Stochastic gradient descent (SGD):** take one step of size learning rate × gradient, computed on a small random batch of images rather than the whole dataset. 'Stochastic' means the batch is random, so each step is a slightly noisy estimate of downhill.\n- **SGD with momentum:** keep a running average of recent steps, like a ball rolling downhill that builds speed in a consistent direction and is less thrown off by noisy batches.\n- **Adam:** keeps a running average of each weight's gradient and of its size, and gives each weight its own effective step size. It usually works reasonably well with little tuning, which is why many medical imaging projects start with it. **AdamW** is a variant that applies weight decay (a penalty on large weights that reduces overfitting) separately from the gradient step, and it is a common default today.\n\nNo optimizer is best for every task. Defaults also differ between software libraries and versions, so teams should record exactly which optimizer and settings they used.",
+    "figure": null
+   },
+   {
+    "heading": "Schedules, with a worked example",
+    "markdown": "A single fixed learning rate is a compromise: big steps help early, when the model is far from good, and small steps help late, when it is close. A **learning rate schedule** changes the rate during training.\n\n- **Warmup:** start very small and increase over the first few hundred steps, which avoids early instability.\n- **Step decay:** multiply the rate by a fixed factor, such as 0.1, at set epochs.\n- **Cosine decay:** lower the rate smoothly along a half cosine curve to near zero by the end.\n\n**Worked example.** A team has 10,000 training chest radiographs, a batch size of 50 and 30 epochs. An **epoch** is one pass through every training image, so each epoch has 10,000 ÷ 50 = 200 weight updates, and the run has 200 × 30 = 6,000 updates. They pick a peak learning rate of 0.001.\n\n1. Step decay with a factor of 0.1 after epochs 10 and 20 gives 0.001 for epochs 1 to 10, 0.0001 for epochs 11 to 20, and 0.00001 for epochs 21 to 30.\n2. Cosine decay starts at 0.001, falls slowly at first, reaches half the peak (0.0005) at the halfway point (epoch 15), and approaches zero at epoch 30.\n\nFigure 2 plots both schedules. Notice that loss curves from a step-decay run often show a sudden small drop right after each step down, which is expected and not a sign of a bug.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Epoch",
+     "yLabel": "Learning rate",
+     "series": [
+      {
+       "label": "Step decay (×0.1 after epochs 10 and 20)",
+       "points": [
+        [
+         0,
+         0.001
+        ],
+        [
+         10,
+         0.001
+        ],
+        [
+         10.01,
+         0.0001
+        ],
+        [
+         20,
+         0.0001
+        ],
+        [
+         20.01,
+         0.00001
+        ],
+        [
+         30,
+         0.00001
+        ]
+       ]
+      },
+      {
+       "label": "Cosine decay",
+       "points": [
+        [
+         0,
+         0.001
+        ],
+        [
+         5,
+         0.000933
+        ],
+        [
+         10,
+         0.00075
+        ],
+        [
+         15,
+         0.0005
+        ],
+        [
+         20,
+         0.00025
+        ],
+        [
+         25,
+         0.000067
+        ],
+        [
+         30,
+         0
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 15,
+       "y": 0.0005,
+       "label": "Half of peak"
+      }
+     ],
+     "caption": "Figure 2. Two learning rate schedules for a 30-epoch run with a peak learning rate of 0.001."
+    }
+   },
+   {
+    "heading": "What you will see on a rotation or early in residency",
+    "markdown": "You will rarely set a learning rate yourself, but you will read about models that were trained with one. When a paper or vendor describes a model, the training details belong in the methods, and the CLAIM checklist for medical imaging AI asks authors to report how the model was trained, including the optimizer and hyperparameters such as the learning rate. If they are missing, the work is harder to reproduce.\n\nLearning rate problems also look like other problems. A model that is 'not learning' may have a learning rate that is too high, but it may also have mislabeled images or a bug in the data pipeline. And a model whose validation loss starts rising late in training is usually **overfitting**, which is treated with early stopping, augmentation or regularization rather than with the learning rate alone.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Training repeatedly nudges a model's weights to lower the loss, and the learning rate sets the size of each nudge.",
+   "A learning rate that is too large makes the loss jumpy or rising; one that is too small makes it fall very slowly.",
+   "SGD takes plain gradient steps, momentum smooths them, and Adam or AdamW adapts the step size for each weight.",
+   "Schedules such as warmup, step decay and cosine decay use larger steps early and smaller steps late.",
+   "Updates per epoch equal training images divided by batch size, and schedules are often defined in updates.",
+   "Rising validation loss with falling training loss signals overfitting, which needs more than a learning rate change.",
+   "Imaging AI reports should state the optimizer and learning rate so others can reproduce the training."
+  ],
+  "glossary": [
+   {
+    "term": "Weights",
+    "definition": "The adjustable numbers inside a model that training changes to improve its predictions."
+   },
+   {
+    "term": "Loss",
+    "definition": "A single number measuring how far the model's predictions are from the correct labels; training tries to lower it."
+   },
+   {
+    "term": "Gradient",
+    "definition": "For each weight, the direction and steepness in which the loss increases, so stepping against it lowers the loss."
+   },
+   {
+    "term": "Learning rate",
+    "definition": "The setting that controls how large a step the optimizer takes each time it updates the weights."
+   },
+   {
+    "term": "Batch",
+    "definition": "A small group of training images processed together before one weight update."
+   },
+   {
+    "term": "Epoch",
+    "definition": "One complete pass through every image in the training set."
+   },
+   {
+    "term": "Optimizer",
+    "definition": "The rule, such as SGD or Adam, that converts gradients into weight updates."
+   },
+   {
+    "term": "Learning rate schedule",
+    "definition": "A plan for changing the learning rate during training, such as warmup followed by decay."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A fracture model's training loss swings up and down and ends higher than it started. What is the first setting to check?",
+    "a": "The learning rate, because overshooting steps from a rate that is too high produce erratic, rising loss."
+   },
+   {
+    "q": "With 8,000 training images and a batch size of 40, how many weight updates happen in one epoch?",
+    "a": "200, because 8,000 ÷ 40 = 200 batches and there is one update per batch."
+   },
+   {
+    "q": "A cosine schedule starts at a peak learning rate of 0.002 for a 40-epoch run. What is the rate at epoch 20?",
+    "a": "About 0.001, because cosine decay reaches half the peak at the halfway point."
+   }
+  ],
+  "furtherReading": [
+   "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (Chapter 8, Optimization for Training Deep Models)",
+   "Kingma DP, Ba J. Adam: A Method for Stochastic Optimization. International Conference on Learning Representations (ICLR), 2015",
+   "Loshchilov I, Hutter F. Decoupled Weight Decay Regularization. International Conference on Learning Representations (ICLR), 2019",
+   "Loshchilov I, Hutter F. SGDR: Stochastic Gradient Descent with Warm Restarts. International Conference on Learning Representations (ICLR), 2017",
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): A Guide for Authors and Reviewers. Radiology: Artificial Intelligence, 2020"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "training",
+  "seed": 3841823333
+ }
+}

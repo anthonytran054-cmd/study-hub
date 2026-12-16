@@ -1,0 +1,1285 @@
+{
+ "kind": "day",
+ "date": "2026-12-16",
+ "theme": {
+  "id": "pulm",
+  "name": "Pulmonary & critical care + Ethics"
+ },
+ "anchor": "community-acquired pneumonia",
+ "source": "daily",
+ "createdAt": 1797401543746,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Informed refusal of intubation in COPD",
+   "stem": "A 74-year-old man with very severe COPD (FEV1 28% of predicted) who uses home oxygen is admitted to the intensive care unit with an exacerbation. After 3 hours of bilevel noninvasive ventilation, arterial blood gas shows pH 7.26 and PaCO2 72 mm Hg. Temperature is 37.4°C (99.3°F), pulse is 108/min, respirations are 26/min, blood pressure is 142/84 mm Hg, and SpO2 is 90% on FiO2 0.35. He is awake, oriented to person, place and date, and follows commands. The physician explains that intubation is recommended and that without it he may die. He replies, 'I was on a breathing machine two years ago and swore I would never go through that again. I know I might die tonight. Keep the mask on and keep me comfortable, but no tube.' He repeats the risks and his reasons accurately when asked again 30 minutes later, and says he discussed this with his wife last year. He has no written advance directive. His daughter arrives and insists that he be intubated, saying he is 'not thinking clearly.'",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Follow the daughter's request, because she is the next of kin",
+     "why": "A surrogate decides only when the patient lacks capacity; a capacitated patient's own decision overrides family wishes."
+    },
+    {
+     "text": "Request psychiatric consultation to establish his capacity first",
+     "why": "Any treating physician can assess capacity; psychiatry is helpful when capacity is unclear or mental illness complicates it, which is not the case here, and delay is unsafe."
+    },
+    {
+     "text": "Intubate him, because hypercapnia makes his refusal invalid",
+     "why": "Hypercapnia can impair capacity, but capacity is judged by the patient's actual abilities; this alert, consistent patient demonstrates all four elements."
+    },
+    {
+     "text": "Seek an emergency court order authorizing intubation",
+     "why": "Court involvement is reserved for unresolvable disputes about patients who lack capacity; it has no role in overriding a capacitated adult's refusal."
+    },
+    {
+     "text": "Respect his refusal of intubation",
+     "why": "He shows understanding, appreciation, reasoning and a stable choice, so he has capacity and his informed refusal must be honored while noninvasive ventilation and comfort measures continue."
+    },
+    {
+     "text": "Ask the hospital ethics committee to make the decision for him",
+     "why": "An ethics consultation can help mediate the family conflict, but the committee does not replace a capacitated patient's decision."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Decision-making capacity is a clinical judgment any treating physician can make by assessing four abilities: communicating a choice, understanding the relevant information, appreciating how it applies to oneself, and reasoning about options. This patient is oriented and follows commands, states that he 'might die tonight' without intubation (understanding and appreciation), gives a reason grounded in his prior ventilator experience and long-held values (reasoning), and repeats the same choice 30 minutes later (stability). Although hypercapnia can cloud judgment, it does not automatically remove capacity. A capacitated adult may refuse any treatment, including life-sustaining treatment, and the daughter's disagreement does not change that. The team should continue noninvasive ventilation, which he accepts, treat dyspnea, document the capacity assessment, offer to talk with the daughter, and reassess capacity if his mental status changes.",
+   "objective": "Honor an informed refusal of intubation from a patient with COPD who demonstrates all four elements of decision-making capacity, even when family members disagree and hypercapnia is present.",
+   "source": "AMA Code of Medical Ethics, Opinion 2.1.1 (Informed Consent) and 2.1.2 (Decisions for Adult Patients Who Lack Capacity); Appelbaum PS, Assessment of patients' competence to consent to treatment, N Engl J Med 2007"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Health care agent versus spouse",
+   "stem": "A 66-year-old woman has been intubated in the intensive care unit for 9 days with acute respiratory distress syndrome caused by pneumococcal pneumonia. She is sedated and cannot communicate. Her oxygenation is improving slowly, and the team recommends a tracheostomy to allow weaning from the ventilator. Three years ago she completed a durable power of attorney for health care naming her sister as her health care agent; a copy is in the chart. The sister says the patient repeatedly told her she would accept a tracheostomy 'if there was a real chance of getting home.' The patient's husband objects, saying, 'I'm her husband, so I make the decisions now, and I don't want her to have surgery.' The patient lives with her husband, and their relationship is described as close.",
+   "leadIn": "Whose decision should the team follow regarding the tracheostomy?",
+   "choices": [
+    {
+     "text": "The attending physician's, based on the patient's best medical interest",
+     "why": "Physicians do not become decision makers when an appropriate surrogate exists; the best-interest standard guides surrogates only when the patient's wishes are unknown."
+    },
+    {
+     "text": "The hospital ethics committee's, after hearing from both relatives",
+     "why": "An ethics consultation can help resolve conflict, but the committee does not displace the legally designated agent."
+    },
+    {
+     "text": "Her adult children's, decided jointly by majority agreement",
+     "why": "Adult children rank below a spouse in default hierarchies and below a designated agent; majority rule applies only in some states when no higher surrogate exists."
+    },
+    {
+     "text": "The sister's",
+     "why": "A health care agent named in a valid durable power of attorney is the legally designated surrogate and takes priority over default family surrogates, including a spouse."
+    },
+    {
+     "text": "A court-appointed guardian's, given the disagreement within the family",
+     "why": "Guardianship is pursued when no surrogate is available or a surrogate clearly acts against the patient's known wishes, neither of which applies here."
+    },
+    {
+     "text": "The husband's, because a spouse ranks first among family surrogates",
+     "why": "Spouses usually rank first only in default surrogate hierarchies used when no agent has been designated; a named agent supersedes that list."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "When a patient lacks capacity, the team first looks for a surrogate the patient chose. Here the chart contains a valid durable power of attorney for health care naming her sister, so the sister is the decision maker even though state default hierarchies would otherwise place the husband first. The agent should use substituted judgment, deciding as the patient would, and the sister reports a specific prior statement that the patient would accept a tracheostomy if recovery was realistic, which fits the improving oxygenation. The team should still include the husband respectfully, explain the role of the agent, and offer ethics or palliative care support for the family conflict.",
+   "objective": "Recognize that a health care agent named in a durable power of attorney takes priority over a spouse and other default surrogates, and should decide using the patient's previously expressed wishes (substituted judgment).",
+   "source": "AMA Code of Medical Ethics, Opinion 2.1.2 (Decisions for Adult Patients Who Lack Capacity) and Opinion 5.2 (Advance Directives)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat",
+   "stem": "In a hypothetical randomized controlled trial, 800 adults hospitalized with severe community-acquired pneumonia are assigned equally to an investigational adjunctive therapy or placebo, in addition to standard antibiotics. At 28 days, 32 of the 400 patients in the therapy group and 48 of the 400 patients in the placebo group have died. There is no loss to follow-up.",
+   "leadIn": "Based on these results, how many patients would need to be treated with the therapy to prevent one death at 28 days?",
+   "choices": [
+    {
+     "text": "4",
+     "why": "This is the absolute risk reduction expressed as a percentage, not the number needed to treat."
+    },
+    {
+     "text": "25",
+     "why": "Absolute risk reduction is 12% − 8% = 4% (0.04), and the number needed to treat is 1 / 0.04 = 25."
+    },
+    {
+     "text": "67",
+     "why": "This is the relative risk (8% / 12% ≈ 0.67) multiplied by 100, not the number needed to treat."
+    },
+    {
+     "text": "12",
+     "why": "This is the 28-day mortality (12%) in the placebo group."
+    },
+    {
+     "text": "16",
+     "why": "This is the difference in the number of deaths (48 − 32), which ignores the size of each group."
+    },
+    {
+     "text": "8",
+     "why": "This is the 28-day mortality (8%) in the therapy group."
+    },
+    {
+     "text": "33",
+     "why": "This is the relative risk reduction expressed as a percentage (4% / 12% ≈ 33%), not the number needed to treat."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Mortality in the placebo group is 48/400 = 12% and in the therapy group 32/400 = 8%. The absolute risk reduction is 12% − 8% = 4%, or 0.04. The number needed to treat is the reciprocal of the absolute risk reduction: 1 / 0.04 = 25. Thus 25 patients would need to receive the therapy for 28 days' follow-up to prevent one death. The relative risk is 0.67 and the relative risk reduction is 33%; both describe the same effect but sound larger than the absolute benefit.",
+   "objective": "Calculate the number needed to treat as the reciprocal of the absolute risk reduction and distinguish it from relative risk and relative risk reduction.",
+   "source": "Standard epidemiologic definitions of absolute risk reduction, relative risk reduction and number needed to treat (hypothetical trial data)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Mycoplasma pneumonia and beta-lactam failure",
+   "stem": "A 21-year-old woman who lives in a college dormitory comes to the office because of a persistent dry cough, sore throat, headache and low-grade fever for 10 days. Five days ago at an urgent care center she was given amoxicillin for presumed pneumonia; she has taken every dose but feels no better. Several roommates have had similar coughs. Temperature is 37.9°C (100.2°F), pulse is 92/min, respirations are 18/min, blood pressure is 114/70 mm Hg, and SpO2 is 96% on room air. Scattered crackles are heard at both lung bases. Chest x-ray shows patchy bilateral interstitial infiltrates that look worse than the examination suggests. Hemoglobin is 11.2 g/dL with mild reticulocytosis, and a cold agglutinin test is positive.",
+   "leadIn": "Which of the following best explains the lack of response to her initial antibiotic?",
+   "choices": [
+    {
+     "text": "Production of a plasmid-encoded beta-lactamase",
+     "why": "Beta-lactamase production explains amoxicillin failure for Haemophilus influenzae or Moraxella catarrhalis, which would respond to amoxicillin-clavulanate."
+    },
+    {
+     "text": "An antiphagocytic polysaccharide capsule",
+     "why": "A capsule helps organisms such as S. pneumoniae evade phagocytosis but does not prevent beta-lactams from acting."
+    },
+    {
+     "text": "Absence of a peptidoglycan cell wall",
+     "why": "Mycoplasma pneumoniae has only a sterol-containing cell membrane, so cell wall–active beta-lactams have no target; a macrolide, doxycycline or fluoroquinolone is needed."
+    },
+    {
+     "text": "Obligate replication inside host epithelial cells",
+     "why": "Obligate intracellular growth describes Chlamydia pneumoniae; Mycoplasma is extracellular and attaches to ciliated epithelium."
+    },
+    {
+     "text": "Altered penicillin-binding proteins in the cell wall",
+     "why": "Mosaic penicillin-binding proteins cause penicillin resistance in Streptococcus pneumoniae, which usually causes lobar consolidation rather than this atypical picture."
+    },
+    {
+     "text": "Active drug efflux through outer membrane pumps",
+     "why": "Efflux pumps contribute to resistance in gram-negative organisms such as Pseudomonas, which is not suggested by this outpatient presentation."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "A young adult in a dormitory with a gradual illness of dry cough, sore throat and headache, ill contacts, bilateral interstitial infiltrates that look worse than the examination, and a positive cold agglutinin test with mild hemolysis (low hemoglobin, reticulocytosis) points to Mycoplasma pneumoniae. Mycoplasma lacks a peptidoglycan cell wall, which is the target of penicillins and cephalosporins, so amoxicillin cannot work regardless of dose. This is why ATS/IDSA outpatient regimens for adults without comorbidities include doxycycline or a macrolide as options, and why atypical coverage is added to beta-lactams for hospitalized patients.",
+   "objective": "Explain that Mycoplasma pneumoniae lacks a peptidoglycan cell wall, so beta-lactams are ineffective and a macrolide, doxycycline or fluoroquinolone is required.",
+   "source": "ATS/IDSA, Diagnosis and Treatment of Adults with Community-acquired Pneumonia, 2019; CDC, Mycoplasma pneumoniae Infection: Clinical Overview"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "High-risk pulmonary embolism",
+   "stem": "A 57-year-old man is brought to the emergency department 40 minutes after he fainted at the airport following a 14-hour flight. He has sudden dyspnea and chest pressure. He has no history of bleeding, stroke, recent surgery or trauma and takes no medications. On arrival, temperature is 37.0°C (98.6°F), pulse is 126/min, respirations are 30/min, blood pressure is 96/60 mm Hg, and SpO2 is 86% on room air, rising to 92% with oxygen by nonrebreather mask. The left calf is swollen. CT pulmonary angiography shows large filling defects in both main pulmonary arteries with a right ventricle–to–left ventricle diameter ratio of 1.4. Intravenous unfractionated heparin is started. Over the next 20 minutes, despite 1 L of intravenous normal saline, his blood pressure falls to 78/50 mm Hg and stays there; norepinephrine is started. Platelet count is 228,000/mm3 and creatinine is 1.0 mg/dL.",
+   "leadIn": "In addition to continued hemodynamic support, which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Systemic intravenous alteplase",
+     "why": "Sustained hypotension from acute PE without a high bleeding risk is the indication for systemic thrombolysis, which rapidly reduces clot burden and right ventricular afterload."
+    },
+    {
+     "text": "Transition from heparin to oral rivaroxaban",
+     "why": "Direct oral anticoagulants are used for stable PE; they are not studied in high-risk PE and do not lyse clot."
+    },
+    {
+     "text": "Catheter-directed thrombolysis as the first reperfusion strategy",
+     "why": "CHEST suggests systemic rather than catheter-directed thrombolysis when thrombolytic therapy is chosen; catheter-based treatment is considered for high bleeding risk or failed systemic therapy where expertise exists."
+    },
+    {
+     "text": "Placement of an inferior vena cava filter before further therapy",
+     "why": "A filter prevents new emboli from the legs but does nothing for clot already obstructing the pulmonary arteries; it is reserved for patients who cannot be anticoagulated."
+    },
+    {
+     "text": "Continuation of heparin alone with repeat echocardiography in 6 hours",
+     "why": "Anticoagulation alone is appropriate for normotensive PE; with sustained hypotension it does not relieve obstruction quickly enough."
+    },
+    {
+     "text": "Referral for surgical pulmonary embolectomy",
+     "why": "Surgical embolectomy is an option when thrombolysis is contraindicated or has failed, neither of which applies here."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This patient has high-risk (massive) pulmonary embolism: confirmed bilateral central emboli with a dilated right ventricle (RV/LV ratio 1.4) and sustained hypotension (blood pressure 78/50 mm Hg despite fluid, now needing norepinephrine). He has no history of bleeding, stroke, recent surgery or trauma, and a normal platelet count, so he has no contraindication to fibrinolysis. CHEST guidelines recommend systemically administered thrombolytic therapy through a peripheral vein for acute PE with hypotension when bleeding risk is not high. Heparin is continued or resumed according to the thrombolytic protocol.",
+   "objective": "Give systemic thrombolytic therapy to a patient with acute pulmonary embolism and sustained hypotension who has no contraindication to fibrinolysis.",
+   "source": "CHEST, Antithrombotic Therapy for VTE Disease: Second Update of the CHEST Guideline and Expert Panel Report, 2021"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Hypercapnic COPD exacerbation",
+   "stem": "A 69-year-old woman with COPD comes to the emergency department because of 3 days of increased dyspnea, cough and purulent sputum. She has smoked 1 pack of cigarettes daily for 45 years. Temperature is 37.6°C (99.7°F), pulse is 112/min, respirations are 28/min, blood pressure is 148/88 mm Hg, and SpO2 is 84% on room air. She is using accessory muscles and speaking in short phrases. She is alert, oriented and able to cough up sputum, and she has no vomiting or facial trauma. Breath sounds are diminished with diffuse expiratory wheezes. Chest x-ray shows hyperinflation without infiltrate or pneumothorax. She receives nebulized albuterol and ipratropium, oral prednisone, oral doxycycline and oxygen by nasal cannula titrated to SpO2 90%. One hour later, arterial blood gas analysis shows pH 7.28, PaCO2 68 mm Hg, PaO2 62 mm Hg and bicarbonate 31 mEq/L. Respirations remain 28/min.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Bilevel noninvasive ventilation",
+     "why": "Acute hypercapnic respiratory acidosis in an alert, cooperative patient who can protect her airway is the main indication for noninvasive ventilation in a COPD exacerbation."
+    },
+    {
+     "text": "Oxygen at 15 L/min by nonrebreather mask",
+     "why": "Uncontrolled high-flow oxygen worsens hypercapnia through ventilation-perfusion mismatch and the Haldane effect; the target remains SpO2 88% to 92%."
+    },
+    {
+     "text": "Endotracheal intubation and mechanical ventilation",
+     "why": "Intubation is indicated if she cannot tolerate or fails noninvasive ventilation, or has altered consciousness, shock, arrhythmia or inability to protect the airway."
+    },
+    {
+     "text": "Intravenous magnesium sulfate infusion",
+     "why": "Magnesium has a role in severe asthma exacerbations, not in hypercapnic COPD exacerbations."
+    },
+    {
+     "text": "Intravenous aminophylline infusion",
+     "why": "Methylxanthines are not recommended for COPD exacerbations because of side effects without added benefit."
+    },
+    {
+     "text": "Repeat arterial blood gas analysis in 2 hours",
+     "why": "Waiting without escalating support exposes her to worsening acidosis and fatigue; repeat blood gas should follow, not replace, noninvasive ventilation."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Despite bronchodilators, systemic corticosteroids, an antibiotic for purulent sputum and controlled oxygen, she has acute-on-chronic hypercapnic respiratory acidosis (pH 7.28, PaCO2 68 mm Hg with a compensatory bicarbonate of 31 mEq/L) and persistent tachypnea with accessory muscle use. She is alert, can clear secretions and has no facial trauma or vomiting, so she is a good candidate for noninvasive ventilation. Bilevel noninvasive ventilation is the first-line ventilatory support for acute hypercapnic respiratory failure in COPD because it lowers the need for intubation and improves survival. A blood gas should be repeated after 1 to 2 hours on noninvasive ventilation, and intubation is the next step if she fails it.",
+   "objective": "Start bilevel noninvasive ventilation for an alert patient with a COPD exacerbation and acute hypercapnic respiratory acidosis (pH ≤7.35 with elevated PaCO2) despite initial medical therapy.",
+   "source": "GOLD (Global Initiative for Chronic Obstructive Lung Disease) 2025 Report; ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure, 2017"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Acute deterioration on the ventilator",
+   "stem": "A 52-year-old man has been intubated in the intensive care unit for 2 days for acute respiratory distress syndrome due to influenza pneumonia. He is on volume-control ventilation with tidal volume 6 mL/kg of predicted body weight, PEEP 12 cm H2O and FiO2 0.6, and he has been stable with peak airway pressure 30 cm H2O and plateau pressure 26 cm H2O. Twenty minutes after a right subclavian central venous catheter is placed, the ventilator alarms. Pulse is 134/min, blood pressure is 76/42 mm Hg, and SpO2 is 79% on FiO2 1.0. Peak airway pressure is now 48 cm H2O and plateau pressure is 41 cm H2O. Breath sounds are absent over the right hemithorax, which is hyperresonant to percussion. The trachea is shifted to the left, and the jugular veins are distended. A suction catheter passes easily through the endotracheal tube, and end-tidal CO2 tracing is present.",
+   "leadIn": "Which of the following is the most likely cause of his deterioration?",
+   "choices": [
+    {
+     "text": "Acute pulmonary embolism from the new catheter",
+     "why": "Pulmonary embolism can cause hypoxemia and hypotension but does not raise airway pressures or cause unilateral absent breath sounds and hyperresonance."
+    },
+    {
+     "text": "Tension pneumothorax",
+     "why": "Unilateral absent breath sounds, hyperresonance, tracheal shift away from the affected side, distended neck veins and hypotension after subclavian line placement, with rises in both peak and plateau pressures, indicate tension pneumothorax needing immediate decompression."
+    },
+    {
+     "text": "Pericardial tamponade from cardiac perforation",
+     "why": "Tamponade causes hypotension and distended neck veins, but breath sounds and airway pressures are unchanged and the trachea is midline."
+    },
+    {
+     "text": "Dynamic hyperinflation from auto-PEEP",
+     "why": "Auto-PEEP occurs with airflow obstruction and high minute ventilation and causes bilateral findings that improve when the patient is briefly disconnected from the ventilator."
+    },
+    {
+     "text": "Migration of the endotracheal tube into the right mainstem bronchus",
+     "why": "Right mainstem intubation causes absent breath sounds on the LEFT, without hyperresonance, tracheal shift or obstructive shock."
+    },
+    {
+     "text": "Mucus plugging of the endotracheal tube",
+     "why": "Tube obstruction raises peak pressure with a normal plateau pressure, and the suction catheter would not pass easily."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The sudden collapse began shortly after a right subclavian catheter was placed in a patient on positive-pressure ventilation with high PEEP. The right hemithorax has absent breath sounds and is hyperresonant, the trachea is pushed to the left, the neck veins are distended and he is hypotensive, which together indicate obstructive shock from tension pneumothorax. Both peak and plateau pressures rose, which points to reduced respiratory system compliance rather than airway resistance; the easily passed suction catheter rules out tube obstruction. Treatment is immediate needle or finger decompression followed by tube thoracostomy, without waiting for a chest x-ray.",
+   "objective": "Diagnose tension pneumothorax in a mechanically ventilated patient who develops hypotension, unilateral absent breath sounds with hyperresonance and tracheal shift, and rising peak and plateau pressures after central line placement.",
+   "source": "American College of Surgeons, Advanced Trauma Life Support (ATLS), 10th edition, 2018; ATS/ESICM/SCCM Clinical Practice Guideline: Mechanical Ventilation in Adult Patients with ARDS, 2017"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Lung cancer screening",
+   "stem": "A 56-year-old man comes to the office for a health maintenance visit. He has smoked 1 pack of cigarettes daily since age 22 and is thinking about quitting. He has hyperlipidemia treated with atorvastatin and no cough, hemoptysis, weight loss or dyspnea. He has never had any chest imaging. Temperature is 36.7°C (98.1°F), pulse is 76/min, respirations are 14/min, blood pressure is 126/80 mm Hg, and SpO2 is 97% on room air. Lungs are clear to auscultation, and the rest of the examination is normal. He is otherwise healthy, works as an electrician, and would accept treatment if cancer were found. Smoking cessation counseling and pharmacotherapy are offered.",
+   "leadIn": "According to the USPSTF, which of the following is the most appropriate lung cancer screening recommendation for this patient?",
+   "choices": [
+    {
+     "text": "Contrast-enhanced chest CT now and every 3 years",
+     "why": "Diagnostic contrast CT has a higher radiation dose and no screening role, and this interval has not been studied."
+    },
+    {
+     "text": "Low-dose chest CT once, repeated only if abnormal",
+     "why": "Screening is repeated every year while the patient remains eligible, not done once."
+    },
+    {
+     "text": "No screening until he has smoked for 40 pack-years",
+     "why": "The threshold is 20 pack-years, which he already exceeds."
+    },
+    {
+     "text": "Posteroanterior and lateral chest x-ray now and every year",
+     "why": "Chest radiography does not reduce lung cancer mortality and is not a recommended screening test."
+    },
+    {
+     "text": "Low-dose chest CT now and yearly",
+     "why": "He is 56 with 34 pack-years and currently smokes, so he meets USPSTF criteria for annual low-dose CT screening."
+    },
+    {
+     "text": "Sputum cytology now and every year",
+     "why": "Sputum cytology lacks sensitivity and has no proven mortality benefit as a screening test."
+    },
+    {
+     "text": "Spirometry first to decide whether screening is needed",
+     "why": "Spirometry does not determine lung cancer screening eligibility, and USPSTF recommends against screening asymptomatic adults for COPD."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "USPSTF recommends annual screening for lung cancer with low-dose CT in adults aged 50 to 80 years who have at least a 20-pack-year smoking history and currently smoke or quit within the past 15 years. He is 56, has smoked 1 pack a day for 34 years (34 pack-years), still smokes, has no symptoms, and is healthy enough to undergo curative treatment, so he should start annual low-dose CT. Screening should be paired with smoking cessation support and continued yearly until he is 80, has quit for 15 years, or develops a condition that limits life expectancy or willingness to have curative surgery. Chest x-ray and sputum cytology do not reduce lung cancer mortality.",
+   "objective": "Recommend annual low-dose CT lung cancer screening for an asymptomatic adult aged 50–80 years with at least 20 pack-years who currently smokes or quit within the past 15 years.",
+   "source": "USPSTF, Lung Cancer: Screening, Recommendation Statement, 2021"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Pediatrics",
+   "task": "Pharmacotherapy",
+   "topic": "Stepping up asthma therapy in an adolescent",
+   "stem": "A 16-year-old boy with asthma comes to the office because of daytime cough and wheezing 4 days per week and nighttime awakening twice a month for the past 3 months. He uses his albuterol inhaler about 4 days a week and has had no emergency visits or courses of oral corticosteroids in the past year. He has taken low-dose inhaled fluticasone twice daily for 1 year; pharmacy refill records confirm adherence, and his inhaler technique with a spacer is correct when observed. He does not smoke or vape, and there are no pets at home. Temperature is 36.9°C (98.4°F), pulse is 80/min, respirations are 16/min, blood pressure is 118/70 mm Hg, and SpO2 is 98% on room air. There is mild end-expiratory wheezing. FEV1 is 82% of predicted.",
+   "leadIn": "Which of the following is the most appropriate change in pharmacotherapy?",
+   "choices": [
+    {
+     "text": "Start subcutaneous omalizumab injections",
+     "why": "Anti-IgE biologics are add-ons for severe allergic asthma uncontrolled on step 5 therapy, not for this degree of asthma."
+    },
+    {
+     "text": "Add a 5-day course of oral prednisone each month",
+     "why": "Repeated systemic corticosteroids cause cumulative toxicity and are not a maintenance strategy for moderate asthma."
+    },
+    {
+     "text": "Replace fluticasone with daily inhaled salmeterol",
+     "why": "Long-acting beta-agonist monotherapy without an inhaled corticosteroid increases the risk of severe and fatal asthma exacerbations."
+    },
+    {
+     "text": "Add oral montelukast to his current regimen",
+     "why": "A leukotriene antagonist is a less effective alternative and carries an FDA boxed warning for neuropsychiatric events."
+    },
+    {
+     "text": "Low-dose budesonide-formoterol daily and as needed",
+     "why": "For patients 12 years and older not controlled on low-dose inhaled corticosteroid, NAEPP prefers single maintenance and reliever therapy with low-dose ICS-formoterol (step 3)."
+    },
+    {
+     "text": "Schedule albuterol four times daily",
+     "why": "Regularly scheduled short-acting beta-agonist increases airway hyperresponsiveness and does not treat inflammation."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "He has uncontrolled moderate persistent symptoms (daytime symptoms more than 2 days a week, night waking twice a month, frequent albuterol use, FEV1 82%) despite confirmed adherence and correct technique on step 2 therapy (daily low-dose inhaled corticosteroid plus as-needed short-acting beta-agonist). For patients aged 12 years and older, the 2020 NAEPP focused update prefers step 3 single maintenance and reliever therapy: low-dose ICS-formoterol used both daily and as needed for symptoms. This approach reduces severe exacerbations compared with a higher-dose ICS plus as-needed albuterol. His control should be reassessed in 2 to 6 weeks.",
+   "objective": "Step up to single maintenance and reliever therapy with low-dose ICS-formoterol for an adolescent whose asthma is uncontrolled on daily low-dose inhaled corticosteroid despite good adherence and technique.",
+   "source": "NHLBI National Asthma Education and Prevention Program, 2020 Focused Updates to the Asthma Management Guidelines"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Outpatient CAP with comorbidity",
+   "stem": "A 63-year-old man comes to the office because of fever, productive cough and right-sided pleuritic chest pain for 2 days. He has type 2 diabetes treated with metformin and empagliflozin; his last hemoglobin A1c was 7.4%. He has not been hospitalized or taken antibiotics in the past year and has never had a respiratory culture positive for MRSA or Pseudomonas. He has no drug allergies. Temperature is 38.4°C (101.1°F), pulse is 96/min, respirations are 20/min, blood pressure is 134/82 mm Hg, and SpO2 is 95% on room air. He is alert and oriented. Crackles and egophony are present at the right base. Chest x-ray shows right lower lobe consolidation. Leukocyte count is 14,200/mm3, and blood urea nitrogen is 16 mg/dL. He can take oral medications, and his wife is at home with him. A rapid influenza and SARS-CoV-2 test is negative.",
+   "leadIn": "Which of the following is the most appropriate management?",
+   "choices": [
+    {
+     "text": "Admission for intravenous ceftriaxone and azithromycin",
+     "why": "He is alert, has normal BUN, respirations and blood pressure, and is under 65 (CURB-65 score 0), so outpatient treatment is appropriate."
+    },
+    {
+     "text": "Oral amoxicillin-clavulanate plus azithromycin at home",
+     "why": "For outpatients with a comorbidity such as diabetes, ATS/IDSA recommends a beta-lactam such as amoxicillin-clavulanate combined with a macrolide or doxycycline, or a respiratory fluoroquinolone alone."
+    },
+    {
+     "text": "Admission for intravenous vancomycin and piperacillin-tazobactam",
+     "why": "MRSA and Pseudomonas coverage is reserved for patients with prior isolation of these organisms or recent hospitalization with intravenous antibiotics; he has neither, and does not need admission."
+    },
+    {
+     "text": "Oral azithromycin alone at home",
+     "why": "Macrolide monotherapy is an option only for outpatients without comorbidities and only where pneumococcal macrolide resistance is below 25%."
+    },
+    {
+     "text": "Oral amoxicillin alone at home",
+     "why": "High-dose amoxicillin monotherapy is recommended only for outpatients without comorbidities; diabetes calls for broader coverage."
+    },
+    {
+     "text": "Oral cephalexin alone at home",
+     "why": "Cephalexin has poor activity against Haemophilus influenzae and no activity against atypical organisms and is not a recommended pneumonia regimen."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "He has community-acquired pneumonia confirmed by right lower lobe consolidation. He is alert, has BUN 16 mg/dL, respirations 20/min and blood pressure 134/82 mm Hg, and is 63 years old, giving a CURB-65 score of 0, with adequate oxygenation and support at home, so he can be treated as an outpatient. Because he has a comorbidity (diabetes), ATS/IDSA recommends combination therapy with amoxicillin-clavulanate or an oral cephalosporin plus a macrolide or doxycycline, or monotherapy with a respiratory fluoroquinolone. He has no prior MRSA or Pseudomonas isolates and no recent hospitalization or antibiotics, so broader coverage is unnecessary. Treatment lasts at least 5 days and continues until he is clinically stable.",
+   "objective": "Treat outpatient community-acquired pneumonia in an adult with a comorbidity such as diabetes with a beta-lactam (amoxicillin-clavulanate or a cephalosporin) plus a macrolide or doxycycline, or with a respiratory fluoroquinolone alone.",
+   "source": "ATS/IDSA, Diagnosis and Treatment of Adults with Community-acquired Pneumonia, 2019"
+  }
+ ],
+ "article": {
+  "title": "Community-acquired pneumonia: severity, site of care and the right empiric regimen",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Community-acquired pneumonia (CAP) is an acute infection of the lung parenchyma acquired outside the hospital. Typical features are fever, cough (often productive), dyspnea and pleuritic chest pain, with tachypnea, crackles, bronchial breath sounds, egophony or dullness over the affected lobe.\n\nOlder adults often present atypically: confusion, falls, loss of appetite or worsening of a chronic illness, sometimes without fever. Always check respiratory rate and oxygen saturation; tachypnea is one of the most sensitive signs.\n\n**Streptococcus pneumoniae** remains the most commonly identified bacterial cause. Haemophilus influenzae, Moraxella catarrhalis, Staphylococcus aureus and the atypical organisms (Mycoplasma pneumoniae, Chlamydia pneumoniae, Legionella) are the others to cover. Respiratory viruses, including influenza and SARS-CoV-2, cause a large share of cases and can be followed by bacterial superinfection, classically S. aureus after influenza.\n\nClues to specific organisms: a young adult with a gradual illness, headache and cold agglutinins suggests Mycoplasma; diarrhea, hyponatremia and high fever after exposure to water systems suggest Legionella; cavitation or necrotizing pneumonia after influenza suggests S. aureus."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Confirm the diagnosis with imaging.** A chest x-ray showing a new infiltrate is required; clinical findings alone are not enough. If the x-ray is negative but suspicion is high, CT can clarify.\n2. **Measure oxygenation** (pulse oximetry, arterial blood gas if hypoxemic or in distress) and obtain CBC and chemistry including BUN.\n3. **Assess severity and site of care.** ATS/IDSA prefers the Pneumonia Severity Index (PSI) over CURB-65 for the outpatient-versus-inpatient decision, combined with clinical judgment (hypoxemia, inability to take oral medication, social support). CURB-65 is quick: confusion, BUN >19 mg/dL, respirations ≥30/min, systolic BP <90 or diastolic ≤60 mm Hg, age ≥65.\n4. **Identify severe CAP.** One major criterion (septic shock needing vasopressors, or respiratory failure needing mechanical ventilation) or at least 3 minor criteria (respirations ≥30/min, PaO2/FiO2 ≤250, multilobar infiltrates, confusion, BUN ≥20 mg/dL, WBC <4,000/mm3, platelets <100,000/mm3, temperature <36°C, hypotension needing aggressive fluids) means ICU-level care.\n5. **Order microbiology according to severity.** Outpatients: no routine cultures. Hospitalized patients: sputum Gram stain and culture and blood cultures for severe CAP, or when empirically covering MRSA or Pseudomonas or with prior infection by these organisms. Urinary pneumococcal and Legionella antigens for severe CAP (Legionella also with an outbreak or travel exposure).\n6. **Test for influenza and SARS-CoV-2** when they are circulating, because a positive influenza test adds oseltamivir.\n7. **Do not use procalcitonin to decide whether to start antibiotics** in radiographically confirmed CAP."
+   },
+   {
+    "heading": "Management",
+    "markdown": "Start antibiotics promptly once the diagnosis is made; in the emergency department, draw cultures first when they are indicated, but do not delay therapy for them.\n\n**Outpatients without comorbidities:** amoxicillin, doxycycline, or a macrolide only where pneumococcal macrolide resistance is below 25%.\n\n**Outpatients with comorbidities** (chronic heart, lung, liver or kidney disease, diabetes, alcohol use disorder, malignancy, asplenia): amoxicillin-clavulanate or an oral cephalosporin **plus** a macrolide or doxycycline, **or** a respiratory fluoroquinolone (levofloxacin, moxifloxacin) alone.\n\n**Inpatients, non-severe:** a beta-lactam (ceftriaxone, cefotaxime, ampicillin-sulbactam or ceftaroline) plus a macrolide, or a respiratory fluoroquinolone alone.\n\n**Inpatients, severe:** a beta-lactam plus a macrolide, or a beta-lactam plus a respiratory fluoroquinolone.\n\n**Add MRSA or Pseudomonas coverage only with risk factors:** prior respiratory isolation of the organism, or recent hospitalization with intravenous antibiotics within 90 days plus locally validated risk factors. Add anaerobic coverage for suspected aspiration only if lung abscess or empyema is present.\n\n**Duration:** at least 5 days and until clinically stable (normal vital signs, eating, normal mentation). Switch to oral therapy once stable.\n\n**Corticosteroids:** not for non-severe CAP. The SCCM 2024 focused update suggests corticosteroids for hospitalized adults with severe bacterial CAP; steroids are also used for refractory septic shock.\n\n**Follow-up imaging** is not routinely needed when the patient improves, but check whether the patient is eligible for lung cancer screening.\n\n**Prevention:** smoking cessation, annual influenza vaccine, and a pneumococcal conjugate vaccine for adults 50 years and older (and younger adults with risk conditions) who have not received one."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "**Delirium and capacity.** An older patient with CAP may arrive confused. Confusion is a severity marker, and it may also remove decision-making capacity for that day. Assess capacity for each decision; if it is absent, turn to the health care agent named in a durable power of attorney before default family surrogates, and reassess once the infection is treated, because capacity often returns.\n\n**Post-influenza pneumonia.** Worsening after initial improvement from influenza suggests bacterial superinfection; cover S. pneumoniae and S. aureus, and continue oseltamivir.\n\n**Pregnancy.** Avoid fluoroquinolones and doxycycline when alternatives exist; a beta-lactam plus azithromycin is the usual choice."
+   }
+  ],
+  "traps": [
+   "Pneumonia cannot be diagnosed without an infiltrate on imaging; treat the x-ray as part of the diagnosis, not an optional confirmation.",
+   "Macrolide monotherapy is only for healthy outpatients in areas with low pneumococcal macrolide resistance; diabetes or COPD calls for combination therapy or a respiratory fluoroquinolone.",
+   "Do not add vancomycin or antipseudomonal therapy just because the patient is admitted; ATS/IDSA retired the healthcare-associated pneumonia category.",
+   "Blood and sputum cultures are not routine for outpatients or for non-severe inpatients without MRSA or Pseudomonas risk factors.",
+   "A low procalcitonin does not justify withholding antibiotics from a patient with radiographic pneumonia.",
+   "Confusion, tachypnea and a high BUN in an older adult point to severe CAP even without a high fever.",
+   "Five days of therapy is enough for most patients who are clinically stable; longer courses add harm without benefit.",
+   "Beta-lactams fail against Mycoplasma because it lacks a cell wall; atypical coverage requires a macrolide, doxycycline or fluoroquinolone."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Setting",
+    "Who",
+    "Preferred empiric regimen",
+    "Microbiology"
+   ],
+   "rows": [
+    [
+     "Outpatient",
+     "No comorbidities",
+     "Amoxicillin, or doxycycline, or a macrolide if resistance <25%",
+     "None routinely"
+    ],
+    [
+     "Outpatient",
+     "Comorbidities",
+     "Amoxicillin-clavulanate or cephalosporin plus macrolide or doxycycline; or respiratory fluoroquinolone",
+     "None routinely"
+    ],
+    [
+     "Ward",
+     "Non-severe, no MRSA or Pseudomonas risk",
+     "Beta-lactam plus macrolide, or respiratory fluoroquinolone",
+     "Influenza/SARS-CoV-2 testing; cultures if risk factors"
+    ],
+    [
+     "ICU",
+     "Severe CAP (1 major or ≥3 minor criteria)",
+     "Beta-lactam plus macrolide, or beta-lactam plus respiratory fluoroquinolone",
+     "Blood and sputum cultures, urinary antigens"
+    ],
+    [
+     "Any",
+     "Prior MRSA or Pseudomonas isolate",
+     "Add vancomycin or linezolid, and/or an antipseudomonal beta-lactam",
+     "Cultures and MRSA nasal PCR to allow de-escalation"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 45-year-old healthy man has lobar pneumonia, normal vital signs except fever, and SpO2 96%. What is a reasonable regimen?",
+    "a": "Oral amoxicillin (or doxycycline) at home, because he has no comorbidities and low severity."
+   },
+   {
+    "q": "A 70-year-old woman with CAP has respirations 32/min, BUN 28 mg/dL, new confusion and multilobar infiltrates but normal blood pressure. Where should she be treated?",
+    "a": "In the ICU, because she meets 4 minor ATS/IDSA criteria for severe CAP."
+   },
+   {
+    "q": "An admitted patient with non-severe CAP has no prior resistant organisms or recent IV antibiotics. Should vancomycin be added?",
+    "a": "No; empiric MRSA coverage is reserved for prior MRSA isolation or recent hospitalization with IV antibiotics and local risk factors."
+   }
+  ],
+  "guidelines": [
+   "ATS/IDSA, Diagnosis and Treatment of Adults with Community-acquired Pneumonia, 2019",
+   "SCCM, Focused Update: Guidelines for the Use of Corticosteroids in Sepsis, ARDS and Community-Acquired Pneumonia, 2024",
+   "CDC/ACIP, Pneumococcal Vaccine Recommendations for Adults, 2024",
+   "Surviving Sepsis Campaign International Guidelines for Management of Sepsis and Septic Shock, 2021",
+   "AMA Code of Medical Ethics, Opinion 2.1.2, Decisions for Adult Patients Who Lack Capacity"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Fever and cough in a 71-year-old man",
+  "patient": {
+   "age": 71,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "14:00",
+  "chiefComplaint": "Fever, cough and shortness of breath for 3 days",
+  "history": "A 71-year-old man presents with 3 days of fever, chills, cough productive of rust-colored sputum, and right-sided chest pain that worsens with deep breaths. Since this morning he has been more short of breath walking to the bathroom. He has had decreased appetite and has been drinking less. No hemoptysis, leg swelling, recent travel, or sick contacts with known influenza. Past history: hypertension, hyperlipidemia, benign prostatic hyperplasia. No known lung disease. No hospitalizations or antibiotics in the past year; no prior MRSA or Pseudomonas infection. Medications: lisinopril 20 mg daily, atorvastatin 40 mg daily, tamsulosin 0.4 mg daily. Allergies: none known. Social: retired machinist, lives with his wife; smokes 1 pack of cigarettes per day (50 pack-years); drinks 1–2 beers on weekends; no drug use. Vaccinations: has never received a pneumococcal vaccine and has not had an influenza vaccine this season. Family history: father died of myocardial infarction at 74.",
+  "exam": {
+   "General": "Ill-appearing older man, mildly tachypneic, speaking in full sentences.",
+   "HEENT": "Dry mucous membranes. Pharynx without exudate.",
+   "Neck": "Supple. No jugular venous distension. No lymphadenopathy.",
+   "Chest/Lungs": "Dullness to percussion, bronchial breath sounds, egophony and coarse crackles over the right lower posterior chest. Left lung clear. No wheezes.",
+   "Cardiac": "Tachycardic, regular rhythm. No murmurs, rubs or gallops.",
+   "Abdomen": "Soft, nontender, nondistended. Normal bowel sounds.",
+   "Extremities": "No edema, calf tenderness or asymmetry. Capillary refill 3 seconds.",
+   "Neuro": "Alert and oriented to person, place and time. No focal deficits.",
+   "Skin": "Warm. No rash.",
+   "Genitourinary/Pelvic": "Deferred.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Calm, cooperative, appropriate."
+  },
+  "trueDiagnosis": "Community-acquired pneumonia (right lower lobe, Streptococcus pneumoniae) requiring hospital admission",
+  "states": {
+   "baseline": {
+    "label": "Febrile, hypoxemic",
+    "status": "He's febrile and a little short of breath, but talking to me fine.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 108,
+     "sbp": 104,
+     "dbp": 62,
+     "rr": 24,
+     "temp": 38.9,
+     "spo2": 89
+    }
+   },
+   "improved": {
+    "label": "Improving",
+    "status": "Fever's down and he's breathing more comfortably; he ate some breakfast.",
+    "terminal": false,
+    "exam": {
+     "General": "Comfortable, conversing easily.",
+     "Chest/Lungs": "Crackles persist at the right base, bronchial breath sounds diminishing."
+    },
+    "vitals": {
+     "hr": 86,
+     "sbp": 124,
+     "dbp": 74,
+     "rr": 18,
+     "temp": 37.3,
+     "spo2": 94
+    }
+   },
+   "worse": {
+    "label": "Worsening sepsis",
+    "status": "He's more short of breath and his blood pressure is dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Ill-appearing, using accessory muscles.",
+     "Neuro": "Drowsy but arousable, oriented to person only."
+    },
+    "vitals": {
+     "hr": 122,
+     "sbp": 88,
+     "dbp": 52,
+     "rr": 30,
+     "temp": 39.4,
+     "spo2": 86
+    }
+   },
+   "critical": {
+    "label": "Septic shock, respiratory failure",
+    "status": "He's barely responding, his pressure is in the 70s and his sats won't come up.",
+    "terminal": false,
+    "exam": {
+     "General": "Obtunded, mottled skin.",
+     "Neuro": "Responds only to pain.",
+     "Skin": "Cool, mottled extremities."
+    },
+    "vitals": {
+     "hr": 138,
+     "sbp": 72,
+     "dbp": 40,
+     "rr": 36,
+     "temp": 39.6,
+     "spo2": 80
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He's unresponsive with no pulse!",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38.8,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 240,
+    "unless": [
+     "ceftriaxone",
+     "levofloxacin",
+     "pip_tazo"
+    ],
+    "toState": "worse",
+    "message": "Nurse: His blood pressure is 88/52 and he's getting confused. He still hasn't had any antibiotics."
+   },
+   {
+    "atMin": 480,
+    "unless": [
+     "ceftriaxone",
+     "levofloxacin",
+     "pip_tazo"
+    ],
+    "toState": "critical",
+    "message": "Nurse: He's mottled, pressure is 72/40 and his sats are 80% on oxygen. I need someone here now."
+   },
+   {
+    "atMin": 720,
+    "unless": [
+     "ceftriaxone",
+     "levofloxacin",
+     "pip_tazo"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: Code blue! He has no pulse."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ceftriaxone",
+     "azithromycin"
+    ],
+    "delayMin": 1440,
+    "toState": "improved",
+    "message": "Nurse: After a day of antibiotics his fever has broken and he's on 2 L nasal cannula."
+   },
+   {
+    "after": [
+     "ceftriaxone",
+     "doxycycline"
+    ],
+    "delayMin": 1440,
+    "toState": "improved",
+    "message": "Nurse: After a day of antibiotics his fever has broken and he's on 2 L nasal cannula."
+   },
+   {
+    "after": [
+     "levofloxacin"
+    ],
+    "delayMin": 1440,
+    "toState": "improved",
+    "message": "Nurse: After a day of antibiotics his fever has broken and he's on 2 L nasal cannula."
+   }
+  ],
+  "orders": [
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oxygen 2 L/min by nasal cannula started; SpO2 rises to 94%.",
+    "stateResults": {
+     "worse": "Oxygen increased; SpO2 90% on 6 L/min.",
+     "critical": "SpO2 82% on nonrebreather mask."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Continuous pulse oximetry: SpO2 89% on room air.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Sinus tachycardia, 108/min, no ectopy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV placed, 18-gauge, left antecubital.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Dense right lower lobe consolidation with air bronchograms; small right costophrenic angle blunting. Left lung clear. Heart size normal. No pneumothorax.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "WBC 17,800/mm3 (84% neutrophils, 8% bands); hemoglobin 14.1 g/dL; platelets 246,000/mm3.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 136 mEq/L, K 4.2 mEq/L, Cl 101 mEq/L, HCO3 22 mEq/L, BUN 26 mg/dL, creatinine 1.3 mg/dL, glucose 128 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 136 mEq/L, K 4.2 mEq/L, Cl 101 mEq/L, HCO3 22 mEq/L, BUN 26 mg/dL, creatinine 1.3 mg/dL, glucose 128 mg/dL, albumin 3.6 g/dL, AST 28 U/L, ALT 24 U/L, alkaline phosphatase 82 U/L, total bilirubin 0.8 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lactate 2.6 mmol/L.",
+    "stateResults": {
+     "worse": "Lactate 4.4 mmol/L.",
+     "critical": "Lactate 7.1 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Two of two sets: Streptococcus pneumoniae, susceptible to ceftriaxone and levofloxacin.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "sputum_cx",
+    "name": "Sputum Gram stain and culture",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "Gram stain: many neutrophils, gram-positive lancet-shaped diplococci. Culture: Streptococcus pneumoniae.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "resp_pcr",
+    "name": "Respiratory viral PCR (influenza/SARS-CoV-2)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Influenza A/B and SARS-CoV-2 PCR: negative.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pneumo_urine_ag",
+    "name": "Urine pneumococcal antigen",
+    "aliases": [
+     "urine streptococcal antigen",
+     "pneumococcal antigen",
+     "urine strep antigen"
+    ],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Streptococcus pneumoniae urinary antigen: positive.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "legionella_urine_ag",
+    "name": "Urine Legionella antigen",
+    "aliases": [
+     "legionella antigen",
+     "urine legionella"
+    ],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Legionella pneumophila serogroup 1 urinary antigen: negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "On room air: pH 7.45, PaCO2 33 mm Hg, PaO2 58 mm Hg, HCO3 22 mEq/L.",
+    "stateResults": {
+     "critical": "On nonrebreather: pH 7.24, PaCO2 38 mm Hg, PaO2 52 mm Hg, HCO3 16 mEq/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "procalcitonin",
+    "name": "Procalcitonin",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 90,
+    "result": "Procalcitonin 4.8 ng/mL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "other",
+    "delayMin": 10,
+    "result": "Sinus tachycardia at 108/min; normal axis and intervals; no ST-segment changes.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin T 9 ng/L (normal).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Specific gravity 1.025; no leukocyte esterase, nitrite, blood or protein.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer 1.6 mg/L FEU (elevated).",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecific in pneumonia and sepsis, and his presentation is explained by lobar consolidation; an elevated result only prompts needless imaging."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "No pulmonary embolism. Right lower lobe consolidation with air bronchograms and a small right pleural effusion.",
+    "class": "unnecessary",
+    "why": "The chest x-ray already shows lobar consolidation that explains his findings; CT angiography adds contrast and radiation without changing management."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "He is alert and oriented with no focal deficits, so head imaging is not indicated."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Normal left ventricular size and function, ejection fraction 60%; no valvular disease; no pericardial effusion.",
+    "class": "unnecessary",
+    "why": "There is no murmur, heart failure or suspicion of endocarditis, so an echocardiogram does not change management."
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "1 L normal saline given; blood pressure 116/68 mm Hg, pulse 98/min.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ceftriaxone 1 g IV given.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "azithromycin",
+    "name": "Azithromycin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Azithromycin 500 mg IV given.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "doxycycline",
+    "name": "Doxycycline",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Doxycycline 100 mg given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "levofloxacin",
+    "name": "Levofloxacin",
+    "aliases": [
+     "levaquin",
+     "respiratory fluoroquinolone",
+     "moxifloxacin"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Levofloxacin 750 mg IV given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "vancomycin",
+    "name": "Vancomycin, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Vancomycin IV given.",
+    "class": "unnecessary",
+    "why": "He has no prior MRSA isolation and no recent hospitalization with IV antibiotics, so ATS/IDSA advises against empiric MRSA coverage."
+   },
+   {
+    "key": "pip_tazo",
+    "name": "Piperacillin-tazobactam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Piperacillin-tazobactam IV given.",
+    "class": "unnecessary",
+    "why": "He has no risk factors for Pseudomonas, so antipseudomonal therapy adds toxicity and resistance pressure without benefit."
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen 650 mg orally given; temperature 38.1°C one hour later.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "methylpred",
+    "name": "Methylprednisolone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Methylprednisolone IV given.",
+    "class": "harmful",
+    "why": "ATS/IDSA recommends against routine corticosteroids in non-severe community-acquired pneumonia; they raise glucose and infection risk without benefit here."
+   },
+   {
+    "key": "prednisone",
+    "name": "Prednisone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Prednisone given orally.",
+    "class": "harmful",
+    "why": "Corticosteroids are not indicated for non-severe pneumonia without asthma, COPD or refractory septic shock."
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Furosemide 40 mg IV given; blood pressure falls to 92/56 mm Hg.",
+    "class": "harmful",
+    "why": "He is volume depleted from sepsis and poor intake, with no heart failure; a diuretic worsens hypotension and kidney injury."
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Patient intubated and placed on mechanical ventilation.",
+    "stateResults": {
+     "critical": "Patient intubated; SpO2 rises to 90% on FiO2 0.8 and PEEP 10."
+    },
+    "class": "harmful",
+    "why": "He is alert, protecting his airway and well oxygenated on nasal cannula; intubation adds risk without indication unless he progresses to respiratory failure."
+   },
+   {
+    "key": "norepinephrine",
+    "name": "Norepinephrine infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Norepinephrine infusion started.",
+    "stateResults": {
+     "critical": "Norepinephrine started; MAP rises to 65 mm Hg."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Enoxaparin 40 mg subcutaneously daily for VTE prophylaxis ordered.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled on smoking cessation; he agrees to try to quit.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "nicotine",
+    "name": "Nicotine replacement therapy",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Nicotine 21 mg/24 h patch applied, with nicotine gum as needed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pneumo_vax",
+    "name": "Pneumococcal vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Pneumococcal conjugate vaccine ordered before discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Inactivated influenza vaccine ordered before discharge.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "advance_directive",
+    "name": "Discuss advance directives",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Patient, who has capacity, names his wife as his health care agent and wishes to remain full code.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient and wife told which warning signs to report.",
+    "class": "neutral",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "oxygen"
+    ],
+    "label": "Supplemental oxygen",
+    "deadlineMin": 30,
+    "points": 10,
+    "why": "He is hypoxemic (SpO2 89%) and needs oxygen promptly."
+   },
+   {
+    "keys": [
+     "cxr"
+    ],
+    "label": "Chest x-ray",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "ATS/IDSA requires a demonstrable infiltrate on imaging to diagnose pneumonia."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "CBC",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Leukocytosis, leukopenia and thrombocytopenia inform severity."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Basic chemistry with BUN",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "BUN and creatinine are needed for CURB-65 and for drug dosing."
+   },
+   {
+    "keys": [
+     "resp_pcr"
+    ],
+    "label": "Influenza and SARS-CoV-2 testing",
+    "deadlineMin": 240,
+    "points": 5,
+    "why": "ATS/IDSA recommends testing for influenza when it is circulating, because a positive result would add antiviral therapy."
+   },
+   {
+    "keys": [
+     "ceftriaxone",
+     "levofloxacin"
+    ],
+    "label": "Empiric beta-lactam or respiratory fluoroquinolone",
+    "deadlineMin": 180,
+    "points": 20,
+    "why": "Hospitalized non-severe CAP needs prompt empiric therapy; for possible sepsis without shock, antibiotics are given within 3 hours."
+   },
+   {
+    "keys": [
+     "azithromycin",
+     "doxycycline",
+     "levofloxacin"
+    ],
+    "label": "Atypical coverage",
+    "deadlineMin": 240,
+    "points": 10,
+    "why": "ATS/IDSA inpatient regimens pair a beta-lactam with a macrolide (or doxycycline) or use a respiratory fluoroquinolone alone."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "methylpred",
+     "prednisone"
+    ],
+    "penalty": 10,
+    "why": "Corticosteroids are not recommended for non-severe community-acquired pneumonia."
+   },
+   {
+    "keys": [
+     "furosemide"
+    ],
+    "penalty": 10,
+    "why": "Diuresis in a volume-depleted septic patient worsens hypotension and kidney injury."
+   },
+   {
+    "keys": [
+     "intubation"
+    ],
+    "penalty": 15,
+    "why": "Intubating an alert patient who is adequately oxygenated on nasal cannula exposes him to needless risk."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking",
+     "nicotine"
+    ],
+    "label": "Smoking cessation",
+    "points": 10,
+    "why": "Smoking is a major risk factor for pneumonia; hospitalization is an effective moment to start cessation with counseling and pharmacotherapy."
+   },
+   {
+    "keys": [
+     "pneumo_vax"
+    ],
+    "label": "Pneumococcal vaccination",
+    "points": 5,
+    "why": "CDC/ACIP recommends a pneumococcal conjugate vaccine for all adults 50 years and older who have not received one."
+   },
+   {
+    "keys": [
+     "flu_vax"
+    ],
+    "label": "Influenza vaccination",
+    "points": 5,
+    "why": "Annual influenza vaccination is recommended for all adults and can be given during the admission."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "CURB-65 score of 2 (age ≥65, BUN >19 mg/dL) with hypoxemia requires admission; he meets fewer than 3 minor and no major ATS/IDSA criteria for severe CAP, so a general ward bed is appropriate."
+  },
+  "idealManagement": [
+   "0–15 min: place on monitor and pulse oximetry, start oxygen by nasal cannula to SpO2 above 92%, place IV access.",
+   "0–30 min: order chest x-ray, CBC, chemistry, lactate, blood cultures and sputum Gram stain and culture, and influenza/SARS-CoV-2 PCR.",
+   "15–45 min: give a 1 L crystalloid bolus for low-normal blood pressure, dry mucous membranes and lactate 2.6 mmol/L.",
+   "Within 1–3 h: start ceftriaxone plus azithromycin (or levofloxacin alone) after cultures are drawn, without waiting for results.",
+   "Calculate CURB-65 (2) and check ATS/IDSA severity criteria; admit to a general medical ward.",
+   "Avoid empiric MRSA/Pseudomonas coverage and corticosteroids, since he has no risk factors or indication.",
+   "On admission: start VTE prophylaxis, confirm code status and his health care agent.",
+   "Before discharge: smoking cessation counseling with nicotine replacement, pneumococcal conjugate and influenza vaccines.",
+   "Treat for at least 5 days and until clinically stable; narrow therapy to the susceptible pneumococcus."
+  ],
+  "maxSimMin": 2880
+ }
+}

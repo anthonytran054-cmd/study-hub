@@ -345,5 +345,22 @@
    "Recognize partial verification bias when only test-positive patients receive the reference standard, and explain why it inflates sensitivity.",
    "Prevent data leakage by splitting imaging datasets at the patient level so that no patient's images appear in both training and test sets."
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "themeId": "train",
+  "themeName": "Training dynamics: overfitting, regularization and augmentation",
+  "anchor": "learning rate, optimizers and schedules",
+  "level": "ms4",
+  "objectives": [
+   "Recognize overfitting on loss curves as falling training loss with rising validation loss, and apply early stopping by keeping the checkpoint with the lowest validation loss.",
+   "Recognize an erratic or rising training loss as a sign that the learning rate is too high, causing updates that overshoot the loss minimum.",
+   "Calculate the number of weight updates as (training images ÷ batch size) × number of epochs.",
+   "Calculate the learning rate at a given epoch under a step-decay schedule by applying each scheduled multiplication in turn.",
+   "Explain why accuracy is misleading for rare findings, because a model that always predicts the common class can score highly while detecting no positive cases.",
+   "Explain that weight decay (L2 regularization) penalizes large weights to favor simpler models and reduce overfitting.",
+   "Choose realistic, label-preserving augmentations applied only to training images, avoiding implausible transforms and augmentation that leaks into validation or test sets.",
+   "Describe k-fold cross-validation as rotating each fold through the validation role once while training on the rest, keeping a separate untouched test set for the final estimate."
+  ]
  }
 ]

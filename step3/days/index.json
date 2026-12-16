@@ -396,5 +396,23 @@
    "Confirm an elevated office blood pressure with out-of-office measurement, preferably ambulatory blood pressure monitoring, before diagnosing and treating hypertension.",
    "Add an SGLT2 inhibitor to complete four-drug guideline-directed therapy for HFrEF in a patient already taking an ARNI, beta-blocker and mineralocorticoid receptor antagonist, regardless of diabetes status."
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "themeId": "pulm",
+  "themeName": "Pulmonary & critical care + Ethics",
+  "anchor": "community-acquired pneumonia",
+  "objectives": [
+   "Honor an informed refusal of intubation from a patient with COPD who demonstrates all four elements of decision-making capacity, even when family members disagree and hypercapnia is present.",
+   "Recognize that a health care agent named in a durable power of attorney takes priority over a spouse and other default surrogates, and should decide using the patient's previously expressed wishes (substituted judgment).",
+   "Calculate the number needed to treat as the reciprocal of the absolute risk reduction and distinguish it from relative risk and relative risk reduction.",
+   "Explain that Mycoplasma pneumoniae lacks a peptidoglycan cell wall, so beta-lactams are ineffective and a macrolide, doxycycline or fluoroquinolone is required.",
+   "Give systemic thrombolytic therapy to a patient with acute pulmonary embolism and sustained hypotension who has no contraindication to fibrinolysis.",
+   "Start bilevel noninvasive ventilation for an alert patient with a COPD exacerbation and acute hypercapnic respiratory acidosis (pH ≤7.35 with elevated PaCO2) despite initial medical therapy.",
+   "Diagnose tension pneumothorax in a mechanically ventilated patient who develops hypotension, unilateral absent breath sounds with hyperresonance and tracheal shift, and rising peak and plateau pressures after central line placement.",
+   "Recommend annual low-dose CT lung cancer screening for an asymptomatic adult aged 50–80 years with at least 20 pack-years who currently smokes or quit within the past 15 years.",
+   "Step up to single maintenance and reliever therapy with low-dose ICS-formoterol for an adolescent whose asthma is uncontrolled on daily low-dose inhaled corticosteroid despite good adherence and technique.",
+   "Treat outpatient community-acquired pneumonia in an adult with a comorbidity such as diabetes with a beta-lactam (amoxicillin-clavulanate or a cephalosporin) plus a macrolide or doxycycline, or with a respiratory fluoroquinolone alone."
+  ]
  }
 ]
