@@ -414,5 +414,23 @@
    "Step up to single maintenance and reliever therapy with low-dose ICS-formoterol for an adolescent whose asthma is uncontrolled on daily low-dose inhaled corticosteroid despite good adherence and technique.",
    "Treat outpatient community-acquired pneumonia in an adult with a comorbidity such as diabetes with a beta-lactam (amoxicillin-clavulanate or a cephalosporin) plus a macrolide or doxycycline, or with a respiratory fluoroquinolone alone."
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "themeId": "endo",
+  "themeName": "Endocrinology + Patient safety",
+  "anchor": "thyroid disease",
+  "objectives": [
+   "Disclose a medication error that caused harm promptly and directly to the patient with capacity, including the facts known, an apology and the plan, without waiting for the investigation to finish.",
+   "Use a root cause analysis, a retrospective and systems-focused team investigation, for an adverse event such as recurrent DKA after an insulin infusion was stopped without overlapping basal insulin, and distinguish it from prospective FMEA.",
+   "Calculate the odds ratio (ad/bc) from a 2 × 2 table in a case-control study and recognize that relative risk cannot be computed directly from this design.",
+   "Explain that propylthiouracil, unlike methimazole, inhibits peripheral 5'-deiodinase conversion of T4 to T3 in addition to thyroid peroxidase, which is why it is often chosen in thyroid storm.",
+   "In DKA with an initial serum potassium below 3.5 mEq/L, replace potassium intravenously and delay insulin until potassium is at least 3.5 mEq/L.",
+   "Diagnose subacute granulomatous thyroiditis in a patient with thyrotoxicosis, a tender thyroid after a viral illness, a high ESR and low radioactive iodine uptake.",
+   "Treat suspected adrenal crisis in a patient on long-term glucocorticoids with immediate intravenous hydrocortisone 100 mg and fluids, without delaying for diagnostic testing.",
+   "Screen adults aged 35 to 70 years with overweight or obesity for prediabetes and type 2 diabetes with hemoglobin A1c, fasting plasma glucose or an oral glucose tolerance test.",
+   "Add an SGLT2 inhibitor such as empagliflozin for a patient with type 2 diabetes and heart failure with reduced ejection fraction, and avoid thiazolidinediones and saxagliptin.",
+   "Increase levothyroxine by about 20% to 30% (for example, two extra doses per week) as soon as pregnancy is confirmed in a woman with treated hypothyroidism, then monitor TSH every 4 weeks."
+  ]
  }
 ]

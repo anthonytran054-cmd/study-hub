@@ -362,5 +362,22 @@
    "Choose realistic, label-preserving augmentations applied only to training images, avoiding implausible transforms and augmentation that leaks into validation or test sets.",
    "Describe k-fold cross-validation as rotating each fold through the validation role once while training on the rest, keeping a separate untouched test set for the final estimate."
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "themeId": "cnn",
+  "themeName": "Deep learning foundations: convolution, CNNs and transfer learning",
+  "anchor": "CNN architectures from ResNet to U-Net",
+  "level": "ms4",
+  "objectives": [
+   "Calculate convolution output size as floor((N + 2P − K) / S) + 1 and recognize that stride 2 with 'same' padding halves each dimension.",
+   "Calculate a convolutional layer's parameters as (kernel height × kernel width × input channels + 1) × number of kernels, and explain why it is independent of image size.",
+   "Compute a 2 × 2, stride-2 max-pooling output and distinguish it from average, sum and overlapping (stride-1) pooling.",
+   "Interpret training-loss curves to recognize the degradation problem in deep plain networks and explain how residual (skip) connections make very deep networks trainable.",
+   "Interpret transfer-learning results to recognize that ImageNet pretraining gives the largest benefit when labeled medical images are scarce and a smaller benefit as labeled data increase.",
+   "Choose a segmentation network such as U-Net, rather than an image-level classifier, when a clinical task needs pixel-level output such as lesion volume.",
+   "Explain that ReLU reduces vanishing gradients in deep networks because its derivative is 1 for positive inputs, whereas sigmoid's derivative is at most 0.25.",
+   "Explain why pixel-averaged losses fail when the target structure is tiny, and choose an overlap-based loss such as Dice loss for segmenting small lesions."
+  ]
  }
 ]

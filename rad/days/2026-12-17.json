@@ -1,0 +1,687 @@
+{
+ "kind": "day",
+ "date": "2026-12-17",
+ "theme": {
+  "id": "cnn",
+  "name": "Deep learning foundations: convolution, CNNs and transfer learning",
+  "short": "Deep learning"
+ },
+ "anchor": "CNN architectures from ResNet to U-Net",
+ "source": "daily",
+ "createdAt": 1797488111288,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Convolution output size",
+   "stem": "A CT slice is stored as a 512 × 512 matrix of pixels (each pixel holds one attenuation value in Hounsfield units). A research team feeds these slices into a convolutional neural network (CNN), a model that slides small grids of learned weights, called kernels, across the image. The first layer uses a 3 × 3 kernel with a stride of 2 (the kernel moves 2 pixels at each step) and padding of 1 (a 1-pixel border of zeros is added around the image before convolving).",
+   "figure": null,
+   "leadIn": "What is the height and width of the feature map this layer produces?",
+   "choices": [
+    {
+     "text": "512 × 512",
+     "why": "Padding 1 with a 3 × 3 kernel preserves size only when the stride is 1; a stride of 2 halves it."
+    },
+    {
+     "text": "256 × 256",
+     "why": "floor((512 + 2×1 − 3) / 2) + 1 = floor(511/2) + 1 = 255 + 1 = 256."
+    },
+    {
+     "text": "128 × 128",
+     "why": "This halves the size twice, as if the stride were 4 or a pooling step were also applied."
+    },
+    {
+     "text": "510 × 510",
+     "why": "This is a stride-1 convolution with no padding (512 − 3 + 1); it ignores both settings given."
+    },
+    {
+     "text": "255 × 255",
+     "why": "This is the result without padding: floor((512 − 3) / 2) + 1 = 254 + 1 = 255."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Output size along each dimension = floor((N + 2P − K) / S) + 1, where N is the input size, P the padding, K the kernel size and S the stride. Here: (512 + 2 − 3) / 2 = 511 / 2 = 255.5, floored to 255, plus 1 = 256. So a 3 × 3, stride-2, padding-1 convolution halves a 512 × 512 slice to 256 × 256, which is how many CNNs reduce resolution without a separate pooling layer.",
+   "objective": "Calculate convolution output size as floor((N + 2P − K) / S) + 1 and recognize that stride 2 with 'same' padding halves each dimension.",
+   "source": "Dumoulin V, Visin F. A guide to convolution arithmetic for deep learning. arXiv 2016; Goodfellow I, Bengio Y, Courville A. Deep Learning, MIT Press 2016, chapter 9",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Parameter count of a convolutional layer",
+   "stem": "A student on an imaging AI elective inspects a CNN that classifies chest radiographs. One layer receives a feature map with 64 channels (64 stacked 2-D maps, each produced by an earlier kernel) and applies 128 kernels, each 3 × 3 in size. Each kernel spans all 64 input channels, and each of the 128 kernels has one bias term (a single learned number added to its output).",
+   "figure": null,
+   "leadIn": "How many trainable parameters does this layer have?",
+   "choices": [
+    {
+     "text": "73,856",
+     "why": "(3 × 3 × 64) weights per kernel × 128 kernels = 73,728, plus 128 biases = 73,856."
+    },
+    {
+     "text": "1,280",
+     "why": "This treats each kernel as a single 3 × 3 grid (9 weights) and ignores that it spans all 64 input channels: 9 × 128 + 128."
+    },
+    {
+     "text": "8,320",
+     "why": "This is the count for a 1 × 1 convolution (64 × 128 + 128), ignoring the 3 × 3 spatial size."
+    },
+    {
+     "text": "73,728",
+     "why": "This counts the weights correctly but leaves out the 128 bias terms."
+    },
+    {
+     "text": "147,584",
+     "why": "This uses 128 input channels instead of 64: (3 × 3 × 128 + 1) × 128; the kernel depth must match the 64 incoming channels."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Each kernel has height × width × input channels weights: 3 × 3 × 64 = 576. With 128 kernels: 576 × 128 = 73,728 weights. Adding one bias per kernel gives 73,728 + 128 = 73,856. Note that the count does not depend on the image's height or width, because the same kernel weights are reused at every position (weight sharing), which is why CNNs need far fewer parameters than fully connected layers on images.",
+   "objective": "Calculate a convolutional layer's parameters as (kernel height × kernel width × input channels + 1) × number of kernels, and explain why it is independent of image size.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning, MIT Press 2016, chapter 9 (Convolutional Networks)",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Max pooling",
+   "stem": "The figure shows a 4 × 4 feature map (the output of one convolutional filter, where higher numbers mean the filter's pattern was detected more strongly) from a CNN that reads mammograms. The next layer applies 2 × 2 max pooling with a stride of 2: it splits the map into non-overlapping 2 × 2 blocks and keeps one value from each block.",
+   "figure": {
+    "type": "grid",
+    "rows": [
+     [
+      1,
+      3,
+      2,
+      0
+     ],
+     [
+      4,
+      0,
+      1,
+      5
+     ],
+     [
+      2,
+      2,
+      7,
+      1
+     ],
+     [
+      0,
+      6,
+      3,
+      3
+     ]
+    ],
+    "caption": "4 × 4 feature map before 2 × 2 max pooling with stride 2"
+   },
+   "leadIn": "Which matrix is the output of the pooling layer?",
+   "choices": [
+    {
+     "text": "[[0, 0], [0, 1]]",
+     "why": "This takes the minimum of each block rather than the maximum."
+    },
+    {
+     "text": "[[4, 3, 5], [4, 7, 7], [6, 7, 7]]",
+     "why": "This uses a stride of 1 (overlapping windows), giving a 3 × 3 output instead of 2 × 2."
+    },
+    {
+     "text": "[[4, 5], [6, 7]]",
+     "why": "The maximum of each 2 × 2 block: top-left 4, top-right 5, bottom-left 6, bottom-right 7."
+    },
+    {
+     "text": "[[2, 2], [2.5, 3.5]]",
+     "why": "This is average pooling (the mean of each block), not max pooling."
+    },
+    {
+     "text": "[[8, 8], [10, 14]]",
+     "why": "This sums each block; pooling keeps the maximum, not the total."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "With a 2 × 2 window and stride 2 on a 4 × 4 map, there are four non-overlapping blocks. Top-left block {1, 3, 4, 0} → 4; top-right {2, 0, 1, 5} → 5; bottom-left {2, 2, 0, 6} → 6; bottom-right {7, 1, 3, 3} → 7. The output is [[4, 5], [6, 7]]: half the height and width, keeping the strongest response in each region, which makes the network less sensitive to small shifts in where a feature appears.",
+   "objective": "Compute a 2 × 2, stride-2 max-pooling output and distinguish it from average, sum and overlapping (stride-1) pooling.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning, MIT Press 2016, section 9.3 (Pooling)",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Residual connections and the degradation problem",
+   "stem": "A team trains three CNNs to classify knee radiographs, using the same data, optimizer, learning rate and number of epochs. Two are 'plain' networks (layers simply stacked one after another) with 20 and 56 layers. The third has 56 layers with residual connections (shortcuts that add a block's input to its output, so each block learns only a correction). The figure shows training loss (the error on the training images; lower is better) for each model.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Epoch",
+    "yLabel": "Training loss",
+    "series": [
+     {
+      "label": "Plain, 20 layers",
+      "points": [
+       [
+        0,
+        2.3
+       ],
+       [
+        5,
+        1.2
+       ],
+       [
+        10,
+        0.8
+       ],
+       [
+        15,
+        0.6
+       ],
+       [
+        20,
+        0.5
+       ],
+       [
+        25,
+        0.42
+       ],
+       [
+        30,
+        0.38
+       ],
+       [
+        35,
+        0.35
+       ],
+       [
+        40,
+        0.33
+       ]
+      ]
+     },
+     {
+      "label": "Plain, 56 layers",
+      "points": [
+       [
+        0,
+        2.3
+       ],
+       [
+        5,
+        1.6
+       ],
+       [
+        10,
+        1.2
+       ],
+       [
+        15,
+        0.95
+       ],
+       [
+        20,
+        0.8
+       ],
+       [
+        25,
+        0.7
+       ],
+       [
+        30,
+        0.65
+       ],
+       [
+        35,
+        0.62
+       ],
+       [
+        40,
+        0.6
+       ]
+      ]
+     },
+     {
+      "label": "Residual, 56 layers",
+      "points": [
+       [
+        0,
+        2.3
+       ],
+       [
+        5,
+        1
+       ],
+       [
+        10,
+        0.6
+       ],
+       [
+        15,
+        0.42
+       ],
+       [
+        20,
+        0.32
+       ],
+       [
+        25,
+        0.26
+       ],
+       [
+        30,
+        0.22
+       ],
+       [
+        35,
+        0.19
+       ],
+       [
+        40,
+        0.17
+       ]
+      ]
+     }
+    ],
+    "marks": [],
+    "caption": "Training loss by epoch for three CNNs trained on the same knee radiographs"
+   },
+   "leadIn": "What best explains why the plain 56-layer network ends with a higher training loss than the plain 20-layer network?",
+   "choices": [
+    {
+     "text": "A learning rate too low for any network to learn",
+     "why": "The same learning rate works well for the other two networks, so it is not the cause."
+    },
+    {
+     "text": "Harder optimization in a deeper plain stack",
+     "why": "Very deep plain networks are harder to train (weak gradients reach early layers); residual shortcuts fix this, as the third curve shows."
+    },
+    {
+     "text": "Too few parameters to fit the training data",
+     "why": "The 56-layer network has more parameters than the 20-layer network, so lack of capacity cannot explain it."
+    },
+    {
+     "text": "Data leakage between the training and test sets",
+     "why": "Leakage inflates test performance; it does not raise training loss, and no test data are plotted."
+    },
+    {
+     "text": "Overfitting to the training images",
+     "why": "Overfitting lowers training loss while validation loss rises; here the deeper model fits the training data worse, not better."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "A deeper network could, in principle, copy the 20-layer network and set the extra layers to do nothing, so its training loss should be no worse. Yet the plain 56-layer curve stays above the 20-layer curve throughout (0.60 vs 0.33 at epoch 40). That is a training (optimization) failure, called the degradation problem: signals and gradients weaken as they pass through many stacked layers. The residual 56-layer network, which differs only by its shortcut connections, reaches the lowest loss (0.17), showing that letting each block learn a correction added to its input makes very deep networks trainable. Overfitting is ruled out because training loss, not just validation loss, is worse.",
+   "objective": "Interpret training-loss curves to recognize the degradation problem in deep plain networks and explain how residual (skip) connections make very deep networks trainable.",
+   "source": "He K, Zhang X, Ren S, Sun J. Deep Residual Learning for Image Recognition. CVPR 2016",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q5",
+   "skill": "Interpretation",
+   "topic": "Transfer learning and dataset size",
+   "stem": "A hospital AI group trains the same CNN architecture to detect pneumonia on chest radiographs in two ways: from scratch (starting from random weights), and by transfer learning (starting from weights learned on ImageNet, a large collection of everyday color photographs, then fine-tuning all layers on radiographs). They repeat the experiment with 500 and with 20,000 labeled training radiographs. All models are tested on the same separate set of 2,000 radiographs. The figure shows the area under the ROC curve (AUC, where 1.0 is perfect and 0.5 is chance).",
+   "figure": {
+    "type": "bars",
+    "labels": [
+     "500 training images",
+     "20,000 training images"
+    ],
+    "series": [
+     {
+      "label": "From scratch",
+      "values": [
+       0.71,
+       0.9
+      ]
+     },
+     {
+      "label": "ImageNet-pretrained, fine-tuned",
+      "values": [
+       0.86,
+       0.91
+      ]
+     }
+    ],
+    "yLabel": "AUC on the test set",
+    "caption": "Test AUC for pneumonia detection by training strategy and number of labeled training radiographs"
+   },
+   "leadIn": "Which conclusion is best supported by these results?",
+   "choices": [
+    {
+     "text": "Pretraining is required to build any useful model",
+     "why": "The from-scratch model reaches an AUC of 0.90 with 20,000 images, so pretraining is not required."
+    },
+    {
+     "text": "Pretraining helps most when labeled data are scarce",
+     "why": "The gain from pretraining is 0.15 AUC with 500 images but only 0.01 with 20,000."
+    },
+    {
+     "text": "Natural-image pretraining features are useless for radiographs",
+     "why": "Pretrained weights clearly helped with 500 images, so features learned from photographs did transfer."
+    },
+    {
+     "text": "More labeled data cannot improve a pretrained model",
+     "why": "The pretrained model improved from 0.86 to 0.91 with more data."
+    },
+    {
+     "text": "Training from scratch always beats fine-tuning",
+     "why": "Fine-tuning matched or beat training from scratch at both dataset sizes."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "With 500 labeled images, transfer learning raised AUC from 0.71 to 0.86, a gain of 0.15. With 20,000 images, the gap shrank to 0.01 (0.90 vs 0.91). Early CNN layers learn generic features such as edges and textures that carry over from photographs to radiographs, which matters most when there are too few labeled medical images to learn them from scratch. As labeled data grow, the model can learn these features itself and the advantage narrows, although pretraining still did no harm and often speeds training.",
+   "objective": "Interpret transfer-learning results to recognize that ImageNet pretraining gives the largest benefit when labeled medical images are scarce and a smaller benefit as labeled data increase.",
+   "source": "Raghu M, Zhang C, Kleinberg J, Bengio S. Transfusion: Understanding Transfer Learning for Medical Imaging. NeurIPS 2019; Goodfellow I, Bengio Y, Courville A. Deep Learning, MIT Press 2016, section 15.2",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Choosing a segmentation architecture",
+   "stem": "Oncologists ask the radiology AI team for an automatic measurement of liver tumor volume on contrast-enhanced CT, to track response between follow-up scans. The team already has a CNN classifier that reads each axial slice (one cross-sectional image of the stack) and outputs a probability that a liver lesion is present on that slice. They have 300 CT scans on which radiologists have outlined every tumor pixel by pixel.",
+   "figure": null,
+   "leadIn": "Which approach best meets the oncologists' request?",
+   "choices": [
+    {
+     "text": "Add more fully connected layers to the existing classifier",
+     "why": "A deeper classifier still produces one label per slice, not a location or outline of the tumor."
+    },
+    {
+     "text": "Use the classifier's probability score as the tumor volume",
+     "why": "A probability that a lesion is present says nothing about its size; a tiny and a huge tumor can both score 0.99."
+    },
+    {
+     "text": "Train a U-Net to label each pixel as tumor or background",
+     "why": "A segmentation network outputs a pixel-level mask, and summing tumor voxels times voxel volume gives tumor volume."
+    },
+    {
+     "text": "Count the slices the classifier flags and multiply by thickness",
+     "why": "This estimates craniocaudal extent at best and ignores the tumor's area on each slice, so it is not a volume."
+    },
+    {
+     "text": "Shrink the slices with extra max pooling before classifying",
+     "why": "Pooling discards spatial detail and still produces a slice-level label rather than a tumor outline."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Volume requires knowing which pixels are tumor on every slice: a segmentation task, not a classification task. A U-Net has an encoder that shrinks the image to capture context, a decoder that enlarges it back to full resolution, and skip connections that pass fine detail from encoder to decoder, so it outputs a mask the same size as the input. The team already has pixel-level outlines on 300 scans, which are exactly the labels a U-Net needs. Volume is then the number of tumor voxels times the volume of one voxel (pixel spacing × pixel spacing × slice spacing, read from the image header).",
+   "objective": "Choose a segmentation network such as U-Net, rather than an image-level classifier, when a clinical task needs pixel-level output such as lesion volume.",
+   "source": "Ronneberger O, Fischer P, Brox T. U-Net: Convolutional Networks for Biomedical Image Segmentation. MICCAI 2015",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "ReLU and vanishing gradients",
+   "stem": "A student builds a 30-layer network for brain MRI classification using the sigmoid activation function (which squashes every value into the range 0 to 1) after each layer. During training, the weights in the last layers change, but the weights in the first few layers barely change at all. A mentor suggests replacing sigmoid with ReLU (rectified linear unit), which outputs the input if it is positive and 0 otherwise. Training uses backpropagation, which computes each layer's update by multiplying together the slopes (derivatives) of all the layers above it.",
+   "figure": null,
+   "leadIn": "Which property of ReLU is the main reason it helps the early layers learn?",
+   "choices": [
+    {
+     "text": "It squashes outputs into a 0-to-1 range",
+     "why": "That describes sigmoid, and the squashing is what makes its slope small."
+    },
+    {
+     "text": "It adds trainable parameters to each layer",
+     "why": "ReLU has no trainable parameters; it is a fixed function."
+    },
+    {
+     "text": "Its slope is 1 for positive inputs",
+     "why": "Multiplying slopes of 1 through many layers keeps the gradient from shrinking, unlike sigmoid's slope of at most 0.25."
+    },
+    {
+     "text": "It prevents the network from overfitting",
+     "why": "ReLU does not prevent overfitting; regularization and more data address that."
+    },
+    {
+     "text": "It removes the need for backpropagation",
+     "why": "Networks with ReLU are still trained by backpropagation and gradient descent."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Backpropagation multiplies the derivatives of each layer from the output back to the input. Sigmoid's derivative is never more than 0.25, so across many layers the product shrinks toward zero (the vanishing gradient problem), and the first layers receive almost no update, exactly as the student observed. ReLU's derivative is 1 for any positive input, so the gradient can pass through many layers without shrinking. (Its derivative is 0 for negative inputs, which can leave some units permanently inactive, a known limitation.)",
+   "objective": "Explain that ReLU reduces vanishing gradients in deep networks because its derivative is 1 for positive inputs, whereas sigmoid's derivative is at most 0.25.",
+   "source": "Goodfellow I, Bengio Y, Courville A. Deep Learning, MIT Press 2016, sections 6.3 and 8.2",
+   "domain": "Deep learning"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Loss functions for segmenting small structures",
+   "stem": "A team trains a U-Net to outline small pulmonary nodules on chest CT. Nodule pixels make up about 0.5% of all pixels in the training images. Using standard unweighted pixel-wise cross-entropy loss (which averages the error over every pixel equally), the trained model outputs almost entirely background, misses most nodules, and still reports a low average loss.",
+   "figure": null,
+   "leadIn": "Which loss function is best suited to fix this problem?",
+   "choices": [
+    {
+     "text": "Mean squared error on pixel labels",
+     "why": "This still averages over every pixel, so the abundant background dominates just as with cross-entropy."
+    },
+    {
+     "text": "Dice loss",
+     "why": "Dice loss is based on the overlap between predicted and true nodule pixels, so missing a small nodule is heavily penalized regardless of the background."
+    },
+    {
+     "text": "Mean absolute error on pixel labels",
+     "why": "Another per-pixel average, which is also dominated by the 99.5% background pixels."
+    },
+    {
+     "text": "Hinge loss on whole-image labels",
+     "why": "A whole-image classification loss does not train a pixel-level outline at all."
+    },
+    {
+     "text": "Unweighted cross-entropy, trained longer",
+     "why": "More training with the same loss keeps rewarding an all-background prediction."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "When the target is tiny, any loss that averages equally over all pixels is dominated by background: predicting 'background everywhere' is already about 99.5% correct, so the loss is low even though the nodules are missed. The Dice coefficient measures overlap, 2 × |predicted ∩ true| / (|predicted| + |true|), using only the nodule pixels, so a model that misses the nodule scores near 0 no matter how much background it gets right. Dice loss (1 − Dice) therefore focuses training on the small foreground structure. Class-weighted cross-entropy or focal loss are other common remedies, and many teams combine Dice with cross-entropy.",
+   "objective": "Explain why pixel-averaged losses fail when the target structure is tiny, and choose an overlap-based loss such as Dice loss for segmenting small lesions.",
+   "source": "Milletari F, Navab N, Ahmadi SA. V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation. 3DV 2016",
+   "domain": "Deep learning"
+  }
+ ],
+ "article": {
+  "title": "CNN architectures from ResNet to U-Net: what is inside the box",
+  "dek": "Most imaging AI you will meet on a radiology rotation is a convolutional neural network, and knowing its basic shape tells you what a tool can and cannot answer.",
+  "sections": [
+   {
+    "heading": "Why this matters on a rotation",
+    "markdown": "On a radiology rotation you may see a worklist where some head CTs are bumped to the top with a red flag, or a chest radiograph with a colored box drawn around a suspected nodule. Both come from AI tools, and nearly all of them are built on **convolutional neural networks (CNNs)**.\n\nYou do not need to build one. But one question helps you judge any tool: **what does it output?** A single label for the whole image (\"hemorrhage likely\"), a box around a finding, or an outline of every abnormal pixel? That output is set by the network's architecture, and it determines what the tool can be trusted to do. A tool that says \"hemorrhage likely\" cannot tell you how big the bleed is.",
+    "figure": null
+   },
+   {
+    "heading": "The building blocks",
+    "markdown": "A digital image is a grid of numbers. A CT slice is typically 512 × 512 pixels, each holding an attenuation value in Hounsfield units (how strongly that tissue blocks x-rays). A CNN processes this grid with a few repeated parts, shown in order in Figure 1.\n\n- **Convolution.** A small grid of learned weights, the **kernel** (often 3 × 3), slides across the image. At each position it multiplies and sums the pixels under it. One kernel might respond to a vertical edge; another to a bright round spot. The output of one kernel is a **feature map**.\n- **Activation.** A simple function applied to every value. The most common is **ReLU** (rectified linear unit): keep positive values, set negatives to zero. Without it, stacking layers would add no power.\n- **Pooling or strided convolution.** Shrinks each feature map, usually by half in height and width, so later layers \"see\" a larger area of the original image.\n- **Classification head.** At the end, the feature maps are summarized into a short list of numbers and converted into a probability for each label.\n\nTwo ideas make CNNs well suited to images. **Weight sharing**: the same kernel is used at every position, so a nodule detector works in the left lung and the right. **Hierarchy**: early layers find edges, middle layers find shapes, and deep layers find patterns such as \"rib crossing a rounded opacity\".",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Image",
+       "sub": "512 × 512 CT slice"
+      },
+      {
+       "label": "Convolution",
+       "sub": "3 × 3 kernels"
+      },
+      {
+       "label": "ReLU",
+       "sub": "negatives → 0"
+      },
+      {
+       "label": "Pooling",
+       "sub": "halve height and width"
+      },
+      {
+       "label": "Repeat",
+       "sub": "more kernels, smaller maps"
+      },
+      {
+       "label": "Head",
+       "sub": "probability per label"
+      }
+     ],
+     "caption": "Figure 1. The basic classification CNN: repeated convolution, activation and downsampling, then a head that outputs one probability per label."
+    }
+   },
+   {
+    "heading": "A worked example: following one slice",
+    "markdown": "Follow a single 512 × 512 CT slice (one channel) through a small network. Each convolution uses 3 × 3 kernels with padding 1 (a 1-pixel border of zeros so the size is preserved), and each pooling step halves the size.\n\nThe size of a convolution's output is floor((N + 2P − K) / S) + 1, where N is the input size, P the padding, K the kernel size and S the stride (step size). With N = 512, P = 1, K = 3 and S = 1: (512 + 2 − 3) / 1 + 1 = 512.\n\nThe number of learned weights in a convolution layer is (K × K × input channels + 1 bias) × number of kernels. For the third convolution in Figure 2: (3 × 3 × 64 + 1) × 128 = 577 × 128 = 73,856.\n\nNotice two things in Figure 2. The maps get **smaller but deeper**: resolution is traded for more kinds of features. And the parameter count **does not depend on image size**, because the kernel is reused everywhere. Pooling layers have no parameters at all.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Layer",
+      "Output size",
+      "Learned parameters"
+     ],
+     "rows": [
+      [
+       "Input slice",
+       "512 × 512 × 1",
+       "0"
+      ],
+      [
+       "Conv 3 × 3, 32 kernels",
+       "512 × 512 × 32",
+       "(9 × 1 + 1) × 32 = 320"
+      ],
+      [
+       "Max pool 2 × 2",
+       "256 × 256 × 32",
+       "0"
+      ],
+      [
+       "Conv 3 × 3, 64 kernels",
+       "256 × 256 × 64",
+       "(9 × 32 + 1) × 64 = 18,496"
+      ],
+      [
+       "Max pool 2 × 2",
+       "128 × 128 × 64",
+       "0"
+      ],
+      [
+       "Conv 3 × 3, 128 kernels",
+       "128 × 128 × 128",
+       "(9 × 64 + 1) × 128 = 73,856"
+      ]
+     ],
+     "caption": "Figure 2. A 512 × 512 CT slice traced through three convolution layers and two pooling layers: maps shrink, channels grow, and parameters depend only on kernel size and channel counts."
+    }
+   },
+   {
+    "heading": "ResNet: making deep networks trainable",
+    "markdown": "Deeper networks can learn more complex patterns, so researchers kept adding layers. But beyond a few dozen layers, plain stacked networks got *worse*, even on their own training images. The cause was optimization, not overfitting: during training, the error signal is passed backward through every layer (**backpropagation**), and through many layers it fades, so the early layers barely learn.\n\n**ResNet** (residual network) fixed this with a simple shortcut. Each block's input is **added** to its output, so the block only has to learn a correction (a \"residual\") rather than a whole new representation. If a block has nothing useful to add, it can learn to output nearly zero and pass its input through unchanged. The shortcuts also give the error signal a direct path back to early layers.\n\nResNets with 50 or more layers became standard backbones for image classification, and many radiology classifiers (for example, \"pneumothorax present or absent\" on a chest radiograph) start from a ResNet **pretrained** on millions of everyday photographs, then **fine-tune** it on a smaller set of labeled radiographs. This is **transfer learning**, and it helps most when labeled medical images are scarce.",
+    "figure": null
+   },
+   {
+    "heading": "U-Net: answers at the pixel level",
+    "markdown": "A classifier throws away location as it shrinks the image. Many clinical questions need location back: \"How big is this liver tumor?\" or \"Outline the prostate for radiation planning.\" That is **segmentation**: labeling every pixel.\n\n**U-Net**, shown in Figure 3, has two halves. The **encoder** looks like a classifier: convolutions and pooling shrink the image and build up context (\"this region is liver\"). The **decoder** reverses this, enlarging the maps step by step back to full resolution. **Skip connections** copy each encoder level's detailed feature maps across to the matching decoder level, so fine edges lost during shrinking are restored. Drawn out, the shape looks like the letter U.\n\nThe output is a **mask** the same size as the input. To get a tumor volume, count the tumor voxels (3-D pixels) and multiply by the volume of one voxel, which comes from the pixel spacing and slice spacing stored in the image header.\n\nNote the difference from ResNet's shortcuts: ResNet **adds** a block's input to its output within one level, while U-Net **passes** feature maps from one side of the U to the other, usually stacking them alongside the decoder's maps.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "CT slice",
+       "sub": "512 × 512"
+      },
+      {
+       "label": "Encoder",
+       "sub": "conv + pool, 512 → 64"
+      },
+      {
+       "label": "Bottleneck",
+       "sub": "smallest, richest context"
+      },
+      {
+       "label": "Decoder",
+       "sub": "upsample, 64 → 512"
+      },
+      {
+       "label": "Skip links",
+       "sub": "encoder detail copied across"
+      },
+      {
+       "label": "Mask",
+       "sub": "tumor vs background per pixel"
+      }
+     ],
+     "caption": "Figure 3. U-Net: the encoder shrinks the image to capture context, the decoder restores full resolution, and skip connections carry fine detail across so the output mask matches the input pixel for pixel."
+    }
+   },
+   {
+    "heading": "Matching the architecture to the question",
+    "markdown": "When a tool is demonstrated, ask what it outputs and whether that fits the task:\n\n1. **Whole-image label** (triage, \"normal vs abnormal\"): a classifier, often ResNet-based.\n2. **Box around each finding** (nodule or fracture detection): a detection network, usually built on a classification backbone.\n3. **Pixel outline** (volumes, contours, measurements): a segmentation network such as U-Net.\n\nNewer **vision transformers** split the image into patches and learn how patches relate to each other across the whole image; they are increasingly used, often combined with convolutional parts. The question stays the same: what does it output, and was it tested on patients like yours?",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "A CNN learns small kernels that slide across the image, so the same feature detector works anywhere in the image.",
+   "Convolution output size is floor((N + 2P − K) / S) + 1, and stride 2 halves each dimension.",
+   "Layer parameters are (K × K × input channels + 1) × kernels and do not depend on image size.",
+   "Very deep plain networks train poorly; ResNet's residual shortcuts add each block's input to its output and make depth trainable.",
+   "Transfer learning from photograph-pretrained networks helps most when labeled medical images are scarce.",
+   "U-Net's encoder, decoder and skip connections produce a pixel-level mask, which is what volume and contour tasks need.",
+   "Before trusting an AI tool, ask what it outputs: a label, a box or an outline."
+  ],
+  "glossary": [
+   {
+    "term": "Kernel (filter)",
+    "definition": "A small grid of learned weights that slides over an image and responds to a particular local pattern."
+   },
+   {
+    "term": "Feature map",
+    "definition": "The grid of values produced when one kernel is applied across an image or a previous feature map."
+   },
+   {
+    "term": "Stride",
+    "definition": "The number of pixels a kernel or pooling window moves at each step; a stride of 2 halves the output size."
+   },
+   {
+    "term": "Padding",
+    "definition": "Extra border pixels (usually zeros) added around an image so a convolution can keep the output the same size."
+   },
+   {
+    "term": "Residual connection",
+    "definition": "A shortcut that adds a block's input to its output so the block learns only a correction."
+   },
+   {
+    "term": "Skip connection (U-Net)",
+    "definition": "A link that copies detailed encoder feature maps to the matching decoder level to restore fine spatial detail."
+   },
+   {
+    "term": "Segmentation",
+    "definition": "Labeling every pixel or voxel of an image, for example as tumor or background."
+   },
+   {
+    "term": "Transfer learning",
+    "definition": "Starting a model from weights learned on another large dataset and then fine-tuning it on the target task."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A vendor's head CT tool outputs 'hemorrhage: 0.94'. Can it report the hematoma volume?",
+    "a": "No; it is a classifier that outputs one probability per image, and volume needs a pixel-level segmentation."
+   },
+   {
+    "q": "A 3 × 3 convolution with 32 input channels and 64 kernels (with biases) is applied to 256 × 256 maps. How many parameters does it have?",
+    "a": "(3 × 3 × 32 + 1) × 64 = 18,496; image size does not change the count."
+   },
+   {
+    "q": "A plain 50-layer network has higher training loss than a plain 18-layer one on the same data. Overfitting or optimization?",
+    "a": "Optimization; overfitting would lower training loss, and residual connections are the standard fix."
+   }
+  ],
+  "furtherReading": [
+   "Goodfellow I, Bengio Y, Courville A. Deep Learning. MIT Press, 2016 (chapter 9, Convolutional Networks).",
+   "He K, Zhang X, Ren S, Sun J. Deep Residual Learning for Image Recognition. CVPR 2016.",
+   "Ronneberger O, Fischer P, Brox T. U-Net: Convolutional Networks for Biomedical Image Segmentation. MICCAI 2015.",
+   "Dumoulin V, Visin F. A guide to convolution arithmetic for deep learning. arXiv, 2016.",
+   "Dosovitskiy A, et al. An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. ICLR 2021."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "conv",
+  "seed": 3441017720
+ }
+}

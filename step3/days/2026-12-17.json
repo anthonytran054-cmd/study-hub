@@ -1,0 +1,1448 @@
+{
+ "kind": "day",
+ "date": "2026-12-17",
+ "theme": {
+  "id": "endo",
+  "name": "Endocrinology + Patient safety"
+ },
+ "anchor": "thyroid disease",
+ "source": "daily",
+ "createdAt": 1797487932874,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Disclosure of an insulin dosing error",
+   "stem": "A 67-year-old man is hospitalized on the medical ward for lower-extremity cellulitis. He has type 2 diabetes mellitus treated with basal-bolus insulin. At 22:00 a nurse finds him diaphoretic and confused; point-of-care glucose is 38 mg/dL. He receives intravenous dextrose and is alert and oriented within 15 minutes, with a glucose of 146 mg/dL. Review of the medication record shows that at 18:00 he was given 40 units of insulin aspart instead of the ordered 4 units, because a handwritten 'U' after the number 4 was read as a zero. He has had no further hypoglycemia over the next 2 hours, and frequent glucose checks are ordered. He is now asking what happened to him. His daughter is expected to visit in the morning.",
+   "leadIn": "Which of the following is the most appropriate next step by the attending physician?",
+   "choices": [
+    {
+     "text": "Wait until risk management has approved the exact wording of a statement",
+     "why": "Risk management can support disclosure, but the patient's question should be answered honestly now rather than delayed."
+    },
+    {
+     "text": "Tell him his glucose dropped and defer the cause until the internal review is complete",
+     "why": "Disclosure should not wait for the full investigation; known facts are shared now and findings are shared later as they become available."
+    },
+    {
+     "text": "Inform his daughter in the morning and let her decide what to tell him",
+     "why": "The patient now has decision-making capacity and is entitled to the information himself; family is informed only with his permission."
+    },
+    {
+     "text": "Explain the insulin overdose to him, apologize, and describe the plan",
+     "why": "Prompt, honest disclosure of a harmful error with an apology and a plan for monitoring and prevention is the expected professional standard."
+    },
+    {
+     "text": "Ask the nurse who gave the dose to explain the event to him alone",
+     "why": "The attending physician leads disclosure, ideally with the team; assigning it to one staff member alone shifts blame rather than supporting the patient."
+    },
+    {
+     "text": "Document the event in an incident report without discussing it, since he recovered",
+     "why": "Incident reporting is required, but it does not replace disclosure to the patient; harm occurred even though he recovered."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This patient experienced harm (symptomatic hypoglycemia of 38 mg/dL requiring intravenous dextrose) caused by a medication error: 40 units of insulin aspart given instead of 4 units because the abbreviation 'U' was misread. He now has capacity and is directly asking what happened. Professional and ethical standards call for prompt disclosure of errors that reach the patient: state the facts that are known, take responsibility and apologize, explain the plan for monitoring and treatment, and commit to investigating and preventing recurrence. Disclosure is not delayed for a completed root cause analysis or legal approval, and it is made to the patient rather than routed through family. Separately, the event should be reported through the hospital's safety reporting system.",
+   "objective": "Disclose a medication error that caused harm promptly and directly to the patient with capacity, including the facts known, an apology and the plan, without waiting for the investigation to finish.",
+   "source": "AMA Code of Medical Ethics Opinion 8.6, Promoting Patient Safety; AHRQ Communication and Optimal Resolution (CANDOR) Toolkit, 2016; ISMP List of Error-Prone Abbreviations, Symbols, and Dose Designations"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Investigating a handoff-related adverse event",
+   "stem": "A 24-year-old woman with type 1 diabetes mellitus is admitted to the ICU with diabetic ketoacidosis and treated with intravenous fluids, potassium and a continuous intravenous insulin infusion. By 04:00 her anion gap has closed and she is tolerating fluids. At the 07:00 nursing shift change, the outgoing nurse verbally reports that the team plans to 'switch her to subcutaneous insulin this morning.' When breakfast arrives at 07:30, the oncoming nurse stops the insulin infusion. The day team orders subcutaneous insulin glargine at 10:00 during rounds. At 14:00 she has vomiting, a glucose of 388 mg/dL and a recurrent anion gap of 22 mEq/L, and the insulin infusion is restarted. She recovers fully and is discharged 2 days later than planned. The unit has no written protocol for transitioning from intravenous to subcutaneous insulin, and nursing handoffs are unstructured. The hospital quality committee meets to review the event.",
+   "leadIn": "Which of the following is the most appropriate approach for the committee to take?",
+   "choices": [
+    {
+     "text": "Mandatory diabetes education for the nurse involved in the event",
+     "why": "Education of one person is a weak intervention and does not address the missing protocol or the handoff process."
+    },
+    {
+     "text": "Interdisciplinary root cause analysis of system factors",
+     "why": "A retrospective, team-based, systems-focused analysis is the appropriate tool for an adverse event that caused harm and exposed process gaps."
+    },
+    {
+     "text": "No formal review, because the patient recovered completely",
+     "why": "The event caused temporary harm, ICU retreatment and a longer stay; recovery does not remove the need to study and correct the process."
+    },
+    {
+     "text": "Formal disciplinary action against the nurse who stopped the infusion",
+     "why": "Punitive responses discourage reporting and do not fix the process that made the error likely; a just culture separates system errors from reckless behavior."
+    },
+    {
+     "text": "Peer review of the day team to determine individual negligence",
+     "why": "Focusing on individual blame misses the latent system failures (no transition protocol, unstructured handoffs) that allowed the error."
+    },
+    {
+     "text": "Failure mode and effects analysis of the event that occurred",
+     "why": "FMEA is a prospective tool used to anticipate failures in a process before harm occurs, not to investigate an event that already happened."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The patient was harmed (recurrent DKA requiring restart of the insulin infusion and a longer stay) because the insulin infusion was stopped about 2.5 hours before any basal insulin was given. Current consensus advises giving subcutaneous basal insulin 1 to 2 hours before stopping the intravenous infusion. The stem names latent system failures: no written transition protocol and unstructured, verbal-only handoffs. A root cause analysis is a retrospective, interdisciplinary, nonpunitive investigation that asks why the event happened at each level and produces system-level corrective actions, such as an order set that links the glargine order to the infusion stop time and a structured handoff tool. FMEA is prospective, and approaches centered on individual blame or education do not fix the underlying process.",
+   "objective": "Use a root cause analysis, a retrospective and systems-focused team investigation, for an adverse event such as recurrent DKA after an insulin infusion was stopped without overlapping basal insulin, and distinguish it from prospective FMEA.",
+   "source": "The Joint Commission, Sentinel Event Policy and Framework for Root Cause Analysis and Corrective Actions; ADA/EASD/JBDS/AACE/DTS consensus report, Hyperglycemic Crises in Adults With Diabetes, Diabetes Care 2024"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Odds ratio in a case-control study",
+   "stem": "Investigators study whether radiation exposure to the head and neck during childhood is associated with papillary thyroid carcinoma in adults. They enroll 200 adults with newly diagnosed papillary thyroid carcinoma and 400 adults without thyroid cancer from the same community, matched by age and sex. Through review of records and interviews, 60 of the patients with cancer and 40 of the participants without cancer are found to have had childhood head and neck radiation.",
+   "leadIn": "Which of the following is the odds ratio for papillary thyroid carcinoma associated with childhood head and neck radiation in this study?",
+   "choices": [
+    {
+     "text": "0.26",
+     "why": "This is the reciprocal of the correct odds ratio (exposure among controls relative to cases)."
+    },
+    {
+     "text": "3.9",
+     "why": "Odds ratio = (60 × 360) / (140 × 40) = 21,600 / 5,600 ≈ 3.9."
+    },
+    {
+     "text": "4.3",
+     "why": "This mixes measures, dividing the odds of exposure in cases (60/140) by the proportion exposed among controls (40/400)."
+    },
+    {
+     "text": "3.0",
+     "why": "This is the ratio of the proportions exposed (30% vs 10%), not the ratio of the odds of exposure."
+    },
+    {
+     "text": "1.5",
+     "why": "This divides the number of exposed cases (60) by the number of exposed controls (40) and ignores the unexposed participants."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This is a case-control study: participants are selected by outcome (thyroid cancer or not) and exposure is assessed afterward, so incidence and relative risk cannot be calculated directly and the odds ratio is the correct measure. Build the 2 × 2 table: cases exposed a = 60, cases unexposed b = 140; controls exposed c = 40, controls unexposed d = 360. Odds ratio = ad / bc = (60 × 360) / (140 × 40) = 21,600 / 5,600 ≈ 3.9. Equivalently, the odds of exposure in cases (60/140 = 0.43) divided by the odds of exposure in controls (40/360 = 0.11) is about 3.9.",
+   "objective": "Calculate the odds ratio (ad/bc) from a 2 × 2 table in a case-control study and recognize that relative risk cannot be computed directly from this design.",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice, 3rd edition, Lesson 3: Measures of Risk"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Endocrine",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Propylthiouracil mechanism in thyroid storm",
+   "stem": "A 41-year-old woman is brought to the emergency department because of agitation, vomiting and diarrhea for 1 day. Graves disease was diagnosed 1 year ago; she stopped taking methimazole 3 months ago. Temperature is 40.1°C (104.2°F), pulse is 152/min and irregularly irregular, respirations are 24/min, blood pressure is 138/62 mm Hg, and SpO2 is 96% on room air. She is restless and diaphoretic, with lid lag, a diffusely enlarged nontender thyroid gland with a bruit, and a fine tremor. Serum TSH is <0.01 μU/mL and free T4 is 6.8 ng/dL (normal 0.8–1.8). A urine pregnancy test is negative. Propranolol, hydrocortisone and acetaminophen are started. The team chooses propylthiouracil rather than methimazole as the thionamide for the first days of treatment.",
+   "leadIn": "In addition to inhibiting thyroid peroxidase, which of the following actions of propylthiouracil is the main reason for this choice?",
+   "choices": [
+    {
+     "text": "Displacement of thyroxine from thyroxine-binding globulin",
+     "why": "This is an effect of high-dose salicylates, which can raise free hormone levels and should be avoided in thyroid storm."
+    },
+    {
+     "text": "Inhibition of peripheral conversion of T4 to T3",
+     "why": "High-dose propylthiouracil inhibits type 1 5'-deiodinase, lowering circulating T3 faster than methimazole."
+    },
+    {
+     "text": "Inhibition of iodide uptake by the sodium-iodide symporter",
+     "why": "This is the action of perchlorate and thiocyanate, not of thionamides."
+    },
+    {
+     "text": "Blockade of TSH receptor-stimulating antibodies at the gland",
+     "why": "No thionamide blocks the TSH receptor; antibody levels fall only gradually with treatment."
+    },
+    {
+     "text": "Destruction of thyroid follicular cells over several weeks",
+     "why": "This describes radioactive iodine ablation, a definitive therapy used after the acute crisis."
+    },
+    {
+     "text": "Inhibition of release of stored thyroid hormone from colloid",
+     "why": "This is the main acute effect of high-dose inorganic iodide (and lithium), given at least an hour after a thionamide."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This patient has thyroid storm: Graves disease after stopping methimazole, with hyperpyrexia (40.1°C), atrial fibrillation with rapid ventricular rate, agitation and gastrointestinal symptoms, and markedly elevated free T4. Both thionamides block new hormone synthesis by inhibiting thyroid peroxidase. Propylthiouracil, in high doses, also inhibits type 1 5'-deiodinase in peripheral tissues, decreasing conversion of T4 to the more active T3; this is why it is often preferred in thyroid storm. Propranolol at high doses and glucocorticoids also reduce T4-to-T3 conversion. Iodine is given at least 1 hour after the thionamide to block release of preformed hormone without providing substrate for new synthesis. Because of its risk of severe hepatotoxicity, propylthiouracil is usually switched to methimazole once the crisis resolves (except in the first trimester of pregnancy).",
+   "objective": "Explain that propylthiouracil, unlike methimazole, inhibits peripheral 5'-deiodinase conversion of T4 to T3 in addition to thyroid peroxidase, which is why it is often chosen in thyroid storm.",
+   "source": "American Thyroid Association, 2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "DKA with hypokalemia at presentation",
+   "stem": "A 27-year-old man with type 1 diabetes mellitus comes to the emergency department because of 2 days of nausea, vomiting and abdominal pain. He ran out of insulin 3 days ago. Temperature is 37.2°C (99.0°F), pulse is 118/min, respirations are 28/min and deep, blood pressure is 102/64 mm Hg, and SpO2 is 99% on room air. Mucous membranes are dry; the abdomen is diffusely mildly tender without guarding. Laboratory studies show glucose 486 mg/dL, sodium 131 mEq/L, potassium 3.1 mEq/L, chloride 96 mEq/L, bicarbonate 9 mEq/L, BUN 28 mg/dL, creatinine 1.3 mg/dL and serum beta-hydroxybutyrate markedly elevated. Venous pH is 7.12. ECG shows sinus tachycardia with prominent U waves. A 1-L bolus of 0.9% saline is infusing.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous sodium bicarbonate infusion over 1 hour",
+     "why": "Bicarbonate is considered only for severe acidosis with pH below 7.0, and it worsens hypokalemia."
+    },
+    {
+     "text": "Dextrose 5% in 0.45% saline at maintenance rate",
+     "why": "Dextrose is added when glucose falls to about 250 mg/dL during insulin therapy, not at a glucose of 486 mg/dL."
+    },
+    {
+     "text": "Intravenous regular insulin bolus followed by an infusion",
+     "why": "A bolus would lower potassium even faster; insulin of any kind is deferred until hypokalemia is corrected."
+    },
+    {
+     "text": "Continuous intravenous regular insulin infusion started now",
+     "why": "This would be correct once potassium is at least 3.5 mEq/L; started now, insulin would drive potassium into cells and risk arrhythmia."
+    },
+    {
+     "text": "Subcutaneous rapid-acting insulin every 2 hours",
+     "why": "Subcutaneous rapid-acting insulin can be used for mild to moderate DKA in some settings, but no insulin should be given until potassium is replaced."
+    },
+    {
+     "text": "Intravenous potassium chloride, holding insulin for now",
+     "why": "With potassium below 3.5 mEq/L, potassium is replaced first and insulin is delayed until potassium reaches at least 3.5 mEq/L."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "He has moderate to severe DKA (glucose 486 mg/dL, bicarbonate 9 mEq/L, anion gap 26 mEq/L, pH 7.12, elevated beta-hydroxybutyrate). Although patients with DKA have a large total-body potassium deficit, serum potassium is usually normal or high on arrival because insulin deficiency and hyperosmolality shift potassium out of cells. A serum potassium of 3.1 mEq/L with U waves on ECG therefore signals profound depletion. Insulin moves potassium into cells and could precipitate life-threatening hypokalemia and arrhythmia, so current consensus advises continuing fluids, giving intravenous potassium, and starting insulin only once potassium is at least 3.5 mEq/L, with cardiac monitoring.",
+   "objective": "In DKA with an initial serum potassium below 3.5 mEq/L, replace potassium intravenously and delay insulin until potassium is at least 3.5 mEq/L.",
+   "source": "ADA/EASD/JBDS/AACE/DTS consensus report, Hyperglycemic Crises in Adults With Diabetes, Diabetes Care 2024"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Painful thyrotoxicosis with low uptake",
+   "stem": "A 38-year-old woman comes to the office because of 10 days of anterior neck pain that radiates to both ears, along with palpitations, heat intolerance and fatigue. She had a sore throat and rhinorrhea 3 weeks ago that resolved. She takes no medications or supplements and is 14 months postpartum. Temperature is 38.0°C (100.4°F), pulse is 108/min, respirations are 16/min, and blood pressure is 128/76 mm Hg. The thyroid gland is mildly enlarged, firm and exquisitely tender to palpation, without nodules or overlying erythema. There is a fine tremor; there is no proptosis or pretibial edema. Serum TSH is <0.01 μU/mL, free T4 is 3.2 ng/dL (normal 0.8–1.8), and ESR is 78 mm/h. Leukocyte count is 9,200/mm3. The 24-hour radioactive iodine uptake is 1% (normal 10–30%).",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Subacute granulomatous thyroiditis",
+     "why": "A tender gland after a viral illness, high ESR, thyrotoxicosis and near-absent iodine uptake define this diagnosis."
+    },
+    {
+     "text": "Surreptitious thyroid hormone ingestion",
+     "why": "Gives low uptake but a small nontender gland, normal ESR and a low serum thyroglobulin."
+    },
+    {
+     "text": "Painless lymphocytic thyroiditis",
+     "why": "Also causes thyrotoxicosis with low uptake, but the gland is nontender and ESR is normal or only mildly raised; postpartum thyroiditis usually occurs within 12 months of delivery."
+    },
+    {
+     "text": "Toxic multinodular goiter",
+     "why": "Would show nodules and patchy increased uptake, without pain or a high ESR."
+    },
+    {
+     "text": "Acute suppurative thyroiditis",
+     "why": "Bacterial infection causes high fever, a fluctuant or erythematous neck mass and leukocytosis; thyroid function is usually normal."
+    },
+    {
+     "text": "Graves disease",
+     "why": "Graves disease causes diffusely increased, not near-absent, radioactive iodine uptake and a nontender gland."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Thyrotoxicosis with a near-absent radioactive iodine uptake (1%) means hormone is leaking from a damaged gland (or coming from outside), not being overproduced, which excludes Graves disease and toxic nodular goiter. Among low-uptake causes, the exquisitely tender gland with pain radiating to the ears, low-grade fever, onset 3 weeks after an upper respiratory infection, and a markedly elevated ESR (78 mm/h) point to subacute granulomatous (de Quervain) thyroiditis. Treatment is symptomatic: a beta-blocker for adrenergic symptoms and an NSAID (or a glucocorticoid if pain is severe); thionamides are not useful because synthesis is not increased. A hypothyroid phase may follow before recovery.",
+   "objective": "Diagnose subacute granulomatous thyroiditis in a patient with thyrotoxicosis, a tender thyroid after a viral illness, a high ESR and low radioactive iodine uptake.",
+   "source": "American Thyroid Association, 2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Postoperative adrenal crisis on chronic glucocorticoids",
+   "stem": "A 64-year-old woman is evaluated on the orthopedic ward the morning after an elective right total knee arthroplasty. She has rheumatoid arthritis and has taken prednisone 15 mg daily for 2 years. On admission her prednisone was not reordered, and she has received no glucocorticoid since the morning before surgery. She now reports nausea, diffuse abdominal pain and profound weakness. Temperature is 37.6°C (99.7°F), pulse is 118/min, respirations are 20/min, blood pressure is 78/44 mm Hg despite 2 L of intravenous 0.9% saline over the past 2 hours, and SpO2 is 96% on room air. She is drowsy but oriented. The lungs are clear, the abdomen is soft without peritoneal signs, and the surgical wound is clean and dry without swelling of the thigh. Laboratory studies show sodium 129 mEq/L, potassium 4.6 mEq/L, glucose 62 mg/dL, leukocyte count 9,800/mm3, hemoglobin 10.8 g/dL (12.4 g/dL before surgery) and lactate 1.6 mmol/L. Troponin is normal and ECG shows sinus tachycardia.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous hydrocortisone 100 mg",
+     "why": "Suspected adrenal crisis is treated immediately with parenteral hydrocortisone, without waiting for confirmatory testing."
+    },
+    {
+     "text": "Transfusion of 2 units of packed red blood cells",
+     "why": "A hemoglobin of 10.8 g/dL after arthroplasty is expected and does not explain fluid-refractory shock."
+    },
+    {
+     "text": "Norepinephrine infusion titrated to a mean arterial pressure of 65 mm Hg",
+     "why": "Vasopressors may be needed temporarily, but shock from glucocorticoid deficiency responds poorly until hydrocortisone is given."
+    },
+    {
+     "text": "Cosyntropin stimulation test before treatment",
+     "why": "Testing must not delay treatment of a suspected adrenal crisis; in a patient taking prednisone the result is also hard to interpret."
+    },
+    {
+     "text": "Intravenous vancomycin and piperacillin-tazobactam",
+     "why": "Sepsis is less likely with no fever source, a normal leukocyte count and normal lactate; antibiotics do not treat the underlying cause."
+    },
+    {
+     "text": "Resumption of oral prednisone at her home dose",
+     "why": "Her home dose is inadequate for stress, and oral therapy is unreliable in a vomiting, hypotensive patient; parenteral stress-dose hydrocortisone is needed."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Two years of prednisone 15 mg daily suppresses the hypothalamic-pituitary-adrenal axis. Glucocorticoids were omitted at admission (a medication reconciliation error) and she then underwent major surgery. Fluid-refractory hypotension with nausea, abdominal pain, weakness, hyponatremia and hypoglycemia, without evidence of bleeding, infection, cardiac injury or thromboembolism, indicates adrenal crisis from glucocorticoid-induced adrenal insufficiency. Potassium is typically normal because mineralocorticoid secretion is preserved in this form. Treatment is immediate intravenous hydrocortisone 100 mg followed by 200 mg per 24 hours (continuous infusion or divided doses), with continued isotonic fluids; diagnostic testing should never delay it.",
+   "objective": "Treat suspected adrenal crisis in a patient on long-term glucocorticoids with immediate intravenous hydrocortisone 100 mg and fluids, without delaying for diagnostic testing.",
+   "source": "Endocrine Society Clinical Practice Guideline, Diagnosis and Treatment of Primary Adrenal Insufficiency, 2016; ESE/Endocrine Society Clinical Practice Guideline, Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency, 2024"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Screening for prediabetes and type 2 diabetes",
+   "stem": "A 39-year-old man comes to the office for a health maintenance visit. He feels well and has no polyuria, polydipsia or weight change. He has no medical problems and takes no medications. His father has hypothyroidism. He does not smoke and drinks 2 beers on weekends. A lipid panel and screening tests for HIV and hepatitis C performed 1 year ago were normal. Height is 178 cm (5 ft 10 in), weight is 98 kg (216 lb), and BMI is 31 kg/m2. Pulse is 72/min and blood pressure is 124/78 mm Hg. Physical examination shows no abnormalities; there is no acanthosis nigricans and the thyroid is normal on palpation.",
+   "leadIn": "Which of the following is the most appropriate screening test at this visit?",
+   "choices": [
+    {
+     "text": "Serum thyroid-stimulating hormone",
+     "why": "Routine thyroid screening is not recommended in asymptomatic adults with a normal examination; a family history of hypothyroidism does not change this."
+    },
+    {
+     "text": "Serum alanine aminotransferase",
+     "why": "Liver enzyme testing is not a recommended population screening test for asymptomatic adults."
+    },
+    {
+     "text": "Urine albumin-to-creatinine ratio",
+     "why": "Albuminuria testing is recommended for people already diagnosed with diabetes or hypertension, not as a screening test here."
+    },
+    {
+     "text": "Fasting serum insulin level",
+     "why": "Insulin levels are not a recommended screening test for diabetes or insulin resistance."
+    },
+    {
+     "text": "Serum C-peptide level",
+     "why": "C-peptide helps classify established diabetes and is not a screening test."
+    },
+    {
+     "text": "Hemoglobin A1c",
+     "why": "Adults aged 35 to 70 years with overweight or obesity should be screened for prediabetes and type 2 diabetes."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The USPSTF recommends screening for prediabetes and type 2 diabetes in adults aged 35 to 70 years who have overweight or obesity (BMI 31 kg/m2 here), using hemoglobin A1c, fasting plasma glucose or an oral glucose tolerance test. Lipids, HIV and hepatitis C were addressed last year. Thyroid function testing is not recommended for asymptomatic adults, and the other tests are not screening tools. If results show prediabetes, he should be referred to an effective lifestyle intervention.",
+   "objective": "Screen adults aged 35 to 70 years with overweight or obesity for prediabetes and type 2 diabetes with hemoglobin A1c, fasting plasma glucose or an oral glucose tolerance test.",
+   "source": "USPSTF, Screening for Prediabetes and Type 2 Diabetes, Recommendation Statement, 2021"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Endocrine",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Type 2 diabetes with heart failure with reduced ejection fraction",
+   "stem": "A 61-year-old man comes to the office for follow-up of type 2 diabetes mellitus. He takes metformin 1,000 mg twice daily. He also has heart failure with reduced ejection fraction (left ventricular ejection fraction 30% on echocardiography 2 months ago) from nonischemic cardiomyopathy, treated with sacubitril-valsartan, carvedilol, spironolactone and furosemide. He has mild dyspnea when climbing two flights of stairs and was hospitalized for heart failure 8 months ago. Pulse is 64/min, blood pressure is 116/70 mm Hg, and BMI is 26 kg/m2. There is no jugular venous distention or peripheral edema. Hemoglobin A1c is 7.9%, estimated glomerular filtration rate is 58 mL/min/1.73 m2, and potassium is 4.6 mEq/L.",
+   "leadIn": "Which of the following is the most appropriate addition to his regimen?",
+   "choices": [
+    {
+     "text": "Acarbose",
+     "why": "An alpha-glucosidase inhibitor has modest glucose effect, poor gastrointestinal tolerance and no heart failure benefit."
+    },
+    {
+     "text": "Glipizide",
+     "why": "A sulfonylurea lowers glucose but offers no cardiovascular or heart failure benefit and causes hypoglycemia and weight gain."
+    },
+    {
+     "text": "Insulin glargine",
+     "why": "Basal insulin is reserved for greater hyperglycemia or failure of other agents and does not improve heart failure outcomes."
+    },
+    {
+     "text": "Pioglitazone",
+     "why": "Thiazolidinediones cause fluid retention and can worsen heart failure; they should be avoided in symptomatic heart failure."
+    },
+    {
+     "text": "Saxagliptin",
+     "why": "Saxagliptin was associated with an increased rate of heart failure hospitalization and is not preferred in heart failure."
+    },
+    {
+     "text": "Empagliflozin",
+     "why": "An SGLT2 inhibitor lowers glucose and reduces heart failure hospitalization and cardiovascular death in HFrEF."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "In type 2 diabetes with established heart failure, the ADA recommends an SGLT2 inhibitor with proven benefit, independent of A1c, to reduce heart failure hospitalization and cardiovascular death; heart failure guidelines also recommend SGLT2 inhibitors for HFrEF with or without diabetes. His eGFR of 58 mL/min/1.73 m2 allows use. Pioglitazone is contraindicated in symptomatic heart failure, saxagliptin increased heart failure hospitalizations, and sulfonylureas, insulin and acarbose do not improve heart failure outcomes.",
+   "objective": "Add an SGLT2 inhibitor such as empagliflozin for a patient with type 2 diabetes and heart failure with reduced ejection fraction, and avoid thiazolidinediones and saxagliptin.",
+   "source": "ADA Standards of Care in Diabetes—2026, Section 9 (Pharmacologic Approaches to Glycemic Treatment) and Section 10 (Cardiovascular Disease and Risk Management); 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Levothyroxine adjustment in early pregnancy",
+   "stem": "A 31-year-old woman, gravida 2, para 1, calls the office because a home pregnancy test is positive. Her last menstrual period began 6 weeks ago. She has hypothyroidism due to Hashimoto thyroiditis and takes levothyroxine 100 μg daily; serum TSH 3 months ago was 1.8 μU/mL. She has mild nausea but no vomiting, palpitations or fatigue. She takes a prenatal vitamin at a different time of day than her levothyroxine. She is scheduled for her first prenatal visit in 2 weeks.",
+   "leadIn": "Which of the following is the most appropriate next step regarding her thyroid treatment?",
+   "choices": [
+    {
+     "text": "Change levothyroxine to liothyronine at an equivalent dose",
+     "why": "T3 preparations are not recommended in pregnancy because little T3 crosses the placenta and the fetal brain depends on maternal T4."
+    },
+    {
+     "text": "Continue the current dose and measure TPO antibodies",
+     "why": "Her autoimmune cause is already known; antibody testing does not change the need to raise the dose."
+    },
+    {
+     "text": "Continue the current dose and recheck TSH at 20 weeks",
+     "why": "Requirements rise early in the first trimester; waiting risks maternal hypothyroidism during fetal brain development."
+    },
+    {
+     "text": "Increase levothyroxine by two extra doses each week",
+     "why": "Taking two additional daily doses per week raises the weekly dose by about 29%, matching the increased requirement of early pregnancy, with TSH checked about 4 weeks later."
+    },
+    {
+     "text": "Decrease the levothyroxine dose to avoid fetal exposure",
+     "why": "Levothyroxine is safe in pregnancy and the requirement rises rather than falls."
+    },
+    {
+     "text": "Stop levothyroxine until the first prenatal visit",
+     "why": "Stopping would cause hypothyroidism, which is associated with adverse pregnancy and neurodevelopmental outcomes."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Thyroid hormone requirements increase early in pregnancy, by roughly 20% to 30%, because of rising thyroxine-binding globulin, placental deiodinase activity and a larger volume of distribution. A woman with treated hypothyroidism who becomes pregnant should increase her levothyroxine as soon as pregnancy is confirmed; a practical method is two extra daily doses per week (about a 29% increase). TSH is then checked about every 4 weeks through mid-pregnancy and the dose titrated to the trimester-specific target. Liothyronine is not used, and the dose is not lowered or held.",
+   "objective": "Increase levothyroxine by about 20% to 30% (for example, two extra doses per week) as soon as pregnancy is confirmed in a woman with treated hypothyroidism, then monitor TSH every 4 weeks.",
+   "source": "American Thyroid Association, 2017 Guidelines for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum; ACOG Practice Bulletin No. 223, Thyroid Disease in Pregnancy, 2020"
+  }
+ ],
+ "article": {
+  "title": "Thyrotoxicosis on Step 3: from a low TSH to thyroid storm",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Thyrotoxicosis is any excess of circulating thyroid hormone; hyperthyroidism is the subset caused by increased synthesis in the gland. The distinction drives treatment, so keep it in mind from the first lab result.\n\nTypical symptoms are palpitations, heat intolerance, sweating, weight loss despite good appetite, anxiety, tremor, frequent stools and oligomenorrhea. Older adults may have few adrenergic signs and present instead with **new atrial fibrillation**, heart failure or weight loss alone (apathetic thyrotoxicosis).\n\nClues to the cause are often on examination:\n- **Graves disease**: diffuse goiter, often with a bruit; orbitopathy (proptosis, lid retraction, periorbital swelling); pretibial myxedema.\n- **Toxic multinodular goiter or toxic adenoma**: palpable nodules, usually in an older patient, sometimes after an iodine load such as contrast or amiodarone.\n- **Subacute granulomatous thyroiditis**: exquisitely tender gland after a viral illness, fever, high ESR.\n- **Painless and postpartum thyroiditis**: small nontender goiter, within a year of delivery for the postpartum form.\n- **Exogenous hormone**: no goiter and a low serum thyroglobulin.\n\nThyroid storm is the life-threatening extreme: fever, tachycardia or atrial fibrillation out of proportion to fever, delirium or agitation, vomiting and diarrhea, and sometimes heart failure or jaundice. It is usually precipitated by infection, surgery, childbirth, an iodine load or stopping antithyroid drugs. It is a clinical diagnosis; scoring systems such as Burch-Wartofsky support but do not replace judgment."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Start with TSH.** A normal TSH essentially excludes primary thyroid disease in an outpatient with an intact pituitary.\n2. If TSH is low, measure **free T4 and total (or free) T3**. Low TSH with normal free T4 and T3 is subclinical hyperthyroidism; normal free T4 with high T3 is T3 toxicosis, seen early in Graves disease and in toxic nodules.\n3. If the cause is clinically obvious (Graves orbitopathy with a diffuse goiter), you can treat without further testing. Otherwise, choose one of:\n   - **TSH receptor antibodies (TRAb)**: positive in most Graves disease.\n   - **Radioactive iodine uptake and scan**: high diffuse uptake in Graves disease; patchy or focal uptake in toxic nodules; **near-zero uptake** in thyroiditis, exogenous hormone or recent iodine exposure.\n   - Thyroid ultrasound with Doppler flow when radioiodine is contraindicated, as in pregnancy and lactation.\n4. With low uptake, separate **thyroiditis** (thyroglobulin high) from **exogenous hormone** (thyroglobulin low).\n5. In suspected **thyroid storm**, do not wait for results. Send TSH, free T4, T3, CBC, metabolic panel, liver tests, ECG, cultures and a pregnancy test, then treat.\n6. Always obtain a **pregnancy test** in a woman of reproductive age before choosing a thionamide or radioactive iodine."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Symptom control.** A beta-blocker (propranolol, atenolol or metoprolol) treats adrenergic symptoms in every cause, including thyroiditis.\n\n**Graves disease** has three options, chosen with the patient:\n- **Methimazole** is the preferred thionamide for most patients. Obtain a baseline CBC and liver tests, and teach the patient to stop the drug and get a CBC for fever or sore throat (agranulocytosis).\n- **Radioactive iodine** is definitive but is contraindicated in pregnancy and breastfeeding and can worsen active orbitopathy, especially in smokers.\n- **Thyroidectomy** suits a large goiter with compression, suspicious nodules, moderate to severe orbitopathy or a patient who wants to avoid radiation.\n\n**Toxic nodules** are usually treated with radioactive iodine or surgery, because remission with thionamides is unlikely.\n\n**Thyroiditis** needs no thionamide, since synthesis is not increased. Treat symptoms with a beta-blocker, give an NSAID (or prednisone for severe pain) in subacute thyroiditis, and follow TSH for a later hypothyroid phase.\n\n**Thyroid storm** is treated in the ICU in a set order:\n1. **Beta-blocker**: propranolol, or an esmolol infusion if the patient cannot take oral medication.\n2. **Thionamide**: propylthiouracil is often favored because it also blocks peripheral T4-to-T3 conversion; methimazole is an alternative.\n3. **Iodine** (potassium iodide) at least 1 hour after the thionamide, so it blocks hormone release without fueling new synthesis.\n4. **Hydrocortisone**, which reduces T4-to-T3 conversion and covers relative adrenal insufficiency.\n5. Supportive care: acetaminophen and cooling, fluids, and treatment of the precipitant.\n\n**Patient-safety link.** Thyroid storm orders are time- and sequence-dependent, and errors cluster at handoffs: iodine charted 'now' before the thionamide has been given, or an oral beta-blocker silently missed in a vomiting patient. A structured handoff that names each drug, its time given and the next due time, backed by an order set that schedules iodine after the thionamide, prevents both errors."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy**: propylthiouracil is preferred in the first trimester because methimazole is linked to embryopathy; many clinicians switch to methimazole afterward because of propylthiouracil's hepatotoxicity. Radioactive iodine is contraindicated. Distinguish Graves disease from gestational transient thyrotoxicosis, which accompanies high hCG (hyperemesis), has no goiter or orbitopathy, and resolves without thionamides.\n- **Older adults**: subclinical hyperthyroidism with TSH below 0.1 mU/L increases the risk of atrial fibrillation and bone loss; treatment is generally recommended at age 65 or older.\n- **Amiodarone**: can cause iodine-induced hyperthyroidism (type 1) or destructive thyroiditis (type 2); check thyroid tests before starting and periodically afterward."
+   }
+  ],
+  "traps": [
+   "Thyroiditis with thyrotoxicosis is treated with a beta-blocker, not methimazole or radioactive iodine.",
+   "In thyroid storm, iodine given before a thionamide provides substrate for more hormone synthesis; give it at least an hour after.",
+   "Aspirin is avoided as an antipyretic in thyroid storm because it raises free hormone levels; use acetaminophen.",
+   "Fever or sore throat on a thionamide means stop the drug and check a CBC with differential for agranulocytosis.",
+   "New atrial fibrillation in an older patient calls for a TSH, even without adrenergic symptoms.",
+   "Low radioactive iodine uptake with a low thyroglobulin points to surreptitious thyroid hormone use.",
+   "Do not order radioactive iodine uptake in a pregnant or breastfeeding patient; use TRAb and clinical findings instead.",
+   "Smoking and radioactive iodine can worsen Graves orbitopathy; counsel cessation."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Cause",
+    "Key findings",
+    "Radioiodine uptake",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Graves disease",
+     "Diffuse goiter with bruit, orbitopathy, positive TRAb",
+     "High, diffuse",
+     "Methimazole, radioactive iodine or thyroidectomy"
+    ],
+    [
+     "Toxic multinodular goiter / adenoma",
+     "Nodules, older patient, possible iodine trigger",
+     "Patchy or focal; suppressed elsewhere",
+     "Radioactive iodine or surgery"
+    ],
+    [
+     "Subacute granulomatous thyroiditis",
+     "Tender gland, recent viral illness, high ESR",
+     "Near zero",
+     "Beta-blocker plus NSAID or prednisone"
+    ],
+    [
+     "Painless or postpartum thyroiditis",
+     "Nontender small goiter, within 12 months of delivery",
+     "Near zero",
+     "Beta-blocker; monitor for hypothyroid phase"
+    ],
+    [
+     "Exogenous thyroid hormone",
+     "No goiter, low thyroglobulin",
+     "Near zero",
+     "Stop or reduce hormone"
+    ],
+    [
+     "Thyroid storm",
+     "Fever, AF with RVR, delirium, GI symptoms",
+     "Not needed for diagnosis",
+     "Beta-blocker, thionamide, then iodine, hydrocortisone, ICU"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 34-year-old woman 4 months postpartum has palpitations, a small nontender goiter, low TSH, high free T4 and a 24-hour radioiodine uptake of 2%. She is not breastfeeding. What is the treatment?",
+    "a": "A beta-blocker for symptoms; this is postpartum (painless) thyroiditis, so thionamides do not help."
+   },
+   {
+    "q": "In a patient with thyroid storm, the nurse asks whether to give potassium iodide now; propylthiouracil was ordered but has not yet been given. What do you answer?",
+    "a": "Give the propylthiouracil first and the iodide at least 1 hour later, so iodine does not fuel new hormone synthesis."
+   },
+   {
+    "q": "A patient on methimazole for Graves disease calls with a sore throat and a temperature of 38.6°C. What is the next step?",
+    "a": "Stop methimazole and obtain an urgent CBC with differential to evaluate for agranulocytosis."
+   }
+  ],
+  "guidelines": [
+   "American Thyroid Association, 2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+   "American Thyroid Association, 2017 Guidelines for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum",
+   "ACOG Practice Bulletin No. 223, Thyroid Disease in Pregnancy, 2020"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Fever, palpitations and agitation in a 32-year-old woman",
+  "patient": {
+   "age": 32,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "21:40",
+  "chiefComplaint": "Racing heart, fever and confusion since this afternoon",
+  "history": "Brought in by her partner because of palpitations, sweating, vomiting and diarrhea that began 2 days ago and worsened today, with new restlessness and confusion over the past 6 hours. Graves disease was diagnosed 8 months ago; she was prescribed methimazole but stopped taking it 2 months ago because she 'felt better.' She has had a 5-kg weight loss over 6 weeks and heat intolerance. No chest pain, cough, dysuria or headache. Past history: Graves disease; no prior heart disease. Medications: none currently (methimazole discontinued). Allergies: none known. Social: smokes half a pack of cigarettes daily; drinks alcohol rarely; no drug use; works as a bank teller; sexually active with one male partner, uses condoms inconsistently. Last menstrual period 3 weeks ago. Family history: mother with hypothyroidism.",
+  "exam": {
+   "General": "Restless, diaphoretic, intermittently confused young woman; oriented to person only.",
+   "HEENT": "Bilateral proptosis and lid retraction with lid lag; conjunctival injection; dry mucous membranes.",
+   "Neck": "Diffusely enlarged, nontender thyroid with a soft bruit; no nodules; no jugular venous distention.",
+   "Chest/Lungs": "Tachypneic; lungs clear to auscultation bilaterally.",
+   "Cardiac": "Irregularly irregular tachycardia; hyperdynamic precordium; grade 2/6 systolic flow murmur at the left sternal border.",
+   "Abdomen": "Hyperactive bowel sounds; soft, mild diffuse tenderness without guarding or rebound; no hepatosplenomegaly.",
+   "Extremities": "Warm; no edema; no calf tenderness.",
+   "Neuro": "Agitated; fine resting tremor of outstretched hands; brisk reflexes throughout; moves all extremities; no focal deficits; no meningismus.",
+   "Skin": "Warm, moist, flushed skin; no rash; no pretibial myxedema.",
+   "Genitourinary/Pelvic": "Deferred; no complaints.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Anxious and agitated, with fluctuating attention."
+  },
+  "trueDiagnosis": "Thyroid storm from untreated Graves disease (antithyroid drug nonadherence) with atrial fibrillation with rapid ventricular response",
+  "states": {
+   "baseline": {
+    "label": "Thyroid storm",
+    "status": "She's very agitated, hot to the touch and her heart rate is in the 140s to 150s and irregular.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 148,
+     "sbp": 108,
+     "dbp": 56,
+     "rr": 24,
+     "temp": 39.6,
+     "spo2": 96
+    }
+   },
+   "improving": {
+    "label": "Rate controlled",
+    "status": "Her heart rate is coming down and she's a little calmer, but she still feels hot.",
+    "terminal": false,
+    "exam": {
+     "Cardiac": "Irregularly irregular rhythm, rate about 110/min; flow murmur persists.",
+     "Psychiatric": "Less agitated; still mildly inattentive."
+    },
+    "vitals": {
+     "hr": 112,
+     "sbp": 116,
+     "dbp": 64,
+     "rr": 20,
+     "temp": 38.8,
+     "spo2": 97
+    }
+   },
+   "improved": {
+    "label": "Stabilizing",
+    "status": "She's resting comfortably, oriented and her heart rate is around 90.",
+    "terminal": false,
+    "exam": {
+     "General": "Resting comfortably; oriented to person, place and time.",
+     "Cardiac": "Irregular rhythm, rate about 90/min.",
+     "Neuro": "Alert and oriented; mild tremor; no focal deficits.",
+     "Psychiatric": "Calm, appropriate, attentive."
+    },
+    "vitals": {
+     "hr": 92,
+     "sbp": 118,
+     "dbp": 66,
+     "rr": 18,
+     "temp": 37.8,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Decompensating",
+    "status": "She's more confused and short of breath, her heart rate is in the 160s and her pressure is dropping.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Bibasilar crackles.",
+     "Neck": "Jugular venous distention to the angle of the jaw; enlarged thyroid with bruit.",
+     "Neuro": "Delirious; responds to voice; no focal deficits."
+    },
+    "vitals": {
+     "hr": 166,
+     "sbp": 92,
+     "dbp": 48,
+     "rr": 30,
+     "temp": 40.3,
+     "spo2": 91
+    }
+   },
+   "critical": {
+    "label": "Shock",
+    "status": "She's barely responsive, mottled, and her blood pressure is in the 70s.",
+    "terminal": false,
+    "exam": {
+     "General": "Obtunded, mottled, diaphoretic.",
+     "Chest/Lungs": "Diffuse crackles to the mid-lung fields.",
+     "Extremities": "Cool, mottled extremities."
+    },
+    "vitals": {
+     "hr": 178,
+     "sbp": 74,
+     "dbp": 38,
+     "rr": 34,
+     "temp": 40.8,
+     "spo2": 86
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She's pulseless! Starting CPR.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 40.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 60,
+    "unless": [
+     "propranolol",
+     "esmolol",
+     "metoprolol_iv"
+    ],
+    "toState": "worse",
+    "message": "Her heart rate is now in the 160s, she is more confused and her oxygen saturation has fallen to 91%."
+   },
+   {
+    "atMin": 150,
+    "unless": [
+     "propranolol",
+     "esmolol",
+     "metoprolol_iv"
+    ],
+    "toState": "critical",
+    "message": "Her blood pressure is 74/38, she is barely responsive and her extremities are mottled."
+   },
+   {
+    "atMin": 180,
+    "unless": [
+     "ptu",
+     "methimazole"
+    ],
+    "toState": "worse",
+    "message": "Despite the rate control, her temperature is climbing again and she is becoming more agitated and short of breath."
+   },
+   {
+    "atMin": 240,
+    "unless": [
+     "propranolol",
+     "esmolol",
+     "metoprolol_iv",
+     "ptu",
+     "methimazole"
+    ],
+    "toState": "arrest",
+    "message": "The monitor shows ventricular fibrillation and she has no pulse. A code is called."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "propranolol"
+    ],
+    "delayMin": 45,
+    "toState": "improving",
+    "message": "After the beta-blocker her heart rate has fallen to about 110 and she seems calmer."
+   },
+   {
+    "after": [
+     "esmolol"
+    ],
+    "delayMin": 20,
+    "toState": "improving",
+    "message": "On the esmolol infusion her heart rate has fallen to about 110."
+   },
+   {
+    "after": [
+     "metoprolol_iv"
+    ],
+    "delayMin": 30,
+    "toState": "improving",
+    "message": "After intravenous metoprolol her heart rate is about 115."
+   },
+   {
+    "after": [
+     "propranolol",
+     "ptu",
+     "hydrocortisone"
+    ],
+    "delayMin": 240,
+    "toState": "improved",
+    "message": "She is calmer and oriented, her temperature is 37.8°C and her heart rate is about 90."
+   },
+   {
+    "after": [
+     "propranolol",
+     "methimazole",
+     "hydrocortisone"
+    ],
+    "delayMin": 300,
+    "toState": "improved",
+    "message": "She is oriented, her temperature is 37.9°C and her heart rate is in the 90s."
+   },
+   {
+    "after": [
+     "esmolol",
+     "ptu",
+     "hydrocortisone"
+    ],
+    "delayMin": 240,
+    "toState": "improved",
+    "message": "She is calmer and oriented, her temperature is 37.8°C and her heart rate is about 90."
+   },
+   {
+    "after": [
+     "esmolol",
+     "methimazole",
+     "hydrocortisone"
+    ],
+    "delayMin": 300,
+    "toState": "improved",
+    "message": "She is oriented, her temperature is 37.9°C and her heart rate is in the 90s."
+   }
+  ],
+  "orders": [
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "Continuous cardiac monitoring: atrial fibrillation with rapid ventricular response, rate 140–155/min.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "SpO2 96% on room air.",
+    "stateResults": {
+     "worse": "SpO2 91% on room air.",
+     "critical": "SpO2 86% on room air."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Two large-bore peripheral IV lines placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 10,
+    "result": "Atrial fibrillation with rapid ventricular response, rate 150/min; normal axis; no ST-segment elevation or depression; QTc 440 ms.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "TSH <0.01 μU/mL (normal 0.4–4.5).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ft4",
+    "name": "Free T4",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Free T4 7.4 ng/dL (normal 0.8–1.8).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "t3_total",
+    "name": "Total or free T3",
+    "aliases": [
+     "t3",
+     "free t3",
+     "total t3",
+     "triiodothyronine",
+     "ft3"
+    ],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Total T3 520 ng/dL (normal 80–200).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "trab",
+    "name": "TSH receptor antibody",
+    "aliases": [
+     "trab",
+     "tsi",
+     "thyroid stimulating immunoglobulin",
+     "tsh receptor antibodies",
+     "thyrotropin receptor antibody"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "TSH receptor antibody elevated, consistent with Graves disease.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Leukocytes 8,900/mm3 with normal differential (absolute neutrophil count 5,800/mm3); hemoglobin 12.6 g/dL; platelets 241,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Sodium 138 mEq/L, potassium 3.6 mEq/L, chloride 104 mEq/L, bicarbonate 21 mEq/L, BUN 22 mg/dL, creatinine 0.9 mg/dL, glucose 162 mg/dL, calcium 10.4 mg/dL, albumin 3.8 g/dL, total bilirubin 1.4 mg/dL, AST 48 U/L, ALT 52 U/L, alkaline phosphatase 148 U/L.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lft",
+    "name": "Hepatic function panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Total bilirubin 1.4 mg/dL, AST 48 U/L, ALT 52 U/L, alkaline phosphatase 148 U/L.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 1.9 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "phos",
+    "name": "Phosphorus, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Phosphorus 3.9 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "upt",
+    "name": "Pregnancy test (hCG)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "Urine hCG negative.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2,
+    "result": "Point-of-care glucose 158 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin I 14 ng/L (normal <35).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "BNP 210 pg/mL.",
+    "stateResults": {
+     "worse": "BNP 780 pg/mL.",
+     "critical": "BNP 1,240 pg/mL."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "No growth at 48 hours.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Specific gravity 1.025; negative for leukocyte esterase, nitrite and blood; no bacteria.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 40,
+    "result": "Normal heart size; clear lungs; no infiltrate or effusion.",
+    "stateResults": {
+     "worse": "Mild cardiomegaly with bilateral interstitial edema.",
+     "critical": "Cardiomegaly with diffuse bilateral alveolar edema."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cortisol",
+    "name": "Cortisol, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Random serum cortisol 21 μg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 180,
+    "result": "Hyperdynamic left ventricle, ejection fraction 65%; mild left atrial enlargement; no valvular disease; no pericardial effusion.",
+    "stateResults": {
+     "worse": "Dilated left ventricle with global hypokinesis, ejection fraction 35%; moderate functional mitral regurgitation.",
+     "critical": "Dilated left ventricle with severe global hypokinesis, ejection fraction 20%."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "propranolol",
+    "name": "Propranolol",
+    "aliases": [
+     "propranolol",
+     "inderal",
+     "propranolol po",
+     "propranolol 60 mg",
+     "beta blocker"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Propranolol 60 mg orally every 4 hours started.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "esmolol",
+    "name": "Esmolol infusion",
+    "aliases": [
+     "esmolol",
+     "brevibloc",
+     "esmolol drip"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Esmolol loading dose given and infusion started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "metoprolol_iv",
+    "name": "Metoprolol, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Metoprolol 5 mg IV given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ptu",
+    "name": "Propylthiouracil",
+    "aliases": [
+     "ptu",
+     "propylthiouracil"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Propylthiouracil 500 mg loading dose given orally, then 250 mg every 4 hours.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "methimazole",
+    "name": "Methimazole",
+    "aliases": [
+     "methimazole",
+     "tapazole",
+     "mmi"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Methimazole 20 mg orally every 4 to 6 hours started.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ssk_iodine",
+    "name": "Potassium iodide (SSKI)",
+    "aliases": [
+     "ssk_iodine",
+     "ssk",
+     "sski",
+     "potassium iodide",
+     "lugol",
+     "lugol's solution",
+     "iodine"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Saturated solution of potassium iodide 5 drops orally every 6 hours started.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hydrocortisone",
+    "name": "Hydrocortisone IV",
+    "aliases": [
+     "hydrocortisone",
+     "solu-cortef",
+     "stress dose steroids",
+     "hydrocortisone iv"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Hydrocortisone 300 mg IV loading dose given, then 100 mg IV every 8 hours.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen 650 mg given orally.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cooling",
+    "name": "External cooling",
+    "aliases": [
+     "cooling blanket",
+     "ice packs",
+     "external cooling",
+     "cooling"
+    ],
+    "category": "nursing",
+    "delayMin": 15,
+    "result": "Cooling blanket and ice packs applied.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "1 L 0.9% saline infused.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oxygen by nasal cannula at 2 L/min.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "aspirin",
+    "name": "Aspirin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Aspirin given.",
+    "class": "harmful",
+    "why": "Salicylates displace T4 and T3 from binding proteins, raising free hormone levels and worsening thyroid storm."
+   },
+   {
+    "key": "amiodarone",
+    "name": "Amiodarone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Amiodarone bolus started.",
+    "class": "harmful",
+    "why": "Amiodarone delivers a large iodine load and can worsen thyrotoxicosis; atrial fibrillation in thyroid storm is treated with a beta-blocker."
+   },
+   {
+    "key": "cardioversion",
+    "name": "Synchronized cardioversion",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Synchronized cardioversion delivered; sinus rhythm for 2 minutes, then atrial fibrillation recurs at 150/min.",
+    "class": "unnecessary",
+    "why": "She is not unstable from the arrhythmia itself, and atrial fibrillation usually recurs until the thyrotoxicosis is controlled."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "Her altered mental status is explained by thyroid storm and she has no focal deficit, trauma or meningismus."
+   },
+   {
+    "key": "lp",
+    "name": "Lumbar puncture",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 90,
+    "result": "Opening pressure normal; CSF clear with 1 leukocyte/mm3, normal protein and glucose.",
+    "class": "unnecessary",
+    "why": "There is no meningismus, and her fever and delirium have a clear explanation."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer 0.6 μg/mL FEU (mildly elevated).",
+    "class": "unnecessary",
+    "why": "Pulmonary embolism is unlikely with clear lungs and normal saturation, and a nonspecific result invites unneeded contrast imaging."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No pulmonary embolism; lungs clear.",
+    "class": "unnecessary",
+    "why": "There is no reason to suspect pulmonary embolism, and iodinated contrast adds an iodine load that can worsen thyrotoxicosis."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 32 U/L (normal).",
+    "class": "unnecessary",
+    "why": "Her gastrointestinal symptoms are explained by thyrotoxicosis and she has no epigastric pain."
+   },
+   {
+    "key": "levothyroxine",
+    "name": "Levothyroxine",
+    "aliases": [
+     "levothyroxine",
+     "synthroid",
+     "thyroxine",
+     "t4 replacement"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Levothyroxine given.",
+    "class": "harmful",
+    "why": "Giving thyroid hormone to a patient in thyroid storm worsens the hypermetabolic state."
+   },
+   {
+    "key": "consult_endo",
+    "name": "Endocrinology consult",
+    "aliases": [
+     "endocrinology",
+     "endocrine consult",
+     "consult endocrinology",
+     "endo"
+    ],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Endocrinology agrees with the diagnosis of thyroid storm and will follow in the ICU and plan definitive therapy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_cardiology",
+    "name": "Cardiology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Cardiology recommends rate control with a beta-blocker and anticoagulation decisions after stabilization.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on taking the antithyroid drug daily and reporting fever or sore throat immediately (possible agranulocytosis).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled that smoking worsens Graves eye disease and on cessation resources.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_contraception",
+    "name": "Counsel: contraception",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled on reliable contraception while thyrotoxic and before any radioactive iodine therapy.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "monitor",
+     "ecg"
+    ],
+    "label": "Cardiac monitor and ECG",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "She has a rapid irregular tachycardia that needs rhythm identification and continuous monitoring."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 15,
+    "points": 5,
+    "why": "Intravenous access is needed for fluids and medications."
+   },
+   {
+    "keys": [
+     "propranolol",
+     "esmolol",
+     "metoprolol_iv"
+    ],
+    "label": "Beta-blockade",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "Beta-blockade controls the ventricular rate and adrenergic symptoms; propranolol also reduces T4-to-T3 conversion."
+   },
+   {
+    "keys": [
+     "ptu",
+     "methimazole"
+    ],
+    "label": "Thionamide",
+    "deadlineMin": 90,
+    "points": 20,
+    "why": "A thionamide blocks new hormone synthesis and must precede iodine."
+   },
+   {
+    "keys": [
+     "ssk_iodine"
+    ],
+    "label": "Iodine after thionamide",
+    "deadlineMin": 240,
+    "points": 10,
+    "why": "Iodine, given at least 1 hour after the thionamide, blocks release of preformed hormone."
+   },
+   {
+    "keys": [
+     "hydrocortisone"
+    ],
+    "label": "Glucocorticoid",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Glucocorticoids reduce T4-to-T3 conversion and cover possible relative adrenal insufficiency."
+   },
+   {
+    "keys": [
+     "acetaminophen"
+    ],
+    "label": "Antipyretic",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Acetaminophen is the antipyretic of choice; salicylates are avoided."
+   },
+   {
+    "keys": [
+     "tsh",
+     "ft4"
+    ],
+    "label": "Thyroid function tests",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "TSH and free T4 confirm thyrotoxicosis, although treatment should not wait for results."
+   },
+   {
+    "keys": [
+     "upt"
+    ],
+    "label": "Pregnancy test",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Pregnancy status affects the choice of thionamide and later definitive therapy."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "aspirin"
+    ],
+    "penalty": 10,
+    "why": "Salicylates increase free thyroid hormone by displacing it from binding proteins."
+   },
+   {
+    "keys": [
+     "amiodarone"
+    ],
+    "penalty": 10,
+    "why": "Amiodarone's iodine load can worsen thyrotoxicosis."
+   },
+   {
+    "keys": [
+     "levothyroxine"
+    ],
+    "penalty": 20,
+    "why": "Exogenous thyroid hormone worsens thyroid storm."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Antithyroid drug adherence and agranulocytosis warning",
+    "points": 5,
+    "why": "Stopping methimazole precipitated this crisis, and patients must report fever or sore throat while taking thionamides."
+   },
+   {
+    "keys": [
+     "counsel_smoking"
+    ],
+    "label": "Smoking cessation",
+    "points": 5,
+    "why": "Smoking increases the risk and severity of Graves orbitopathy and reduces response to treatment."
+   },
+   {
+    "keys": [
+     "counsel_contraception"
+    ],
+    "label": "Contraception",
+    "points": 5,
+    "why": "Pregnancy should be avoided while thyrotoxic and is contraindicated for at least 6 months after radioactive iodine."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 180,
+   "points": 10,
+   "why": "Thyroid storm carries substantial mortality and needs ICU-level monitoring of rhythm, hemodynamics and temperature."
+  },
+  "idealManagement": [
+   "0–10 min: cardiac monitor, pulse oximetry, two IV lines, ECG (atrial fibrillation with rapid ventricular response), point-of-care glucose and urine pregnancy test.",
+   "0–15 min: recognize thyroid storm clinically (fever, AF with RVR, delirium, GI symptoms, known Graves disease off therapy); send TSH, free T4, T3, CBC, CMP, troponin, blood cultures, urinalysis and chest radiograph without waiting for results to treat.",
+   "Within 30 min: propranolol 60–80 mg orally every 4 hours (or esmolol infusion if oral route unreliable) to control rate.",
+   "Within 30–60 min: propylthiouracil 500–1,000 mg load then 250 mg every 4 hours (or methimazole 20 mg every 4–6 hours).",
+   "Within 60 min: hydrocortisone 300 mg IV load then 100 mg every 8 hours; acetaminophen and external cooling for fever; isotonic fluids for volume depletion.",
+   "At least 1 hour after the thionamide: saturated solution of potassium iodide 5 drops orally every 6 hours.",
+   "Avoid aspirin, amiodarone and iodinated contrast; do not cardiovert while thyrotoxic unless hemodynamically unstable from the arrhythmia.",
+   "Admit to the ICU and consult endocrinology; reassess heart rate, temperature, mental status and volume status frequently.",
+   "After stabilization: counsel on thionamide adherence and agranulocytosis warning signs, smoking cessation and contraception; plan definitive therapy (radioactive iodine or thyroidectomy)."
+  ],
+  "maxSimMin": 720
+ }
+}
