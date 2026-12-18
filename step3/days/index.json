@@ -432,5 +432,23 @@
    "Add an SGLT2 inhibitor such as empagliflozin for a patient with type 2 diabetes and heart failure with reduced ejection fraction, and avoid thiazolidinediones and saxagliptin.",
    "Increase levothyroxine by about 20% to 30% (for example, two extra doses per week) as soon as pregnancy is confirmed in a woman with treated hypothyroidism, then monitor TSH every 4 weeks."
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "themeId": "peds",
+  "themeName": "Pediatrics + Epidemiology",
+  "anchor": "bronchiolitis and croup",
+  "objectives": [
+   "Recognize recall bias in a case-control study that measures past exposure by interview, and reduce it by using records made at the time of exposure.",
+   "Identify confounding when stratum-specific measures of association are similar to each other but differ from the crude measure, and distinguish it from effect modification, where stratum-specific measures differ from each other.",
+   "Report suspected child physical abuse, such as unexplained posterior rib fractures in an infant, to child protective services as soon as there is reasonable suspicion, without waiting for confirmation or parental consent.",
+   "Explain that nirsevimab gives passive protection against RSV by binding the prefusion F (fusion) protein and blocking viral entry, in contrast to vaccines, which induce active immunity.",
+   "For a well-appearing febrile infant aged 8 to 21 days, obtain urine, blood and CSF studies, start parenteral antibiotics and admit, regardless of inflammatory marker results.",
+   "Manage mild bronchiolitis in a well-hydrated infant with normal oxygen saturation with supportive care at home and return precautions, avoiding bronchodilators, corticosteroids, routine imaging and antibiotics.",
+   "Treat moderate croup (stridor at rest with retractions) with nebulized epinephrine plus a single dose of dexamethasone, and observe for rebound after epinephrine.",
+   "Diagnose bacterial tracheitis in a child whose croup-like illness worsens with high fever, toxic appearance, purulent secretions and no response to nebulized epinephrine.",
+   "Measure transcutaneous or total serum bilirubin in every newborn of 35 or more weeks' gestation between 24 and 48 hours after birth or before discharge, rather than relying on visual assessment.",
+   "Treat mild to moderate dehydration from gastroenteritis in a child who can drink with oral rehydration solution in small, frequent volumes, reserving intravenous fluids for severe dehydration or oral failure."
+  ]
  }
 ]

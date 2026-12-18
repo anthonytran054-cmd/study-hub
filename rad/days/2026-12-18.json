@@ -1,0 +1,620 @@
+{
+ "kind": "day",
+ "date": "2026-12-18",
+ "theme": {
+  "id": "seg",
+  "name": "Segmentation and detection: Dice, IoU, Hausdorff and FROC",
+  "short": "Segmentation"
+ },
+ "anchor": "boundary metrics: Hausdorff and average surface distance",
+ "source": "daily",
+ "createdAt": 1797574441135,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Dice coefficient from voxel counts",
+   "stem": "On your radiology elective, a resident shows you an AI tool that outlines (segments) kidney tumors on CT. A segmentation labels each voxel (a 3-D pixel) as tumor or not tumor. The resident compares the AI outline with a radiologist's hand-drawn outline on one small image volume and counts the voxels, shown in the figure. Tumor is the positive class: a true positive is a voxel both call tumor, a false positive is called tumor only by the AI, and a false negative is called tumor only by the radiologist.",
+   "figure": {
+    "type": "confusion",
+    "tp": 90,
+    "fp": 30,
+    "fn": 10,
+    "tn": 9870,
+    "caption": "Voxel counts for AI versus radiologist tumor outlines on one volume (10,000 voxels)"
+   },
+   "leadIn": "What is the Dice similarity coefficient for this segmentation?",
+   "choices": [
+    {
+     "text": "0.90",
+     "why": "This is voxel sensitivity, TP / (TP + FN) = 90 / 100; it ignores the 30 false-positive voxels."
+    },
+    {
+     "text": "0.82",
+     "why": "Correct: Dice = 2TP / (2TP + FP + FN) = 180 / 220 ≈ 0.82."
+    },
+    {
+     "text": "0.69",
+     "why": "This is IoU (Jaccard), TP / (TP + FP + FN) = 90 / 130, which is always lower than Dice except at 0 or 1."
+    },
+    {
+     "text": "0.75",
+     "why": "This is precision (positive predictive value), TP / (TP + FP) = 90 / 120; it ignores the 10 missed voxels."
+    },
+    {
+     "text": "0.996",
+     "why": "This is voxel accuracy, which is inflated by the 9,870 background voxels and says little about how well the tumor is outlined."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Dice measures overlap between two outlines: twice the shared volume divided by the sum of the two volumes. Here TP = 90, FP = 30 and FN = 10, so Dice = (2 × 90) / (2 × 90 + 30 + 10) = 180 / 220 ≈ 0.82. True negatives (background voxels) do not appear in the formula, which is why Dice is preferred over accuracy for small structures in large images: accuracy here is (90 + 9,870) / 10,000 = 0.996 even though the outline is imperfect. Dice is also the harmonic mean of precision (0.75) and sensitivity (0.90).",
+   "objective": "Calculate the Dice coefficient as 2TP / (2TP + FP + FN) from voxel counts and recognize that it ignores true-negative background voxels.",
+   "source": "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging, 2015",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Converting Dice to IoU",
+   "stem": "A vendor reports that its liver segmentation model achieves a mean Dice coefficient of 0.80 on a test case. Your hospital's AI committee compares vendors using intersection over union (IoU, also called the Jaccard index), defined as the overlap volume divided by the combined (union) volume of the two outlines. For a single segmentation, Dice (D) and IoU (J) are linked by J = D / (2 − D).",
+   "figure": null,
+   "leadIn": "What IoU corresponds to a Dice coefficient of 0.80 for this case?",
+   "choices": [
+    {
+     "text": "0.67",
+     "why": "Correct: J = 0.80 / (2 − 0.80) = 0.80 / 1.20 ≈ 0.67."
+    },
+    {
+     "text": "0.64",
+     "why": "This squares the Dice (0.80 × 0.80), which is not the relationship between the two metrics."
+    },
+    {
+     "text": "0.40",
+     "why": "This halves the Dice, a common mistake from misremembering the factor of 2 in the Dice formula."
+    },
+    {
+     "text": "0.89",
+     "why": "This applies the reverse conversion, D = 2J / (1 + J), treating 0.80 as an IoU."
+    },
+    {
+     "text": "0.80",
+     "why": "Dice and IoU are equal only when overlap is perfect (1.0) or absent (0); otherwise IoU is lower."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Dice = 2|A∩B| / (|A| + |B|) and IoU = |A∩B| / |A∪B|. Because |A∪B| = |A| + |B| − |A∩B|, the two are linked by J = D / (2 − D) and D = 2J / (1 + J). With D = 0.80, J = 0.80 / 1.20 ≈ 0.67. IoU is always less than or equal to Dice, and the two rank segmentations of the same case in the same order, so one is not \"better\" than the other. When vendors report different metrics, convert before comparing. Note that the conversion is exact for a single case, but averages of Dice and IoU across many cases do not convert exactly.",
+   "objective": "Convert between Dice and IoU using J = D / (2 − D) and recognize that IoU is always less than or equal to Dice.",
+   "source": "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging, 2015",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Maximum Hausdorff distance and stray islands",
+   "stem": "A radiation oncology team tests two models that outline the spleen on CT before treatment planning. Boundary metrics are reported in millimeters: the average surface distance (ASD) is the mean distance between the two outlines' surfaces, HD95 is the 95th percentile of those distances, and the maximum Hausdorff distance (HD) is the single largest distance from any point on one surface to the nearest point on the other. The results on one patient are shown in the table.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Model",
+     "Dice",
+     "ASD (mm)",
+     "HD95 (mm)",
+     "Max HD (mm)"
+    ],
+    "rows": [
+     [
+      "A",
+      "0.91",
+      "0.8",
+      "2.1",
+      "41.0"
+     ],
+     [
+      "B",
+      "0.90",
+      "0.9",
+      "2.5",
+      "3.2"
+     ]
+    ],
+    "caption": "Spleen segmentation metrics for one patient, each model versus the reference outline"
+   },
+   "leadIn": "Which finding best explains Model A's results?",
+   "choices": [
+    {
+     "text": "Missing the lower half of the spleen entirely",
+     "why": "Missing half the organ would sharply lower Dice and raise ASD and HD95, which are excellent here."
+    },
+    {
+     "text": "A slice-thickness mismatch between the two outlines",
+     "why": "A resampling mismatch would affect boundary distances across the whole surface rather than a single extreme point."
+    },
+    {
+     "text": "A uniform 2-mm overestimate along the whole border",
+     "why": "A uniform shift would raise ASD and HD95 to about 2 mm and keep the maximum HD near 2 mm, not 41 mm."
+    },
+    {
+     "text": "Labeling the left kidney as spleen on every slice",
+     "why": "Including a whole kidney would add a large false-positive volume and lower Dice substantially."
+    },
+    {
+     "text": "A small false-positive island far from the spleen",
+     "why": "Correct: a tiny distant blob barely changes Dice, ASD or HD95 but sets the maximum Hausdorff distance to its distance from the spleen."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Model A has the best Dice (0.91), ASD (0.8 mm) and HD95 (2.1 mm), so its outline of the spleen itself is excellent. Only the maximum Hausdorff distance (41.0 mm) is poor. Because the maximum HD is determined by a single worst point, a small cluster of voxels mislabeled as spleen several centimeters away is enough to produce it, while adding too few voxels to change Dice or move the 95th percentile. This is why many groups report HD95 instead of, or alongside, the maximum HD, and why visual review matters: a stray island could still matter clinically, for example in radiation planning.",
+   "objective": "Interpret a large maximum Hausdorff distance with good Dice, ASD and HD95 as a small outlying error, such as a distant false-positive island, because the maximum HD depends on a single worst point.",
+   "source": "Maier-Hein L, Reinke A, et al. Metrics reloaded: recommendations for image analysis validation. Nature Methods, 2024",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Dice on small lesions",
+   "stem": "A model that segments brain metastases on contrast-enhanced MRI is evaluated on 200 lesions. The results are grouped by lesion diameter, shown in the table. The research fellow says the model \"clearly fails on small metastases\" and proposes discarding it. On visual review, most small-lesion outlines differ from the reference by about one voxel along the edge.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Lesion diameter",
+     "Number of lesions",
+     "Mean Dice",
+     "Mean ASD (mm)"
+    ],
+    "rows": [
+     [
+      "Under 5 mm",
+      "60",
+      "0.52",
+      "0.6"
+     ],
+     [
+      "5 to 10 mm",
+      "70",
+      "0.74",
+      "0.7"
+     ],
+     [
+      "Over 10 mm",
+      "70",
+      "0.89",
+      "0.8"
+     ]
+    ],
+    "caption": "Brain metastasis segmentation results grouped by lesion size"
+   },
+   "leadIn": "Which conclusion is best supported by these results?",
+   "choices": [
+    {
+     "text": "The model should be retrained on large lesions only",
+     "why": "Removing small lesions from training would likely worsen performance on them, not improve it."
+    },
+    {
+     "text": "The reference outlines for large lesions are wrong",
+     "why": "Nothing suggests reference errors; the pattern is expected from how Dice behaves with small volumes."
+    },
+    {
+     "text": "Dice is invalid and should be replaced by accuracy",
+     "why": "Voxel accuracy is dominated by background and would be near 1.0 for every group, hiding real differences."
+    },
+    {
+     "text": "Edge errors lower Dice more in small lesions",
+     "why": "Correct: ASD is similar across sizes, so the boundary error is about the same in millimeters; it is simply a larger fraction of a tiny lesion's volume."
+    },
+    {
+     "text": "The model misses most lesions smaller than 5 mm",
+     "why": "Dice is computed on lesions that were segmented; a missed lesion is a detection failure, and the stem reports one-voxel edge differences."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The mean surface distance is nearly the same in all three groups (0.6 to 0.8 mm), and visual review shows small-lesion outlines off by about one voxel at the edge. For a tiny lesion, a one-voxel rim contains a large share of its total volume, so the same boundary error lowers Dice far more than it does for a large lesion. For example, a lesion 3 voxels across that is outlined 1 voxel too small has lost most of its volume. Size-stratified reporting, boundary metrics and lesion-level detection metrics give a fairer picture of small-structure performance than a single pooled Dice.",
+   "objective": "Recognize that Dice is very sensitive to small absolute boundary errors in small structures, and interpret it alongside boundary distances and size-stratified results.",
+   "source": "Maier-Hein L, Reinke A, et al. Metrics reloaded: recommendations for image analysis validation. Nature Methods, 2024",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "IoU threshold for counting a detection",
+   "stem": "A model that draws boxes around rib fractures on chest radiographs is evaluated with average precision (AP), a summary of precision across recall levels. A predicted box counts as a true positive only if its intersection over union (IoU) with a radiologist's reference box is at least a set threshold; otherwise it counts as a false positive, and the unmatched reference box counts as a missed fracture. The team first reports AP with an IoU threshold of 0.5, then repeats the evaluation with a threshold of 0.75 on the same predictions.",
+   "figure": null,
+   "leadIn": "What is the expected effect of raising the threshold from 0.5 to 0.75?",
+   "choices": [
+    {
+     "text": "Specificity rises because true negatives increase",
+     "why": "Detection tasks have no well-defined count of true-negative boxes, which is why AP and FROC are used instead."
+    },
+    {
+     "text": "Only the number of missed fractures changes",
+     "why": "A box that no longer matches is counted as a false positive as well as leaving the fracture missed."
+    },
+    {
+     "text": "Loose boxes become false positives, so AP falls",
+     "why": "Correct: boxes with IoU between 0.5 and 0.75 no longer match, turning true positives into false positives and misses."
+    },
+    {
+     "text": "AP stays the same because the predictions did not change",
+     "why": "The predictions are unchanged, but their classification as hits or misses depends on the threshold."
+    },
+    {
+     "text": "More boxes become true positives, so AP rises",
+     "why": "A stricter overlap requirement can only remove matches, never add them."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "In detection, whether a prediction is a hit depends on how well it overlaps the reference. Raising the IoU threshold from 0.5 to 0.75 demands tighter localization. Boxes that overlapped the fracture with IoU between 0.5 and 0.75 are now counted as false positives, and their fractures as misses, so precision and recall both drop at every confidence level and AP falls (or stays the same if every box was already tightly placed). This is why detection results must state the IoU threshold, and why benchmarks such as COCO average AP over thresholds from 0.5 to 0.95 to summarize performance across localization strictness.",
+   "objective": "Explain that a detection counts as a true positive only above an IoU threshold, so a stricter threshold lowers or preserves average precision.",
+   "source": "Everingham M, et al. The PASCAL Visual Object Classes (VOC) Challenge. International Journal of Computer Vision, 2010; Lin TY, et al. Microsoft COCO: Common Objects in Context. ECCV, 2014",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Choosing a CAD operating point from an FROC curve",
+   "stem": "Your hospital is choosing between two computer-aided detection (CAD) tools that mark possible lung nodules on chest CT for the radiologist to review. Each mark that is not a real nodule costs reading time, and the thoracic radiologists say they will accept no more than 1 false-positive mark per scan on average. The vendors provide free-response ROC (FROC) curves from the same test set: lesion-level sensitivity plotted against the average number of false-positive marks per scan, as shown in the figure.",
+   "figure": {
+    "type": "line",
+    "xLabel": "False-positive marks per scan",
+    "yLabel": "Nodule sensitivity",
+    "series": [
+     {
+      "label": "Tool A",
+      "points": [
+       [
+        0.25,
+        0.62
+       ],
+       [
+        0.5,
+        0.76
+       ],
+       [
+        1,
+        0.85
+       ],
+       [
+        2,
+        0.88
+       ],
+       [
+        4,
+        0.9
+       ],
+       [
+        8,
+        0.91
+       ]
+      ]
+     },
+     {
+      "label": "Tool B",
+      "points": [
+       [
+        0.25,
+        0.48
+       ],
+       [
+        0.5,
+        0.63
+       ],
+       [
+        1,
+        0.75
+       ],
+       [
+        2,
+        0.86
+       ],
+       [
+        4,
+        0.93
+       ],
+       [
+        8,
+        0.95
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 1,
+      "y": 0.85,
+      "label": "A at 1 FP/scan"
+     },
+     {
+      "x": 1,
+      "y": 0.75,
+      "label": "B at 1 FP/scan"
+     }
+    ],
+    "caption": "FROC curves for two lung nodule CAD tools on the same test set"
+   },
+   "leadIn": "Which choice best fits the radiologists' requirement?",
+   "choices": [
+    {
+     "text": "Either tool, since the curves cross",
+     "why": "Crossing curves mean the better tool depends on the operating point; at 1 false positive per scan they clearly differ."
+    },
+    {
+     "text": "Tool A, at about 85% sensitivity",
+     "why": "Correct: at the accepted limit of 1 false positive per scan, Tool A finds about 85% of nodules versus about 75% for Tool B."
+    },
+    {
+     "text": "Tool B, at about 93% sensitivity",
+     "why": "That operating point requires about 4 false positives per scan, four times the accepted limit."
+    },
+    {
+     "text": "Tool A, at about 91% sensitivity",
+     "why": "That sensitivity requires about 8 false positives per scan, which exceeds the limit."
+    },
+    {
+     "text": "Tool B, at about 95% sensitivity",
+     "why": "Tool B reaches 95% only at about 8 false positives per scan, far above what the radiologists accept."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "An FROC curve plots the fraction of lesions found against the average number of false-positive marks per image, which suits tasks with several possible lesions per scan and no natural count of true negatives. The department's constraint fixes the x-axis at 1 false positive per scan. Reading the curves there, Tool A detects about 85% of nodules and Tool B about 75%. Tool B is better only at higher false-positive rates (above about 2 per scan), which the radiologists will not accept. When FROC curves cross, the clinically relevant operating point decides, rather than the highest sensitivity anywhere on the curve.",
+   "objective": "Use an FROC curve to choose a detection tool at the operating point a department can accept, reading sensitivity at a fixed number of false positives per scan.",
+   "source": "Chakraborty DP. Observer Performance Methods for Diagnostic Imaging: Foundations, Modeling, and Applications with R-Based Examples. CRC Press, 2017",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Inter-observer variability as a reference ceiling",
+   "stem": "A team builds a model to outline pancreatic tumors on CT, a task in which tumor borders are often hard to see. Two experienced abdominal radiologists independently outline the same 50 test tumors. The Dice between the two radiologists averages 0.72. The model's Dice averages 0.71 against radiologist 1 and 0.70 against radiologist 2. A hospital administrator asks why the model does not reach a Dice near 0.95.",
+   "figure": null,
+   "leadIn": "Which statement best answers the administrator?",
+   "choices": [
+    {
+     "text": "One radiologist must have made an error",
+     "why": "Modest disagreement on subtle tumor borders is expected among experts and does not mean either one is wrong."
+    },
+    {
+     "text": "Dice cannot be used for pancreatic tumors",
+     "why": "Dice is valid here; it is the uncertainty of the reference, not the metric itself, that limits the achievable value."
+    },
+    {
+     "text": "A Dice of 0.95 is the standard for clinical approval",
+     "why": "There is no universal Dice threshold for regulatory clearance; acceptable values depend on the task and its variability."
+    },
+    {
+     "text": "Expert variability limits achievable Dice",
+     "why": "Correct: inter-reader Dice of 0.72 shows the reference itself is uncertain, so the model's 0.70 to 0.71 is within expert variation."
+    },
+    {
+     "text": "The model is clearly inferior and needs more training",
+     "why": "The model agrees with each expert almost as well as the experts agree with each other, so this conclusion is not supported."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Any \"ground truth\" outline is itself an expert's judgment. When two experts agree with a Dice of only 0.72, no model can be expected to match either of them much better, because part of any disagreement reflects uncertainty in the reference. Here the model's agreement with each radiologist (0.70 to 0.71) is about the same as the radiologists' agreement with each other, which suggests performance within the range of expert variation. Better practice is to use several readers and a consensus or probabilistic reference (for example, STAPLE), and to report inter-reader agreement alongside model results.",
+   "objective": "Interpret segmentation results against inter-observer agreement, recognizing that expert variability limits the achievable Dice against any single reference.",
+   "source": "Warfield SK, Zou KH, Wells WM. Simultaneous truth and performance level estimation (STAPLE): an algorithm for the validation of image segmentation. IEEE Transactions on Medical Imaging, 2004",
+   "domain": "Segmentation"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "What nnU-Net does",
+   "stem": "A radiology resident wants to train a model to segment the prostate on MRI for a research project but has little experience tuning neural networks. A faculty member suggests nnU-Net, noting that it has been a strong baseline across many medical segmentation challenges. A U-Net is a widely used encoder-decoder network that produces a label for each pixel or voxel.",
+   "figure": null,
+   "leadIn": "Which description best explains what nnU-Net provides?",
+   "choices": [
+    {
+     "text": "Automatic U-Net setup for each new dataset",
+     "why": "Correct: nnU-Net configures preprocessing, network settings, training and post-processing from the dataset's properties, such as voxel spacing and image size."
+    },
+    {
+     "text": "A pretrained prostate model that needs no training",
+     "why": "nnU-Net is a framework that trains a new model on your labeled data; it is not a ready-made prostate model."
+    },
+    {
+     "text": "A DICOM standard for storing segmentation masks",
+     "why": "Segmentation storage is handled by the DICOM Segmentation object, not by nnU-Net."
+    },
+    {
+     "text": "A new boundary metric that replaces Dice",
+     "why": "nnU-Net is a training framework, not an evaluation metric."
+    },
+    {
+     "text": "A transformer network that does not use convolutions",
+     "why": "nnU-Net is built on convolutional U-Net architectures, not a convolution-free transformer."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "nnU-Net (\"no new U-Net\") showed that much of the performance in medical image segmentation comes from careful configuration rather than new architectures. Given a labeled dataset, it inspects properties such as voxel spacing, image size and intensity distribution, then sets preprocessing (resampling and normalization), patch and batch size, the network's depth and whether to use 2-D or 3-D U-Nets, training with Dice plus cross-entropy loss, and ensembling and post-processing. A user still supplies labeled training images, but most design choices are made automatically, which is why it is a common baseline for a project like this.",
+   "objective": "Describe nnU-Net as a self-configuring U-Net framework that adapts preprocessing, architecture and training to each dataset.",
+   "source": "Isensee F, Jaeger PF, Kohl SAA, Petersen J, Maier-Hein KH. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature Methods, 2021",
+   "domain": "Segmentation"
+  }
+ ],
+ "article": {
+  "title": "Hausdorff distance and average surface distance: measuring how far apart two outlines are",
+  "dek": "Overlap scores such as Dice can look excellent while an outline's edge is wrong in a clinically important place; boundary metrics measure that edge directly, in millimeters.",
+  "sections": [
+   {
+    "heading": "Why edges matter",
+    "markdown": "Many radiology AI tools **segment** structures: they outline an organ or lesion by labeling each **voxel** (a 3-D pixel, typically under a millimeter to a few millimeters across on CT or MRI) as inside or outside. Outlines feed tumor volume measurements, surgical planning and, most demandingly, **radiation therapy planning**, where the outline of a nearby organ decides where radiation dose must be kept low.\n\nThe usual score for a segmentation is the **Dice coefficient**, which measures overlap: twice the shared volume divided by the sum of both volumes, from 0 (no overlap) to 1 (identical). Dice answers \"how much do these two shapes overlap?\" It does not answer \"where is the outline wrong, and by how far?\" A liver outline can have a Dice of 0.95 because the liver is large, while its edge cuts 10 mm into the adjacent kidney in one spot. For a radiation oncologist that one spot can matter more than the overall overlap.\n\n**Boundary metrics** answer the second question. They compare the **surfaces** of the two outlines (in 3-D) or their contours (on a 2-D slice) and report distances in millimeters. The two you will meet most are the **Hausdorff distance** and the **average surface distance**.",
+    "figure": null
+   },
+   {
+    "heading": "How the distances are computed",
+    "markdown": "Imagine the model's outline (the prediction) and a radiologist's outline (the reference) drawn on the same CT. The calculation runs in a few steps (Figure 1):\n\n1. Extract the boundary of each outline: the voxels on the edge of the shape.\n2. For every boundary point on the prediction, find the **nearest** point on the reference boundary and record that distance.\n3. Do the same in the other direction, from every reference boundary point to the nearest prediction point. Measuring both ways matters: a prediction that misses part of the organ is caught only when measuring from the reference, and a stray extra blob only when measuring from the prediction.\n4. Summarize the collected distances.\n\nThe summaries differ in what they emphasize:\n\n- **Maximum Hausdorff distance (HD):** the single largest of all those distances. It answers \"what is the worst disagreement anywhere?\"\n- **HD95:** the 95th percentile of the distances. It ignores the worst 5% of points, so one stray voxel cannot dominate it.\n- **Average surface distance (ASD):** the mean of all the distances. It answers \"on average, how far off is the edge?\" Some papers average both directions together and call it the average symmetric surface distance (ASSD).\n\nDistances are reported in millimeters, so the calculation must use the scan's real voxel spacing. On many CT scans the voxels are not cubes (for example, about 0.8 mm across within a slice but 3 mm between slices), and treating them as cubes gives wrong distances. Exact definitions, especially of HD95 and ASD, vary between software packages, so check which version a paper or vendor used before comparing numbers.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Two outlines",
+       "sub": "Prediction and reference on the same scan"
+      },
+      {
+       "label": "Extract boundaries",
+       "sub": "Edge voxels of each shape"
+      },
+      {
+       "label": "Nearest distances",
+       "sub": "Both directions, in mm using voxel spacing"
+      },
+      {
+       "label": "Summarize",
+       "sub": "Max HD, HD95, ASD"
+      }
+     ],
+     "caption": "Figure 1. Steps to compute boundary distance metrics between a predicted and a reference outline"
+    }
+   },
+   {
+    "heading": "A worked example",
+    "markdown": "Suppose we sample 10 points along a model's liver outline on one slice and measure the distance from each to the nearest point on the radiologist's outline. The results, in millimeters, are 1, 2, 1, 0, 1, 3, 1, 2, 1 and 18 (Figure 2).\n\n- **Average surface distance:** (1 + 2 + 1 + 0 + 1 + 3 + 1 + 2 + 1 + 18) ÷ 10 = 30 ÷ 10 = **3.0 mm**.\n- **Maximum distance:** **18 mm**, set entirely by point 10.\n- **Without the worst point:** if we drop the worst 10% of points (here just point 10, a simplified stand-in for HD95, which drops the worst 5% of thousands of points), the largest remaining distance is **3 mm**, and the mean of the remaining nine is 12 ÷ 9 ≈ **1.3 mm**.\n\nNine of ten points are within 3 mm, which is very good agreement. One point is 18 mm off, perhaps where the model wandered into the right kidney or the gallbladder. The maximum Hausdorff distance flags that spot; the mean dilutes it; the percentile version ignores it. None of these numbers alone tells the whole story. A real evaluation uses thousands of points in 3-D and measures both directions, but the logic is the same.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P10"
+     ],
+     "series": [
+      {
+       "label": "Prediction to reference",
+       "values": [
+        1,
+        2,
+        1,
+        0,
+        1,
+        3,
+        1,
+        2,
+        1,
+        18
+       ]
+      }
+     ],
+     "yLabel": "Distance to reference outline (mm)",
+     "caption": "Figure 2. Distances from 10 points on a predicted liver outline to the nearest reference point; mean 3.0 mm, maximum 18 mm"
+    }
+   },
+   {
+    "heading": "Reading the metrics together",
+    "markdown": "Each metric is sensitive to a different kind of error, so patterns across them are diagnostic (Figure 3):\n\n- **Small distant island** (a few voxels labeled as organ far away): Dice, ASD and HD95 barely change, but the maximum HD jumps to the island's distance. Simple post-processing that keeps only the largest connected region often fixes it.\n- **Uniform small shift** (the whole outline about 2 mm too big): ASD, HD95 and maximum HD all move to about 2 mm. Dice drops a little for a large organ but a lot for a small one.\n- **Missing part of the structure** (for example, the tip of the liver's right lobe): Dice falls, and HD95 and maximum HD rise to roughly the size of the missing piece.\n\nThis is also why boundary metrics complement Dice for **small structures**. A one-voxel edge error on a 4-mm brain metastasis can cut Dice sharply, because the rim is a large share of the lesion's volume, while the surface distance stays about one voxel. Seeing a low Dice with a small ASD tells you the edge is close and the low Dice mostly reflects the lesion's size.\n\nBoth metrics have a blind spot: if a model produces no outline at all for a lesion, there is no surface to measure. Evaluations need a rule for that case, and lesion-level detection metrics usually handle it better.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Error type",
+      "Dice",
+      "ASD",
+      "HD95",
+      "Max HD"
+     ],
+     "rows": [
+      [
+       "Small distant false-positive island",
+       "Almost unchanged",
+       "Almost unchanged",
+       "Almost unchanged",
+       "Large"
+      ],
+      [
+       "Uniform 2-mm oversegmentation",
+       "Slightly lower (large organ)",
+       "About 2 mm",
+       "About 2 mm",
+       "About 2 mm"
+      ],
+      [
+       "Missing part of the organ",
+       "Lower",
+       "Higher",
+       "High",
+       "High"
+      ]
+     ],
+     "caption": "Figure 3. Typical patterns of segmentation metrics for three kinds of error (qualitative)"
+    }
+   },
+   {
+    "heading": "Where you will meet this",
+    "markdown": "On a radiology or radiation oncology rotation, you may see AI tools that pre-draw organs at risk for radiation planning or measure tumor volumes for follow-up. Their published validations, and vendor materials, commonly report Dice alongside HD95 or ASD. When you read such a paper, ask:\n\n1. Which boundary metric is reported, and is it the maximum or the 95th percentile?\n2. Are distances in millimeters using the true voxel spacing?\n3. How were cases with no predicted outline handled?\n4. How do the numbers compare with the disagreement between two expert radiologists on the same task? Experts rarely agree perfectly, so inter-reader distances set a realistic target.\n\nThe practical lesson is to pick metrics that match the clinical question. For volume measurement, overlap may be enough. For an outline that guides a radiation beam or a surgeon, the boundary is the point, and boundary metrics, combined with a look at the images, are essential.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Dice measures volume overlap and can stay high while an outline's edge is badly wrong in one place.",
+   "Boundary metrics measure the distance, in millimeters, between the surfaces of the predicted and reference outlines.",
+   "The maximum Hausdorff distance is the single worst boundary disagreement, so one stray voxel island can dominate it.",
+   "HD95 ignores the worst 5% of boundary points, making it more robust to small outliers than the maximum.",
+   "Average surface distance summarizes typical edge error and stays small for small lesions with one-voxel edge errors, unlike Dice.",
+   "Distances must use true voxel spacing and be measured in both directions; definitions vary between software packages.",
+   "Report overlap and boundary metrics together, compare them with expert-to-expert variation, and review the images."
+  ],
+  "glossary": [
+   {
+    "term": "Segmentation",
+    "definition": "Outlining a structure on an image by labeling each pixel or voxel as inside or outside it."
+   },
+   {
+    "term": "Voxel",
+    "definition": "A 3-D pixel, the smallest volume element of a CT or MRI scan, whose size is set by the in-plane pixel size and slice spacing."
+   },
+   {
+    "term": "Dice coefficient",
+    "definition": "An overlap score equal to twice the shared volume divided by the sum of the two volumes, from 0 to 1."
+   },
+   {
+    "term": "Hausdorff distance",
+    "definition": "The largest distance from any point on one outline's boundary to the nearest point on the other's, taken over both directions."
+   },
+   {
+    "term": "HD95",
+    "definition": "The 95th percentile of boundary distances, a version of the Hausdorff distance that is less affected by a few outlying points."
+   },
+   {
+    "term": "Average surface distance",
+    "definition": "The mean distance from boundary points on one outline to the nearest points on the other, often averaged over both directions."
+   },
+   {
+    "term": "Organs at risk",
+    "definition": "Normal structures near a tumor whose outlines are used in radiation therapy planning to limit the dose they receive."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A kidney segmentation has Dice 0.94, HD95 2 mm and a maximum Hausdorff distance of 55 mm. What is the most likely problem?",
+    "a": "A small false-positive island far from the kidney; only a single extreme point can raise the maximum HD without changing Dice or HD95."
+   },
+   {
+    "q": "A model's outlines of 3-mm lung nodules have mean Dice 0.55 but ASD 0.6 mm on 0.7-mm voxels. Is the model's edge placement poor?",
+    "a": "Not necessarily; the edge is within about one voxel, and the low Dice mainly reflects how much of a tiny nodule's volume a one-voxel rim contains."
+   },
+   {
+    "q": "Why must boundary distances be measured from the reference to the prediction as well as the other way around?",
+    "a": "Measuring only from the prediction misses parts of the organ the model left out, because those reference regions have no predicted points near them."
+   }
+  ],
+  "furtherReading": [
+   "Maier-Hein L, Reinke A, et al. Metrics reloaded: recommendations for image analysis validation. Nature Methods, 2024",
+   "Taha AA, Hanbury A. Metrics for evaluating 3D medical image segmentation: analysis, selection, and tool. BMC Medical Imaging, 2015",
+   "Isensee F, Jaeger PF, Kohl SAA, Petersen J, Maier-Hein KH. nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature Methods, 2021"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "seg",
+  "seed": 2327521169
+ }
+}

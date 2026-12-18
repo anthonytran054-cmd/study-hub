@@ -379,5 +379,22 @@
    "Explain that ReLU reduces vanishing gradients in deep networks because its derivative is 1 for positive inputs, whereas sigmoid's derivative is at most 0.25.",
    "Explain why pixel-averaged losses fail when the target structure is tiny, and choose an overlap-based loss such as Dice loss for segmenting small lesions."
   ]
+ },
+ {
+  "date": "2026-12-18",
+  "themeId": "seg",
+  "themeName": "Segmentation and detection: Dice, IoU, Hausdorff and FROC",
+  "anchor": "boundary metrics: Hausdorff and average surface distance",
+  "level": "ms4",
+  "objectives": [
+   "Calculate the Dice coefficient as 2TP / (2TP + FP + FN) from voxel counts and recognize that it ignores true-negative background voxels.",
+   "Convert between Dice and IoU using J = D / (2 − D) and recognize that IoU is always less than or equal to Dice.",
+   "Interpret a large maximum Hausdorff distance with good Dice, ASD and HD95 as a small outlying error, such as a distant false-positive island, because the maximum HD depends on a single worst point.",
+   "Recognize that Dice is very sensitive to small absolute boundary errors in small structures, and interpret it alongside boundary distances and size-stratified results.",
+   "Explain that a detection counts as a true positive only above an IoU threshold, so a stricter threshold lowers or preserves average precision.",
+   "Use an FROC curve to choose a detection tool at the operating point a department can accept, reading sensitivity at a fixed number of false positives per scan.",
+   "Interpret segmentation results against inter-observer agreement, recognizing that expert variability limits the achievable Dice against any single reference.",
+   "Describe nnU-Net as a self-configuring U-Net framework that adapts preprocessing, architecture and training to each dataset."
+  ]
  }
 ]

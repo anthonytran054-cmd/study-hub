@@ -1,0 +1,1211 @@
+{
+ "kind": "day",
+ "date": "2026-12-18",
+ "theme": {
+  "id": "peds",
+  "name": "Pediatrics + Epidemiology"
+ },
+ "anchor": "bronchiolitis and croup",
+ "source": "daily",
+ "createdAt": 1797574281157,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Recall bias in a case-control study",
+   "stem": "Investigators want to know whether bronchiolitis in infancy is associated with asthma at school age. They identify 300 children aged 7 years with physician-diagnosed asthma and 300 children of the same age without asthma from the same pediatric practices. A research assistant interviews each child's mother by telephone and asks whether the child had a wheezing illness that needed a doctor's visit during the first year of life. Mothers of children with asthma report such an illness more often than mothers of children without asthma. Medical records from infancy are not reviewed. A reviewer notes that mothers of children with a chronic respiratory illness have often thought carefully about possible causes.",
+   "leadIn": "Which of the following types of bias is most likely to threaten the validity of this study's findings?",
+   "choices": [
+    {
+     "text": "Recall bias",
+     "why": "Exposure was measured by maternal memory years later, and mothers of children with asthma are more likely to remember or report early wheezing illness, which inflates the association."
+    },
+    {
+     "text": "Pygmalion effect",
+     "why": "The Pygmalion effect describes a researcher's expectations changing participants' outcomes, which does not apply to an exposure interview about past events."
+    },
+    {
+     "text": "Attrition bias",
+     "why": "Attrition bias arises from differential loss to follow-up in prospective studies; this case-control study has no follow-up period."
+    },
+    {
+     "text": "Lead-time bias",
+     "why": "Lead-time bias applies to screening studies, where earlier detection makes survival appear longer without changing outcomes."
+    },
+    {
+     "text": "Berkson bias",
+     "why": "Berkson bias arises when cases and controls are both drawn from hospitalized patients; here both groups came from the same outpatient practices."
+    },
+    {
+     "text": "Length-time bias",
+     "why": "Length-time bias applies to screening, where slowly progressive disease is more likely to be detected; there is no screening here."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "This is a case-control study: children are selected by outcome (asthma or no asthma) and asked about a past exposure (wheezing illness in infancy). The exposure is measured only by maternal interview years later, and the stem notes that mothers of children with a chronic respiratory illness have thought carefully about possible causes. Cases' parents therefore tend to recall and report past exposures more completely than controls' parents, a differential misclassification of exposure called recall bias. It biases the odds ratio away from the null. Verifying the exposure from contemporaneous medical records, or using a prospective cohort, would reduce it.",
+   "objective": "Recognize recall bias in a case-control study that measures past exposure by interview, and reduce it by using records made at the time of exposure.",
+   "source": "Gordis Epidemiology, 6th edition (Celentano and Szklo, 2019): case-control studies and sources of bias"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Respiratory",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Confounding identified by stratification",
+   "stem": "A prospective cohort study follows 4,000 infants from birth to 12 months of age to examine whether a gas cooking stove in the home is associated with hospitalization for bronchiolitis. In the full cohort, the risk ratio for bronchiolitis hospitalization among infants exposed to a gas stove compared with unexposed infants is 2.0 (95% CI, 1.5 to 2.7). The investigators then analyze the data separately for households with and without a parent who smokes. Among infants in households with a smoker, the risk ratio is 1.0 (95% CI, 0.7 to 1.4). Among infants in households without a smoker, the risk ratio is 1.0 (95% CI, 0.6 to 1.6). Parental smoking is more common in households with a gas stove and is independently associated with bronchiolitis hospitalization.",
+   "leadIn": "Which of the following best explains the difference between the overall and the stratified results?",
+   "choices": [
+    {
+     "text": "Confounding by parental smoking",
+     "why": "The stratum-specific risk ratios are equal to each other but differ from the crude ratio, and smoking is linked to both the exposure and the outcome, which defines confounding."
+    },
+    {
+     "text": "Random error from small samples",
+     "why": "The crude confidence interval excludes 1.0 and the stratified ratios are both exactly 1.0, a systematic pattern rather than chance."
+    },
+    {
+     "text": "Reverse causation",
+     "why": "Reverse causation would require bronchiolitis to lead to gas stove use, which is implausible in a prospective cohort that measured exposure at birth."
+    },
+    {
+     "text": "Effect modification by parental smoking",
+     "why": "Effect modification would produce stratum-specific risk ratios that differ from each other, for example 3.0 in one stratum and 1.0 in the other."
+    },
+    {
+     "text": "Selection bias at enrollment",
+     "why": "Selection bias comes from how participants enter the study; nothing in the stem suggests enrollment depended on both exposure and outcome."
+    },
+    {
+     "text": "Misclassification of the exposure",
+     "why": "Nondifferential exposure misclassification would bias the ratio toward the null in the crude analysis as well and would not explain this pattern."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The crude risk ratio is 2.0, but within each stratum of parental smoking the risk ratio is 1.0. When the stratum-specific estimates are similar to each other and both differ from the crude estimate, the third variable is a confounder. The stem also states the two criteria for confounding: parental smoking is associated with the exposure (more common in homes with a gas stove) and independently associated with the outcome (bronchiolitis hospitalization). The adjusted (stratified) estimate of 1.0 indicates that the crude association was explained by parental smoking. Effect modification would instead show different risk ratios across the strata.",
+   "objective": "Identify confounding when stratum-specific measures of association are similar to each other but differ from the crude measure, and distinguish it from effect modification, where stratum-specific measures differ from each other.",
+   "source": "Gordis Epidemiology, 6th edition (Celentano and Szklo, 2019): confounding and interaction"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Mandated reporting of suspected physical abuse",
+   "stem": "A 4-month-old boy is admitted to the hospital with bronchiolitis. A chest radiograph obtained in the emergency department for increased work of breathing shows clear lungs with hyperinflation and, incidentally, callus formation around two posterior left rib fractures. His parents say he has had no falls or injuries, and there is no history of birth trauma or bone disease. The infant has received all recommended vaccines. Temperature is 37.8°C (100.0°F), pulse is 150/min, respirations are 50/min, and SpO2 is 94% on room air. Examination shows mild subcostal retractions and diffuse wheezes; there are no bruises. The parents are attentive at the bedside and ask that no one outside the medical team be told about the radiograph until more tests are done. A skeletal survey has been ordered.",
+   "leadIn": "Which of the following is the most appropriate action by the physician regarding a report to child protective services?",
+   "choices": [
+    {
+     "text": "Report now, because there is reasonable suspicion of abuse",
+     "why": "Correct: unexplained posterior rib fractures in an infant create reasonable suspicion, which is the legal threshold for a mandated report."
+    },
+    {
+     "text": "Report only after obtaining the parents' written consent",
+     "why": "Mandated reporting does not require parental consent, and the parents' request does not override the physician's legal duty."
+    },
+    {
+     "text": "Report only if the skeletal survey shows more fractures",
+     "why": "Waiting for confirmation is not required; the duty to report arises from reasonable suspicion, and the survey proceeds in parallel."
+    },
+    {
+     "text": "Defer the report to the primary care pediatrician after discharge",
+     "why": "Delay could return the infant to an unsafe home; the physician who forms the suspicion has the duty to report promptly."
+    },
+    {
+     "text": "Report only if the parents' account changes over time",
+     "why": "An absent explanation for rib fractures in a nonmobile infant is already concerning; inconsistency is not required before reporting."
+    },
+    {
+     "text": "Refer the question to the hospital ethics committee first",
+     "why": "An ethics consult does not replace the legal duty to report and would delay protection of the child."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Posterior rib fractures in a 4-month-old with no history of trauma, birth injury or bone disease are highly specific for inflicted injury, typically from squeezing of the chest. Physicians are mandated reporters under state law, and the threshold for a report is reasonable suspicion, not proof. The report should be made promptly while the medical evaluation (skeletal survey and the rest of the abuse workup) continues. Parental consent is not needed, and the parents' request to delay does not change the duty. Physicians who report in good faith are protected from liability. The bronchiolitis is the reason for admission, but the incidental finding must be acted on.",
+   "objective": "Report suspected child physical abuse, such as unexplained posterior rib fractures in an infant, to child protective services as soon as there is reasonable suspicion, without waiting for confirmation or parental consent.",
+   "source": "American Academy of Pediatrics, Clinical Report: The Evaluation of Suspected Child Physical Abuse (Christian, Pediatrics, 2015)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Pediatrics",
+   "task": "Mechanism",
+   "topic": "Nirsevimab mechanism for RSV prevention",
+   "stem": "A 3-day-old girl born at 39 weeks' gestation is seen in the newborn nursery in early November before discharge. Her mother did not receive an RSV vaccine during pregnancy. The infant is feeding well and has no medical problems. Temperature is 37.0°C (98.6°F), pulse is 140/min, and respirations are 40/min. Examination is normal. The physician recommends a single intramuscular dose of nirsevimab before discharge to protect her during her first respiratory syncytial virus season.",
+   "leadIn": "Which of the following best describes how this agent prevents RSV disease?",
+   "choices": [
+    {
+     "text": "It blocks the M2 ion channel to prevent viral uncoating",
+     "why": "M2 channel blockade is the mechanism of amantadine against influenza A and has no activity against RSV."
+    },
+    {
+     "text": "It inhibits the viral RNA-dependent RNA polymerase",
+     "why": "Polymerase inhibition describes nucleoside analogs such as ribavirin, which is not used for routine prevention."
+    },
+    {
+     "text": "It inhibits neuraminidase to prevent release of virions",
+     "why": "Neuraminidase inhibitors such as oseltamivir act on influenza virus, which, unlike RSV, uses neuraminidase for release."
+    },
+    {
+     "text": "It binds the viral F protein and blocks fusion with host cells",
+     "why": "Correct: nirsevimab is a long-acting monoclonal antibody to the prefusion F protein that neutralizes the virus by preventing membrane fusion."
+    },
+    {
+     "text": "It induces the infant's B cells to make antibodies to the virus",
+     "why": "That describes active immunization with a vaccine; nirsevimab provides passive immunity with a ready-made antibody."
+    },
+    {
+     "text": "It activates interferon signaling in respiratory epithelium",
+     "why": "Interferons and interferon inducers are not the mechanism of nirsevimab, which neutralizes virus directly."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The infant is entering her first RSV season (born in November) and her mother did not receive a prenatal RSV vaccine, so CDC/ACIP recommends nirsevimab. Nirsevimab is a human monoclonal IgG antibody directed against the prefusion conformation of the RSV fusion (F) glycoprotein. Binding the F protein prevents the conformational change that fuses the viral envelope with the host cell membrane, so the virus cannot enter respiratory epithelial cells. Its Fc region is modified to extend its half-life, so one dose protects through a typical season. This is passive immunization: no immune response from the infant is required.",
+   "objective": "Explain that nirsevimab gives passive protection against RSV by binding the prefusion F (fusion) protein and blocking viral entry, in contrast to vaccines, which induce active immunity.",
+   "source": "CDC/ACIP: Use of Nirsevimab for the Prevention of RSV Disease Among Infants and Young Children (MMWR, 2023); AAP Red Book 2024-2027"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Well-appearing febrile infant aged 8 to 21 days",
+   "stem": "A 15-day-old boy is brought to the emergency department because of a rectal temperature of 38.4°C (101.1°F) measured at home 1 hour ago. He was born at 39 weeks' gestation by uncomplicated vaginal delivery; maternal group B streptococcus screening was negative, and there were no maternal herpes simplex lesions. He has been breastfeeding well, with normal numbers of wet diapers. There are no sick contacts. Temperature is 38.3°C (100.9°F) rectally, pulse is 165/min, respirations are 42/min, and SpO2 is 99% on room air. He is alert, consolable and well perfused, with a flat anterior fontanelle. There are no rashes or vesicles, the lungs are clear, and the remainder of the examination is normal. Urinalysis shows no leukocyte esterase, nitrites or pyuria.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Chest radiograph and outpatient oral amoxicillin",
+     "why": "There are no respiratory findings to justify imaging, and oral antibiotics are inadequate for possible neonatal bacteremia or meningitis."
+    },
+    {
+     "text": "Blood culture and inflammatory markers, then home if normal",
+     "why": "Using inflammatory markers to decide on lumbar puncture and outpatient care applies to infants aged 22 to 60 days, not to those 21 days or younger."
+    },
+    {
+     "text": "Respiratory viral panel and discharge home if result is positive",
+     "why": "A positive viral test does not reliably exclude bacteremia or meningitis in neonates, and there are no respiratory symptoms here."
+    },
+    {
+     "text": "Single dose of intramuscular ceftriaxone and next-day follow-up",
+     "why": "Empiric antibiotics without CSF and blood cultures obscure the diagnosis, and outpatient management is not appropriate at this age."
+    },
+    {
+     "text": "Blood and CSF cultures, parenteral antibiotics and admission",
+     "why": "Correct: for a well-appearing febrile infant aged 8 to 21 days, AAP recommends urine, blood and CSF studies, parenteral antibiotics and hospital observation regardless of inflammatory markers."
+    },
+    {
+     "text": "Discharge home with a recheck by the pediatrician in 24 hours",
+     "why": "Febrile infants in the first 3 weeks have a high rate of invasive bacterial infection that cannot be excluded by appearance or urinalysis."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This is a well-appearing, term infant with fever (temperature at least 38.0°C) at 15 days of age. The AAP 2021 guideline groups infants aged 8 to 21 days separately because their risk of bacteremia and bacterial meningitis is high and clinical appearance is unreliable. For this group it recommends a urinalysis, blood culture, and lumbar puncture with CSF analysis and culture, empiric parenteral antibiotics, and admission for observation while cultures are pending. A normal urinalysis and a well appearance do not change this. Ampicillin plus either ceftazidime or gentamicin is typical empiric coverage, with acyclovir added if herpes simplex virus is suspected.",
+   "objective": "For a well-appearing febrile infant aged 8 to 21 days, obtain urine, blood and CSF studies, start parenteral antibiotics and admit, regardless of inflammatory marker results.",
+   "source": "American Academy of Pediatrics Clinical Practice Guideline: Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old (Pantell et al., Pediatrics, 2021)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Mild bronchiolitis managed as an outpatient",
+   "stem": "A 5-month-old girl is brought to the office in January because of 3 days of runny nose, cough and noisy breathing. Her 3-year-old brother attends day care and has a cold. She was born at term, has no medical problems and is fully vaccinated. She is breastfeeding a little less often than usual but still has 5 to 6 wet diapers daily. Temperature is 38.0°C (100.4°F), pulse is 145/min, respirations are 44/min, and SpO2 is 96% on room air. She is alert and smiling with copious clear nasal discharge. There are mild intercostal retractions, scattered fine crackles and end-expiratory wheezes bilaterally. Mucous membranes are moist and capillary refill is less than 2 seconds.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Chest radiograph to exclude pneumonia",
+     "why": "Routine radiographs are not recommended in typical bronchiolitis; they often show atelectasis that leads to unnecessary antibiotics."
+    },
+    {
+     "text": "Supportive home care with nasal suction",
+     "why": "Correct: mild bronchiolitis with adequate oxygenation and hydration is managed with supportive care at home and clear return precautions."
+    },
+    {
+     "text": "Nebulized hypertonic saline in the office",
+     "why": "AAP recommends against nebulized hypertonic saline in the outpatient or emergency setting; it may be considered only for hospitalized infants."
+    },
+    {
+     "text": "Oral dexamethasone for 3 days",
+     "why": "Systemic corticosteroids do not shorten illness or prevent admission in bronchiolitis and are not recommended."
+    },
+    {
+     "text": "Trial of nebulized albuterol in the office",
+     "why": "AAP recommends against bronchodilators in bronchiolitis because they do not improve outcomes such as hospitalization or length of illness."
+    },
+    {
+     "text": "Rapid RSV antigen testing of nasal secretions",
+     "why": "Viral testing does not change management of typical bronchiolitis and is not routinely recommended."
+    },
+    {
+     "text": "Oral amoxicillin for 7 days",
+     "why": "Bronchiolitis is viral; antibiotics are indicated only for a documented bacterial coinfection such as acute otitis media."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The infant has typical bronchiolitis: a viral upper respiratory prodrome in winter followed by cough, crackles and wheezes in an infant younger than 2 years. Bronchiolitis is a clinical diagnosis. She is well appearing with mild retractions, an SpO2 of 96%, moist mucous membranes and adequate urine output, so she can be managed at home. Care is supportive: gentle nasal suctioning, especially before feeds, maintaining hydration, avoiding tobacco smoke, and return precautions for increased work of breathing, poor feeding, fewer wet diapers or apnea. AAP recommends against albuterol, epinephrine, systemic corticosteroids, routine chest radiographs, routine viral testing and antibiotics.",
+   "objective": "Manage mild bronchiolitis in a well-hydrated infant with normal oxygen saturation with supportive care at home and return precautions, avoiding bronchodilators, corticosteroids, routine imaging and antibiotics.",
+   "source": "American Academy of Pediatrics Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis (Ralston et al., Pediatrics, 2014)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Emergency medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Moderate croup with stridor at rest",
+   "stem": "A 2-year-old boy is brought to the emergency department at 2:00 AM because of a harsh cough and noisy breathing that began suddenly tonight. He had a runny nose and low-grade fever for 2 days. He is fully vaccinated and has no medical problems. Temperature is 38.2°C (100.8°F), pulse is 145/min, respirations are 38/min, and SpO2 is 95% on room air. He is sitting on his mother's lap, alert and interactive, with a barking cough and hoarse cry. Inspiratory stridor is audible at rest, and there are moderate suprasternal and intercostal retractions. He is not drooling, and air entry is decreased but symmetric. There is no cyanosis.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "text": "Oral amoxicillin and a cough suppressant",
+     "why": "Croup is usually caused by parainfluenza virus; antibiotics and cough suppressants have no role."
+    },
+    {
+     "text": "Oral dexamethasone alone, then discharge home",
+     "why": "Dexamethasone alone is appropriate for mild croup without stridor at rest; this child needs nebulized epinephrine and observation."
+    },
+    {
+     "text": "Humidified cool mist and observation only",
+     "why": "Humidified air has not been shown to improve croup symptoms and delays effective treatment of stridor at rest."
+    },
+    {
+     "text": "Nebulized epinephrine plus dexamethasone",
+     "why": "Correct: stridor at rest with retractions indicates moderate croup, which is treated with nebulized epinephrine for rapid relief plus a single dose of dexamethasone."
+    },
+    {
+     "text": "Nebulized albuterol and ipratropium bromide",
+     "why": "Beta-2 agonists and anticholinergics treat lower airway bronchospasm and do not relieve subglottic edema."
+    },
+    {
+     "text": "Intravenous ceftriaxone and vancomycin",
+     "why": "Antibiotics are for bacterial tracheitis or epiglottitis, which present with high fever and a toxic appearance, not a viral prodrome and barking cough."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "A barking cough, hoarseness and inspiratory stridor after a viral prodrome in a 2-year-old are classic for croup (laryngotracheobronchitis), most often from parainfluenza virus. Stridor at rest with retractions in an alert child indicates moderate croup. Nebulized epinephrine (racemic or L-epinephrine) causes alpha-adrenergic vasoconstriction of the subglottic mucosa and improves symptoms within minutes, but the effect wears off within about 2 hours. A single dose of dexamethasone, oral or intramuscular, reduces airway inflammation over the following hours and lowers the rate of return visits and admission. Children who receive epinephrine should be observed for several hours for rebound before discharge.",
+   "objective": "Treat moderate croup (stridor at rest with retractions) with nebulized epinephrine plus a single dose of dexamethasone, and observe for rebound after epinephrine.",
+   "source": "Cochrane reviews: Glucocorticoids for croup in children (Gates et al., 2018) and Nebulized epinephrine for croup in children (Bjornson et al., 2013)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Pediatrics",
+   "task": "Diagnosis",
+   "topic": "Bacterial tracheitis after a viral prodrome",
+   "stem": "A 3-year-old girl is brought to the emergency department because of worsening breathing. Three days ago she developed a runny nose, low-grade fever and a barking cough, which her pediatrician treated with one dose of oral dexamethasone. Over the past 8 hours her fever has risen and she has become ill appearing. Her vaccinations are up to date. Temperature is 39.9°C (103.8°F), pulse is 175/min, respirations are 40/min, blood pressure is 92/58 mm Hg, and SpO2 is 92% on room air. She is lethargic but lies flat comfortably, with a brassy cough producing thick yellow secretions. There is inspiratory and expiratory stridor with marked retractions. She is not drooling and can swallow. Neck range of motion is full. Nebulized racemic epinephrine produces no improvement. Leukocyte count is 21,500/mm3 with 18% bands.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Retropharyngeal abscess",
+     "why": "Retropharyngeal abscess presents with neck stiffness or limited extension, dysphagia and drooling rather than a barking cough."
+    },
+    {
+     "text": "Bacterial tracheitis",
+     "why": "Correct: a croup-like illness that worsens with high fever, toxicity, purulent secretions and no response to epinephrine suggests bacterial tracheitis."
+    },
+    {
+     "text": "Spasmodic croup",
+     "why": "Spasmodic croup is recurrent, nocturnal and afebrile, with rapid resolution, unlike this toxic febrile illness."
+    },
+    {
+     "text": "Viral croup",
+     "why": "Viral croup causes low-grade fever and responds to epinephrine; high fever, toxicity and purulent secretions point to a bacterial process."
+    },
+    {
+     "text": "Foreign body aspiration",
+     "why": "Aspiration causes sudden choking and unilateral findings, usually without a febrile viral prodrome or purulent secretions."
+    },
+    {
+     "text": "Acute epiglottitis",
+     "why": "Epiglottitis causes sudden onset, drooling, dysphagia and tripod positioning without a barking cough, and is rare in vaccinated children."
+    },
+    {
+     "text": "Peritonsillar abscess",
+     "why": "Peritonsillar abscess causes sore throat, trismus, a muffled voice and uvular deviation in older children and adolescents."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Bacterial tracheitis classically follows a viral croup-like illness. Clues here are the biphasic course (barking cough for 3 days, then a sudden rise in fever and toxic appearance), temperature 39.9°C, a brassy cough with thick purulent secretions, biphasic stridor, no response to nebulized epinephrine, and leukocytosis with bandemia. Staphylococcus aureus is the most common cause. The absence of drooling and the ability to lie flat argue against epiglottitis, and full neck motion argues against retropharyngeal abscess. Management is airway protection (often intubation in a controlled setting), endoscopy with removal of purulent membranes, and intravenous antibiotics covering S. aureus, including methicillin-resistant strains.",
+   "objective": "Diagnose bacterial tracheitis in a child whose croup-like illness worsens with high fever, toxic appearance, purulent secretions and no response to nebulized epinephrine.",
+   "source": "American Academy of Pediatrics, Red Book: 2024-2027 Report of the Committee on Infectious Diseases"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Pediatrics",
+   "task": "Screening/Prevention",
+   "topic": "Universal predischarge bilirubin screening",
+   "stem": "A 36-hour-old girl is examined in the newborn nursery before planned discharge. She was born at 39 weeks' gestation by vaginal delivery after an uncomplicated pregnancy. Birth weight was 3,300 g (7 lb 4 oz); current weight is 3,150 g. She is exclusively breastfed and feeding every 2 to 3 hours, with 4 wet diapers and 3 stools in the past 24 hours. The mother's blood type is A positive and her antibody screen was negative. Temperature is 36.9°C (98.4°F), pulse is 138/min, and respirations are 44/min. She is vigorous with a normal suck. Mild yellow discoloration of the face is visible in daylight; the trunk is not visibly jaundiced. The remainder of the examination is normal.",
+   "leadIn": "Which of the following is the most appropriate next step before discharge?",
+   "choices": [
+    {
+     "text": "Advise indirect sunlight exposure at home",
+     "why": "Sunlight is not a safe or reliable treatment for neonatal jaundice and is not recommended."
+    },
+    {
+     "text": "Discharge with visual reassessment at the first visit",
+     "why": "Visual estimation of jaundice is unreliable, and AAP recommends an objective bilirubin measurement for all newborns before discharge."
+    },
+    {
+     "text": "Direct antiglobulin test on the infant's blood",
+     "why": "A DAT is indicated when the mother's antibody screen is positive or she is group O Rh-positive; neither applies here."
+    },
+    {
+     "text": "Transcutaneous or serum bilirubin measurement",
+     "why": "Correct: AAP recommends measuring TcB or TSB in every newborn between 24 and 48 hours or before discharge and interpreting it on hour-specific thresholds."
+    },
+    {
+     "text": "Supplement breastfeeds with water or dextrose water",
+     "why": "Water or dextrose supplements do not prevent hyperbilirubinemia and may worsen it by reducing milk intake."
+    },
+    {
+     "text": "Start phototherapy before discharge from the nursery",
+     "why": "Phototherapy is started only when bilirubin exceeds an hour-specific threshold; no level has been measured yet."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The AAP 2022 hyperbilirubinemia guideline recommends that every infant born at 35 or more weeks' gestation have a transcutaneous (TcB) or total serum (TSB) bilirubin measured between 24 and 48 hours after birth, or before discharge if that is earlier. Visual assessment of jaundice, even with cephalocaudal progression, is unreliable, especially in darker skin. The measured value is interpreted against hour-specific phototherapy thresholds that account for gestational age and hyperbilirubinemia neurotoxicity risk factors, and it guides the timing of follow-up after discharge. This infant has normal feeding and expected weight loss (about 4.5%) and no maternal antibodies, but still needs objective screening.",
+   "objective": "Measure transcutaneous or total serum bilirubin in every newborn of 35 or more weeks' gestation between 24 and 48 hours after birth or before discharge, rather than relying on visual assessment.",
+   "source": "American Academy of Pediatrics Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation (Kemper et al., Pediatrics, 2022)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Oral rehydration for moderate dehydration",
+   "stem": "An 18-month-old boy is brought to an urgent care clinic because of 2 days of vomiting and watery, nonbloody diarrhea. He vomited 4 times yesterday and once this morning, and has had 6 loose stools today. His last wet diaper was 7 hours ago. Several children at his day care have similar symptoms. Weight is 10.6 kg; it was 11.2 kg at a visit 1 week ago. Temperature is 37.9°C (100.2°F), pulse is 138/min, respirations are 28/min, and blood pressure is 94/58 mm Hg. He is fussy but consolable and interactive. Mucous membranes are dry, eyes are mildly sunken, and capillary refill is 2 to 3 seconds. The abdomen is soft and nontender with hyperactive bowel sounds. He drinks 10 mL from a syringe and keeps it down.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous 0.9% saline bolus of 20 mL/kg",
+     "why": "Intravenous fluids are for severe dehydration, shock, altered mental status or failure of oral rehydration, none of which is present."
+    },
+    {
+     "text": "Diluted apple juice or a sports drink at home",
+     "why": "Juices and sports drinks have inappropriate sodium and carbohydrate content for replacing ongoing diarrheal losses in moderate dehydration."
+    },
+    {
+     "text": "Bowel rest with nothing by mouth for 12 hours",
+     "why": "Withholding fluids worsens dehydration; early oral rehydration and refeeding are recommended."
+    },
+    {
+     "text": "Small, frequent oral rehydration solution",
+     "why": "Correct: moderate dehydration in a child who can drink is treated first with oral rehydration solution given in small, frequent amounts."
+    },
+    {
+     "text": "Nasogastric tube placement for continuous feeds",
+     "why": "Nasogastric rehydration is an option only when a child cannot or will not drink; this child is tolerating oral fluid."
+    },
+    {
+     "text": "Oral loperamide to slow the diarrhea",
+     "why": "Antimotility drugs are not recommended in young children because of the risk of ileus and central nervous system effects."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This child has acute viral gastroenteritis with moderate dehydration: a 0.6-kg loss from 11.2 kg (about 5%), dry mucous membranes, mildly sunken eyes, reduced urine output and capillary refill of 2 to 3 seconds, while remaining alert with normal blood pressure. Oral rehydration therapy with a glucose-electrolyte solution is the recommended first-line treatment for mild to moderate dehydration. It works because sodium-glucose cotransport in the small intestine stays intact during diarrhea. Small volumes, such as 5 mL every 1 to 2 minutes, are given to limit vomiting, and the amount is increased as tolerated. Age-appropriate feeding should resume once he is rehydrated. Intravenous fluids are reserved for severe dehydration or failure of oral therapy.",
+   "objective": "Treat mild to moderate dehydration from gastroenteritis in a child who can drink with oral rehydration solution in small, frequent volumes, reserving intravenous fluids for severe dehydration or oral failure.",
+   "source": "CDC: Managing Acute Gastroenteritis Among Children: Oral Rehydration, Maintenance, and Nutritional Therapy (MMWR Recommendations and Reports, 2003)"
+  }
+ ],
+ "article": {
+  "title": "Bronchiolitis and croup: two viral airway illnesses, two different playbooks",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "**Bronchiolitis** is a viral infection of the small airways in children younger than 2 years, most often caused by respiratory syncytial virus (RSV). Peak season in the US is late fall through winter. It starts with 2 to 3 days of rhinorrhea and congestion, then cough, tachypnea, retractions, fine crackles and wheezes. Symptoms often peak around days 3 to 5. Findings change from minute to minute as secretions move, so repeated examination is more useful than a single snapshot.\n\nInfants at higher risk of severe disease include those born prematurely, those younger than about 12 weeks, and those with hemodynamically significant heart disease, chronic lung disease or immunodeficiency. Young infants may present with **apnea** before any wheeze.\n\n**Croup** (laryngotracheobronchitis) is subglottic inflammation, most often from parainfluenza virus, typically in children aged 6 months to 3 years. After a mild viral prodrome, the child develops a **barking cough**, hoarseness and inspiratory stridor, classically worse at night. Fever is usually low grade. The key severity marker is **stridor at rest**: stridor only with agitation suggests mild croup, while stridor at rest with retractions means at least moderate disease. Lethargy, decreased air entry, or a quiet chest in a child who was noisy signal impending respiratory failure.\n\nBoth are clinical diagnoses. The work is recognizing severity and ruling out mimics."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Assess the airway and work of breathing first.** Keep a child with stridor calm on the parent's lap. Look at respiratory rate, retractions, nasal flaring, grunting, mental status and color, and check pulse oximetry.\n2. **Place the illness in the right compartment.** Wheezes and crackles after a cold in an infant point to the lower airway (bronchiolitis). Barking cough with inspiratory stridor points to the subglottis (croup).\n3. **Screen for red flags that suggest something else.** Drooling, dysphagia, tripod posture and toxic appearance suggest epiglottitis. High fever, toxicity, purulent secretions and no response to epinephrine suggest bacterial tracheitis. Neck stiffness or limited extension suggests retropharyngeal abscess. Sudden choking or unilateral findings suggest a foreign body. Recurrent or persistent stridor in a young infant suggests a structural lesion such as subglottic stenosis or hemangioma.\n4. **Skip routine tests in typical cases.** AAP recommends against routine chest radiographs and viral testing in bronchiolitis. Neck radiographs are not needed to diagnose croup; the AP \"steeple sign\" is neither sensitive nor specific.\n5. **Assess hydration.** Feeding, wet diapers, mucous membranes and capillary refill decide whether supportive care at home is realistic.\n6. **In a febrile young infant with bronchiolitis,** remember that a viral infection lowers but does not eliminate the risk of urinary tract infection; follow the febrile infant pathway for the youngest infants."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Bronchiolitis** care is supportive (AAP 2014):\n\n- Gentle nasal suctioning, especially before feeds; avoid routine deep suctioning.\n- Hydration by mouth if possible, otherwise nasogastric or intravenous isotonic fluids.\n- Supplemental oxygen when SpO2 stays below 90%. Continuous oximetry is not required in infants who are not receiving oxygen.\n- Do **not** give albuterol, epinephrine, systemic corticosteroids or antibiotics (unless there is a separate bacterial infection). Nebulized hypertonic saline is not recommended in the emergency department and may be considered only for hospitalized infants.\n- Admit for hypoxemia, inability to maintain hydration, apnea or significant distress. High-flow nasal cannula and noninvasive ventilation are used for escalating support.\n\n**Croup** care is pharmacologic:\n\n- **Every** child with croup, including mild cases, benefits from a single dose of **dexamethasone** (oral or intramuscular).\n- Add **nebulized epinephrine** for stridor at rest or significant retractions. It works within minutes but wears off in about 2 hours, so observe for several hours afterward before discharge.\n- Give oxygen if needed and keep the child calm. Humidified air has not been shown to help.\n- Admit for persistent stridor at rest after treatment, repeated epinephrine doses, hypoxemia or poor oral intake. Intubation is rarely needed and is done with a smaller-than-usual tube.\n\nAntipyretics are fine for comfort in both illnesses. Over-the-counter cough and cold medicines should be avoided in young children."
+   },
+   {
+    "heading": "Prevention and an epidemiology link",
+    "markdown": "Both illnesses spread by droplets and contact. Handwashing, avoiding tobacco smoke and, where possible, limiting exposure to sick contacts help. For RSV, CDC/ACIP recommends either **maternal RSV vaccination** late in pregnancy during the season or the long-acting monoclonal antibody **nirsevimab** for infants younger than 8 months entering their first RSV season whose mothers were not vaccinated. Some high-risk children also receive a dose in their second season. Clesrovimab is an alternative monoclonal antibody. Annual influenza vaccination from 6 months of age reduces another viral trigger.\n\nStep 3 may link this topic to study design. Infants with severe RSV bronchiolitis are more likely to wheeze later in childhood, but observational studies cannot easily separate cause from shared predisposition. A family tendency to atopy or smaller airways may increase both severe bronchiolitis and later asthma, which is **confounding**. Randomized trials of RSV prevention provide stronger evidence because randomization balances these factors between groups."
+   }
+  ],
+  "traps": [
+   "Giving albuterol or corticosteroids to an infant with first-episode bronchiolitis: AAP recommends against both.",
+   "Ordering a chest radiograph in typical bronchiolitis; atelectasis is often misread as pneumonia and leads to unnecessary antibiotics.",
+   "Discharging a child right after nebulized epinephrine for croup without several hours of observation for rebound stridor.",
+   "Withholding dexamethasone from mild croup; a single dose is recommended for all severities.",
+   "Labeling a toxic, high-fever child with purulent secretions and no response to epinephrine as croup instead of bacterial tracheitis.",
+   "Agitating a child with stridor (needle sticks, tongue blades, lying supine for imaging) can precipitate complete obstruction.",
+   "Starting oxygen for an SpO2 of 92% to 94% in bronchiolitis; AAP uses a threshold of persistent SpO2 below 90%.",
+   "Missing apnea as the presenting sign of RSV in a young or premature infant."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Feature",
+    "Bronchiolitis",
+    "Croup"
+   ],
+   "rows": [
+    [
+     "Usual age",
+     "Younger than 2 years",
+     "6 months to 3 years"
+    ],
+    [
+     "Main virus",
+     "RSV",
+     "Parainfluenza"
+    ],
+    [
+     "Site",
+     "Small lower airways",
+     "Subglottic larynx and trachea"
+    ],
+    [
+     "Hallmark findings",
+     "Crackles, wheezes, retractions after a cold",
+     "Barking cough, hoarseness, inspiratory stridor"
+    ],
+    [
+     "Key treatment",
+     "Supportive: suction, hydration, oxygen if SpO2 below 90%",
+     "Dexamethasone for all; nebulized epinephrine for stridor at rest"
+    ],
+    [
+     "Avoid",
+     "Bronchodilators, steroids, routine imaging, antibiotics",
+     "Agitation, sedation, early discharge after epinephrine"
+    ],
+    [
+     "Prevention",
+     "Maternal RSV vaccine or nirsevimab",
+     "Hand hygiene; no specific vaccine"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 3-month-old with 4 days of cough and wheezes has SpO2 of 93%, feeds well and has mild retractions. Does she need a trial of albuterol?",
+    "a": "No. AAP recommends against bronchodilators in bronchiolitis; she needs supportive care, and oxygen is not indicated above 90%."
+   },
+   {
+    "q": "A 2-year-old with barking cough has stridor only when crying and no retractions. What treatment is recommended?",
+    "a": "A single dose of oral dexamethasone and home care; nebulized epinephrine is reserved for stridor at rest."
+   },
+   {
+    "q": "Ninety minutes after nebulized epinephrine and dexamethasone, a toddler with croup has no stridor at rest. Can he go home now?",
+    "a": "Not yet; observe for a few more hours because epinephrine's effect wanes after about 2 hours and stridor can rebound."
+   }
+  ],
+  "guidelines": [
+   "American Academy of Pediatrics: The Diagnosis, Management, and Prevention of Bronchiolitis (Ralston et al., Pediatrics, 2014)",
+   "CDC/ACIP: Use of Nirsevimab for the Prevention of RSV Disease Among Infants and Young Children (MMWR, 2023)",
+   "CDC/ACIP: Use of the Pfizer Respiratory Syncytial Virus Vaccine During Pregnancy for the Prevention of RSV-Associated Lower Respiratory Tract Disease in Infants (MMWR, 2023)",
+   "Cochrane review: Glucocorticoids for croup in children (Gates et al., 2018)",
+   "Cochrane review: Nebulized epinephrine for croup in children (Bjornson et al., 2013)",
+   "American Academy of Pediatrics, Red Book: 2024-2027 Report of the Committee on Infectious Diseases"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Noisy breathing at night in a 2-year-old boy",
+  "patient": {
+   "age": 2,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "02:00",
+  "chiefComplaint": "Barking cough and noisy breathing that woke him from sleep",
+  "history": "A 2-year-old boy is brought to the emergency department by his parents at 2:00 AM. He had a runny nose, mild cough and temperatures up to 38.3°C for 2 days. Tonight he woke with a loud, seal-like cough, a hoarse cry and noisy breathing on inspiration that has persisted for 1 hour despite sitting in a steamy bathroom. He has been drinking normally and had a wet diaper 3 hours ago. No choking episode, drooling, difficulty swallowing or rash. Past history: term birth; one similar but milder episode at 14 months that resolved at home; no hospitalizations, no known airway problems. Medications: acetaminophen as needed. Allergies: none. Immunizations: up to date except he has not received this season's influenza vaccine. Social: attends day care, where several children have colds; his father smokes cigarettes outside the home. Family history: noncontributory.",
+  "exam": {
+   "General": "Alert, anxious toddler sitting upright on his mother's lap; barking cough and hoarse cry; consolable; not toxic appearing; no drooling",
+   "HEENT": "Clear rhinorrhea; mildly erythematous pharynx without exudate (examined without a tongue blade); tympanic membranes normal; mucous membranes moist",
+   "Neck": "Supple with full range of motion; small, nontender anterior cervical lymph nodes",
+   "Chest/Lungs": "Inspiratory stridor audible at rest; moderate suprasternal and subcostal retractions; air entry mildly decreased but symmetric; no wheezes or crackles",
+   "Cardiac": "Tachycardic, regular rhythm, no murmur; capillary refill less than 2 seconds",
+   "Abdomen": "Soft, nontender, no hepatosplenomegaly",
+   "Extremities": "Warm and well perfused; no edema",
+   "Neuro": "Alert, interactive, moves all extremities; age-appropriate",
+   "Skin": "No rash, no cyanosis, no bruising",
+   "Genitourinary/Pelvic": "Normal male genitalia; wet diaper",
+   "Rectal": "Deferred",
+   "Psychiatric": "Anxious when separated from mother, calms in her arms"
+  },
+  "trueDiagnosis": "Moderate viral croup (laryngotracheobronchitis)",
+  "states": {
+   "baseline": {
+    "label": "Moderate croup",
+    "status": "He's barking and has stridor at rest with moderate retractions, but he's alert and calm on mom's lap.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 150,
+     "sbp": 98,
+     "dbp": 60,
+     "rr": 38,
+     "temp": 38.2,
+     "spo2": 95
+    }
+   },
+   "improved": {
+    "label": "Improved after epinephrine",
+    "status": "The stridor at rest is gone and the retractions are much better; he's playing with a toy.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "No stridor at rest, mild stridor only when crying; minimal subcostal retractions; good symmetric air entry",
+     "General": "Alert, playful toddler with an occasional barking cough"
+    },
+    "vitals": {
+     "hr": 160,
+     "sbp": 100,
+     "dbp": 62,
+     "rr": 30,
+     "temp": 38,
+     "spo2": 98
+    }
+   },
+   "resolved": {
+    "label": "Sustained improvement",
+    "status": "He's been comfortable for hours without stridor at rest, and he's drinking juice.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "No stridor at rest or with agitation; no retractions; clear breath sounds",
+     "General": "Well appearing, sleepy but easily arousable, occasional barking cough"
+    },
+    "vitals": {
+     "hr": 128,
+     "sbp": 98,
+     "dbp": 60,
+     "rr": 26,
+     "temp": 37.6,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Severe croup",
+    "status": "He's getting worse: loud stridor at rest, deep retractions, and he's getting agitated.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Loud inspiratory and some expiratory stridor at rest; marked suprasternal, intercostal and subcostal retractions; decreased air entry",
+     "General": "Agitated, anxious, using accessory muscles"
+    },
+    "vitals": {
+     "hr": 175,
+     "sbp": 102,
+     "dbp": 64,
+     "rr": 50,
+     "temp": 38.3,
+     "spo2": 91
+    }
+   },
+   "critical": {
+    "label": "Impending respiratory failure",
+    "status": "He's very sleepy now, the stridor is quieter but he's barely moving air, and his sats are dropping.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Soft stridor with markedly decreased air entry; severe retractions; paradoxical breathing",
+     "General": "Lethargic, pale with perioral cyanosis",
+     "Neuro": "Lethargic, responds only to voice"
+    },
+    "vitals": {
+     "hr": 190,
+     "sbp": 90,
+     "dbp": 52,
+     "rr": 56,
+     "temp": 38.3,
+     "spo2": 84
+    }
+   },
+   "arrest": {
+    "label": "Respiratory arrest",
+    "status": "He's stopped breathing and his heart rate is falling. Call the code!",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 50,
+     "sbp": 50,
+     "dbp": 25,
+     "rr": 0,
+     "temp": 38,
+     "spo2": 60
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 40,
+    "unless": [
+     "racemic_epi"
+    ],
+    "toState": "worse",
+    "message": "Nurse: His stridor is louder and he's pulling hard with every breath. He's getting agitated."
+   },
+   {
+    "atMin": 90,
+    "unless": [
+     "racemic_epi"
+    ],
+    "toState": "critical",
+    "message": "Nurse: He's suddenly quiet and sleepy, his sats are 84% and he's barely moving air."
+   },
+   {
+    "atMin": 140,
+    "unless": [
+     "racemic_epi"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: He's stopped breathing! Heart rate is dropping. Calling the code."
+   },
+   {
+    "atMin": 150,
+    "unless": [
+     "dexamethasone"
+    ],
+    "toState": "worse",
+    "message": "Nurse: The stridor at rest is back and his retractions are worse again. The breathing treatment seems to have worn off."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "racemic_epi"
+    ],
+    "delayMin": 15,
+    "toState": "improved",
+    "message": "Nurse: After the nebulizer, his stridor at rest is gone and he's much more comfortable."
+   },
+   {
+    "after": [
+     "racemic_epi",
+     "dexamethasone"
+    ],
+    "delayMin": 180,
+    "toState": "resolved",
+    "message": "Nurse: He's been observed for hours since the epinephrine and has no stridor at rest. He's drinking well."
+   }
+  ],
+  "orders": [
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "SpO2 95% on room air",
+    "stateResults": {
+     "improved": "SpO2 98% on room air",
+     "resolved": "SpO2 98% on room air",
+     "worse": "SpO2 91% on room air",
+     "critical": "SpO2 84% on room air",
+     "arrest": "SpO2 60%, poor waveform"
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Sinus tachycardia at 150/min, no ectopy; respiratory rate 38/min",
+    "stateResults": {
+     "improved": "Sinus tachycardia at 160/min; respiratory rate 30/min",
+     "resolved": "Sinus rhythm at 128/min; respiratory rate 26/min",
+     "worse": "Sinus tachycardia at 175/min; respiratory rate 50/min",
+     "critical": "Sinus tachycardia at 190/min; respiratory rate 56/min with shallow breaths",
+     "arrest": "Sinus bradycardia at 50/min; no spontaneous respirations"
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "dexamethasone",
+    "name": "Dexamethasone",
+    "aliases": [
+     "decadron",
+     "dex",
+     "dexamethasone po",
+     "dexamethasone im",
+     "oral dexamethasone",
+     "corticosteroid",
+     "steroid"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Single dose of dexamethasone 0.6 mg/kg given orally; tolerated without vomiting",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "racemic_epi",
+    "name": "Nebulized racemic epinephrine",
+    "aliases": [
+     "racemic epinephrine",
+     "nebulized epinephrine",
+     "epinephrine neb",
+     "racepinephrine",
+     "l-epinephrine nebulized",
+     "epi neb"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Nebulized racemic epinephrine given by mask held near the face while the child sits on his mother's lap",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 2,
+    "result": "Blow-by humidified oxygen held near the face by the parent",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "prednisone",
+    "name": "Prednisone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oral prednisolone given; tolerated",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "budesonide_neb",
+    "name": "Nebulized budesonide",
+    "aliases": [
+     "budesonide",
+     "pulmicort",
+     "inhaled corticosteroid"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Nebulized budesonide given",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oral acetaminophen 15 mg/kg given for fever",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oral ibuprofen 10 mg/kg given for fever",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cool_mist",
+    "name": "Humidified cool mist",
+    "aliases": [
+     "mist",
+     "humidified air",
+     "cool mist",
+     "humidifier",
+     "mist tent"
+    ],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Cool mist humidifier placed at the bedside; no change in stridor",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "heliox",
+    "name": "Heliox",
+    "aliases": [
+     "helium-oxygen",
+     "helium oxygen mixture"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Heliox 70:30 via nonrebreather mask; mild reduction in work of breathing while on it",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "resp_pcr",
+    "name": "Respiratory viral PCR (influenza/SARS-CoV-2)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Respiratory pathogen PCR: parainfluenza virus type 1 detected; influenza A/B, RSV and SARS-CoV-2 not detected",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "xr_neck",
+    "name": "Neck radiographs (AP and lateral soft tissue)",
+    "aliases": [
+     "neck x-ray",
+     "soft tissue neck x-ray",
+     "lateral neck film",
+     "airway films",
+     "steeple sign"
+    ],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "AP view: subglottic narrowing of the trachea (steeple sign). Lateral view: normal epiglottis and prevertebral soft tissues; no radiopaque foreign body",
+    "class": "unnecessary",
+    "why": "Croup is a clinical diagnosis; radiographs are reserved for atypical courses and may require the child to leave the monitored area."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Chest radiograph: clear lungs, no consolidation or effusion, normal heart size",
+    "class": "unnecessary",
+    "why": "There are no lower respiratory findings, and imaging does not change management of croup."
+   },
+   {
+    "key": "ct_neck",
+    "name": "CT of the neck",
+    "aliases": [
+     "neck ct",
+     "ct soft tissue neck",
+     "ct airway"
+    ],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Subglottic tracheal narrowing; no retropharyngeal abscess, mass or foreign body",
+    "class": "harmful",
+    "why": "Sending a child with stridor at rest supine to a CT scanner, often with sedation, risks acute airway obstruction away from airway equipment and adds radiation."
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Leukocytes 9,800/mm3 (lymphocytes 55%), hemoglobin 11.9 g/dL, platelets 310,000/mm3",
+    "class": "unnecessary",
+    "why": "Venipuncture agitates the child and can worsen stridor; blood tests do not change management of croup."
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Sodium 138 mEq/L, potassium 4.2 mEq/L, chloride 104 mEq/L, bicarbonate 22 mEq/L, BUN 10 mg/dL, creatinine 0.3 mg/dL, glucose 98 mg/dL",
+    "class": "unnecessary",
+    "why": "He is drinking and well hydrated; electrolytes add nothing and the needle stick increases agitation."
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "No growth at 48 hours",
+    "class": "unnecessary",
+    "why": "Bacteremia is not a concern in a nontoxic child with viral croup."
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.38, PaCO2 40 mm Hg, PaO2 78 mm Hg on room air, bicarbonate 23 mEq/L",
+    "stateResults": {
+     "critical": "pH 7.21, PaCO2 62 mm Hg, PaO2 52 mm Hg on room air, bicarbonate 24 mEq/L"
+    },
+    "class": "unnecessary",
+    "why": "Arterial puncture causes distress that can precipitate obstruction; respiratory status in croup is judged clinically."
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "22-gauge IV placed in the left hand after three attempts; the child cried throughout",
+    "class": "unnecessary",
+    "why": "He is drinking and does not need IV access; the procedure increases agitation and stridor."
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 20,
+    "result": "0.9% saline 20 mL/kg infused",
+    "class": "unnecessary",
+    "why": "He is not dehydrated and has normal perfusion."
+   },
+   {
+    "key": "albuterol",
+    "name": "Albuterol, nebulized",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Nebulized albuterol given; no change in stridor or retractions",
+    "class": "unnecessary",
+    "why": "Beta-2 agonists treat lower airway bronchospasm and do not relieve subglottic edema."
+   },
+   {
+    "key": "ipratropium",
+    "name": "Ipratropium, nebulized",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Nebulized ipratropium given; no change in stridor",
+    "class": "unnecessary",
+    "why": "Anticholinergic bronchodilators have no role in croup."
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ceftriaxone given intramuscularly",
+    "class": "unnecessary",
+    "why": "Croup is viral; antibiotics are reserved for suspected bacterial tracheitis or epiglottitis."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Lorazepam given; the child becomes drowsy with shallower breathing",
+    "class": "harmful",
+    "why": "Sedation depresses respiratory drive and masks the agitation that signals worsening obstruction in croup."
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Morphine given; respirations become shallow and SpO2 falls",
+    "class": "harmful",
+    "why": "Opioids cause respiratory depression in a child with a partially obstructed airway."
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Intubated by the anesthesia team with an endotracheal tube one half-size smaller than predicted for age",
+    "class": "unnecessary",
+    "why": "Intubation is rarely needed in croup and is reserved for impending respiratory failure that does not respond to nebulized epinephrine."
+   },
+   {
+    "key": "consult_ent",
+    "name": "Otolaryngology consult",
+    "aliases": [
+     "ent consult",
+     "ent",
+     "otolaryngology",
+     "laryngoscopy"
+    ],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "ENT: findings consistent with viral croup; no airway endoscopy needed unless the course is atypical or recurrent episodes become frequent",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "Social work: supportive family, transportation available, no concerns",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Parents counseled to return for stridor at rest, retractions, difficulty swallowing or drooling, cyanosis, lethargy or poor fluid intake",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Father counseled on the effects of secondhand smoke on children's airways and offered cessation resources",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Parents agree to influenza vaccination at the follow-up visit once fever resolves, or it is given today per their preference",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Parents counseled to give acetaminophen or ibuprofen for fever or discomfort and to avoid cough and cold medicines in young children",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "pulse_ox",
+     "monitor"
+    ],
+    "label": "Continuous pulse oximetry and cardiorespiratory monitoring",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "Stridor at rest requires continuous monitoring to detect deterioration."
+   },
+   {
+    "keys": [
+     "racemic_epi"
+    ],
+    "label": "Nebulized epinephrine for stridor at rest",
+    "deadlineMin": 30,
+    "points": 20,
+    "why": "Nebulized epinephrine rapidly reduces subglottic edema in moderate to severe croup."
+   },
+   {
+    "keys": [
+     "dexamethasone",
+     "prednisone"
+    ],
+    "label": "Single dose of systemic corticosteroid",
+    "deadlineMin": 30,
+    "points": 20,
+    "why": "Dexamethasone reduces airway inflammation, shortens symptoms and prevents rebound after epinephrine wears off."
+   },
+   {
+    "keys": [
+     "acetaminophen",
+     "ibuprofen"
+    ],
+    "label": "Antipyretic for comfort",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Treating fever and discomfort reduces agitation and oxygen demand."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Return precautions before discharge",
+    "deadlineMin": 300,
+    "points": 10,
+    "why": "Croup often worsens at night for 1 to 2 more days, so parents need clear signs to return."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "lorazepam"
+    ],
+    "penalty": 15,
+    "why": "Benzodiazepine sedation can precipitate respiratory failure in a child with upper airway obstruction."
+   },
+   {
+    "keys": [
+     "morphine"
+    ],
+    "penalty": 15,
+    "why": "Opioids depress respiratory drive in a child with a narrowed airway."
+   },
+   {
+    "keys": [
+     "ct_neck"
+    ],
+    "penalty": 10,
+    "why": "Leaving the monitored area for supine imaging risks sudden airway obstruction without airway equipment."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking"
+    ],
+    "label": "Secondhand smoke avoidance",
+    "points": 5,
+    "why": "Tobacco smoke exposure increases respiratory illness in children, and the father smokes."
+   },
+   {
+    "keys": [
+     "flu_vax"
+    ],
+    "label": "Seasonal influenza vaccination",
+    "points": 5,
+    "why": "ACIP recommends annual influenza vaccination for everyone 6 months and older, and he has not had this season's dose."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Fever control and avoiding cough and cold medicines",
+    "points": 5,
+    "why": "Over-the-counter cough and cold medicines are not recommended for young children and can cause harm."
+   }
+  ],
+  "disposition": {
+   "location": "Home",
+   "byMin": 300,
+   "points": 10,
+   "why": "After epinephrine and dexamethasone, a child with no stridor at rest after several hours of observation, good oral intake and reliable caregivers can be discharged home."
+  },
+  "idealManagement": [
+   "0-5 min: keep the child calm on the parent's lap; start continuous pulse oximetry and cardiorespiratory monitoring; avoid painful procedures",
+   "0-5 min: recognize moderate croup (barking cough, stridor at rest, moderate retractions) and exclude red flags for epiglottitis, tracheitis or foreign body by history and gentle examination",
+   "5-15 min: give nebulized racemic epinephrine, with blow-by oxygen held by the parent if SpO2 falls below 92%",
+   "5-15 min: give a single dose of oral dexamethasone (0.6 mg/kg)",
+   "15-30 min: reassess work of breathing and stridor; repeat nebulized epinephrine if stridor at rest persists or recurs",
+   "As needed: give acetaminophen or ibuprofen for fever and comfort",
+   "Observe for at least 2 to 4 hours after the last epinephrine dose for rebound stridor",
+   "Before discharge: counsel on return precautions, secondhand smoke and influenza vaccination; avoid cough and cold medicines",
+   "About 3 to 4 hours after epinephrine: discharge home if there is no stridor at rest, normal oxygen saturation and good oral intake"
+  ],
+  "maxSimMin": 360
+ }
+}
