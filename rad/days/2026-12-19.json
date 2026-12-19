@@ -1,0 +1,632 @@
+{
+ "kind": "day",
+ "date": "2026-12-19",
+ "theme": {
+  "id": "calib",
+  "name": "Calibration, uncertainty and explainability",
+  "short": "Calibration"
+ },
+ "anchor": "temperature scaling and Platt scaling",
+ "source": "daily",
+ "createdAt": 1797660867371,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Expected calibration error (ECE)",
+   "stem": "A hospital's AI team is checking whether a chest radiograph model that outputs a probability of pneumonia is calibrated, meaning that among cases given a probability of about 70%, about 70% truly have pneumonia. They run it on 1,000 held-out radiographs with known labels and group the outputs into three confidence bins, shown in the table. Expected calibration error (ECE) is the average gap between mean predicted probability and observed frequency across bins, with each bin weighted by its share of the cases.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Bin (predicted probability)",
+     "Number of radiographs",
+     "Mean predicted probability",
+     "Observed fraction with pneumonia"
+    ],
+    "rows": [
+     [
+      "0.00–0.33",
+      "400",
+      "0.15",
+      "0.10"
+     ],
+     [
+      "0.34–0.66",
+      "400",
+      "0.55",
+      "0.40"
+     ],
+     [
+      "0.67–1.00",
+      "200",
+      "0.90",
+      "0.70"
+     ]
+    ],
+    "caption": "Calibration bins for a pneumonia model on 1,000 held-out chest radiographs."
+   },
+   "leadIn": "Based on the table shown, what is the expected calibration error?",
+   "choices": [
+    {
+     "text": "0.12",
+     "why": "Correct: 0.4 × 0.05 + 0.4 × 0.15 + 0.2 × 0.20 = 0.02 + 0.06 + 0.04 = 0.12."
+    },
+    {
+     "text": "0.40",
+     "why": "This is the sum of the three gaps without weighting by the share of cases in each bin."
+    },
+    {
+     "text": "0.20",
+     "why": "This is the largest single-bin gap, called the maximum calibration error, not the weighted average."
+    },
+    {
+     "text": "0.13",
+     "why": "This is the unweighted mean of the three gaps (0.40 ÷ 3), which ignores that the bins hold different numbers of cases."
+    },
+    {
+     "text": "0.04",
+     "why": "This is only the contribution of the top bin (0.2 × 0.20), not the sum over all bins."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Gaps between mean predicted probability and observed frequency are |0.15 − 0.10| = 0.05, |0.55 − 0.40| = 0.15 and |0.90 − 0.70| = 0.20. Weights are 400/1,000 = 0.4, 0.4 and 200/1,000 = 0.2. ECE = 0.4 × 0.05 + 0.4 × 0.15 + 0.2 × 0.20 = 0.02 + 0.06 + 0.04 = 0.12. In every bin the predicted probability is higher than the observed frequency, so the model is overconfident. Note that ECE depends on how many bins are used and where their edges fall, so values are comparable only when the binning is the same.",
+   "objective": "Calculate expected calibration error as the case-weighted average of the absolute gap between mean predicted probability and observed frequency across bins.",
+   "source": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. ICML 2017",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Brier score",
+   "stem": "A student on an imaging AI elective is comparing probability outputs of a head CT model for intracranial hemorrhage with the final radiologist reads. For four scans, the model's predicted probabilities of hemorrhage and the true labels (1 = hemorrhage, 0 = no hemorrhage) are: scan 1, 0.9 and 1; scan 2, 0.8 and 0; scan 3, 0.3 and 0; scan 4, 0.6 and 1. The Brier score is the mean of the squared differences between each predicted probability and its true label.",
+   "figure": null,
+   "leadIn": "What is the Brier score for these four scans?",
+   "choices": [
+    {
+     "text": "0.400",
+     "why": "This is the mean absolute error (0.1 + 0.8 + 0.3 + 0.4) ÷ 4; the Brier score squares each difference."
+    },
+    {
+     "text": "0.474",
+     "why": "This is the square root of the Brier score; the Brier score itself is not square-rooted."
+    },
+    {
+     "text": "0.225",
+     "why": "Correct: (0.01 + 0.64 + 0.09 + 0.16) ÷ 4 = 0.90 ÷ 4 = 0.225."
+    },
+    {
+     "text": "0.900",
+     "why": "This is the sum of squared differences; it must be divided by the number of scans."
+    },
+    {
+     "text": "0.650",
+     "why": "This is the mean predicted probability ((0.9 + 0.8 + 0.3 + 0.6) ÷ 4), which ignores the true labels."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Squared differences: scan 1, (0.9 − 1)² = 0.01; scan 2, (0.8 − 0)² = 0.64; scan 3, (0.3 − 0)² = 0.09; scan 4, (0.6 − 1)² = 0.16. Sum = 0.90; mean = 0.90 ÷ 4 = 0.225. Lower is better: 0 is perfect, and a model that always outputs 0.5 scores 0.25. Scan 2, a confident false positive, contributes most, showing how the Brier score penalizes confident wrong predictions and so reflects both calibration and discrimination.",
+   "objective": "Calculate the Brier score as the mean squared difference between predicted probabilities and 0/1 outcomes, and recognize that confident errors dominate it.",
+   "source": "Brier GW. Verification of forecasts expressed in terms of probability. Monthly Weather Review 1950; Steyerberg EW, Clinical Prediction Models (Springer, 2nd ed., 2019)",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Temperature scaling arithmetic",
+   "stem": "A pneumothorax detector for chest radiographs produces a raw score called a logit (the number before it is converted into a probability by the sigmoid function). For one radiograph, the logit is 4.0. To fix overconfidence, the vendor applies temperature scaling with a temperature T = 2.0, which divides the logit by T before the sigmoid. For reference: sigmoid(2.0) = 0.88, sigmoid(4.0) = 0.98 and sigmoid(8.0) = 0.9997.",
+   "figure": null,
+   "leadIn": "What probability of pneumothorax does the model report after temperature scaling?",
+   "choices": [
+    {
+     "text": "0.88",
+     "why": "Correct: 4.0 ÷ 2.0 = 2.0, and sigmoid(2.0) = 0.88."
+    },
+    {
+     "text": "0.49",
+     "why": "This halves the original probability (0.98 ÷ 2); temperature scaling divides the logit, not the probability."
+    },
+    {
+     "text": "0.98",
+     "why": "This is the probability before scaling; a temperature above 1 lowers confidence."
+    },
+    {
+     "text": "0.9997",
+     "why": "This multiplies the logit by T (4.0 × 2.0 = 8.0), which would make the model more confident, not less."
+    },
+    {
+     "text": "0.50",
+     "why": "A probability of 0.50 corresponds to a logit of 0, which would require an infinitely large temperature."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Temperature scaling computes the probability as sigmoid(logit ÷ T). Here 4.0 ÷ 2.0 = 2.0, and sigmoid(2.0) = 0.88. A temperature greater than 1 pulls probabilities toward 0.5, which corrects an overconfident model; a temperature less than 1 pushes them toward 0 or 1. The single parameter T is chosen on a held-out validation set, usually by minimizing negative log-likelihood.",
+   "objective": "Apply temperature scaling by dividing the logit by T before the sigmoid, and recognize that T > 1 softens overconfident probabilities.",
+   "source": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. ICML 2017",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q4",
+   "skill": "Concept",
+   "topic": "What temperature scaling does not change",
+   "stem": "A radiology department's AI committee reviews a mammography model that outputs a probability of malignancy for each screening exam. On local validation data, the model separates cancers from non-cancers well but its probabilities run too high. The vendor applies temperature scaling, dividing every exam's logit by the same temperature greater than 1, and reruns the evaluation on the same exams.",
+   "figure": null,
+   "leadIn": "Which of the following metrics will be exactly the same before and after temperature scaling?",
+   "choices": [
+    {
+     "text": "Brier score",
+     "why": "The Brier score depends on the probability values themselves, so it changes (usually improves) when the probabilities are rescaled."
+    },
+    {
+     "text": "Area under the ROC curve",
+     "why": "Correct: dividing all logits by the same positive number preserves the ranking of exams, so the ROC curve and its area are unchanged."
+    },
+    {
+     "text": "Expected calibration error",
+     "why": "Calibration error is what temperature scaling is designed to change; it usually falls."
+    },
+    {
+     "text": "Mean predicted probability",
+     "why": "A temperature above 1 pulls every probability toward 0.5, so their average changes."
+    },
+    {
+     "text": "Negative log-likelihood",
+     "why": "Log-likelihood depends on the probability assigned to the true label and is the quantity minimized when choosing T, so it changes."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Temperature scaling divides every logit by the same positive number, so if exam A scored higher than exam B before, it still does afterward. The ROC curve depends only on this ordering, so the area under it (discrimination) is unchanged; sensitivity and specificity at a given rank-based cutoff are also preserved, although a fixed probability threshold such as 0.5 maps to a different set of exams. Measures that depend on the probability values themselves (Brier score, calibration error, log-likelihood, mean probability) change. That is why calibration and discrimination should be reported separately.",
+   "objective": "Explain that temperature scaling changes probability values and calibration but preserves ranking, so AUC is unchanged.",
+   "source": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. ICML 2017; Van Calster B et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine 2019",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q5",
+   "skill": "Interpretation",
+   "topic": "Reading a reliability diagram",
+   "stem": "Before go-live, a PACS (picture archiving and communication system) team receives a reliability diagram for a CT pulmonary embolism (PE) detection model, shown in the figure. The x-axis is the model's predicted probability, grouped into bins, and the y-axis is the fraction of CT scans in each bin that truly had PE. The diagonal series shows perfect calibration.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Mean predicted probability",
+    "yLabel": "Observed fraction with PE",
+    "series": [
+     {
+      "label": "Perfect calibration",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        0.2
+       ],
+       [
+        0.4,
+        0.4
+       ],
+       [
+        0.6,
+        0.6
+       ],
+       [
+        0.8,
+        0.8
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "label": "PE model",
+      "points": [
+       [
+        0.05,
+        0.12
+       ],
+       [
+        0.2,
+        0.26
+       ],
+       [
+        0.4,
+        0.42
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.6,
+        0.56
+       ],
+       [
+        0.8,
+        0.66
+       ],
+       [
+        0.95,
+        0.78
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.95,
+      "y": 0.78,
+      "label": "0.95 → 0.78"
+     },
+     {
+      "x": 0.05,
+      "y": 0.12,
+      "label": "0.05 → 0.12"
+     }
+    ],
+    "caption": "Reliability diagram for a CT pulmonary embolism model on a held-out test set."
+   },
+   "leadIn": "Which of the following is the best interpretation of the figure?",
+   "choices": [
+    {
+     "text": "Every probability is too high, so only the intercept must shift",
+     "why": "A uniform overestimate would put every bin below the diagonal; here low-score bins lie above it, so the problem is spread, not a constant shift."
+    },
+    {
+     "text": "The model is well calibrated because the curve keeps rising",
+     "why": "A rising curve shows correct ranking, but calibration requires the curve to follow the diagonal."
+    },
+    {
+     "text": "The model is underconfident and a temperature below 1 would help",
+     "why": "An underconfident curve is steeper than the diagonal (below it at low scores, above it at high scores); this curve is flatter."
+    },
+    {
+     "text": "The model cannot separate PE from non-PE and needs retraining",
+     "why": "A reliability diagram shows calibration, not discrimination; the rising curve shows higher scores still mean more PE."
+    },
+    {
+     "text": "The model is overconfident and a temperature above 1 would help",
+     "why": "Correct: the curve is flatter than the diagonal, so predictions are pushed too far toward 0 and 1, and T > 1 pulls them back toward 0.5."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The curve crosses the diagonal near 0.5. At high scores it lies below the diagonal: scans scored 0.95 truly had PE only 78% of the time. At low scores it lies above: scans scored 0.05 had PE 12% of the time. So the model's probabilities are too extreme in both directions, the pattern called overconfidence that is common in modern deep networks. Temperature scaling with T > 1 divides the logits and pulls all probabilities toward 0.5, which flattens exactly this kind of error, without changing which scans rank highest. If instead every bin lay below the diagonal, the model would be overestimating risk across the board, which is better fixed by a method with an intercept, such as Platt scaling.",
+   "objective": "Interpret a reliability-diagram curve that is flatter than the diagonal (above it at low scores, below it at high scores) as overconfidence, correctable with a temperature greater than 1.",
+   "source": "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. ICML 2017; Van Calster B et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine 2019",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Fitting Platt scaling at a new site",
+   "stem": "Hospital B buys a fracture-detection model for wrist radiographs that was trained and calibrated at Hospital A. At Hospital B, its ranking of cases is good, but its probabilities are clearly too high. The local AI team decides to apply Platt scaling, which fits a small logistic regression with a slope and an intercept that map the model's score to a new probability. Hospital B has 3,000 locally labeled wrist radiographs; the vendor's training data are not available.",
+   "figure": null,
+   "leadIn": "Which data should the team use to fit the Platt scaling parameters?",
+   "choices": [
+    {
+     "text": "All 3,000 local cases, then report calibration on those same cases",
+     "why": "Evaluating on the cases used to fit the parameters gives an optimistic estimate; a separate test subset is needed."
+    },
+    {
+     "text": "Unlabeled local radiographs, matching the average score to 0.5",
+     "why": "Platt scaling is supervised and needs true labels; forcing the average to 0.5 ignores the real fracture prevalence."
+    },
+    {
+     "text": "A held-out part of Hospital B's labeled cases, kept separate from testing",
+     "why": "Correct: recalibrate on local labeled data not used for final evaluation, then test calibration on a separate local subset."
+    },
+    {
+     "text": "Only the local radiographs that the model flagged as fractures",
+     "why": "Fitting on flagged cases alone excludes negatives and would distort the slope and intercept."
+    },
+    {
+     "text": "A random sample of the vendor's original training radiographs",
+     "why": "Training images give overconfident scores because the model has already fit them, and they come from Hospital A, not Hospital B."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Calibration depends on the population, so a model calibrated at Hospital A can be miscalibrated at Hospital B with different prevalence, patients or equipment. Platt scaling fits two parameters by logistic regression on labeled data the model was not trained on. The team should split its 3,000 cases: fit the slope and intercept on one part, then measure calibration (reliability diagram, Brier score) on a separate part. Like temperature scaling, a Platt transform with a positive slope keeps the order of cases, so discrimination is unchanged. Local monitoring should continue after go-live, because calibration can drift over time.",
+   "objective": "Fit Platt scaling on held-out, locally labeled data that are separate from both training and the final test set, and evaluate calibration on a different subset.",
+   "source": "Platt J. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. In: Advances in Large Margin Classifiers, MIT Press, 1999; Van Calster B et al. Calibration: the Achilles heel of predictive analytics. BMC Medicine 2019",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q7",
+   "skill": "Interpretation",
+   "topic": "Saliency map pitfalls (Grad-CAM)",
+   "stem": "A research group shows a Grad-CAM heat map for a chest radiograph model that predicts pneumothorax. Grad-CAM colors the parts of an image that most influenced the model's output. Across many correctly flagged positive radiographs, the brightest region overlies a chest drain (a tube placed to treat a pneumothorax) rather than the lung edge. Many of the training pneumothorax images came from patients who had already been treated.",
+   "figure": null,
+   "leadIn": "Which of the following is the most appropriate interpretation?",
+   "choices": [
+    {
+     "text": "The model is well calibrated because its heat maps are consistent",
+     "why": "Heat maps say nothing about whether predicted probabilities match observed frequencies."
+    },
+    {
+     "text": "The heat map proves the model detects the lung edge accurately",
+     "why": "The bright region is on the drain, not the lung edge, and heat maps cannot prove what a model detects."
+    },
+    {
+     "text": "Grad-CAM shows that the drain causes the pneumothorax label",
+     "why": "Saliency maps show influence on the output, not causation in the patient; the drain is a consequence of treatment."
+    },
+    {
+     "text": "The model has learned a shortcut and may miss untreated pneumothorax",
+     "why": "Correct: the model appears to rely on the drain, a treatment marker, so it may fail exactly on new, untreated cases where it matters most."
+    },
+    {
+     "text": "The model is safe for triage because it flags positives correctly",
+     "why": "Good accuracy on a test set that shares the same shortcut does not show it works on untreated patients."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "When the training data link pneumothorax with chest drains, a model can learn to detect the drain instead of the disease, a problem called shortcut learning or confounding. The Grad-CAM pattern is a clue, but saliency maps are coarse and can be misleading even when they look plausible, so the real test is to evaluate performance separately on radiographs with and without drains. A pneumothorax triage tool must work before treatment, so this model needs evaluation and probably retraining on untreated cases.",
+   "objective": "Recognize that a saliency map focusing on a treatment device suggests shortcut learning, and confirm it by testing performance on subgroups without the device rather than trusting the heat map.",
+   "source": "Selvaraju RR et al. Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization. ICCV 2017; Ghassemi M, Oakden-Rayner L, Beam AL. The false hope of current approaches to explainable artificial intelligence in health care. Lancet Digital Health 2021",
+   "domain": "Calibration"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Calibration and out-of-distribution inputs",
+   "stem": "An adult chest radiograph model for pneumonia was calibrated with temperature scaling on adult radiographs and has a low calibration error on an adult test set. A technologist accidentally sends a lateral knee radiograph to the model, which returns a 97% probability of pneumonia. The model has no option to say that an image is unlike its training data.",
+   "figure": null,
+   "leadIn": "Which of the following best explains this output?",
+   "choices": [
+    {
+     "text": "Temperature scaling was applied with too small a temperature",
+     "why": "Even a well-chosen temperature is fitted to chest radiographs and does not detect that a knee image is out of scope."
+    },
+    {
+     "text": "Calibration on adult chest films does not extend to unlike inputs",
+     "why": "Correct: calibration is measured on data like the calibration set; for out-of-distribution images, probabilities can be confidently wrong."
+    },
+    {
+     "text": "The model has a low AUC that was hidden by calibration",
+     "why": "AUC on chest radiographs is unrelated to how it behaves on a knee radiograph it was never meant to see."
+    },
+    {
+     "text": "The knee radiograph must have an incidental lung finding",
+     "why": "A lateral knee radiograph does not show the lungs; the output reflects the model, not the image content."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Calibration is a property measured on a specific data distribution. Temperature and Platt scaling adjust probabilities so they match frequencies on data like the calibration set, but a classifier must still assign a probability to whatever it receives, and on an image unlike anything it was trained on, that output can be confidently wrong. Protection comes from out-of-distribution (OOD) detection or input checks, such as screening the DICOM header for body part and view, or a separate model that rejects images outside the expected type, plus deployment rules that route only the intended studies to the model.",
+   "objective": "Explain that good calibration on in-distribution data does not make a model's probabilities reliable for out-of-distribution inputs, which need separate detection or input checks.",
+   "source": "Hendrycks D, Gimpel K. A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks. ICLR 2017; Guo C et al. On Calibration of Modern Neural Networks. ICML 2017",
+   "domain": "Calibration"
+  }
+ ],
+ "article": {
+  "title": "Temperature scaling and Platt scaling: making an AI model's percentages mean what they say",
+  "dek": "A radiology AI tool that says \"90% likely\" should be right about 90% of the time, and two simple fixes can make that true without retraining the model.",
+  "sections": [
+   {
+    "heading": "Why a percentage on a worklist matters",
+    "markdown": "On a radiology rotation you will see AI tools that sit alongside **PACS** (the picture archiving and communication system, where radiologists view and report images). A typical tool reads a head CT and posts a flag such as \"intracranial hemorrhage, 92%\" so that the case jumps up the reading list.\n\nThat number invites a clinical reading: \"9 in 10 scans like this have a bleed.\" Whether that reading is true is a question of **calibration**. A model is well calibrated when, among all cases it scores at about 0.9, about 90% truly have the finding. Calibration is different from **discrimination**, which is how well the model ranks positive cases above negative ones and is summarized by the area under the ROC curve (AUC). A model can rank cases very well and still give percentages that are too high.\n\nModern deep networks are often **overconfident**: they report probabilities closer to 0 or 1 than their true accuracy supports. If a department sets a rule such as \"call the team for scores above 0.8\", or a referring doctor quotes the number to a patient, overconfidence causes real harm.",
+    "figure": null
+   },
+   {
+    "heading": "Seeing calibration: the reliability diagram",
+    "markdown": "To check calibration, take a labeled test set, group cases into bins by predicted probability, and in each bin compare the average prediction with the fraction that truly had the finding. Plotting one against the other gives a **reliability diagram**. A perfectly calibrated model falls on the diagonal.\n\nIn Figure 1, the uncalibrated model's curve is too flat: it sits above the diagonal for low scores and below it for high scores, so scans scored about 0.9 had a bleed only about 70% of the time, and scans scored 0.05 had one about 10% of the time. Predictions pushed too far toward 0 and 1 are the signature of overconfidence. The curve still rises, so the model ranks cases correctly; only its percentages are off.\n\nTwo summary numbers are common. **Expected calibration error (ECE)** is the average gap between prediction and observed frequency across bins, weighted by how many cases fall in each bin. The **Brier score** is the mean squared difference between each predicted probability and the 0/1 outcome; it rewards both good calibration and good ranking. ECE depends on how many bins you use, so compare it only with the same binning.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Mean predicted probability of hemorrhage",
+     "yLabel": "Observed fraction with hemorrhage",
+     "series": [
+      {
+       "label": "Perfect calibration",
+       "points": [
+        [
+         0,
+         0
+        ],
+        [
+         0.25,
+         0.25
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.75,
+         0.75
+        ],
+        [
+         1.0,
+         1.0
+        ]
+       ]
+      },
+      {
+       "label": "Before scaling",
+       "points": [
+        [
+         0.05,
+         0.1
+        ],
+        [
+         0.3,
+         0.33
+        ],
+        [
+         0.5,
+         0.5
+        ],
+        [
+         0.7,
+         0.6
+        ],
+        [
+         0.9,
+         0.7
+        ]
+       ]
+      },
+      {
+       "label": "After temperature scaling",
+       "points": [
+        [
+         0.05,
+         0.05
+        ],
+        [
+         0.25,
+         0.21
+        ],
+        [
+         0.45,
+         0.4
+        ],
+        [
+         0.62,
+         0.6
+        ],
+        [
+         0.8,
+         0.77
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 0.9,
+       "y": 0.7,
+       "label": "0.9 predicted, 0.7 observed"
+      }
+     ],
+     "caption": "Figure 1. Reliability diagram for a head CT hemorrhage model on held-out scans, before and after temperature scaling. An overconfident curve is flatter than the diagonal: above it at low scores, below it at high scores."
+    }
+   },
+   {
+    "heading": "Temperature scaling: one dial",
+    "markdown": "Inside the model, the last step before a probability is a raw score called a **logit**, which can be any number. A function called the **sigmoid** turns it into a probability between 0 and 1: a logit of 0 gives 0.50, large positive logits approach 1, and large negative logits approach 0.\n\n**Temperature scaling** divides every logit by a single number T, the temperature, before the sigmoid:\n\n`probability = sigmoid(logit ÷ T)`\n\n- **T greater than 1** shrinks logits toward 0, pulling probabilities toward 0.5. This fixes overconfidence.\n- **T less than 1** pushes probabilities toward 0 or 1, for an underconfident model.\n- **T = 1** leaves the model unchanged.\n\nT is chosen on a **held-out calibration set** (labeled cases not used for training), usually by finding the value that minimizes negative log-likelihood, a standard measure of how much probability the model gave to the true answers. For a multi-class model, the same T divides all of the class logits before the softmax, the multi-class version of the sigmoid.\n\nThe key property: dividing every score by the same positive number never changes which case scores higher. **The ranking, the ROC curve and the AUC stay exactly the same.** Only the percentages move.",
+    "figure": null
+   },
+   {
+    "heading": "Worked example",
+    "markdown": "Suppose the hemorrhage model gives three head CTs the logits shown in Figure 2, and the team has chosen T = 2 on its calibration set.\n\n1. Scan A has a logit of 4.0. Before scaling, sigmoid(4.0) = 0.98. After scaling, 4.0 ÷ 2 = 2.0 and sigmoid(2.0) = 0.88.\n2. Scan B has a logit of 2.0. It drops from 0.88 to sigmoid(1.0) = 0.73.\n3. Scan C has a logit of −2.0. It rises from 0.12 to sigmoid(−1.0) = 0.27, again toward 0.5.\n\nThe order A > B > C is unchanged, so the model would still triage these scans in the same order. But a fixed probability threshold behaves differently: with a 0.80 cutoff, both A and B were flagged before scaling and only A is flagged after. Any threshold chosen before recalibration must be checked again afterward.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Scan",
+      "Logit",
+      "Probability before (T = 1)",
+      "Logit ÷ 2",
+      "Probability after (T = 2)"
+     ],
+     "rows": [
+      [
+       "A",
+       "4.0",
+       "0.98",
+       "2.0",
+       "0.88"
+      ],
+      [
+       "B",
+       "2.0",
+       "0.88",
+       "1.0",
+       "0.73"
+      ],
+      [
+       "C",
+       "−2.0",
+       "0.12",
+       "−1.0",
+       "0.27"
+      ]
+     ],
+     "caption": "Figure 2. Temperature scaling with T = 2 applied to three head CT scans. Rank order is preserved; probabilities move toward 0.5."
+    }
+   },
+   {
+    "heading": "Platt scaling: slope and intercept",
+    "markdown": "**Platt scaling** is slightly more flexible. Instead of one number, it fits a small logistic regression with two parameters, a slope a and an intercept b:\n\n`probability = sigmoid(a × logit + b)`\n\nTemperature scaling is the special case where a = 1/T and b = 0. The intercept lets Platt scaling shift all probabilities up or down, which helps when the **prevalence** (how common the finding is) differs between the site where the model was built and the site using it. For example, a model trained on an emergency department population, where bleeds are common, may run too high on routine outpatient scans.\n\nWith a positive slope, Platt scaling also preserves ranking and AUC. Both methods need **true labels** from data the model was not trained on; scores on training images are too confident to be useful for this.\n\nWhere a vendor or a site does this varies. Some products ship with fixed calibration, some allow local recalibration, and some show only a score without a probability, so ask what the number on the screen actually represents.",
+    "figure": null
+   },
+   {
+    "heading": "What scaling cannot fix",
+    "markdown": "- **Ranking:** if the AUC is poor, rescaling will not improve it; the model needs better data or retraining.\n- **New populations:** calibration is measured on one distribution. A new scanner, a pediatric population or a different protocol can break it, so recalibrate locally and monitor over time.\n- **Out-of-distribution images:** a chest radiograph model handed a knee radiograph will still output a probability, possibly a confident one. Calibration does not detect inputs outside the model's scope; that needs separate checks, such as screening the DICOM header (the metadata stored with each image) for body part and view.\n- **Subgroups:** a model can be well calibrated overall and miscalibrated in a subgroup, such as portable radiographs, so check important subgroups separately.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Calibration means predicted probabilities match observed frequencies; discrimination (AUC) means positives rank above negatives, and the two are separate.",
+   "Deep networks are often overconfident, which shows as a reliability-diagram curve below the diagonal.",
+   "Temperature scaling divides every logit by one number T; T > 1 softens overconfident probabilities.",
+   "Platt scaling fits a slope and an intercept, so it can also correct a shift in overall probability, for example from a prevalence difference between sites.",
+   "Both methods preserve ranking and AUC, but a fixed probability threshold flags different cases after recalibration.",
+   "Fit the parameters on held-out labeled data, and evaluate calibration on a separate test set from the site that will use the model.",
+   "Recalibration does not fix poor ranking, out-of-distribution inputs or drift, which need retraining, input checks and monitoring."
+  ],
+  "glossary": [
+   {
+    "term": "Calibration",
+    "definition": "Agreement between a model's predicted probabilities and how often the finding actually occurs among cases with those predictions."
+   },
+   {
+    "term": "Logit",
+    "definition": "The raw, unbounded score a model computes just before converting it into a probability."
+   },
+   {
+    "term": "Sigmoid",
+    "definition": "The function that turns a logit into a probability between 0 and 1, giving 0.5 for a logit of 0."
+   },
+   {
+    "term": "Temperature scaling",
+    "definition": "A recalibration method that divides all logits by a single fitted number T before the sigmoid or softmax."
+   },
+   {
+    "term": "Platt scaling",
+    "definition": "A recalibration method that fits a logistic regression with a slope and an intercept to the model's scores."
+   },
+   {
+    "term": "Reliability diagram",
+    "definition": "A plot of observed frequency against mean predicted probability by bin, where perfect calibration lies on the diagonal."
+   },
+   {
+    "term": "Expected calibration error (ECE)",
+    "definition": "The case-weighted average gap between predicted probability and observed frequency across bins."
+   },
+   {
+    "term": "PACS",
+    "definition": "The picture archiving and communication system that stores medical images and displays them for reading."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A model's logit for a scan is 3.0 and the fitted temperature is 1.5. What logit goes into the sigmoid?",
+    "a": "2.0, because temperature scaling divides the logit by T (3.0 ÷ 1.5)."
+   },
+   {
+    "q": "After temperature scaling, the AI committee sees that the AUC did not change. Is something wrong?",
+    "a": "No; dividing all logits by the same positive number keeps the ranking, so AUC is expected to be identical."
+   },
+   {
+    "q": "A vendor model is too high everywhere at your hospital, where the finding is rarer than at the training site. Which method is better suited?",
+    "a": "Platt scaling, because its intercept can shift all probabilities down to match the lower local prevalence."
+   }
+  ],
+  "furtherReading": [
+   "Guo C, Pleiss G, Sun Y, Weinberger KQ. On Calibration of Modern Neural Networks. Proceedings of ICML, 2017.",
+   "Platt J. Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. In: Advances in Large Margin Classifiers. MIT Press, 1999.",
+   "Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Medicine, 2019.",
+   "Steyerberg EW. Clinical Prediction Models, 2nd edition. Springer, 2019."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "calib",
+  "seed": 2766469899
+ }
+}

@@ -396,5 +396,22 @@
    "Interpret segmentation results against inter-observer agreement, recognizing that expert variability limits the achievable Dice against any single reference.",
    "Describe nnU-Net as a self-configuring U-Net framework that adapts preprocessing, architecture and training to each dataset."
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "themeId": "calib",
+  "themeName": "Calibration, uncertainty and explainability",
+  "anchor": "temperature scaling and Platt scaling",
+  "level": "ms4",
+  "objectives": [
+   "Calculate expected calibration error as the case-weighted average of the absolute gap between mean predicted probability and observed frequency across bins.",
+   "Calculate the Brier score as the mean squared difference between predicted probabilities and 0/1 outcomes, and recognize that confident errors dominate it.",
+   "Apply temperature scaling by dividing the logit by T before the sigmoid, and recognize that T > 1 softens overconfident probabilities.",
+   "Explain that temperature scaling changes probability values and calibration but preserves ranking, so AUC is unchanged.",
+   "Interpret a reliability-diagram curve that is flatter than the diagonal (above it at low scores, below it at high scores) as overconfidence, correctable with a temperature greater than 1.",
+   "Fit Platt scaling on held-out, locally labeled data that are separate from both training and the final test set, and evaluate calibration on a different subset.",
+   "Recognize that a saliency map focusing on a treatment device suggests shortcut learning, and confirm it by testing performance on subgroups without the device rather than trusting the heat map.",
+   "Explain that good calibration on in-distribution data does not make a model's probabilities reliable for out-of-distribution inputs, which need separate detection or input checks."
+  ]
  }
 ]

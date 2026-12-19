@@ -450,5 +450,23 @@
    "Measure transcutaneous or total serum bilirubin in every newborn of 35 or more weeks' gestation between 24 and 48 hours after birth or before discharge, rather than relying on visual assessment.",
    "Treat mild to moderate dehydration from gastroenteritis in a child who can drink with oral rehydration solution in small, frequent volumes, reserving intravenous fluids for severe dehydration or oral failure."
   ]
+ },
+ {
+  "date": "2026-12-19",
+  "themeId": "obgyn",
+  "themeName": "OB/GYN + Ethics",
+  "anchor": "prenatal care and screening",
+  "objectives": [
+   "Provide contraception confidentially to an adolescent who requests it when state law permits minors to consent, encouraging but not requiring parental involvement.",
+   "Respect the informed refusal of cesarean delivery by a pregnant patient with decision-making capacity, even when the fetus is at risk, rather than seeking a court order or a spouse's consent.",
+   "Calculate positive predictive value from sensitivity, specificity and prevalence, and recognize that a low prevalence makes most positive screening results false positives.",
+   "Explain that anti-D immune globulin prevents Rh(D) alloimmunization by binding fetal RhD-positive red cells in the maternal circulation and suppressing a primary maternal response, so it is ineffective once the mother is sensitized.",
+   "Treat suspected ruptured ectopic pregnancy with hemodynamic instability and hemoperitoneum with immediate surgery and resuscitation, not methotrexate or further imaging.",
+   "Diagnose HELLP syndrome from hemolysis, elevated liver enzymes and low platelets in a hypertensive woman in the third trimester, and distinguish it from acute fatty liver of pregnancy.",
+   "Treat acute-onset, severe-range hypertension in preeclampsia (160/110 mm Hg or higher persisting 15 minutes) within 30 to 60 minutes with intravenous labetalol, intravenous hydralazine or immediate-release oral nifedipine.",
+   "Recommend daily low-dose aspirin, started after 12 weeks and ideally before 16 weeks, for a pregnant woman with a high-risk factor for preeclampsia such as preeclampsia in a prior pregnancy.",
+   "In painless third-trimester vaginal bleeding, perform ultrasonography to locate the placenta before any digital cervical examination.",
+   "Refer a woman 25 or older with no prior screening history and ASC-US cytology with positive high-risk HPV for colposcopy, under the ASCCP risk-based guidelines."
+  ]
  }
 ]

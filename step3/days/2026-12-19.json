@@ -1,0 +1,1248 @@
+{
+ "kind": "day",
+ "date": "2026-12-19",
+ "theme": {
+  "id": "obgyn",
+  "name": "OB/GYN + Ethics"
+ },
+ "anchor": "prenatal care and screening",
+ "source": "daily",
+ "createdAt": 1797660676781,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Confidential contraception for an adolescent",
+   "stem": "A 16-year-old girl comes to the office alone for a sports physical examination. While her mother waits in the reception area, the physician interviews the patient privately. She says she has been sexually active with one male partner for 3 months and that they use condoms \"most of the time.\" She asks about starting a more reliable method of birth control and requests that her mother not be told, because she fears her mother will forbid her from seeing her boyfriend. Her partner is 17 years old, and she describes the relationship as consensual and respectful. She has no history of venous thromboembolism, migraine with aura or hypertension, and she does not smoke. Temperature is 36.8°C (98.2°F), pulse is 72/min, respirations are 14/min and blood pressure is 112/68 mm Hg. Physical examination shows no abnormalities. A urine pregnancy test is negative. The state permits minors to consent to contraceptive services.",
+   "leadIn": "Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Obtain her mother's written consent before prescribing any method",
+     "why": "Parental consent is not required for contraception where state law lets minors consent, and requiring it may deter her from care."
+    },
+    {
+     "text": "Recommend abstinence and arrange a follow-up visit in 3 months",
+     "why": "Abstinence counseling alone does not meet the needs of an adolescent who is already sexually active and asking for contraception."
+    },
+    {
+     "text": "Defer contraception until she agrees to tell her mother herself",
+     "why": "Withholding effective contraception from a sexually active adolescent raises her risk of unintended pregnancy without any ethical or legal basis."
+    },
+    {
+     "text": "Counsel her on methods and provide her chosen contraception confidentially",
+     "why": "Correct: an adolescent may consent to contraception where state law allows, and confidential care encourages her to seek it."
+    },
+    {
+     "text": "Invite her mother into the room to discuss the request together",
+     "why": "Encouraging her to involve a trusted adult is good practice, but bringing her mother in against her stated wish breaches confidentiality."
+    },
+    {
+     "text": "Report the sexual relationship to child protective services",
+     "why": "A consensual relationship with a 17-year-old peer, with no signs of coercion or abuse, is not reportable abuse; reporting would be required if abuse or coercion were suspected."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This sexually active 16-year-old asks for reliable contraception and confidentiality, and the stem states that her state permits minors to consent to contraceptive services. ACOG and AAP support confidential reproductive health care for adolescents because the threat of disclosure keeps many from seeking care. The physician should counsel her on all methods, including long-acting reversible contraception, encourage continued condom use for STI prevention, offer STI screening, and gently encourage (but not require) her to involve a trusted adult. The relationship is with a near-age peer and described as consensual, so there is no indication for a child protective services report. Confidentiality would have to be broken only for serious risk of harm, such as abuse, coercion or suicidality.",
+   "objective": "Provide contraception confidentially to an adolescent who requests it when state law permits minors to consent, encouraging but not requiring parental involvement.",
+   "source": "ACOG Committee Opinion No. 803, Confidentiality in Adolescent Health Care (2020); AAP Policy Statement, Contraception for Adolescents (2014)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Pregnant patient refusing cesarean delivery",
+   "stem": "A 29-year-old woman, gravida 2, para 1, at 39 weeks' gestation is in active labor in the labor and delivery unit. Over the past 40 minutes, continuous fetal heart rate monitoring has shown recurrent late decelerations with minimal variability that have not resolved with maternal repositioning, an intravenous fluid bolus and discontinuation of oxytocin. Her cervix is 6 cm dilated. The obstetrician recommends cesarean delivery and explains the risks to the fetus of continuing labor, including hypoxic injury and death. The patient says she understands and repeats the risks back accurately, but she declines surgery because she had a traumatic cesarean delivery with her first child and wants to try to deliver vaginally. She is alert and oriented, and her reasoning is consistent with values she expressed at earlier prenatal visits. Her temperature is 37.0°C (98.6°F), pulse is 92/min and blood pressure is 124/78 mm Hg. Her husband urges the team to \"do whatever it takes to save the baby.\"",
+   "leadIn": "Which of the following is the most appropriate course of action?",
+   "choices": [
+    {
+     "text": "Transfer her care to another obstetrician who will not object",
+     "why": "Transferring care does not address the situation and risks abandonment in an emergency; the current team should keep caring for her."
+    },
+    {
+     "text": "Perform the cesarean delivery with the husband's consent",
+     "why": "A spouse cannot override the decision of a patient who has capacity; surrogate consent applies only when the patient lacks capacity."
+    },
+    {
+     "text": "Request an emergency court order to perform the cesarean delivery",
+     "why": "ACOG opposes court-ordered interventions against the wishes of a pregnant patient with capacity; they violate autonomy and bodily integrity."
+    },
+    {
+     "text": "Request an ethics consultation and proceed with surgery meanwhile",
+     "why": "An ethics consultation may help, but operating without her consent while awaiting it is battery."
+    },
+    {
+     "text": "Respect her refusal, document the discussion and continue close monitoring",
+     "why": "Correct: a pregnant patient with decision-making capacity may refuse recommended surgery, and the team continues to offer care and revisit the decision."
+    },
+    {
+     "text": "Obtain a psychiatry consultation before honoring the refusal",
+     "why": "Psychiatry consultation is useful when capacity is in doubt, but she clearly understands, appreciates and reasons about the choice, and delaying for it is not needed."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The patient demonstrates decision-making capacity: she understands the recommendation, accurately restates the risks, and gives a reason consistent with her long-held values. ACOG states that a pregnant patient's informed refusal of a recommended intervention, including cesarean delivery, should be respected, and that court-ordered intervention is almost never justified. Her husband's wishes do not override hers. The team should document the informed refusal, keep explaining the recommendation and listening to her concerns, continue monitoring and supportive measures, and be ready to operate promptly if she changes her mind.",
+   "objective": "Respect the informed refusal of cesarean delivery by a pregnant patient with decision-making capacity, even when the fetus is at risk, rather than seeking a court order or a spouse's consent.",
+   "source": "ACOG Committee Opinion No. 664, Refusal of Medically Recommended Treatment During Pregnancy (2016, reaffirmed)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Positive predictive value of a prenatal screening test",
+   "stem": "A health system evaluates a new first-trimester blood test intended to identify pregnant women who will develop preeclampsia. In the population to be screened, 10,000 pregnant women are expected each year, and the prevalence of preterm preeclampsia is 1%. In a validation study, the test had a sensitivity of 90% and a specificity of 95%. A 31-year-old woman at 11 weeks' gestation has a positive result on the test and asks how likely it is that she will develop preterm preeclampsia.",
+   "leadIn": "Which of the following is closest to the probability that she will develop preterm preeclampsia?",
+   "choices": [
+    {
+     "text": "5%",
+     "why": "This is the false-positive rate (1 − specificity), not the probability of disease given a positive test."
+    },
+    {
+     "text": "90%",
+     "why": "This is the sensitivity, the probability of a positive test in women who develop the disease, not the reverse."
+    },
+    {
+     "text": "99.9%",
+     "why": "This is approximately the negative predictive value (9,405 ÷ 9,415), which applies to a negative result."
+    },
+    {
+     "text": "15%",
+     "why": "Correct: 90 true positives ÷ (90 true positives + 495 false positives) ≈ 15%."
+    },
+    {
+     "text": "50%",
+     "why": "This would require roughly equal numbers of true- and false-positive results, which happens only at a much higher prevalence."
+    },
+    {
+     "text": "95%",
+     "why": "This is the specificity, the probability of a negative test in women who do not develop the disease."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Of 10,000 women, 1% (100) will develop preterm preeclampsia. With 90% sensitivity, 90 of them test positive (true positives). Of the 9,900 who will not, 95% specificity gives 9,405 true negatives and 495 false positives. Positive predictive value = 90 ÷ (90 + 495) = 90 ÷ 585 ≈ 15%. Because the prevalence is low, most positive results are false positives even with good sensitivity and specificity, which is the key point when counseling a patient after a positive screening test.",
+   "objective": "Calculate positive predictive value from sensitivity, specificity and prevalence, and recognize that a low prevalence makes most positive screening results false positives.",
+   "source": "Standard epidemiologic definitions of predictive values (e.g., CDC Principles of Epidemiology in Public Health Practice, 3rd edition)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Mechanism",
+   "topic": "Mechanism of anti-D immune globulin",
+   "stem": "A 27-year-old woman, gravida 1, para 0, at 28 weeks' gestation comes to the office for a routine prenatal visit. Her blood type, determined at her first visit, is A, Rh(D)-negative, and her antibody screen was negative then and is negative again today. The father of the fetus is Rh(D)-positive. Temperature is 36.9°C (98.4°F), pulse is 84/min and blood pressure is 114/70 mm Hg. Fundal height is 28 cm and fetal heart tones are 140/min. The physician recommends an intramuscular injection of anti-D immune globulin today, with a repeat dose after delivery if the newborn is Rh(D)-positive.",
+   "leadIn": "Which of the following best describes how this treatment prevents hemolytic disease in future pregnancies?",
+   "choices": [
+    {
+     "text": "It blocks transfer of maternal IgG across the placenta via the neonatal Fc receptor",
+     "why": "Anti-D is itself IgG and crosses the placenta; it does not block FcRn-mediated transport."
+    },
+    {
+     "text": "It binds RhD on fetal red cells in her blood and prevents a primary maternal response",
+     "why": "Correct: passive anti-D coats fetal RhD-positive cells that enter the maternal circulation, leading to their clearance and suppressing active maternal sensitization."
+    },
+    {
+     "text": "It suppresses maternal complement activation on the surface of fetal red cells",
+     "why": "Hemolytic disease of the fetus and newborn is mediated by IgG and Fc-receptor clearance in the fetal spleen, not by maternal complement suppression."
+    },
+    {
+     "text": "It induces fetal production of protective antibodies against the D antigen",
+     "why": "The fetus is not the target; the goal is to prevent the mother from making anti-D, and a fetus does not make antibodies against its own antigen."
+    },
+    {
+     "text": "It converts maternal IgM against the D antigen into a less harmful IgA form",
+     "why": "Passive antibody does not cause class switching; class switching occurs within the mother's own B cells."
+    },
+    {
+     "text": "It neutralizes maternal anti-D antibodies already formed against fetal red cells",
+     "why": "Anti-D immune globulin does not work once the mother is sensitized; her negative antibody screen shows she has no anti-D yet."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Hemolytic disease of the fetus and newborn occurs when an Rh(D)-negative mother is exposed to Rh(D)-positive fetal red cells, mounts a primary response and later makes IgG anti-D that crosses the placenta in a subsequent pregnancy. Anti-D immune globulin is passive IgG that binds RhD-positive fetal red cells in the maternal circulation; these coated cells are cleared, and the mother's own primary immune response is suppressed, so she does not become sensitized. It is given at about 28 weeks and within 72 hours after delivery of an Rh(D)-positive infant (and after sensitizing events). Her negative antibody screen today matters because the prophylaxis works only before sensitization; once the mother has made anti-D, it has no benefit.",
+   "objective": "Explain that anti-D immune globulin prevents Rh(D) alloimmunization by binding fetal RhD-positive red cells in the maternal circulation and suppressing a primary maternal response, so it is ineffective once the mother is sensitized.",
+   "source": "ACOG Practice Bulletin No. 181, Prevention of Rh D Alloimmunization (2017)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Ruptured ectopic pregnancy with hemodynamic instability",
+   "stem": "A 26-year-old woman is brought to the emergency department 1 hour after the sudden onset of severe left lower abdominal pain and lightheadedness. Her last menstrual period was 7 weeks ago. She had chlamydial cervicitis 3 years ago. Temperature is 36.6°C (97.9°F), pulse is 128/min, respirations are 22/min, blood pressure is 82/50 mm Hg and SpO2 is 98% on room air. She is pale and diaphoretic. The abdomen is distended, with diffuse tenderness, guarding and rebound, most marked in the left lower quadrant. Pelvic examination shows scant dark blood in the vault and marked cervical motion tenderness. Urine hCG is positive. Bedside ultrasonography shows no intrauterine gestational sac and a large volume of free fluid in the hepatorenal space. Two large-bore intravenous catheters are placed, a crystalloid bolus is started and blood is sent for type and crossmatch.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Culdocentesis to confirm intraperitoneal blood",
+     "why": "Culdocentesis has been replaced by ultrasonography, which has already shown free fluid; it would only delay surgery."
+    },
+    {
+     "text": "Emergency surgery to control bleeding",
+     "why": "Correct: a hemodynamically unstable patient with suspected ruptured ectopic pregnancy and hemoperitoneum needs immediate surgical management with transfusion as needed."
+    },
+    {
+     "text": "Dilation and curettage of the uterine cavity",
+     "why": "Uterine aspiration can help distinguish a failed intrauterine pregnancy from an ectopic one in stable patients but does not treat tubal rupture."
+    },
+    {
+     "text": "Intramuscular methotrexate injection",
+     "why": "Methotrexate is for hemodynamically stable patients with an unruptured ectopic pregnancy who can follow up; it is contraindicated with rupture and instability."
+    },
+    {
+     "text": "CT scan of the abdomen and pelvis with contrast",
+     "why": "Imaging beyond bedside ultrasonography delays definitive care in an unstable patient and is not needed for the diagnosis."
+    },
+    {
+     "text": "Repeat serum hCG measurement in 48 hours",
+     "why": "Serial hCG helps evaluate a stable pregnancy of unknown location, not an unstable patient with hemoperitoneum."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "A positive hCG, no intrauterine pregnancy, peritoneal signs and free fluid in the hepatorenal space (Morison pouch) in a woman with hypotension and tachycardia indicate a ruptured ectopic pregnancy with hemoperitoneum. Her prior chlamydial infection is a risk factor for tubal pregnancy. ACOG recommends surgical management for any patient who is hemodynamically unstable or has signs of intraperitoneal bleeding, together with resuscitation and blood products. Medical therapy and expectant approaches apply only to stable patients with an unruptured ectopic pregnancy.",
+   "objective": "Treat suspected ruptured ectopic pregnancy with hemodynamic instability and hemoperitoneum with immediate surgery and resuscitation, not methotrexate or further imaging.",
+   "source": "ACOG Practice Bulletin No. 193, Tubal Ectopic Pregnancy (2018)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Diagnosis",
+   "topic": "HELLP syndrome",
+   "stem": "A 34-year-old woman, gravida 2, para 1, at 33 weeks' gestation comes to the labor and delivery triage unit because of 6 hours of constant epigastric and right upper quadrant pain with nausea. Her pregnancy had been uncomplicated, and her blood pressure at a visit 2 weeks ago was 118/74 mm Hg. Temperature is 37.0°C (98.6°F), pulse is 96/min, respirations are 18/min, blood pressure is 152/98 mm Hg and SpO2 is 98% on room air. She has right upper quadrant and epigastric tenderness without rebound. Fundal height is 32 cm. There is 1+ pitting edema of both legs. The fetal heart rate tracing is category I. Laboratory studies show hemoglobin 10.1 g/dL, platelet count 78,000/mm3, AST 214 U/L, ALT 188 U/L, total bilirubin 1.6 mg/dL, LDH 780 U/L, glucose 92 mg/dL and creatinine 0.8 mg/dL. A peripheral blood smear shows schistocytes. Urine protein-to-creatinine ratio is 0.6.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Acute fatty liver of pregnancy",
+     "why": "This causes liver dysfunction with hypoglycemia, coagulopathy and often renal injury; her glucose and creatinine are normal and there is microangiopathic hemolysis."
+    },
+    {
+     "text": "Acute viral hepatitis",
+     "why": "Hepatitis does not explain new hypertension, proteinuria, schistocytes or thrombocytopenia."
+    },
+    {
+     "text": "Intrahepatic cholestasis of pregnancy",
+     "why": "Cholestasis presents with pruritus and raised bile acids, without hypertension, hemolysis or thrombocytopenia."
+    },
+    {
+     "text": "Thrombotic thrombocytopenic purpura",
+     "why": "TTP can cause schistocytes and thrombocytopenia, but marked transaminase elevation with new hypertension and proteinuria at 33 weeks points to HELLP."
+    },
+    {
+     "text": "Acute calculous cholecystitis",
+     "why": "Cholecystitis causes right upper quadrant pain, often with fever, but not hemolysis, thrombocytopenia or new hypertension."
+    },
+    {
+     "text": "HELLP syndrome",
+     "why": "Correct: hemolysis (schistocytes, raised LDH and bilirubin), elevated liver enzymes and low platelets with new hypertension in the third trimester."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "This woman has new-onset hypertension and proteinuria after 20 weeks (preeclampsia) plus evidence of hemolysis (schistocytes, LDH 780 U/L, bilirubin 1.6 mg/dL, falling hemoglobin), elevated liver enzymes (AST and ALT about twice the upper limit of normal or more) and a low platelet count (78,000/mm3). Together these define HELLP syndrome, a severe form of preeclampsia. Right upper quadrant or epigastric pain is the most common symptom. Normal glucose and creatinine make acute fatty liver of pregnancy less likely. Management is maternal stabilization, magnesium sulfate for seizure prophylaxis, control of severe-range blood pressure and delivery; at 33 weeks, ACOG suggests that corticosteroids may be given if the maternal and fetal conditions allow a brief delay.",
+   "objective": "Diagnose HELLP syndrome from hemolysis, elevated liver enzymes and low platelets in a hypertensive woman in the third trimester, and distinguish it from acute fatty liver of pregnancy.",
+   "source": "ACOG Practice Bulletin No. 222, Gestational Hypertension and Preeclampsia (2020)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Pharmacotherapy",
+   "topic": "Acute treatment of severe-range blood pressure in preeclampsia",
+   "stem": "A 23-year-old woman, gravida 1, para 0, at 36 weeks' gestation is admitted to the labor and delivery unit with a headache that began this morning. Her blood pressure was normal throughout pregnancy. She has no history of asthma. Temperature is 36.8°C (98.2°F), pulse is 88/min, respirations are 16/min and SpO2 is 99% on room air. Blood pressure is 166/112 mm Hg and remains 164/110 mm Hg when repeated 15 minutes later. She is alert and oriented with no focal neurologic deficits. Deep tendon reflexes are 3+ without clonus. Urine protein-to-creatinine ratio is 0.5, platelet count is 196,000/mm3, and AST, ALT and creatinine are within normal limits. An intravenous infusion of magnesium sulfate is started, and the fetal heart rate tracing is category I.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy for her blood pressure?",
+   "choices": [
+    {
+     "text": "Intravenous sodium nitroprusside",
+     "why": "Nitroprusside is reserved for refractory hypertension because of the risk of fetal cyanide toxicity."
+    },
+    {
+     "text": "Intravenous labetalol",
+     "why": "Correct: intravenous labetalol is a first-line agent for acute-onset, severe hypertension in pregnancy and should be given within 30 to 60 minutes."
+    },
+    {
+     "text": "Oral lisinopril",
+     "why": "ACE inhibitors are contraindicated in pregnancy because of fetal renal toxicity and are also too slow for acute control."
+    },
+    {
+     "text": "Oral hydrochlorothiazide",
+     "why": "Thiazides have no role in rapidly lowering severe-range blood pressure in preeclampsia."
+    },
+    {
+     "text": "Oral methyldopa",
+     "why": "Methyldopa is used for chronic hypertension in pregnancy but acts too slowly for severe-range blood pressure."
+    },
+    {
+     "text": "Intravenous furosemide",
+     "why": "Women with preeclampsia are usually intravascularly depleted, and diuretics are not used to lower blood pressure acutely; they are used for pulmonary edema."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "She has preeclampsia with severe features: new hypertension after 20 weeks with proteinuria, a new headache and blood pressure of 160/110 mm Hg or higher persisting for 15 minutes. ACOG defines this as acute-onset, severe hypertension, a medical emergency that should be treated within 30 to 60 minutes to lower the risk of maternal stroke. First-line agents are intravenous labetalol, intravenous hydralazine and immediate-release oral nifedipine. She has no asthma, so labetalol is appropriate. Magnesium sulfate prevents eclamptic seizures but is not an antihypertensive. Delivery is indicated at 36 weeks with severe features once she is stabilized.",
+   "objective": "Treat acute-onset, severe-range hypertension in preeclampsia (160/110 mm Hg or higher persisting 15 minutes) within 30 to 60 minutes with intravenous labetalol, intravenous hydralazine or immediate-release oral nifedipine.",
+   "source": "ACOG Committee Opinion No. 767, Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period (2019)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Screening/Prevention",
+   "topic": "Low-dose aspirin for preeclampsia prevention",
+   "stem": "A 32-year-old woman, gravida 2, para 1, at 13 weeks' gestation comes to the office for her first prenatal visit. In her first pregnancy 3 years ago, she developed preeclampsia with severe features and had an induced delivery at 34 weeks. She has no chronic medical conditions and takes only a prenatal vitamin. She does not smoke. Temperature is 36.7°C (98.1°F), pulse is 78/min, respirations are 14/min and blood pressure is 118/76 mm Hg. BMI is 26 kg/m2. Physical examination shows no abnormalities. Urinalysis shows no protein. Ultrasonography confirms a single intrauterine pregnancy consistent with dates.",
+   "leadIn": "Which of the following is the most appropriate recommendation to reduce her risk of preeclampsia in this pregnancy?",
+   "choices": [
+    {
+     "text": "Prophylactic low-molecular-weight heparin",
+     "why": "Heparin is not recommended to prevent recurrent preeclampsia in women without a thrombotic indication."
+    },
+    {
+     "text": "Daily vitamin C and vitamin E supplements",
+     "why": "Antioxidant vitamins have not been shown to prevent preeclampsia."
+    },
+    {
+     "text": "Strict bed rest from 20 weeks' gestation",
+     "why": "Activity restriction does not prevent preeclampsia and increases the risk of deconditioning and thrombosis."
+    },
+    {
+     "text": "Restriction of dietary sodium intake",
+     "why": "Sodium restriction does not prevent preeclampsia."
+    },
+    {
+     "text": "Daily low-dose aspirin starting now",
+     "why": "Correct: a history of preeclampsia is a high-risk factor, and USPSTF and ACOG recommend low-dose aspirin starting after 12 weeks, ideally before 16 weeks."
+    },
+    {
+     "text": "Daily calcium carbonate supplementation",
+     "why": "Calcium supplementation is considered in populations with low dietary calcium intake, not as the primary prevention for a US patient at high risk."
+    },
+    {
+     "text": "Daily labetalol starting now",
+     "why": "She is normotensive, and antihypertensive therapy does not prevent preeclampsia in women without hypertension."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A prior pregnancy with preeclampsia is one of the high-risk factors listed by the USPSTF (with multifetal gestation, chronic hypertension, pregestational diabetes, kidney disease and autoimmune disease). For women with one high-risk factor, the USPSTF recommends low-dose aspirin (81 mg/day) as preventive medication after 12 weeks of gestation, and ACOG recommends starting ideally before 16 weeks and continuing until delivery. She is at 13 weeks, so aspirin should start now. The other interventions have not been shown to prevent preeclampsia in this setting.",
+   "objective": "Recommend daily low-dose aspirin, started after 12 weeks and ideally before 16 weeks, for a pregnant woman with a high-risk factor for preeclampsia such as preeclampsia in a prior pregnancy.",
+   "source": "USPSTF, Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: Preventive Medication (2021); ACOG Committee Opinion No. 743, Low-Dose Aspirin Use During Pregnancy (2018)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Painless third-trimester bleeding",
+   "stem": "A 35-year-old woman, gravida 4, para 3, at 31 weeks' gestation comes to the labor and delivery triage unit 30 minutes after she woke up in a pool of bright red blood. She has no abdominal pain or contractions. All 3 of her previous children were delivered by cesarean. She has received no prenatal care in this pregnancy. Temperature is 36.9°C (98.4°F), pulse is 98/min, respirations are 16/min, blood pressure is 116/72 mm Hg and SpO2 is 99% on room air. The abdomen is soft and nontender, and the uterus is not tender between palpations. A small amount of bright red blood is seen on the perineum. Fetal heart rate monitoring shows a baseline of 145/min with moderate variability and no decelerations, and tocodynamometry shows no contractions. Two intravenous catheters are placed and blood is sent for complete blood count, coagulation studies and type and crossmatch.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Amniotomy and oxytocin infusion",
+     "why": "Amniotomy and induction are contraindicated with a possible placenta previa and are not indicated in a stable patient at 31 weeks."
+    },
+    {
+     "text": "Intravenous terbutaline for tocolysis",
+     "why": "She has no contractions, and tocolysis is not the next step before the bleeding source is identified."
+    },
+    {
+     "text": "Digital cervical examination",
+     "why": "A digital examination must not be done until placenta previa is excluded, because it can provoke severe hemorrhage."
+    },
+    {
+     "text": "Kleihauer-Betke test of maternal blood",
+     "why": "This quantifies fetomaternal hemorrhage for dosing anti-D immune globulin in Rh-negative women; it does not identify the cause of bleeding."
+    },
+    {
+     "text": "Immediate cesarean delivery",
+     "why": "She and the fetus are stable, so immediate delivery at 31 weeks is not indicated; it is for heavy ongoing bleeding, instability or a nonreassuring tracing."
+    },
+    {
+     "text": "Ultrasonography to locate the placenta",
+     "why": "Correct: painless bright red bleeding in the third trimester suggests placenta previa, which ultrasonography must exclude before any digital examination."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Painless, bright red vaginal bleeding in the third trimester with a soft, nontender uterus and no contractions is the classic presentation of placenta previa. Her three prior cesarean deliveries and multiparity are risk factors, and they also raise concern for placenta accreta spectrum. Because she has had no prenatal care, placental location is unknown. Ultrasonography (transabdominal, followed by careful transvaginal imaging, which is safe in previa) should locate the placenta before any digital cervical examination, which could cause catastrophic bleeding. With stable vital signs and a reassuring tracing, she can then be managed expectantly with antenatal corticosteroids at 31 weeks, and anti-D immune globulin if she is Rh(D)-negative.",
+   "objective": "In painless third-trimester vaginal bleeding, perform ultrasonography to locate the placenta before any digital cervical examination.",
+   "source": "ACOG Obstetric Care Consensus No. 7, Placenta Accreta Spectrum (2018); ACOG and SMFM, Medically Indicated Late-Preterm and Early-Term Deliveries, Committee Opinion No. 831 (2021)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Abnormal cervical cancer screening: ASC-US with positive HPV",
+   "stem": "A 28-year-old woman comes to the office to discuss the result of her cervical cancer screening test. This was her first screening; she had not seen a physician for many years. Cervical cytology showed atypical squamous cells of undetermined significance (ASC-US), and reflex testing for high-risk human papillomavirus (HPV) was positive. She is not pregnant and uses a levonorgestrel intrauterine device. She has no symptoms. She smokes half a pack of cigarettes daily. Temperature is 36.8°C (98.2°F), pulse is 70/min and blood pressure is 120/76 mm Hg. Pelvic examination at the screening visit was normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Total abdominal hysterectomy",
+     "why": "Hysterectomy is not a treatment for abnormal cervical screening results in a young woman, and no lesion has been diagnosed."
+    },
+    {
+     "text": "Endometrial biopsy and colposcopy",
+     "why": "Endometrial sampling is added for atypical glandular cells or in older women with abnormal bleeding, not for ASC-US."
+    },
+    {
+     "text": "Repeat cytology alone in 3 years",
+     "why": "Routine 3-year screening is for a normal result; an ASC-US result with positive HPV carries too high a risk for that interval."
+    },
+    {
+     "text": "Repeat HPV-based testing in 1 year",
+     "why": "A 1-year repeat is appropriate after ASC-US with positive HPV only if she had a documented negative HPV screen within the past 5 years, which she did not."
+    },
+    {
+     "text": "Loop electrosurgical excision",
+     "why": "Excisional treatment without colposcopy (expedited treatment) is considered for HSIL cytology with positive HPV, not ASC-US."
+    },
+    {
+     "text": "Referral for colposcopy",
+     "why": "Correct: with no prior screening history, ASC-US with positive high-risk HPV carries an immediate CIN 3+ risk high enough to warrant colposcopy."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "The 2019 ASCCP risk-based consensus guidelines base management on the estimated immediate risk of CIN 3 or worse. For a patient with an unknown or no prior screening history, ASC-US with positive high-risk HPV has an immediate CIN 3+ risk above the 4% colposcopy threshold, so colposcopy is recommended. If she had had a documented negative HPV test within the past 5 years, the risk would be lower and repeat HPV-based testing in 1 year would be acceptable. Expedited excision is reserved for HSIL with positive HPV. Smoking cessation counseling is also appropriate because smoking raises the risk of persistent HPV infection.",
+   "objective": "Refer a woman 25 or older with no prior screening history and ASC-US cytology with positive high-risk HPV for colposcopy, under the ASCCP risk-based guidelines.",
+   "source": "ASCCP, 2019 ASCCP Risk-Based Management Consensus Guidelines for Abnormal Cervical Cancer Screening Tests and Cancer Precursors (2020)"
+  }
+ ],
+ "article": {
+  "title": "Prenatal care and screening: what to order, and when",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Prenatal care questions on Step 3 rarely hinge on a dramatic finding. They test whether you know **what is due at this gestational age** and whether a risk factor moves a test earlier or adds a preventive medication.\n\nThe first visit, ideally in the first trimester, sets the frame: confirm the pregnancy and dating (first-trimester ultrasonography is the most accurate method), take a full medical, obstetric, family, social and medication history, and identify risk factors that change the plan. Common ones are prior preeclampsia, chronic hypertension, pregestational diabetes, obesity, prior large baby or gestational diabetes, prior preterm birth, and substance use.\n\nBlood pressure, weight and urine are checked at every visit. From about 20 weeks, fundal height in centimeters should roughly match gestational age in weeks; a discrepancy of more than a few centimeters calls for ultrasonography to assess growth and fluid."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **First visit:** blood type, Rh(D) status and antibody screen; CBC; rubella immunity; syphilis, HIV and hepatitis B surface antigen for everyone, with hepatitis C screening in each pregnancy per CDC; urine culture for asymptomatic bacteriuria; chlamydia and gonorrhea testing in women younger than 25 or at increased risk; cervical cytology only if she is due by routine screening intervals.\n2. **Early glucose testing** if she has risk factors such as obesity with another risk factor, prior gestational diabetes or a first-degree relative with diabetes. A normal early result does not remove the need for testing at 24–28 weeks.\n3. **Offer aneuploidy screening or diagnostic testing to every patient,** regardless of age. Options include cell-free DNA, serum screening with or without nuchal translucency, and chorionic villus sampling or amniocentesis for diagnosis. Offer carrier screening (at least cystic fibrosis and spinal muscular atrophy, with hemoglobinopathy evaluation by CBC).\n4. **18–22 weeks:** detailed anatomy ultrasonography.\n5. **24–28 weeks:** screen for gestational diabetes (one-step 75-g OGTT or two-step 50-g challenge followed by a 100-g 3-hour OGTT if abnormal); repeat CBC; repeat antibody screen in Rh(D)-negative women before anti-D immune globulin at about 28 weeks.\n6. **Third trimester:** repeat syphilis and HIV testing where risk or local prevalence warrants (and as state law requires).\n7. **36 0/7–37 6/7 weeks:** rectovaginal culture for group B streptococcus, unless intrapartum prophylaxis is already indicated (for example, GBS bacteriuria in this pregnancy or a prior infant with GBS disease)."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Preventive medications and vaccines:**\n- **Folic acid** daily before conception and in early pregnancy to reduce neural tube defects; higher doses apply after a previous affected pregnancy.\n- **Low-dose aspirin** (81 mg/day) after 12 weeks, ideally before 16 weeks, for any one high-risk factor for preeclampsia (prior preeclampsia, multifetal gestation, chronic hypertension, pregestational diabetes, kidney disease, autoimmune disease) or more than one moderate-risk factor.\n- **Tdap** in every pregnancy, preferably at 27–36 weeks, even if she received it before.\n- **Inactivated influenza vaccine** in any trimester during the season, and COVID-19 vaccination per current CDC guidance. RSV protection for the infant comes either from maternal RSVpreF vaccine at 32–36 weeks during the season or from nirsevimab given to the infant after birth.\n- Live vaccines (MMR, varicella) are deferred until after delivery; a rubella-nonimmune woman is vaccinated postpartum.\n\n**Acting on abnormal results:**\n- Rh(D)-negative and unsensitized: anti-D immune globulin at about 28 weeks, within 72 hours of delivery of an Rh(D)-positive infant, and after sensitizing events (bleeding, trauma, procedures, ectopic or miscarriage). A positive anti-D screen means alloimmunization; prophylaxis no longer helps, and the fetus is followed for anemia.\n- Asymptomatic bacteriuria: treat with a pregnancy-safe antibiotic and confirm clearance, because untreated bacteriuria raises the risk of pyelonephritis.\n- Gestational diabetes: medical nutrition therapy, physical activity and glucose self-monitoring first; insulin is the preferred drug if targets are not met. Test with a 75-g OGTT at 4–12 weeks postpartum.\n- Hepatitis B surface antigen positive: the newborn receives hepatitis B vaccine and hepatitis B immune globulin within 12 hours of birth; check HBV DNA to decide on maternal antiviral therapy in the third trimester."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "**Adolescents:** many states let minors consent to pregnancy-related care. Interview the adolescent alone, explain the limits of confidentiality, and encourage, but do not require, involvement of a trusted adult. Screen for intimate partner violence and coercion at the first visit and each trimester in every patient, always in private.\n\n**Chronic hypertension and pregestational diabetes:** stop ACE inhibitors, ARBs and statins (ideally before conception); switch to labetalol, nifedipine or methyldopa for blood pressure, and to insulin for diabetes. Obtain baseline renal function, urine protein and, for diabetes, an eye examination and A1c, and start aspirin after 12 weeks."
+   }
+  ],
+  "traps": [
+   "A normal early glucose test does not replace the routine gestational diabetes screen at 24–28 weeks.",
+   "Aneuploidy screening and diagnostic testing are offered to every pregnant patient, not only to those aged 35 or older.",
+   "Tdap is given in every pregnancy, even if the patient received it within the past few years.",
+   "Live vaccines such as MMR and varicella are not given during pregnancy; a rubella-nonimmune woman is vaccinated after delivery.",
+   "Anti-D immune globulin is useless once the antibody screen shows anti-D; such pregnancies need monitoring for fetal anemia instead.",
+   "Asymptomatic bacteriuria is treated in pregnancy, unlike in most nonpregnant adults.",
+   "Hemoglobin A1c is not used to diagnose gestational diabetes at 24–28 weeks.",
+   "A woman with GBS bacteriuria in the current pregnancy receives intrapartum prophylaxis without a 36-week swab."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Timing",
+    "Test or intervention",
+    "Who",
+    "Key action if abnormal"
+   ],
+   "rows": [
+    [
+     "First visit",
+     "Type, Rh(D), antibody screen",
+     "All",
+     "Positive anti-D: follow for fetal anemia"
+    ],
+    [
+     "First visit",
+     "Syphilis, HIV, HBsAg, HCV",
+     "All",
+     "Treat or refer; HBsAg positive: newborn vaccine plus HBIG"
+    ],
+    [
+     "First visit",
+     "Urine culture",
+     "All",
+     "Treat bacteriuria and confirm clearance"
+    ],
+    [
+     "After 12 weeks, ideally before 16",
+     "Low-dose aspirin",
+     "High preeclampsia risk",
+     "Continue until delivery"
+    ],
+    [
+     "24–28 weeks",
+     "Glucose screening, CBC, antibody screen",
+     "All (antibody screen if Rh-negative)",
+     "Abnormal screen: diagnostic OGTT"
+    ],
+    [
+     "About 28 weeks",
+     "Anti-D immune globulin",
+     "Rh(D)-negative, unsensitized",
+     "Repeat within 72 hours of delivery if infant Rh(D)-positive"
+    ],
+    [
+     "27–36 weeks",
+     "Tdap",
+     "All, every pregnancy",
+     "None"
+    ],
+    [
+     "36–37 weeks",
+     "GBS rectovaginal culture",
+     "All without another indication",
+     "Positive: intrapartum antibiotics"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 24-year-old at 10 weeks asks whether she needs aneuploidy screening because she is young. What do you tell her?",
+    "a": "Screening and diagnostic testing should be offered to all patients regardless of age; she may accept or decline."
+   },
+   {
+    "q": "An Rh(D)-negative woman at 28 weeks has a positive antibody screen showing anti-D. Should she receive anti-D immune globulin?",
+    "a": "No; she is already sensitized, so prophylaxis has no benefit and the fetus should be monitored for anemia."
+   },
+   {
+    "q": "A woman with prior preeclampsia presents at 14 weeks. What preventive medication should she start?",
+    "a": "Low-dose aspirin daily, because prior preeclampsia is a high-risk factor and it should start after 12 weeks, ideally before 16."
+   }
+  ],
+  "guidelines": [
+   "ACOG Practice Bulletin No. 226, Screening for Fetal Chromosomal Abnormalities (2020)",
+   "ACOG Practice Bulletin No. 190, Gestational Diabetes Mellitus (2018)",
+   "ACOG Practice Bulletin No. 181, Prevention of Rh D Alloimmunization (2017)",
+   "USPSTF, Aspirin Use to Prevent Preeclampsia (2021)",
+   "USPSTF, Screening for Asymptomatic Bacteriuria in Adults (2019)",
+   "ACOG Committee Opinion No. 797, Prevention of Group B Streptococcal Early-Onset Disease in Newborns (2020)",
+   "CDC/ACIP, Guidelines for Vaccinating Pregnant Women and Adult Immunization Schedule (current)",
+   "CDC, Recommendations for Hepatitis C Screening Among Adults (2020)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Routine prenatal visit in a 30-year-old woman",
+  "patient": {
+   "age": 30,
+   "sex": "F"
+  },
+  "setting": "Office",
+  "startClock": "09:00",
+  "chiefComplaint": "Scheduled prenatal visit at 28 weeks' gestation",
+  "history": "A 30-year-old woman, gravida 2, para 1, at 28 weeks 0 days by first-trimester ultrasonography, comes for a routine prenatal visit in December. She feels well and reports active fetal movement. She has no headache, visual changes, vaginal bleeding, leakage of fluid, contractions or dysuria. Early in this pregnancy (at 10 weeks), because of her BMI and family history, she had early screening with a hemoglobin A1c of 5.4%. Prenatal laboratory results at 10 weeks: blood type O, Rh(D)-negative; antibody screen negative; hemoglobin 12.6 g/dL; rubella immune; HIV, syphilis and hepatitis B surface antigen negative; urine culture negative. Cell-free DNA screening was low risk and the 20-week anatomy survey was normal. Her first child, born 4 years ago at 39 weeks, weighed 4,150 g; she had no glucose testing in that pregnancy. Past medical history is otherwise unremarkable. Medications: prenatal vitamin. No known drug allergies. She has not had a Tdap or influenza vaccine this pregnancy. She does not smoke, drink alcohol or use drugs. She works as an office manager and walks rarely. Her mother and maternal aunt have type 2 diabetes mellitus. The father of the fetus is Rh(D)-positive.",
+  "exam": {
+   "General": "Well-appearing woman in no distress. BMI 32 kg/m2 (prepregnancy BMI 30 kg/m2).",
+   "HEENT": "Normal.",
+   "Neck": "Thyroid not enlarged.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Regular rhythm; soft grade 2/6 systolic flow murmur at the left sternal border.",
+   "Abdomen": "Gravid, nontender. Fundal height 29 cm. Fetal heart tones 145/min by Doppler.",
+   "Extremities": "Trace ankle edema bilaterally; no calf tenderness.",
+   "Neuro": "Alert and oriented; reflexes 2+ and symmetric.",
+   "Skin": "No rash; no acanthosis nigricans.",
+   "Genitourinary/Pelvic": "Deferred; no complaints of bleeding or fluid leakage.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Normal mood and affect."
+  },
+  "trueDiagnosis": "Gestational diabetes mellitus (diagnosed at 28 weeks) in an Rh(D)-negative, unsensitized pregnant woman due for routine third-trimester screening and prophylaxis",
+  "states": {
+   "baseline": {
+    "label": "Routine 28-week visit",
+    "status": "She feels well and the baby is moving normally.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 84,
+     "sbp": 116,
+     "dbp": 72,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 99
+    }
+   },
+   "improved": {
+    "label": "GDM controlled with nutrition therapy",
+    "status": "Her glucose log shows fasting and postprandial values at goal on the meal plan, and fetal growth is appropriate.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Gravid, nontender. Fundal height consistent with dates. Fetal heart tones 140/min."
+    },
+    "vitals": {
+     "hr": 82,
+     "sbp": 114,
+     "dbp": 70,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 99
+    }
+   },
+   "worse": {
+    "label": "Unrecognized hyperglycemia",
+    "status": "She returns with increased thirst, frequent urination and a fundal height that is measuring large for dates.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Gravid, nontender. Fundal height 4 cm greater than gestational age. Fetal heart tones 150/min."
+    },
+    "vitals": {
+     "hr": 88,
+     "sbp": 118,
+     "dbp": 74,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 99
+    }
+   },
+   "critical": {
+    "label": "Polyhydramnios with preterm contractions",
+    "status": "She calls with regular, painful tightenings, and ultrasonography last week showed excess amniotic fluid and an estimated fetal weight above the 95th percentile; she is being sent to labor and delivery.",
+    "terminal": false,
+    "exam": {
+     "Abdomen": "Tense, gravid uterus with palpable contractions every 5 minutes. Fundal height markedly greater than gestational age."
+    },
+    "vitals": {
+     "hr": 102,
+     "sbp": 120,
+     "dbp": 76,
+     "rr": 18,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 30240,
+    "unless": [
+     "glucose_monitor",
+     "counsel_diet"
+    ],
+    "toState": "worse",
+    "message": "At her 31-week visit she reports increased thirst and urination; fundal height is measuring large for dates and urine dipstick shows 2+ glucose."
+   },
+   {
+    "atMin": 60480,
+    "unless": [
+     "glucose_monitor",
+     "insulin_sc"
+    ],
+    "toState": "critical",
+    "message": "At 34 weeks she calls with regular painful contractions; recent ultrasonography showed polyhydramnios and suspected macrosomia."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ogtt_100g",
+     "counsel_diet",
+     "glucose_monitor"
+    ],
+    "delayMin": 20160,
+    "toState": "improved",
+    "message": "Two weeks after starting medical nutrition therapy and self-monitoring, her glucose log shows fasting values below 95 mg/dL and 1-hour postprandial values below 140 mg/dL."
+   },
+   {
+    "after": [
+     "insulin_sc",
+     "glucose_monitor"
+    ],
+    "delayMin": 10080,
+    "toState": "improved",
+    "message": "After insulin was adjusted, her fasting and postprandial glucose values are at goal."
+   }
+  ],
+  "orders": [
+   {
+    "key": "gct_50g",
+    "name": "50-g 1-hour glucose challenge test",
+    "aliases": [
+     "glucose challenge test",
+     "1 hour glucose test",
+     "GCT",
+     "50 g glucola",
+     "glucose screening test"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Plasma glucose 1 hour after 50-g oral glucose load: 168 mg/dL (abnormal; above screening threshold).",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ogtt_100g",
+    "name": "100-g 3-hour oral glucose tolerance test",
+    "aliases": [
+     "3 hour glucose tolerance test",
+     "OGTT",
+     "GTT",
+     "100 g OGTT",
+     "glucose tolerance test"
+    ],
+    "category": "lab",
+    "delayMin": 4320,
+    "result": "100-g 3-hour OGTT (Carpenter-Coustan criteria): fasting 98 mg/dL (abnormal, ≥95), 1 hour 196 mg/dL (abnormal, ≥180), 2 hours 168 mg/dL (abnormal, ≥155), 3 hours 128 mg/dL (normal). Three abnormal values: diagnostic of gestational diabetes mellitus.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "glucose_monitor",
+    "name": "Home blood glucose self-monitoring",
+    "aliases": [
+     "glucometer",
+     "fingerstick glucose monitoring",
+     "self monitoring of blood glucose",
+     "SMBG",
+     "glucose log"
+    ],
+    "category": "nursing",
+    "delayMin": 60,
+    "result": "Glucometer provided and taught; patient to check fasting and 1-hour (or 2-hour) postprandial glucose 4 times daily and keep a log.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 30,
+    "result": "Medical nutrition therapy reviewed with a dietitian referral: carbohydrate distribution across meals and snacks, emphasis on whole foods and fiber.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "counsel_exercise",
+    "name": "Counsel: exercise",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled on regular moderate-intensity physical activity such as walking, as tolerated in pregnancy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "type_screen",
+    "name": "Type and screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Blood type O, Rh(D)-negative. Antibody screen negative.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "anti_d",
+    "name": "Rh(D) immune globulin",
+    "aliases": [
+     "RhoGAM",
+     "Rho(D) immune globulin",
+     "anti-D immune globulin",
+     "RhIG",
+     "Rhophylac"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Rh(D) immune globulin 300 micrograms given intramuscularly.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Hemoglobin 11.2 g/dL, hematocrit 33.5%, MCV 86 fL, WBC 9,800/mm3, platelets 228,000/mm3.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "syphilis_rpr",
+    "name": "Repeat syphilis screening (RPR)",
+    "aliases": [
+     "RPR",
+     "syphilis test",
+     "VDRL",
+     "treponemal test"
+    ],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "RPR nonreactive.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hiv",
+    "name": "HIV-1/2 antigen/antibody test",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "HIV-1/2 antigen/antibody nonreactive.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tdap",
+    "name": "Tdap vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Tdap vaccine 0.5 mL given intramuscularly.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Inactivated influenza vaccine given intramuscularly.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Specific gravity 1.015, protein negative, glucose trace, ketones negative, leukocyte esterase negative, nitrite negative.",
+    "stateResults": {
+     "worse": "Protein negative, glucose 2+, ketones trace, leukocyte esterase negative, nitrite negative."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "us_ob",
+    "name": "Obstetric ultrasonography for fetal growth",
+    "aliases": [
+     "growth ultrasound",
+     "fetal growth scan",
+     "obstetric ultrasound",
+     "OB ultrasound",
+     "amniotic fluid index"
+    ],
+    "category": "imaging",
+    "delayMin": 1440,
+    "result": "Single live intrauterine fetus, cephalic. Estimated fetal weight at the 60th percentile; amniotic fluid volume normal; placenta posterior fundal.",
+    "stateResults": {
+     "worse": "Estimated fetal weight at the 92nd percentile; abdominal circumference above the 95th percentile; amniotic fluid index at the upper limit of normal.",
+     "critical": "Estimated fetal weight above the 95th percentile; polyhydramnios."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "nst",
+    "name": "Nonstress test",
+    "aliases": [
+     "NST",
+     "fetal nonstress test",
+     "antenatal fetal testing"
+    ],
+    "category": "procedure",
+    "delayMin": 40,
+    "result": "Reactive nonstress test: baseline 140/min, moderate variability, two accelerations in 20 minutes, no decelerations.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "a1c",
+    "name": "Hemoglobin A1c",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Hemoglobin A1c 5.6%.",
+    "class": "unnecessary",
+    "why": "Hemoglobin A1c is not sensitive enough to diagnose gestational diabetes at 24–28 weeks; the glucose challenge or tolerance test is used."
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Random fingerstick glucose 118 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "TSH 1.8 µU/mL.",
+    "class": "unnecessary",
+    "why": "Routine thyroid testing is not recommended in an asymptomatic pregnant woman without risk factors for thyroid disease."
+   },
+   {
+    "key": "lipid",
+    "name": "Lipid panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Total cholesterol 268 mg/dL, LDL 152 mg/dL, HDL 66 mg/dL, triglycerides 248 mg/dL (physiologic rise in pregnancy).",
+    "class": "unnecessary",
+    "why": "Lipids rise physiologically in pregnancy, and a lipid panel does not change prenatal management."
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Sinus rhythm at 84/min; normal intervals; no ST-segment changes.",
+    "class": "unnecessary",
+    "why": "A soft systolic flow murmur is a normal finding in pregnancy and does not require an ECG."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 2880,
+    "result": "Normal left ventricular size and function; no valvular disease.",
+    "class": "unnecessary",
+    "why": "A soft systolic flow murmur in an asymptomatic pregnant woman is physiologic and does not require echocardiography."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Normal chest radiograph.",
+    "class": "unnecessary",
+    "why": "She has no respiratory or cardiac symptoms; the radiograph adds no information."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "Gravid uterus with a single fetus; no other abnormality.",
+    "class": "harmful",
+    "why": "CT exposes the fetus to ionizing radiation without any indication."
+   },
+   {
+    "key": "lisinopril",
+    "name": "ACE inhibitor (lisinopril)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Lisinopril ordered.",
+    "class": "harmful",
+    "why": "ACE inhibitors are contraindicated in pregnancy because of fetal renal toxicity, oligohydramnios and skull hypoplasia, and she is normotensive."
+   },
+   {
+    "key": "atorvastatin",
+    "name": "Atorvastatin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Atorvastatin ordered.",
+    "class": "harmful",
+    "why": "Statins are not used in pregnancy, and pregnancy-related lipid elevation needs no treatment."
+   },
+   {
+    "key": "doxycycline",
+    "name": "Doxycycline",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Doxycycline ordered.",
+    "class": "harmful",
+    "why": "Tetracyclines are avoided in pregnancy because they affect fetal bone and tooth development, and she has no infection."
+   },
+   {
+    "key": "insulin_sc",
+    "name": "Insulin, subcutaneous",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Subcutaneous insulin started with dose titration based on glucose log.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "metformin",
+    "name": "Metformin",
+    "aliases": [
+     "glucophage"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Metformin started.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "glyburide",
+    "name": "Glyburide",
+    "aliases": [
+     "glibenclamide",
+     "sulfonylurea"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Glyburide started.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_obgyn",
+    "name": "Obstetrics/gynecology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 1440,
+    "result": "Maternal-fetal medicine: agrees with medical nutrition therapy and self-monitoring; start pharmacotherapy (insulin preferred) if targets are not met; begin fetal growth assessment.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_dietitian",
+    "name": "Dietitian referral",
+    "aliases": [
+     "nutrition consult",
+     "registered dietitian",
+     "medical nutrition therapy referral",
+     "diabetes education"
+    ],
+    "category": "consult",
+    "delayMin": 4320,
+    "result": "Dietitian visit completed: individualized carbohydrate-controlled meal plan provided.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Reviewed warning signs: decreased fetal movement, vaginal bleeding, leakage of fluid, regular contractions, severe headache or visual changes; call or come to labor and delivery.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_postpartum_glucose",
+    "name": "Counsel on postpartum diabetes testing",
+    "aliases": [
+     "postpartum glucose tolerance test",
+     "postpartum diabetes screening",
+     "future diabetes risk counseling"
+    ],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled that GDM increases her future risk of type 2 diabetes; plan a 75-g 2-hour OGTT at 4 to 12 weeks postpartum and lifelong periodic screening.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_contraception",
+    "name": "Counsel: contraception",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Discussed postpartum contraception options and interpregnancy interval.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_seatbelt",
+    "name": "Counsel: seat belt and injury prevention",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Counseled to wear the lap belt below the abdomen and the shoulder belt between the breasts.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "gct_50g",
+     "ogtt_100g"
+    ],
+    "label": "Screen for gestational diabetes",
+    "deadlineMin": 20160,
+    "points": 15,
+    "why": "All pregnant women not already diagnosed with diabetes should be screened for gestational diabetes at 24 to 28 weeks; a normal early test does not replace this."
+   },
+   {
+    "keys": [
+     "ogtt_100g"
+    ],
+    "label": "Confirm GDM with the 3-hour OGTT",
+    "deadlineMin": 30240,
+    "points": 10,
+    "why": "An abnormal 50-g challenge test must be followed by the diagnostic 100-g 3-hour OGTT in the two-step approach."
+   },
+   {
+    "keys": [
+     "counsel_diet",
+     "consult_dietitian"
+    ],
+    "label": "Start medical nutrition therapy",
+    "deadlineMin": 40320,
+    "points": 10,
+    "why": "Medical nutrition therapy and physical activity are first-line treatment for gestational diabetes."
+   },
+   {
+    "keys": [
+     "glucose_monitor"
+    ],
+    "label": "Start glucose self-monitoring",
+    "deadlineMin": 40320,
+    "points": 10,
+    "why": "Self-monitoring of fasting and postprandial glucose guides whether pharmacotherapy is needed."
+   },
+   {
+    "keys": [
+     "type_screen"
+    ],
+    "label": "Repeat antibody screen",
+    "deadlineMin": 10080,
+    "points": 5,
+    "why": "ACOG recommends a repeat antibody screen at about 28 weeks before giving anti-D immune globulin to an Rh(D)-negative woman."
+   },
+   {
+    "keys": [
+     "anti_d"
+    ],
+    "label": "Give anti-D immune globulin at 28 weeks",
+    "deadlineMin": 10080,
+    "points": 15,
+    "why": "Routine antepartum anti-D immune globulin at about 28 weeks prevents Rh(D) alloimmunization in an unsensitized Rh(D)-negative woman."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "Screen for anemia",
+    "deadlineMin": 20160,
+    "points": 5,
+    "why": "A repeat hemoglobin or CBC is recommended in the third trimester to detect anemia."
+   },
+   {
+    "keys": [
+     "tdap"
+    ],
+    "label": "Give Tdap",
+    "deadlineMin": 60480,
+    "points": 10,
+    "why": "CDC/ACIP recommends Tdap during every pregnancy, preferably at 27 to 36 weeks, to protect the infant from pertussis."
+   },
+   {
+    "keys": [
+     "flu_vax"
+    ],
+    "label": "Give influenza vaccine",
+    "deadlineMin": 10080,
+    "points": 10,
+    "why": "Inactivated influenza vaccine is recommended in any trimester during influenza season for pregnant women."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "lisinopril"
+    ],
+    "penalty": 15,
+    "why": "ACE inhibitors are fetotoxic in the second and third trimesters."
+   },
+   {
+    "keys": [
+     "ct_abd"
+    ],
+    "penalty": 10,
+    "why": "Unnecessary fetal radiation exposure."
+   },
+   {
+    "keys": [
+     "atorvastatin"
+    ],
+    "penalty": 10,
+    "why": "Statins are not used in pregnancy."
+   },
+   {
+    "keys": [
+     "doxycycline"
+    ],
+    "penalty": 10,
+    "why": "Tetracyclines can affect fetal teeth and bone and are not indicated."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_diet",
+     "consult_dietitian"
+    ],
+    "label": "Nutrition counseling for GDM",
+    "points": 5,
+    "why": "Diet is the foundation of GDM treatment and lowers the risk of fetal overgrowth."
+   },
+   {
+    "keys": [
+     "counsel_exercise"
+    ],
+    "label": "Physical activity",
+    "points": 5,
+    "why": "Regular moderate exercise improves glucose control in GDM."
+   },
+   {
+    "keys": [
+     "counsel_postpartum_glucose"
+    ],
+    "label": "Postpartum diabetes testing",
+    "points": 5,
+    "why": "Women with GDM have a high lifetime risk of type 2 diabetes and need testing at 4 to 12 weeks postpartum and periodically thereafter."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Warning signs in pregnancy",
+    "points": 5,
+    "why": "She should know when to seek urgent care for decreased fetal movement, bleeding, rupture of membranes, contractions or preeclampsia symptoms."
+   }
+  ],
+  "disposition": {
+   "location": "Home",
+   "byMin": 240,
+   "points": 5,
+   "why": "She is well, and routine prenatal care with outpatient follow-up in 1 to 2 weeks to review her glucose log is appropriate."
+  },
+  "idealManagement": [
+   "At the 28-week visit, take an interval history, check blood pressure, urine, fundal height and fetal heart tones.",
+   "Order the 50-g 1-hour glucose challenge test, CBC and repeat antibody screen at this visit.",
+   "Give Rh(D) immune globulin at 28 weeks after the antibody screen is confirmed negative.",
+   "Give Tdap and inactivated influenza vaccine today.",
+   "When the challenge test is abnormal, order the 100-g 3-hour OGTT within a few days.",
+   "After GDM is diagnosed, start medical nutrition therapy with dietitian referral and counsel on physical activity.",
+   "Start home glucose monitoring (fasting and postprandial) and review the log in 1 to 2 weeks.",
+   "Add insulin if glucose targets are not met with nutrition therapy; consider fetal growth ultrasonography.",
+   "Counsel on warning signs, seatbelt use and postpartum contraception, and plan a 75-g OGTT at 4 to 12 weeks postpartum.",
+   "Send home with follow-up in 1 to 2 weeks."
+  ],
+  "maxSimMin": 80640
+ }
+}
