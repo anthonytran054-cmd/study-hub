@@ -413,5 +413,22 @@
    "Recognize that a saliency map focusing on a treatment device suggests shortcut learning, and confirm it by testing performance on subgroups without the device rather than trusting the heat map.",
    "Explain that good calibration on in-distribution data does not make a model's probabilities reliable for out-of-distribution inputs, which need separate detection or input checks."
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "themeId": "quality",
+  "themeName": "Quality, safety and analytics",
+  "anchor": "turnaround-time and productivity metrics",
+  "level": "ms4",
+  "objectives": [
+   "Calculate the median turnaround time and explain why a single outlier inflates the mean, so medians and high percentiles are preferred for skewed TAT data.",
+   "Calculate a turnaround-time interval from RIS status timestamps using the stated start and stop events, and distinguish it from other intervals.",
+   "Interpret a point outside a control limit as special-cause variation to investigate, and distinguish it from common-cause variation inside the limits.",
+   "Interpret median and 90th-percentile TAT together, recognizing that a low median can hide a long tail of delayed reports.",
+   "Communicate an emergent imaging finding directly to a responsible clinician, escalating through the policy's alternative contacts when the ordering physician is unavailable, and document the communication.",
+   "Identify the Analyze phase of DMAIC as the step that finds and verifies root causes after the problem is defined and baseline data are measured.",
+   "Describe the current federal status of the Medicare AUC program (paused and regulations rescinded by CMS in the CY 2024 Physician Fee Schedule final rule) while recognizing that local clinical decision support continues.",
+   "Recognize that wRVU-based productivity counts only billable services and misses non-interpretive work such as protocoling and clinician consultation."
+  ]
  }
 ]

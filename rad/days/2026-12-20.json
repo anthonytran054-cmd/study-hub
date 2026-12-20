@@ -1,0 +1,612 @@
+{
+ "kind": "day",
+ "date": "2026-12-20",
+ "theme": {
+  "id": "quality",
+  "name": "Quality, safety and analytics",
+  "short": "Quality & analytics"
+ },
+ "anchor": "turnaround-time and productivity metrics",
+ "source": "daily",
+ "createdAt": 1797747226775,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Median versus mean turnaround time",
+   "stem": "On your radiology rotation, the emergency department (ED) asks why its CT reports 'take over an hour' when the reading room says they are usually fast. Report turnaround time (TAT) is the time from when the CT technologist marks the exam complete to when the radiologist signs the final report. For the seven ED head CTs performed between 1 and 2 a.m. last night, the TATs were 20, 25, 30, 35, 40, 45 and 300 minutes. The 300-minute exam was a study sent to the wrong worklist (the radiologist's queue of unread exams) and was not seen until the morning.",
+   "figure": null,
+   "leadIn": "What is the median report turnaround time for these seven exams?",
+   "choices": [
+    {
+     "text": "300 minutes",
+     "why": "This is the maximum, a single worst case rather than a summary of typical performance."
+    },
+    {
+     "text": "71 minutes",
+     "why": "This is the mean (495 / 7 ≈ 71), which the single 300-minute outlier pulls far upward."
+    },
+    {
+     "text": "30 minutes",
+     "why": "This is the third value in the sorted list, not the middle (fourth) value."
+    },
+    {
+     "text": "35 minutes",
+     "why": "Correct: with seven sorted values, the median is the fourth value, 35 minutes."
+    },
+    {
+     "text": "40 minutes",
+     "why": "This is the fifth value; it would be close to the median only if an extra exam were added at the high end."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Sort the values: 20, 25, 30, 35, 40, 45, 300. With seven values the median is the fourth one, 35 minutes. The mean is (20 + 25 + 30 + 35 + 40 + 45 + 300) / 7 = 495 / 7 ≈ 71 minutes, more than double the median, because one misrouted exam dominates the average. This is why TAT dashboards usually report the median and a high percentile (such as the 90th) rather than the mean alone: the median describes the typical exam and the percentile exposes the tail of long delays.",
+   "objective": "Calculate the median turnaround time and explain why a single outlier inflates the mean, so medians and high percentiles are preferred for skewed TAT data.",
+   "source": "General descriptive statistics; ACR and SIIM quality-improvement resources on turnaround-time metrics",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Turnaround-time intervals from timestamps",
+   "stem": "A medical student is asked to help audit a delay for an inpatient chest CT. The radiology information system (RIS, the software that tracks orders, scheduling and exam status) records a timestamp each time the exam's status changes, as shown in the figure. The department defines report turnaround time as the interval from exam completion to final report signature.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Event",
+     "Time"
+    ],
+    "rows": [
+     [
+      "Order placed by inpatient team",
+      "08:00"
+     ],
+     [
+      "Exam started by technologist",
+      "08:50"
+     ],
+     [
+      "Exam completed by technologist",
+      "09:10"
+     ],
+     [
+      "Preliminary report by resident",
+      "09:40"
+     ],
+     [
+      "Final report signed by attending",
+      "10:25"
+     ]
+    ],
+    "caption": "RIS status timestamps for one inpatient chest CT"
+   },
+   "leadIn": "Using the department's definition, what is the report turnaround time for this exam?",
+   "choices": [
+    {
+     "text": "95 minutes",
+     "why": "This starts the clock when the exam started (08:50) rather than when it was completed."
+    },
+    {
+     "text": "145 minutes",
+     "why": "This is order-to-final time, a broader 'total' TAT that includes waiting for the scanner."
+    },
+    {
+     "text": "20 minutes",
+     "why": "This is the scan duration itself (exam start to completion), not report turnaround."
+    },
+    {
+     "text": "30 minutes",
+     "why": "This is exam completion to the preliminary report, not to the final signature."
+    },
+    {
+     "text": "75 minutes",
+     "why": "Correct: from exam completion at 09:10 to final signature at 10:25 is 75 minutes."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The definition starts at exam completion (09:10) and stops at the final signature (10:25): 10:25 − 09:10 = 75 minutes. Other intervals answer different questions: order to final (145 minutes) measures the whole patient experience, exam start to complete (20 minutes) is scan time, and complete to preliminary (30 minutes) measures how fast a first read is available. TAT numbers can only be compared when everyone uses the same start and stop events, and definitions vary between sites.",
+   "objective": "Calculate a turnaround-time interval from RIS status timestamps using the stated start and stop events, and distinguish it from other intervals.",
+   "source": "IHE Radiology Scheduled Workflow (SWF) profile; general radiology operations practice (definitions vary by site)",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Control chart: special-cause variation",
+   "stem": "The radiology quality committee tracks the weekly median report TAT for ED CT on a control chart, shown in the figure. A control chart plots a measure over time with a center line (the average) and upper and lower control limits calculated from the process's own past variation, usually about three standard deviations from the center. The chart shows 12 recent weeks.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Week",
+    "yLabel": "Median ED CT report TAT (minutes)",
+    "series": [
+     {
+      "label": "Weekly median TAT",
+      "points": [
+       [
+        1,
+        38
+       ],
+       [
+        2,
+        42
+       ],
+       [
+        3,
+        36
+       ],
+       [
+        4,
+        41
+       ],
+       [
+        5,
+        44
+       ],
+       [
+        6,
+        39
+       ],
+       [
+        7,
+        37
+       ],
+       [
+        8,
+        43
+       ],
+       [
+        9,
+        61
+       ],
+       [
+        10,
+        40
+       ],
+       [
+        11,
+        38
+       ],
+       [
+        12,
+        42
+       ]
+      ]
+     },
+     {
+      "label": "Center line",
+      "points": [
+       [
+        1,
+        40
+       ],
+       [
+        12,
+        40
+       ]
+      ]
+     },
+     {
+      "label": "Upper control limit",
+      "points": [
+       [
+        1,
+        55
+       ],
+       [
+        12,
+        55
+       ]
+      ]
+     },
+     {
+      "label": "Lower control limit",
+      "points": [
+       [
+        1,
+        25
+       ],
+       [
+        12,
+        25
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 9,
+      "y": 61,
+      "label": "Week 9"
+     }
+    ],
+    "caption": "Weekly median ED CT report turnaround time with control limits"
+   },
+   "leadIn": "Which interpretation of the chart is most appropriate?",
+   "choices": [
+    {
+     "text": "Week 9 shows special-cause variation worth investigating",
+     "why": "Correct: a single point above the upper control limit signals a specific, assignable cause worth looking into."
+    },
+    {
+     "text": "The upper control limit should be lowered to the target value",
+     "why": "Control limits come from the data and describe what the process does; a target is a separate goal and must not replace them."
+    },
+    {
+     "text": "Week 9 reflects common-cause variation, so no action is needed",
+     "why": "Common-cause variation stays within the control limits; week 9 is well outside them."
+    },
+    {
+     "text": "Every week above the center line needs its own corrective action",
+     "why": "Reacting to ordinary week-to-week variation (tampering) usually makes a stable process more variable."
+    },
+    {
+     "text": "The process has been unstable throughout the 12 weeks",
+     "why": "Apart from week 9, all points sit between the limits without a pattern, which indicates a stable process."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Weeks 1–8 and 10–12 vary between 36 and 44 minutes around the 40-minute center line, inside limits of 25 and 55 minutes: this is common-cause variation of a stable process. Week 9 (61 minutes) is above the 55-minute upper control limit, which signals special-cause variation, such as a PACS outage, a staffing gap or a scanner moved offline. The right response is to investigate what happened that week, not to change the whole process or react to every point above the mean. Detailed run rules for patterns inside the limits vary between rule sets.",
+   "objective": "Interpret a point outside a control limit as special-cause variation to investigate, and distinguish it from common-cause variation inside the limits.",
+   "source": "Montgomery DC, Introduction to Statistical Quality Control (Wiley); Institute for Healthcare Improvement guidance on run and control charts",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Median and 90th percentile TAT",
+   "stem": "Two hospitals in the same health system compare their outpatient MRI report turnaround times for last quarter. Each hospital reports the median TAT and the 90th-percentile TAT (the time within which 90% of reports were finalized), as shown in the figure. The hospitals read similar exam volumes and case mix.",
+   "figure": {
+    "type": "bars",
+    "labels": [
+     "Hospital A",
+     "Hospital B"
+    ],
+    "series": [
+     {
+      "label": "Median",
+      "values": [
+       6,
+       4
+      ]
+     },
+     {
+      "label": "90th percentile",
+      "values": [
+       10,
+       30
+      ]
+     }
+    ],
+    "yLabel": "Report TAT (hours)",
+    "caption": "Outpatient MRI report TAT by hospital, last quarter"
+   },
+   "leadIn": "Which conclusion is best supported by the figure?",
+   "choices": [
+    {
+     "text": "Hospital B reads most exams faster but has a long delay tail",
+     "why": "Correct: B's lower median shows faster typical reads, while its 90th percentile of 30 hours shows that some reports wait much longer."
+    },
+    {
+     "text": "Hospital A's results suggest it is reading exams out of order",
+     "why": "Nothing in A's tight distribution suggests a worklist problem; a long tail like B's is the more typical sign."
+    },
+    {
+     "text": "Hospital B is faster overall because its median TAT is lower",
+     "why": "The median hides the tail; one in ten of B's reports takes more than 30 hours, which matters for patients and referrers."
+    },
+    {
+     "text": "The hospitals perform the same because their medians are close",
+     "why": "Similar medians can coexist with very different tails, as the 90th-percentile values here show."
+    },
+    {
+     "text": "Hospital A has more outliers because its median TAT is higher",
+     "why": "A's 90th percentile (10 hours) is close to its median, showing a tight distribution with few long delays."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Hospital B's median (4 hours) is lower than A's (6 hours), so its typical exam is read sooner. But B's 90th percentile is 30 hours, meaning 10% of its reports take longer than that, versus 10 hours at A. A long tail like this often points to a specific group of exams, such as studies that sit unclaimed on a worklist, subspecialty exams waiting for one reader, or weekend coverage gaps. Reporting both a central value and a high percentile shows both typical performance and the delays that generate complaints.",
+   "objective": "Interpret median and 90th-percentile TAT together, recognizing that a low median can hide a long tail of delayed reports.",
+   "source": "General descriptive statistics; ACR and SIIM quality-improvement resources on turnaround-time metrics",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "Critical result communication",
+   "stem": "At 2 a.m. a radiology resident reviews a portable chest radiograph obtained after a central venous catheter was placed in an ICU patient. It shows a large new right pneumothorax with leftward shift of the mediastinum. The resident pages the ordering physician, who does not answer within 10 minutes. The hospital's critical-results policy names the ICU night attending and the patient's bedside nurse as alternative contacts.",
+   "figure": null,
+   "leadIn": "What is the most appropriate next action by the resident?",
+   "choices": [
+    {
+     "text": "Page the ordering physician again every 10 minutes until 6 a.m.",
+     "why": "Repeated paging of an unavailable clinician delays care; the policy provides alternative contacts for this situation."
+    },
+    {
+     "text": "Call the ICU attending directly and document whom and when",
+     "why": "Correct: escalate to a responsible clinician by direct communication and record the name, date and time in the report."
+    },
+    {
+     "text": "Sign the report with the finding and wait for the team to read it",
+     "why": "A finding needing immediate action requires direct, timely communication; relying on the team to open the report is not adequate."
+    },
+    {
+     "text": "Send a secure message to the ordering physician and await reply",
+     "why": "Asynchronous messages without confirmed receipt are not appropriate for an emergent finding when the first contact has failed."
+    },
+    {
+     "text": "Mark the exam as critical in PACS so the next reader will see it",
+     "why": "A PACS flag does not reach the treating team and does not meet the requirement for direct communication."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "A large pneumothorax with mediastinal shift may be under tension and needs immediate treatment. The ACR practice parameter on communication of imaging findings calls for nonroutine, direct communication (in person or by telephone) of findings that need immediate or urgent action, to the ordering clinician or a designee who can act, with documentation of the communication. When the ordering physician cannot be reached, the resident follows the escalation path in the hospital policy, here the ICU attending (and the bedside nurse can be alerted), and documents whom was contacted and when. Specific escalation steps and timelines vary between institutions.",
+   "objective": "Communicate an emergent imaging finding directly to a responsible clinician, escalating through the policy's alternative contacts when the ordering physician is unavailable, and document the communication.",
+   "source": "ACR Practice Parameter for Communication of Diagnostic Imaging Findings; The Joint Commission National Patient Safety Goal NPSG.02.03.01 (report critical results on a timely basis)",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Six Sigma DMAIC phases",
+   "stem": "A radiology department uses a Six Sigma project (a structured method for reducing defects and variation) to shorten the time from MRI order to scan. The team has written a project charter defining the problem and goal, and has measured six months of baseline data from RIS timestamps. The team now meets with technologists, schedulers and nurses and builds a cause-and-effect (fishbone) diagram, then checks the data to see which suspected causes, such as missing prior-authorization or incomplete safety screening forms, actually explain most of the delays.",
+   "figure": null,
+   "leadIn": "Which phase of the DMAIC cycle (Define, Measure, Analyze, Improve, Control) is the team now in?",
+   "choices": [
+    {
+     "text": "Control",
+     "why": "Control sustains gains after improvement, for example with control charts and standard work."
+    },
+    {
+     "text": "Define",
+     "why": "Define produced the charter, problem statement and goal, which the team has already finished."
+    },
+    {
+     "text": "Analyze",
+     "why": "Correct: identifying and verifying root causes with tools such as a fishbone diagram and data is the Analyze phase."
+    },
+    {
+     "text": "Measure",
+     "why": "Measure collected baseline data on the process, which the team has already done."
+    },
+    {
+     "text": "Improve",
+     "why": "Improve designs and tests solutions once root causes are known; the team has not chosen changes yet."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "DMAIC proceeds Define (charter, scope, goal), Measure (baseline data), Analyze (find and verify root causes), Improve (design and test solutions) and Control (sustain the gains with monitoring). The team has finished Define and Measure and is now using a fishbone diagram and data to confirm which causes drive delays, which is Analyze. Only after that do they pilot changes such as earlier insurance checks (Improve) and monitor results (Control).",
+   "objective": "Identify the Analyze phase of DMAIC as the step that finds and verifies root causes after the problem is defined and baseline data are measured.",
+   "source": "American Society for Quality (ASQ) resources on Six Sigma and DMAIC",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Medicare AUC program status",
+   "stem": "A fourth-year student on a radiology rotation reads an older article stating that, for outpatient advanced imaging (CT, MRI, nuclear medicine and PET) billed to Medicare, the ordering clinician must consult appropriate use criteria (AUC, evidence-based rules about which imaging test fits which clinical question) through a qualified clinical decision support mechanism (CDSM), and that claims without this information will be denied. The Protecting Access to Medicare Act of 2014 created this requirement.",
+   "figure": null,
+   "leadIn": "Which statement best describes the current federal status of this program?",
+   "choices": [
+    {
+     "text": "Claims lacking AUC consultation data are now denied nationally",
+     "why": "The claims-denial (payment penalty) phase never began; CMS paused the program before it took effect."
+    },
+    {
+     "text": "The requirement now applies to all imaging, including radiographs",
+     "why": "The statute covered only advanced diagnostic imaging, and the program has been paused rather than expanded."
+    },
+    {
+     "text": "The program was replaced by a mandatory FDA-cleared AI ordering tool",
+     "why": "No such replacement exists; decision support remains a local choice for health systems."
+    },
+    {
+     "text": "CMS paused the program and rescinded its rules in late 2023",
+     "why": "Correct: in the CY 2024 Physician Fee Schedule final rule, CMS paused implementation and rescinded the program regulations."
+    },
+    {
+     "text": "Only radiologists must now consult AUC before reading the exam",
+     "why": "The program addressed ordering clinicians, not interpreting radiologists, and it has been paused."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The Protecting Access to Medicare Act of 2014 required AUC consultation through a qualified CDSM for advanced outpatient imaging, and CMS ran an educational and operations testing period without payment consequences. In the calendar year 2024 Physician Fee Schedule final rule, CMS paused efforts to implement the program for reevaluation and rescinded the existing regulations, so claims are not denied for missing AUC information. Many health systems still use clinical decision support in their order entry systems voluntarily to guide appropriate imaging, so students may still see these prompts. Because federal policy can change again, check current CMS guidance.",
+   "objective": "Describe the current federal status of the Medicare AUC program (paused and regulations rescinded by CMS in the CY 2024 Physician Fee Schedule final rule) while recognizing that local clinical decision support continues.",
+   "source": "CMS, Calendar Year 2024 Medicare Physician Fee Schedule Final Rule (November 2023); CMS Appropriate Use Criteria Program web page",
+   "domain": "Quality & analytics"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Limits of RVU-based productivity",
+   "stem": "A radiology group measures each radiologist's productivity with work relative value units (wRVUs), a Medicare-derived measure that assigns each billable service a value reflecting the physician time, skill and effort it typically requires. A radiologist who spends much of each shift answering phone questions from clinicians and reviewing MRI orders has lower wRVU totals than colleagues and asks which parts of her work the metric misses.",
+   "figure": null,
+   "leadIn": "Which of the following activities generates no wRVUs on its own?",
+   "choices": [
+    {
+     "text": "Performing an ultrasound-guided liver biopsy",
+     "why": "Image-guided procedures are billable services with assigned wRVUs."
+    },
+    {
+     "text": "Interpreting a screening mammogram",
+     "why": "Screening mammography interpretation is billed and carries wRVUs."
+    },
+    {
+     "text": "Interpreting a CT of the abdomen and pelvis",
+     "why": "Diagnostic interpretations are billed with CPT codes that carry wRVUs."
+    },
+    {
+     "text": "Protocoling outpatient MRI orders",
+     "why": "Correct: choosing sequences and contrast is valuable non-interpretive work but is not separately billed, so it earns no wRVUs."
+    },
+    {
+     "text": "Performing a fluoroscopic swallow study",
+     "why": "Fluoroscopic examinations are billable services with assigned wRVUs."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "wRVUs are attached to billable services, identified by CPT codes, so interpretations and procedures count. Protocoling (deciding how an MRI or CT should be performed for the clinical question), informal consultations with clinicians and many quality and teaching tasks are not separately billable and generate no wRVUs, even though they improve care and safety. Relying on wRVUs alone can undervalue this work and encourage choosing high-value exams from the worklist, so many groups add measures or credit for non-interpretive work; how they do this varies.",
+   "objective": "Recognize that wRVU-based productivity counts only billable services and misses non-interpretive work such as protocoling and clinician consultation.",
+   "source": "CMS Medicare Physician Fee Schedule and resource-based relative value scale (RBRVS) documentation",
+   "domain": "Quality & analytics"
+  }
+ ],
+ "article": {
+  "title": "Turnaround time and productivity: what radiology departments count and why",
+  "dek": "How fast a report arrives can change a patient's care, and how a department measures speed and workload shapes what radiologists actually do.",
+  "sections": [
+   {
+    "heading": "Why speed is measured",
+    "markdown": "On a rotation you will hear a clinician ask, \"Is the CT read yet?\" Behind that question is **turnaround time (TAT)**: the time between two events in an imaging exam's life. A stroke team needs a head CT read in minutes; an outpatient knee MRI can wait a day. Departments track TAT because delays hold up ED discharges, operating room decisions and patient anxiety, and because hospitals, payers and accrediting bodies ask for it.\n\nThe partner metric is **productivity**: how much work each radiologist or scanner does in a shift. Productivity drives staffing, scheduling and sometimes pay. Both metrics are useful, and both can mislead if you do not know exactly what they count.",
+    "figure": null
+   },
+   {
+    "heading": "Where the timestamps come from",
+    "markdown": "Every exam passes through a chain of software. The **EHR** (electronic health record) holds the order. The **RIS** (radiology information system) tracks scheduling and exam status. The scanner, called the **modality** (CT, MRI, ultrasound), sends images to **PACS** (picture archiving and communication system), where radiologists view them. Reports are dictated in a reporting system and sent back to the EHR, often as HL7 v2 messages (a text format hospitals use to pass orders and results between systems).\n\nEach status change leaves a timestamp, as shown in Figure 1. The IHE Scheduled Workflow profile (an industry agreement on how these systems should cooperate) describes how order and status information should flow, but which events are recorded, and whether a technologist clicks \"complete\" promptly, varies by vendor and site.\n\nSo \"TAT\" always needs a definition. Common intervals include:\n\n- **Order to exam complete**: access, including waiting for a scanner slot.\n- **Exam complete to preliminary report**: how fast a first read (often by a resident) is available.\n- **Exam complete to final report**: the usual \"report TAT\".\n- **Order to final report**: the whole experience from the clinician's side.\n\nA dashboard that reports \"45 minutes\" without saying which interval is not interpretable.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Order placed",
+       "sub": "EHR"
+      },
+      {
+       "label": "Exam started",
+       "sub": "RIS, technologist"
+      },
+      {
+       "label": "Exam complete",
+       "sub": "Images sent to PACS"
+      },
+      {
+       "label": "Preliminary report",
+       "sub": "Resident read"
+      },
+      {
+       "label": "Final report",
+       "sub": "Attending signs"
+      },
+      {
+       "label": "Result in EHR",
+       "sub": "HL7 result message"
+      }
+     ],
+     "caption": "Figure 1. The timestamps that define turnaround-time intervals"
+    }
+   },
+   {
+    "heading": "A worked example: mean, median and the tail",
+    "markdown": "Suppose ten overnight ED CT reports had these exam-complete-to-final times, in minutes: 15, 18, 20, 22, 25, 28, 30, 35, 40 and 267. The last exam was routed to the wrong worklist (a radiologist's queue of unread studies) and sat until morning.\n\n1. **Mean** = sum / count = 500 / 10 = **50 minutes**.\n2. **Median** = middle of the sorted list; with ten values, the average of the 5th and 6th values = (25 + 28) / 2 = **26.5 minutes**.\n3. **90th percentile** is the value below which about 90% of exams fall; here it lies between 40 and 267 minutes, depending on the calculation method, and it clearly flags the delayed exam.\n\nOne lost exam nearly doubles the mean. TAT data are almost always **skewed** (a long right tail), so departments usually report the **median** for typical performance and a **high percentile** (90th or 95th) for the delays that generate complaints. Figure 2 shows why both matter: two sites with similar medians can have very different tails.",
+    "figure": null
+   },
+   {
+    "heading": "Watching TAT over time",
+    "markdown": "A single week's number means little on its own. A **control chart** plots a measure over time with a center line and upper and lower control limits calculated from the process's own past variation. Points that bounce around inside the limits reflect **common-cause variation**, the normal noise of a stable process. A point outside a limit, or certain nonrandom patterns, suggests **special-cause variation**: something specific happened, such as a PACS outage or an unfilled night shift, and it is worth investigating.\n\nReacting to every point above average, sometimes called tampering, usually makes a process more variable. Real improvement comes from structured cycles such as **PDSA** (Plan-Do-Study-Act): make a small change, for example auto-assigning unclaimed exams after 30 minutes, then check the chart to see whether the tail shrinks.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Site A",
+      "Site B"
+     ],
+     "series": [
+      {
+       "label": "Median",
+       "values": [
+        27,
+        25
+       ]
+      },
+      {
+       "label": "90th percentile",
+       "values": [
+        45,
+        140
+       ]
+      }
+     ],
+     "yLabel": "Exam complete to final report (minutes)",
+     "caption": "Figure 2. Similar medians, very different tails in overnight ED CT report turnaround"
+    }
+   },
+   {
+    "heading": "Measuring productivity fairly",
+    "markdown": "Most US groups measure radiologist workload in **work relative value units (wRVUs)**. Each billable service, identified by a CPT code, carries a wRVU value from the Medicare physician fee schedule that reflects the typical time, skill and effort involved. A CT of the abdomen and pelvis carries more wRVUs than a chest radiograph, so summing wRVUs is fairer than counting exams.\n\nThe weakness is that wRVUs count only billable services. **Protocoling** (deciding how a CT or MRI should be performed for the clinical question), phone consultations with clinicians, tumor boards, teaching and quality work earn nothing on their own. A wRVU-only target can reward picking quick, high-value exams from the worklist, called cherry-picking, and penalize the radiologist who answers the ED's calls. Many departments therefore add credit for non-interpretive work or pair productivity with quality measures such as peer learning participation and critical-result communication. How they do this varies widely.\n\nEarly in residency you will feel these metrics: your preliminary reads affect the ED TAT, and your attending's signing speed affects the final TAT.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Turnaround time is meaningless without a stated start and stop event, such as exam complete to final report.",
+   "Timestamps come from the EHR, RIS, PACS and reporting systems, and their accuracy depends on vendor behavior and staff workflow.",
+   "TAT data are skewed, so report the median for typical performance and a high percentile for delays.",
+   "A control chart separates common-cause noise from special-cause signals that deserve investigation.",
+   "Change processes with small, tested PDSA cycles rather than reacting to every bad week.",
+   "wRVUs measure billable work only and miss protocoling, consultation, teaching and quality work.",
+   "Productivity targets should be paired with quality measures to avoid rewarding speed or cherry-picking at the expense of care."
+  ],
+  "glossary": [
+   {
+    "term": "Turnaround time (TAT)",
+    "definition": "The interval between two defined events in an exam's workflow, most often exam completion to final report signature."
+   },
+   {
+    "term": "RIS",
+    "definition": "The radiology information system, which manages imaging orders, scheduling and exam status."
+   },
+   {
+    "term": "PACS",
+    "definition": "The picture archiving and communication system that stores images and lets radiologists view them."
+   },
+   {
+    "term": "Worklist",
+    "definition": "A radiologist's queue of exams waiting to be read, usually filtered by modality, location or subspecialty."
+   },
+   {
+    "term": "90th percentile",
+    "definition": "The value below which about 90% of observations fall, used to describe the long tail of delays."
+   },
+   {
+    "term": "Control chart",
+    "definition": "A time-series graph with a center line and statistically derived limits used to tell common-cause from special-cause variation."
+   },
+   {
+    "term": "Work RVU (wRVU)",
+    "definition": "A Medicare fee schedule value assigned to a billable service that reflects the physician work it typically requires."
+   },
+   {
+    "term": "Protocoling",
+    "definition": "Choosing how an imaging exam will be performed (sequences, contrast, coverage) to answer the clinical question."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "The ED says CT reports average 70 minutes, but the reading room says the median is 30 minutes. Can both be true?",
+    "a": "Yes; a few very delayed exams can pull the mean far above the median in skewed TAT data."
+   },
+   {
+    "q": "A weekly TAT control chart shows one point above the upper control limit and all others inside. What should the team do?",
+    "a": "Investigate what happened that week, because a point outside the limits suggests special-cause variation."
+   },
+   {
+    "q": "A radiologist spends two hours a day protocoling MRI orders. How does this affect her wRVU total?",
+    "a": "It adds nothing, because protocoling is not a separately billable service, so wRVUs undercount her work."
+   }
+  ],
+  "furtherReading": [
+   "IHE Radiology Technical Framework: Scheduled Workflow (SWF) profile",
+   "Montgomery DC. Introduction to Statistical Quality Control. Wiley",
+   "Langley GJ, et al. The Improvement Guide: A Practical Approach to Enhancing Organizational Performance. 2nd ed. Jossey-Bass; 2009",
+   "CMS Medicare Physician Fee Schedule and RBRVS documentation",
+   "ACR Practice Parameter for Communication of Diagnostic Imaging Findings"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "drift",
+  "seed": 1560109482
+ }
+}

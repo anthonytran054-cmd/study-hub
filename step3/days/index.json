@@ -468,5 +468,23 @@
    "In painless third-trimester vaginal bleeding, perform ultrasonography to locate the placenta before any digital cervical examination.",
    "Refer a woman 25 or older with no prior screening history and ASC-US cytology with positive high-risk HPV for colposcopy, under the ASCCP risk-based guidelines."
   ]
+ },
+ {
+  "date": "2026-12-20",
+  "themeId": "psych",
+  "themeName": "Psychiatry + Patient safety",
+  "anchor": "bipolar disorder",
+  "objectives": [
+   "Prevent handoff-related adverse events with a standardized, structured handoff process (written summary plus verbal exchange with read-back) rather than individual education or discipline.",
+   "Sequence the Plan-Do-Study-Act cycle: after a small test of change, study the data against the prediction before adopting, adapting, abandoning or spreading the change.",
+   "Calculate the number needed to treat as the reciprocal of the absolute risk reduction, rounding up, and distinguish it from the relative risk reduction.",
+   "Explain that thiazide diuretics raise serum lithium by causing sodium depletion that increases proximal tubular reabsorption of sodium and lithium, and distinguish this from the NSAID and ACE inhibitor interactions.",
+   "Diagnose bipolar I disorder when a full manic episode that emerges during antidepressant treatment persists beyond the physiologic effect of the drug.",
+   "Treat alcohol withdrawal delirium in a hospitalized patient with rapidly titrated intravenous benzodiazepines, using antipsychotics and dexmedetomidine only as adjuncts.",
+   "Place a patient with imminent suicide risk (plan, intent, preparatory acts and firearm access) who refuses admission on an emergency involuntary psychiatric hold.",
+   "Screen all adolescents aged 12 to 18 years for major depressive disorder with a validated questionnaire, as recommended by the USPSTF.",
+   "Treat acute bipolar I depression with a first-line agent such as quetiapine and avoid antidepressant monotherapy, which can precipitate mania.",
+   "Recognize neuroleptic malignant syndrome and stop the offending antipsychotic as the first step, before supportive care and adjunctive drugs."
+  ]
  }
 ]

@@ -1,0 +1,1246 @@
+{
+ "kind": "day",
+ "date": "2026-12-20",
+ "theme": {
+  "id": "psych",
+  "name": "Psychiatry + Patient safety"
+ },
+ "anchor": "bipolar disorder",
+ "source": "daily",
+ "createdAt": 1797747075077,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Handoff communication failure in alcohol withdrawal",
+   "stem": "A 58-year-old man is admitted to the medical ward with community-acquired pneumonia. He drinks about a pint of vodka daily, and the admitting resident orders symptom-triggered benzodiazepine dosing with withdrawal scoring every 4 hours. At the evening sign-out, the day resident gives the night resident a verbal list of 'stable' patients from memory in a busy hallway and does not mention the withdrawal risk. Overnight the patient becomes tremulous and diaphoretic, but the cross-covering resident, unaware of the plan, orders acetaminophen for 'fever and restlessness.' By morning the patient is disoriented, has visual hallucinations, and requires transfer to the intensive care unit. Temperature is 38.4°C (101.1°F), pulse is 128/min, and blood pressure is 168/98 mm Hg. The hospital's patient safety committee reviews the event and finds that sign-out practices vary widely between teams.",
+   "leadIn": "Which of the following interventions is most likely to prevent similar events?",
+   "choices": [
+    {
+     "text": "Require attending physicians to approve every overnight order by telephone",
+     "why": "This adds delay and workload without fixing the missing information at handoff; the cross-cover resident still would not know the plan."
+    },
+    {
+     "text": "Counsel the day resident individually about the importance of thorough sign-out",
+     "why": "Individual counseling targets one person and relies on memory and vigilance, a weak intervention that does not change the system used by all teams."
+    },
+    {
+     "text": "Extend resident shifts so that the admitting team covers the patient overnight",
+     "why": "Longer shifts increase fatigue-related error and do not remove the need for safe transitions of care."
+    },
+    {
+     "text": "Report the day resident to the program director for disciplinary review",
+     "why": "A blame-focused response discourages reporting; a just culture looks first at the system that allowed the omission."
+    },
+    {
+     "text": "Adopt a structured handoff process with a written summary and read-back",
+     "why": "Correct: structured handoffs such as I-PASS, with a written component and receiver synthesis, address the communication failure that caused this event."
+    },
+    {
+     "text": "Post signs on the ward reminding staff about alcohol withdrawal symptoms",
+     "why": "Reminders and posters are among the weakest safety interventions and do not address how information is transferred between clinicians."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The root cause is a communication failure at a transition of care: an unstructured, memory-based verbal sign-out in a distracting hallway omitted the withdrawal plan, so the covering resident misread early withdrawal (tremor, diaphoresis, tachycardia) as fever and restlessness. The committee's finding that sign-out practice 'varies widely between teams' points to a system problem. A standardized handoff process with a written summary, action list and receiver read-back (for example I-PASS) is a system-level fix and has been associated with fewer preventable adverse events. Education, reminders and discipline are weaker, person-focused interventions.",
+   "objective": "Prevent handoff-related adverse events with a standardized, structured handoff process (written summary plus verbal exchange with read-back) rather than individual education or discipline.",
+   "source": "The Joint Commission, Sentinel Event Alert 58: Inadequate hand-off communication (2017); AHRQ Patient Safety Network primer on handoffs and signouts"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "PDSA cycle for lithium monitoring",
+   "stem": "An outpatient psychiatry clinic finds on chart audit that only about half of its patients taking lithium had a serum lithium level, serum creatinine and TSH measured in the past 6 months. The quality improvement team predicts that an automated reminder sent to prescribers 2 weeks before monitoring is due will raise the completion rate. They test the reminder with two prescribers for 1 month and record monitoring completion for each of their patients taking lithium. The month has just ended.",
+   "leadIn": "Which of the following is the most appropriate next step for the team?",
+   "choices": [
+    {
+     "text": "Discontinue the reminder because a single month is too short to judge",
+     "why": "PDSA relies on small, rapid tests; the data should be analyzed before any decision to abandon the change."
+    },
+    {
+     "text": "Design a randomized controlled trial comparing reminders with usual care",
+     "why": "Quality improvement uses iterative small tests of change rather than requiring a formal trial before acting."
+    },
+    {
+     "text": "Compare the results with the prediction and summarize the lessons",
+     "why": "Correct: this is the Study phase, which follows Do and comes before deciding to adopt, adapt or abandon the change."
+    },
+    {
+     "text": "Write a new aim statement and choose a different outcome measure",
+     "why": "Planning a new cycle is premature before the team has learned from the cycle it just ran."
+    },
+    {
+     "text": "Implement the reminder for every prescriber in the health system",
+     "why": "Spreading a change belongs to the Act phase and only after the results of the small test have been studied."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The team has completed Plan (aim, prediction that reminders will raise completion) and Do (a small test with two prescribers for 1 month while collecting data). The next phase is Study: compare the results with the prediction and summarize what was learned. Only then does the team Act by adopting, adapting or abandoning the change, which may lead to spread or another cycle.",
+   "objective": "Sequence the Plan-Do-Study-Act cycle: after a small test of change, study the data against the prediction before adopting, adapting, abandoning or spreading the change.",
+   "source": "Institute for Healthcare Improvement, Model for Improvement and PDSA worksheet; AHRQ Health Literacy Universal Precautions Toolkit, Tool 2: Plan-Do-Study-Act"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Behavioral health",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat in bipolar maintenance trial",
+   "stem": "A randomized controlled trial enrolls 400 adults with bipolar I disorder who have recovered from a manic episode. Participants are assigned to a maintenance medication or placebo and followed for 12 months. A new mood episode occurs in 50 of 200 participants in the medication group and in 80 of 200 participants in the placebo group.",
+   "leadIn": "Approximately how many patients need to be treated with the maintenance medication for 12 months to prevent one mood episode?",
+   "choices": [
+    {
+     "text": "4",
+     "why": "This is the reciprocal of the 25% event rate in the medication group, not of the risk difference."
+    },
+    {
+     "text": "15",
+     "why": "This confuses the absolute risk reduction expressed as a percentage with the number needed to treat."
+    },
+    {
+     "text": "7",
+     "why": "Correct: the absolute risk reduction is 40% minus 25%, or 15%, and 1 / 0.15 is about 6.7, rounded up to 7."
+    },
+    {
+     "text": "38",
+     "why": "This is close to the relative risk reduction (37.5%), which is not the number needed to treat."
+    },
+    {
+     "text": "3",
+     "why": "This would require an absolute risk reduction of about 33%, which does not match the data."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Event rate with placebo is 80/200 = 40%; with the medication it is 50/200 = 25%. The absolute risk reduction is 40% - 25% = 15% (0.15). The number needed to treat is 1 / ARR = 1 / 0.15 = 6.7, which is rounded up to 7. The relative risk reduction (0.15 / 0.40 = 37.5%) is a different measure.",
+   "objective": "Calculate the number needed to treat as the reciprocal of the absolute risk reduction, rounding up, and distinguish it from the relative risk reduction.",
+   "source": "Standard epidemiologic definitions (absolute risk reduction, relative risk reduction, number needed to treat)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Renal/Urinary",
+   "discipline": "Psychiatry",
+   "task": "Mechanism",
+   "topic": "Thiazide-induced lithium toxicity",
+   "stem": "A 52-year-old woman with bipolar I disorder has been stable for 4 years on lithium carbonate, with serum lithium levels between 0.6 and 0.8 mEq/L. Three weeks ago her primary care physician started hydrochlorothiazide for hypertension. For 3 days she has had nausea, diarrhea, a coarse tremor of both hands and an unsteady gait, and today her husband says she is confused. Temperature is 36.9°C (98.4°F), pulse is 60/min, respirations are 16/min, and blood pressure is 108/64 mm Hg. She is oriented only to person and has coarse tremor, dysarthria and a wide-based gait. Serum lithium level is 2.4 mEq/L, and serum creatinine is 1.4 mg/dL (baseline 0.8 mg/dL).",
+   "leadIn": "Which of the following mechanisms best explains the rise in her serum lithium level?",
+   "choices": [
+    {
+     "text": "Dilation of the efferent arteriole with a fall in filtration fraction",
+     "why": "This describes ACE inhibitors and angiotensin receptor blockers, which can also raise lithium levels but were not started here."
+    },
+    {
+     "text": "Increased proximal tubular reabsorption of lithium with sodium",
+     "why": "Correct: thiazide-induced natriuresis and volume contraction increase proximal sodium reabsorption, and lithium is reabsorbed along with it."
+    },
+    {
+     "text": "Inhibition of hepatic cytochrome P450 metabolism of lithium",
+     "why": "Lithium is not metabolized by the liver; it is cleared almost entirely by the kidneys, so enzyme inhibition does not raise its level."
+    },
+    {
+     "text": "Blockade of lithium secretion by the organic cation transporter",
+     "why": "Lithium handling follows sodium in the proximal tubule; tubular secretion is not the main pathway affected by thiazides."
+    },
+    {
+     "text": "Reduced renal prostaglandin synthesis with afferent vasoconstriction",
+     "why": "This is how NSAIDs raise lithium levels; she was started on a thiazide, not an NSAID."
+    },
+    {
+     "text": "Displacement of lithium from binding sites on plasma albumin",
+     "why": "Lithium is not protein bound, so displacement interactions do not occur."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "She had stable levels for years until hydrochlorothiazide was started 3 weeks ago. Thiazides block sodium reabsorption in the distal convoluted tubule; the resulting sodium loss and mild volume contraction trigger compensatory proximal tubular reabsorption of sodium, and lithium, which the kidney handles much like sodium, is reabsorbed with it. Lithium clearance falls and the level rises into the toxic range, producing coarse tremor, ataxia, dysarthria and confusion. Lithium is renally cleared, not hepatically metabolized, and is not protein bound.",
+   "objective": "Explain that thiazide diuretics raise serum lithium by causing sodium depletion that increases proximal tubular reabsorption of sodium and lithium, and distinguish this from the NSAID and ACE inhibitor interactions.",
+   "source": "FDA prescribing information for lithium carbonate (drug interactions: diuretics, NSAIDs, ACE inhibitors and ARBs)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Psychiatry",
+   "task": "Diagnosis",
+   "topic": "Antidepressant-emergent mania",
+   "stem": "A 31-year-old woman comes to the office with her sister, who is worried about her behavior. Ten weeks ago the patient was started on sertraline for low mood, poor concentration and loss of interest after a breakup. About 5 weeks later she began sleeping 2 to 3 hours a night without feeling tired, talking rapidly, starting several business ventures, and spending $9,000 on equipment she does not need. Her sister stopped the sertraline 3 weeks ago, but the symptoms have continued unchanged, and she was suspended from work yesterday for shouting at a supervisor. She does not use alcohol or other drugs. Temperature is 36.8°C (98.2°F), pulse is 92/min, and blood pressure is 124/78 mm Hg. She is pressured, easily distracted and says she has 'a gift for seeing opportunities others miss,' but she denies hallucinations. Thyroid function tests and a urine drug screen are normal.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Cyclothymic disorder",
+     "why": "Cyclothymia requires at least 2 years of numerous subthreshold hypomanic and depressive periods, not a full manic episode."
+    },
+    {
+     "text": "Medication-induced bipolar and related disorder",
+     "why": "This applies when symptoms resolve with the drug's physiologic effect; her full syndrome has persisted 3 weeks after sertraline was stopped."
+    },
+    {
+     "text": "Bipolar I disorder, current episode manic",
+     "why": "Correct: a full manic episode with marked impairment that persists beyond the physiologic effect of the antidepressant meets criteria for bipolar I disorder."
+    },
+    {
+     "text": "Major depressive disorder with mixed features",
+     "why": "Mixed features are subthreshold manic symptoms during a depressive episode; she meets full criteria for mania with no current depression."
+    },
+    {
+     "text": "Narcissistic personality disorder",
+     "why": "Personality disorders are enduring patterns from early adulthood, not an episodic change with decreased need for sleep and pressured speech."
+    },
+    {
+     "text": "Bipolar II disorder, current episode hypomanic",
+     "why": "Hypomania lacks marked functional impairment; her suspension from work, large financial losses and duration of more than a week indicate mania."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "She has more than a week of elevated, expansive mood with decreased need for sleep, pressured speech, distractibility, grandiosity, increased goal-directed activity and reckless spending, causing marked impairment (suspension from work): a manic episode. It emerged during sertraline treatment, but DSM-5-TR states that a full manic episode that persists at a fully syndromal level beyond the physiologic effect of the antidepressant is sufficient evidence for a bipolar I diagnosis. Her symptoms continue unchanged 3 weeks after stopping sertraline, and thyroid tests and a drug screen are normal.",
+   "objective": "Diagnose bipolar I disorder when a full manic episode that emerges during antidepressant treatment persists beyond the physiologic effect of the drug.",
+   "source": "American Psychiatric Association, Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR), 2022"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Alcohol withdrawal delirium after surgery",
+   "stem": "A 64-year-old man is on postoperative day 3 after open reduction and internal fixation of a right hip fracture sustained in a fall. Tonight he is pulling at his intravenous line, believes insects are crawling on the walls and does not know where he is. His wife says he drinks 8 to 10 beers daily and that his last drink was the evening before surgery. He receives acetaminophen and low-dose oxycodone for pain. Temperature is 38.2°C (100.8°F), pulse is 132/min, respirations are 24/min, blood pressure is 172/104 mm Hg, and SpO2 is 97% on room air. He is diaphoretic and has a coarse tremor of the outstretched hands. The surgical wound is clean. Serum glucose is 112 mg/dL, sodium is 137 mEq/L, and potassium is 3.8 mEq/L.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Four-point soft restraints and close observation",
+     "why": "Restraints alone do not treat the withdrawal and increase the risk of injury, hyperthermia and aspiration; they are a temporary bridge at most."
+    },
+    {
+     "text": "Discontinue oxycodone and give naloxone",
+     "why": "He is hyperadrenergic, not sedated or hypoventilating, so opioid toxicity is not the cause."
+    },
+    {
+     "text": "Intravenous haloperidol as the only sedating drug used",
+     "why": "Antipsychotics lower the seizure threshold and do not treat withdrawal; they are adjuncts only after adequate benzodiazepine dosing."
+    },
+    {
+     "text": "Intravenous lorazepam titrated to symptom control",
+     "why": "Correct: benzodiazepines are first-line treatment for alcohol withdrawal delirium and reduce morbidity and mortality."
+    },
+    {
+     "text": "Noncontrast CT scan of the head",
+     "why": "Imaging is reasonable if there is head trauma or a focal deficit, but it should not delay treatment of obvious withdrawal delirium."
+    },
+    {
+     "text": "Intravenous dexmedetomidine as monotherapy",
+     "why": "Dexmedetomidine can blunt autonomic signs but does not prevent seizures or delirium and is not a substitute for benzodiazepines."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "His last drink was about 72 hours ago, and he now has disorientation, visual hallucinations, fever, tachycardia, hypertension, diaphoresis and tremor: alcohol withdrawal delirium (delirium tremens). The ASAM guideline recommends benzodiazepines as first-line treatment, given intravenously and titrated rapidly to control agitation (target light somnolence). Thiamine should also be given. Antipsychotics, dexmedetomidine and restraints are adjuncts only, and a stable glucose and the clean wound argue against hypoglycemia or wound sepsis as the primary cause.",
+   "objective": "Treat alcohol withdrawal delirium in a hospitalized patient with rapidly titrated intravenous benzodiazepines, using antipsychotics and dexmedetomidine only as adjuncts.",
+   "source": "American Society of Addiction Medicine, Clinical Practice Guideline on Alcohol Withdrawal Management, 2020"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "High suicide risk with refusal of admission",
+   "stem": "A 46-year-old man is brought to the emergency department by his wife, who found him writing goodbye letters to his children. He says he plans to shoot himself with the handgun he keeps in his truck and that he 'just needs to get it over with.' His divorce was finalized last month, he lost his job 2 weeks ago, and he has been drinking heavily. He has a history of major depressive disorder and has never seen a psychiatrist. Temperature is 36.9°C (98.4°F), pulse is 94/min, and blood pressure is 138/86 mm Hg. He is alert and fully oriented, with a flat affect and no signs of intoxication. Blood alcohol concentration is 0. He states he will not stay in the hospital and asks to be discharged.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Start sertraline and arrange outpatient follow-up in 1 week",
+     "why": "Antidepressants take weeks to work, and outpatient care is unsafe when there is imminent intent and a plan."
+    },
+    {
+     "text": "Place him on an emergency involuntary psychiatric hold",
+     "why": "Correct: an imminent plan with intent and access to a firearm is an emergency that justifies involuntary hospitalization for his safety."
+    },
+    {
+     "text": "Ask his wife to remove the gun and then discharge him home",
+     "why": "Lethal means counseling is important but does not make discharge safe with active intent and a stated plan."
+    },
+    {
+     "text": "Request a court order before keeping him against his will",
+     "why": "Emergency holds are initiated by the physician without prior court approval; judicial review follows within the time set by state law."
+    },
+    {
+     "text": "Have him sign a no-suicide contract and then discharge him",
+     "why": "No-suicide contracts have no proven protective effect and are not a substitute for appropriate risk management."
+    },
+    {
+     "text": "Discharge him with a written safety plan and crisis line number",
+     "why": "Safety planning fits lower-risk patients; it is insufficient for a patient with imminent intent who refuses help."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "He has multiple features of high and imminent risk: a specific plan, stated intent, preparatory behavior (goodbye letters), access to a firearm, male sex, middle age, recent losses (divorce, job), heavy alcohol use and untreated depression. He is not intoxicated, so his refusal is not explained by alcohol, but danger to self justifies an emergency involuntary psychiatric hold under state law. Patients at high risk need a safe, supervised setting; contracts and outpatient plans are not adequate.",
+   "objective": "Place a patient with imminent suicide risk (plan, intent, preparatory acts and firearm access) who refuses admission on an emergency involuntary psychiatric hold.",
+   "source": "The Joint Commission, National Patient Safety Goal 15.01.01 (reduce the risk for suicide), 2019; American Psychiatric Association Practice Guideline for the Assessment and Treatment of Patients With Suicidal Behaviors, 2003"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Pediatrics",
+   "task": "Screening/Prevention",
+   "topic": "Adolescent depression screening",
+   "stem": "A 14-year-old girl comes to the office for a routine health maintenance visit. She is in the ninth grade, earns good grades and plays on the volleyball team. She has no symptoms and takes no medications. She has never been sexually active and does not use tobacco, alcohol or other drugs. Family history is notable for hypothyroidism in her mother. Her vaccinations are up to date, and she had a normal fasting lipid panel at age 10. Temperature is 36.7°C (98.1°F), pulse is 72/min, and blood pressure is 108/66 mm Hg. Body mass index is at the 55th percentile. Physical examination is normal.",
+   "leadIn": "Which of the following screening tests is most appropriate at this visit?",
+   "choices": [
+    {
+     "text": "Nucleic acid amplification test for chlamydia",
+     "why": "Chlamydia screening applies to sexually active young women, and she has never been sexually active."
+    },
+    {
+     "text": "Validated questionnaire for depression",
+     "why": "Correct: the USPSTF recommends screening all adolescents aged 12 to 18 years for major depressive disorder."
+    },
+    {
+     "text": "Repeat fasting lipid panel",
+     "why": "Universal lipid screening is done once between 9 and 11 years and again between 17 and 21 years, so it is not due now."
+    },
+    {
+     "text": "Complete blood count to detect anemia",
+     "why": "Routine hemoglobin screening in adolescents is risk based, and she has no risk factors such as heavy menses or restrictive diet."
+    },
+    {
+     "text": "Urine drug screen with her verbal consent",
+     "why": "Routine drug testing of asymptomatic adolescents is not recommended; confidential verbal screening is preferred."
+    },
+    {
+     "text": "Serum thyroid-stimulating hormone measurement",
+     "why": "Thyroid screening is not recommended in asymptomatic children, even with a family history of hypothyroidism."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This asymptomatic 14-year-old is in the age group (12 to 18 years) for which the USPSTF (2022, grade B) recommends screening for major depressive disorder with a validated tool such as the PHQ-A, with systems in place for diagnosis, treatment and follow-up. Her lipid screening was done at age 10 and is next due at 17 to 21 years, she is not sexually active, and there is no indication for thyroid, drug or blood count testing.",
+   "objective": "Screen all adolescents aged 12 to 18 years for major depressive disorder with a validated questionnaire, as recommended by the USPSTF.",
+   "source": "US Preventive Services Task Force, Screening for Depression and Suicide Risk in Children and Adolescents, Recommendation Statement, 2022"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Behavioral health",
+   "discipline": "Psychiatry",
+   "task": "Pharmacotherapy",
+   "topic": "Acute bipolar I depression",
+   "stem": "A 27-year-old man comes to the office because of 5 weeks of low mood, hypersomnia, poor energy, loss of interest and difficulty concentrating at work. He has passive thoughts that he would be better off asleep forever but no plan or intent. Two years ago he was hospitalized for a manic episode with grandiosity and no sleep for a week; he stopped his medication after discharge and has taken nothing since. He does not use alcohol or drugs. Temperature is 36.8°C (98.2°F), pulse is 70/min, and blood pressure is 118/74 mm Hg. He has psychomotor slowing and a constricted affect, with no psychotic features. Laboratory studies, including thyroid function tests, are normal. He prefers to start medication now.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy?",
+   "choices": [
+    {
+     "text": "Quetiapine",
+     "why": "Correct: quetiapine is a first-line, FDA-approved monotherapy for acute depression in bipolar I disorder."
+    },
+    {
+     "text": "Venlafaxine",
+     "why": "This SNRI carries a particularly high risk of switching to mania when used without a mood stabilizer in bipolar disorder."
+    },
+    {
+     "text": "Sertraline",
+     "why": "Antidepressant monotherapy is not recommended in bipolar I disorder because it can precipitate mania or rapid cycling."
+    },
+    {
+     "text": "Haloperidol",
+     "why": "Haloperidol treats acute mania but has no evidence of benefit for bipolar depression."
+    },
+    {
+     "text": "Gabapentin",
+     "why": "Gabapentin has not been shown to be effective for any phase of bipolar disorder."
+    },
+    {
+     "text": "Topiramate",
+     "why": "Topiramate failed to show efficacy as a mood stabilizer and is not recommended for bipolar depression."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "His prior hospitalization for a week of grandiosity without sleep establishes bipolar I disorder, so this is an acute bipolar I depressive episode, not unipolar depression. The CANMAT/ISBD guideline lists quetiapine among first-line monotherapies for bipolar I depression (with lithium, lamotrigine and lurasidone), and it is FDA approved for this indication. Antidepressants such as sertraline and venlafaxine should not be used as monotherapy in bipolar I disorder because of the risk of switching to mania; haloperidol, gabapentin and topiramate are not effective for bipolar depression.",
+   "objective": "Treat acute bipolar I depression with a first-line agent such as quetiapine and avoid antidepressant monotherapy, which can precipitate mania.",
+   "source": "Canadian Network for Mood and Anxiety Treatments and International Society for Bipolar Disorders (CANMAT/ISBD) Guidelines for the Management of Patients With Bipolar Disorder, 2018"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Psychiatry",
+   "task": "Next best step",
+   "topic": "Neuroleptic malignant syndrome",
+   "stem": "A 22-year-old man is admitted to the inpatient psychiatric unit for a first episode of psychosis with paranoid delusions and auditory hallucinations. He is started on haloperidol, and the dose is increased on hospital days 2 and 3 because of agitation. On hospital day 4 he becomes confused and mute. Temperature is 40.1°C (104.2°F), pulse is 124/min, respirations are 22/min, blood pressure fluctuates between 150/96 and 182/110 mm Hg, and SpO2 is 97% on room air. He is diaphoretic and has generalized 'lead-pipe' rigidity of all four limbs. Pupils are normal size, and there is no clonus or hyperreflexia. Serum creatine kinase is 14,600 U/L, and leukocyte count is 15,200/mm3. Serum creatinine is 1.3 mg/dL.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Give oral cyproheptadine",
+     "why": "Cyproheptadine treats serotonin syndrome, which causes clonus, hyperreflexia and mydriasis rather than lead-pipe rigidity."
+    },
+    {
+     "text": "Discontinue haloperidol",
+     "why": "Correct: stopping the causative dopamine antagonist is the essential first step, followed by cooling, fluids and supportive care."
+    },
+    {
+     "text": "Increase haloperidol for agitation",
+     "why": "More dopamine blockade would worsen rigidity, hyperthermia and rhabdomyolysis."
+    },
+    {
+     "text": "Perform a lumbar puncture",
+     "why": "Meningitis or encephalitis could be considered if the picture were less clear, but the drug exposure and findings point to a drug reaction that needs immediate treatment."
+    },
+    {
+     "text": "Switch haloperidol to risperidone",
+     "why": "Any antipsychotic, including second-generation agents, can cause or worsen this syndrome and should be withheld."
+    },
+    {
+     "text": "Add benztropine to the regimen",
+     "why": "Anticholinergics treat acute dystonia and parkinsonism; they do not treat this syndrome and can impair heat loss."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "After rapid dose increases of a high-potency antipsychotic, he has altered mental status, hyperthermia, lead-pipe rigidity, autonomic instability (tachycardia, labile blood pressure, diaphoresis), a markedly elevated creatine kinase and leukocytosis: neuroleptic malignant syndrome. Normal pupils without clonus or hyperreflexia argue against serotonin syndrome. The first step is to stop the dopamine antagonist, then provide cooling, intravenous fluids to protect the kidneys from rhabdomyolysis, and ICU-level supportive care; dantrolene or bromocriptine may be added in severe cases.",
+   "objective": "Recognize neuroleptic malignant syndrome and stop the offending antipsychotic as the first step, before supportive care and adjunctive drugs.",
+   "source": "American Psychiatric Association, Practice Guideline for the Treatment of Patients With Schizophrenia, Third Edition, 2020"
+  }
+ ],
+ "article": {
+  "title": "Bipolar disorder: recognize the episode, pick the right drug, monitor it safely",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Bipolar disorder is defined by its elevated episodes. **Bipolar I** requires at least one manic episode: abnormally elevated, expansive or irritable mood with increased energy lasting at least 1 week (or any duration if hospitalization is needed), plus symptoms such as decreased need for sleep, grandiosity, pressured speech, flight of ideas, distractibility, increased goal-directed activity and risky behavior. Mania causes marked impairment, needs hospitalization, or includes psychosis. Depressive episodes are common but not required.\n\n**Bipolar II** requires at least one hypomanic episode (at least 4 days, a clear change noticed by others, but no marked impairment and no psychosis) plus at least one major depressive episode. **Cyclothymic disorder** is at least 2 years of numerous subthreshold hypomanic and depressive periods.\n\nMost patients first present depressed, and many are initially treated for unipolar depression. Clues to an underlying bipolar disorder include onset in adolescence or early adulthood, a family history of bipolar disorder, psychotic or atypical features, postpartum onset, and a switch into mania or hypomania on an antidepressant. Under DSM-5-TR, a full manic episode that begins during antidepressant treatment but persists beyond the drug's physiologic effect counts toward bipolar I."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Assess safety first**: suicidal ideation, plan, intent and access to firearms; dangerousness to others; ability to care for self. Imminent risk with refusal of care warrants an emergency involuntary hold.\n2. Take a longitudinal history from the patient and a collateral informant, asking specifically about past periods of decreased need for sleep with high energy.\n3. Exclude secondary causes: urine drug screen (stimulants, cocaine), medications (corticosteroids, levodopa, antidepressants), thyroid function tests, and a pregnancy test in women of reproductive age.\n4. Add a neurologic examination and brain imaging when there are focal findings, atypical late onset or delirium.\n5. Before choosing a drug, obtain baseline studies the drug will require: kidney function, electrolytes, calcium and TSH before lithium; liver tests and a CBC with platelets before valproate; weight, waist, glucose or A1c and lipids before a second-generation antipsychotic; and an ECG when cardiac risk factors are present.\n6. Choose the treatment setting: inpatient for mania with psychosis, severe impairment or danger to self or others."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Acute mania**: start lithium, valproate or a second-generation antipsychotic (for example quetiapine, risperidone, aripiprazole or olanzapine), or a combination of a mood stabilizer plus an antipsychotic in severe mania. Stop any antidepressant. Benzodiazepines are useful short term for agitation and insomnia.\n\n**Bipolar I depression**: first-line options in the CANMAT/ISBD guideline include quetiapine, lurasidone (alone or with a mood stabilizer), lithium and lamotrigine. **Avoid antidepressant monotherapy** in bipolar I disorder because of the risk of switching to mania or rapid cycling. Lamotrigine has little antimanic effect and must be titrated slowly because of the risk of Stevens-Johnson syndrome.\n\n**Maintenance**: lithium has the strongest evidence for preventing relapse and is the only agent with consistent evidence for reducing suicide. Continue the agent that worked acutely when it is tolerated, and add psychoeducation, sleep regularity and psychotherapy.\n\n**Lithium safety** (a high-risk medication): it has a narrow therapeutic index and is cleared almost entirely by the kidneys. Thiazides, ACE inhibitors, ARBs, NSAIDs and dehydration raise levels. Check a trough level (about 12 hours after the last dose) 5 days after starting or changing the dose, then periodically with kidney function, TSH and calcium. Long-term effects include hypothyroidism, nephrogenic diabetes insipidus, chronic kidney disease and hyperparathyroidism. Early toxicity causes nausea, diarrhea and coarse tremor; severe toxicity causes confusion, ataxia, myoclonus, seizures and bradyarrhythmias. Treat by stopping lithium, giving isotonic fluids and arranging hemodialysis for severe neurotoxicity or a high level with impaired kidney function. A safe system matters: when a clinician starts a diuretic or ACE inhibitor in a patient taking lithium, a prescribing alert plus a scheduled follow-up level closes a common communication gap between primary care and psychiatry."
+   },
+   {
+    "heading": "Special populations",
+    "markdown": "- **Pregnancy and reproductive age**: valproate carries a high risk of neural tube defects and lower IQ in exposed children and should be avoided in women who could become pregnant unless other options have failed. Lithium has a small increased risk of cardiac malformations; when it is continued in pregnancy, levels need closer monitoring because clearance rises and then falls abruptly after delivery. Decisions are shared with the patient, and the postpartum period carries a high risk of relapse and postpartum psychosis.\n- **Adolescents**: antidepressants carry an FDA boxed warning for suicidality in young people; monitor closely.\n- **Older adults**: new-onset mania late in life calls for a search for neurologic or medical causes, and lower lithium doses are needed because of reduced kidney function."
+   }
+  ],
+  "traps": [
+   "A manic episode that persists after the antidepressant is stopped is bipolar I disorder, not a medication-induced disorder.",
+   "Hypomania differs from mania by the absence of marked impairment, hospitalization or psychosis, not by the type of symptoms.",
+   "Do not treat bipolar I depression with an SSRI or SNRI alone; choose quetiapine, lurasidone, lithium or lamotrigine.",
+   "A patient on lithium who starts hydrochlorothiazide, lisinopril or ibuprofen and develops coarse tremor and confusion has lithium toxicity until proved otherwise.",
+   "Activated charcoal does not bind lithium; severe toxicity with neurologic signs or kidney failure needs hemodialysis.",
+   "Check a pregnancy test before starting valproate, and avoid it in women of reproductive age when alternatives exist.",
+   "Lithium can cause hypothyroidism, hypercalcemia and nephrogenic diabetes insipidus, so monitor TSH, calcium and kidney function."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Drug",
+    "Main use in bipolar disorder",
+    "Key monitoring",
+    "Key adverse effects"
+   ],
+   "rows": [
+    [
+     "Lithium",
+     "Mania, depression, maintenance; reduces suicide",
+     "Trough levels, creatinine, TSH, calcium",
+     "Tremor, hypothyroidism, nephrogenic DI, toxicity with interacting drugs"
+    ],
+    [
+     "Valproate",
+     "Acute mania, maintenance",
+     "Liver tests, CBC with platelets, levels, pregnancy test",
+     "Teratogenicity, hepatotoxicity, pancreatitis, thrombocytopenia, weight gain"
+    ],
+    [
+     "Lamotrigine",
+     "Bipolar depression and maintenance (depressive pole)",
+     "Slow titration; watch for rash",
+     "Stevens-Johnson syndrome; levels doubled by valproate"
+    ],
+    [
+     "Quetiapine",
+     "Mania, bipolar depression, maintenance",
+     "Weight, glucose or A1c, lipids",
+     "Sedation, weight gain, orthostasis, metabolic syndrome"
+    ],
+    [
+     "Lurasidone",
+     "Bipolar I depression",
+     "Weight, glucose, lipids; take with food",
+     "Akathisia, nausea; less weight gain"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 24-year-old woman with a past manic hospitalization has 6 weeks of depressed mood and hypersomnia. Her physician wants to start sertraline alone. Is that appropriate?",
+    "a": "No; antidepressant monotherapy can trigger mania in bipolar I disorder, so choose a first-line agent such as quetiapine, lurasidone, lithium or lamotrigine."
+   },
+   {
+    "q": "A 60-year-old man stable on lithium is started on lisinopril and 3 weeks later has nausea, coarse tremor and ataxia. What is the next step?",
+    "a": "Check a serum lithium level and kidney function and hold lithium and lisinopril, because ACE inhibitors reduce lithium clearance and can cause toxicity."
+   },
+   {
+    "q": "A 29-year-old woman with bipolar I disorder who is planning pregnancy asks whether she should start valproate. What is the best response?",
+    "a": "Valproate should be avoided because of its high risk of neural tube defects and neurodevelopmental harm; discuss safer alternatives such as lithium or an antipsychotic with close monitoring."
+   }
+  ],
+  "guidelines": [
+   "American Psychiatric Association, DSM-5-TR, 2022",
+   "CANMAT/ISBD Guidelines for the Management of Patients With Bipolar Disorder, 2018",
+   "VA/DoD Clinical Practice Guideline for Management of Bipolar Disorder, 2023",
+   "ACOG Clinical Practice Guideline No. 5: Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum, 2023",
+   "EXTRIP Workgroup recommendations for extracorporeal treatment in lithium poisoning, 2015",
+   "FDA prescribing information for lithium carbonate and valproate"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Confusion and tremor in a 46-year-old woman",
+  "patient": {
+   "age": 46,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "14:00",
+  "chiefComplaint": "Confusion, shaking and vomiting for 2 days",
+  "history": "Brought by her husband because she has been increasingly confused today. For 4 days she has had nausea, vomiting and watery diarrhea and has been drinking little. Over the past 2 days she has developed shaking of both hands, slurred speech and unsteadiness, and today she did not recognize her neighbor. Past history: bipolar I disorder for 20 years, stable for 6 years on lithium carbonate 600 mg twice daily (immediate-release); last lithium level 0.7 mEq/L and creatinine 0.9 mg/dL 4 months ago. Hypertension; lisinopril was started 5 weeks ago, and she has taken ibuprofen 400 mg three times daily for the past 10 days for knee pain. Medications: lithium carbonate, lisinopril, ibuprofen. No allergies. Social: married, works as a librarian, no tobacco, rare alcohol, no drug use. Her husband says she has taken her lithium as usual, including this morning. Family history: mother with bipolar disorder. Last menstrual period 3 weeks ago.",
+  "exam": {
+   "General": "Drowsy but arousable woman, oriented to person only; dry mucous membranes",
+   "HEENT": "Pupils equal and reactive, no nystagmus at rest, coarse nystagmus on lateral gaze; dry oral mucosa",
+   "Neck": "Supple, no meningismus; thyroid not enlarged",
+   "Chest/Lungs": "Clear to auscultation bilaterally",
+   "Cardiac": "Regular, slow rhythm; no murmurs",
+   "Abdomen": "Soft, mildly diffusely tender, hyperactive bowel sounds, no guarding",
+   "Extremities": "No edema; capillary refill 3 seconds",
+   "Neuro": "Coarse resting and action tremor of both hands, dysarthria, intermittent myoclonic jerks of the arms, hyperreflexia without sustained clonus, wide-based ataxic gait; no focal weakness",
+   "Skin": "Decreased turgor, no rash",
+   "Genitourinary/Pelvic": "Deferred; no complaints",
+   "Rectal": "Deferred",
+   "Psychiatric": "Inattentive and slowed; no pressured speech, no evidence of mania or psychosis; denies suicidal ideation and any intentional overdose"
+  },
+  "trueDiagnosis": "Chronic lithium toxicity with acute kidney injury precipitated by volume depletion, an ACE inhibitor and an NSAID",
+  "states": {
+   "baseline": {
+    "label": "Confused, tremulous",
+    "status": "She is drowsy and confused, with a coarse tremor and some jerking of her arms.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 56,
+     "sbp": 102,
+     "dbp": 60,
+     "rr": 16,
+     "temp": 37,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Obtunded, myoclonus",
+    "status": "She is now hard to arouse and has frequent myoclonic jerks.",
+    "terminal": false,
+    "exam": {
+     "General": "Responds only to painful stimuli",
+     "Neuro": "Frequent multifocal myoclonus, marked hyperreflexia, coarse tremor"
+    },
+    "vitals": {
+     "hr": 48,
+     "sbp": 94,
+     "dbp": 54,
+     "rr": 14,
+     "temp": 37.3,
+     "spo2": 96
+    }
+   },
+   "critical": {
+    "label": "Seizures, bradycardia",
+    "status": "She had a generalized tonic-clonic seizure and is not protecting her airway; heart rate is in the 40s.",
+    "terminal": false,
+    "exam": {
+     "General": "Unresponsive, postictal, gurgling respirations",
+     "Neuro": "Glasgow Coma Scale 7, diffuse myoclonus"
+    },
+    "vitals": {
+     "hr": 40,
+     "sbp": 82,
+     "dbp": 46,
+     "rr": 10,
+     "temp": 37.6,
+     "spo2": 89
+    }
+   },
+   "improved": {
+    "label": "Improving after dialysis",
+    "status": "She is more awake and oriented, the jerking has stopped, and her tremor is milder.",
+    "terminal": false,
+    "exam": {
+     "General": "Alert, oriented to person, place and time",
+     "Neuro": "Mild fine tremor, no myoclonus, mild gait unsteadiness"
+    },
+    "vitals": {
+     "hr": 70,
+     "sbp": 118,
+     "dbp": 70,
+     "rr": 16,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She is pulseless; the monitor shows a slow, wide-complex rhythm deteriorating to asystole.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37.6,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 240,
+    "unless": [
+     "hemodialysis"
+    ],
+    "toState": "worse",
+    "message": "She is becoming harder to arouse and the arm jerking is more frequent."
+   },
+   {
+    "atMin": 480,
+    "unless": [
+     "hemodialysis"
+    ],
+    "toState": "critical",
+    "message": "She just had a generalized seizure, her oxygen saturation is falling and her heart rate is 40."
+   },
+   {
+    "atMin": 720,
+    "unless": [
+     "hemodialysis"
+    ],
+    "toState": "arrest",
+    "message": "Code blue: she has no pulse."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "hemodialysis"
+    ],
+    "delayMin": 240,
+    "toState": "improved",
+    "message": "Hemodialysis is complete. She is more alert and the myoclonus has stopped."
+   }
+  ],
+  "orders": [
+   {
+    "key": "lithium_level",
+    "name": "Serum lithium level",
+    "aliases": [
+     "lithium",
+     "li level",
+     "serum lithium",
+     "lithium concentration"
+    ],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum lithium 3.8 mEq/L (therapeutic 0.6-1.2 mEq/L)",
+    "stateResults": {
+     "improved": "Serum lithium 1.1 mEq/L after hemodialysis; repeat in 6 hours to check for rebound"
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 141 mEq/L, K 4.6 mEq/L, Cl 108 mEq/L, HCO3 21 mEq/L, BUN 42 mg/dL, creatinine 2.3 mg/dL (0.9 mg/dL 4 months ago), glucose 94 mg/dL",
+    "stateResults": {
+     "improved": "Na 140 mEq/L, K 4.1 mEq/L, HCO3 24 mEq/L, BUN 24 mg/dL, creatinine 1.5 mg/dL"
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 141 mEq/L, K 4.6 mEq/L, BUN 42 mg/dL, creatinine 2.3 mg/dL, calcium 10.1 mg/dL, albumin 4.0 g/dL, AST 24 U/L, ALT 21 U/L, total bilirubin 0.6 mg/dL",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "WBC 12,400/mm3, hemoglobin 13.8 g/dL, platelets 268,000/mm3",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 2.0 mg/dL",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Fingerstick glucose 96 mg/dL",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "Sinus bradycardia at 54/min, PR 200 ms, QRS 96 ms, QTc 478 ms, diffuse T-wave flattening",
+    "stateResults": {
+     "critical": "Junctional bradycardia at 40/min, QTc 510 ms",
+     "improved": "Sinus rhythm at 70/min, QTc 450 ms"
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "Continuous cardiac monitoring started: sinus bradycardia in the mid-50s",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "SpO2 98% on room air",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Two large-bore peripheral IV lines placed",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "1 L 0.9% saline bolus infusing; urine output begins to improve",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hold_lithium",
+    "name": "Hold lithium",
+    "aliases": [
+     "stop lithium",
+     "discontinue lithium",
+     "hold lithium carbonate",
+     "dc lithium"
+    ],
+    "category": "med",
+    "delayMin": 1,
+    "result": "Lithium carbonate discontinued",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hold_lisinopril_nsaid",
+    "name": "Hold lisinopril and ibuprofen",
+    "aliases": [
+     "stop lisinopril",
+     "stop ibuprofen",
+     "discontinue ace inhibitor",
+     "stop nsaid",
+     "hold lisinopril"
+    ],
+    "category": "med",
+    "delayMin": 1,
+    "result": "Lisinopril and ibuprofen discontinued",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_nephrology",
+    "name": "Nephrology consultation",
+    "aliases": [
+     "nephrology",
+     "renal consult",
+     "kidney consult"
+    ],
+    "category": "consult",
+    "delayMin": 45,
+    "result": "Nephrology agrees that extracorporeal removal is indicated for lithium toxicity with decreased level of consciousness and impaired kidney function; hemodialysis catheter and session arranged.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hemodialysis",
+    "name": "Hemodialysis",
+    "aliases": [
+     "dialysis",
+     "hd",
+     "intermittent hemodialysis",
+     "extracorporeal removal"
+    ],
+    "category": "procedure",
+    "delayMin": 60,
+    "result": "Temporary dialysis catheter placed and intermittent hemodialysis started",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "upt",
+    "name": "Pregnancy test (hCG)",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Urine hCG negative",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Specific gravity 1.024, no protein, no blood, no leukocyte esterase, no casts",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 3.9 microU/mL",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "apap_level",
+    "name": "Acetaminophen level",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Acetaminophen undetectable",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "asa_level",
+    "name": "Salicylate level",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Salicylate undetectable",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uds",
+    "name": "Urine drug screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Urine drug screen negative",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "etoh",
+    "name": "Ethanol level, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Blood alcohol undetectable",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ck",
+    "name": "Creatine kinase",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Creatine kinase 210 U/L",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Noncontrast CT head: no hemorrhage, mass or acute infarct",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Chest x-ray: clear lungs, normal heart size",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "MRI brain: no acute abnormality",
+    "class": "unnecessary",
+    "why": "The cause is evident from the lithium level and kidney function, and an MRI delays treatment and removes her from monitoring."
+   },
+   {
+    "key": "lp",
+    "name": "Lumbar puncture",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 90,
+    "result": "Opening pressure 14 cm H2O; CSF clear, 1 WBC/mm3, protein 34 mg/dL, glucose 62 mg/dL",
+    "class": "unnecessary",
+    "why": "She is afebrile without meningismus and has an explanation for her encephalopathy, so lumbar puncture adds risk without benefit."
+   },
+   {
+    "key": "activated_charcoal",
+    "name": "Activated charcoal",
+    "aliases": [
+     "charcoal",
+     "ac",
+     "gi decontamination"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Activated charcoal given",
+    "class": "unnecessary",
+    "why": "Charcoal does not bind lithium, and this is chronic toxicity, so it adds aspiration risk without benefit."
+   },
+   {
+    "key": "haloperidol",
+    "name": "Haloperidol",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Haloperidol given",
+    "class": "unnecessary",
+    "why": "She is drowsy rather than agitated, and an antipsychotic can lower the seizure threshold and prolong the QT interval."
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ondansetron given; nausea improves",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Furosemide given; urine output increases transiently",
+    "class": "harmful",
+    "why": "Diuresis worsens volume depletion and increases proximal reabsorption of lithium, raising the level."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ibuprofen given",
+    "class": "harmful",
+    "why": "NSAIDs reduce renal lithium clearance and worsen kidney injury, and they precipitated this episode."
+   },
+   {
+    "key": "give_lithium",
+    "name": "Give scheduled lithium dose",
+    "aliases": [
+     "lithium carbonate",
+     "continue lithium",
+     "give lithium"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Lithium carbonate 600 mg given",
+    "class": "harmful",
+    "why": "Further lithium in a patient with toxicity and kidney injury raises the level and worsens neurotoxicity."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Lorazepam given intravenously",
+    "stateResults": {
+     "critical": "Lorazepam given intravenously; the seizure stops"
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 20,
+    "result": "Endotracheal intubation performed; ventilator started",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_psych",
+    "name": "Psychiatry consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Psychiatry will follow and advise on mood stabilization while lithium is held and on whether to resume lithium at a lower dose once kidney function recovers.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_social",
+    "name": "Social work consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Social work met with the patient's husband to support discharge planning",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled the patient and husband to avoid NSAIDs, to have levels checked when any blood pressure or diuretic drug is started or changed, and to hold lithium and seek care during vomiting, diarrhea or poor intake.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Reviewed warning signs of lithium toxicity (worsening tremor, unsteadiness, confusion, vomiting, diarrhea) and when to return",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_contraception",
+    "name": "Counsel: contraception",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Discussed the need for effective contraception and preconception planning while taking a mood stabilizer",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Lithium toxicity causes bradyarrhythmias and QT prolongation."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "IV access",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "She needs fluids and possible emergency medications."
+   },
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "ECG",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "To detect conduction abnormalities and bradycardia from lithium toxicity."
+   },
+   {
+    "keys": [
+     "lithium_level"
+    ],
+    "label": "Serum lithium level",
+    "deadlineMin": 60,
+    "points": 15,
+    "why": "Confusion, coarse tremor and ataxia in a patient on lithium require an immediate level."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Kidney function and electrolytes",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Kidney function determines lithium clearance and the need for dialysis."
+   },
+   {
+    "keys": [
+     "hold_lithium"
+    ],
+    "label": "Hold lithium",
+    "deadlineMin": 60,
+    "points": 15,
+    "why": "Continued dosing worsens toxicity."
+   },
+   {
+    "keys": [
+     "hold_lisinopril_nsaid"
+    ],
+    "label": "Stop lisinopril and ibuprofen",
+    "deadlineMin": 120,
+    "points": 10,
+    "why": "Both reduce lithium clearance and contributed to kidney injury."
+   },
+   {
+    "keys": [
+     "ns_bolus"
+    ],
+    "label": "Isotonic saline",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Restoring volume improves glomerular filtration and lithium excretion."
+   },
+   {
+    "keys": [
+     "consult_nephrology",
+     "hemodialysis"
+    ],
+    "label": "Nephrology for dialysis",
+    "deadlineMin": 180,
+    "points": 20,
+    "why": "EXTRIP recommends extracorporeal removal for lithium toxicity with decreased level of consciousness or with impaired kidney function and a high level."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "furosemide"
+    ],
+    "penalty": 10,
+    "why": "Loop diuretics worsen volume depletion and lithium retention."
+   },
+   {
+    "keys": [
+     "ibuprofen"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs reduce lithium clearance and worsen kidney injury."
+   },
+   {
+    "keys": [
+     "give_lithium"
+    ],
+    "penalty": 20,
+    "why": "Giving more lithium to a toxic patient worsens neurotoxicity."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Drug interactions and sick-day rules",
+    "points": 10,
+    "why": "NSAIDs, ACE inhibitors, ARBs and thiazides raise lithium levels, and dehydration during illness precipitates toxicity."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Warning signs of toxicity",
+    "points": 5,
+    "why": "Early recognition allows the dose to be held and a level checked before severe toxicity."
+   },
+   {
+    "keys": [
+     "counsel_contraception"
+    ],
+    "label": "Contraception and pregnancy planning",
+    "points": 5,
+    "why": "Mood stabilizers carry fetal risks that require planning in women of reproductive age."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 240,
+   "points": 10,
+   "why": "She needs hemodialysis, continuous cardiac monitoring and frequent neurologic checks for severe lithium neurotoxicity."
+  },
+  "idealManagement": [
+   "0-15 min: IV access, cardiac monitor, pulse oximetry, fingerstick glucose and ECG",
+   "0-15 min: hold lithium, lisinopril and ibuprofen",
+   "0-30 min: send serum lithium level, BMP, CBC, pregnancy test and acetaminophen and salicylate levels",
+   "15-60 min: start isotonic saline to restore volume and urine output",
+   "60 min: lithium 3.8 mEq/L with creatinine 2.3 mg/dL and confusion: consult nephrology for urgent hemodialysis",
+   "Within 3 hours: begin intermittent hemodialysis and admit to the ICU",
+   "After dialysis: recheck lithium level and creatinine for rebound and repeat dialysis if needed",
+   "Involve psychiatry for mood stabilization while lithium is held",
+   "Before discharge: counsel on interacting drugs, sick-day rules, warning signs and contraception"
+  ],
+  "maxSimMin": 1440
+ }
+}
