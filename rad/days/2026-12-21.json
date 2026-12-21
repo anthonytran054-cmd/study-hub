@@ -1,0 +1,608 @@
+{
+ "kind": "day",
+ "date": "2026-12-21",
+ "theme": {
+  "id": "deploy",
+  "name": "Deployment, regulation and monitoring",
+  "short": "Deployment"
+ },
+ "anchor": "FDA pathways for imaging AI: 510(k), De Novo and PMA",
+ "source": "daily",
+ "createdAt": 1797833576571,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Concept",
+   "topic": "What 510(k) clearance shows",
+   "stem": "On a radiology rotation, a student sees a poster for software that flags possible pneumothorax (collapsed lung) on chest radiographs. The poster says the product is \"FDA 510(k) cleared.\" In the 510(k) pathway, a manufacturer compares its new device with a predicate, meaning a similar device that is already legally marketed in the US. The student wonders what the phrase tells a radiologist.",
+   "figure": null,
+   "leadIn": "Which of the following does 510(k) clearance most directly establish?",
+   "choices": [
+    {
+     "text": "The software is more accurate than radiologists who read unaided",
+     "why": "Clearance does not require superiority over radiologists; the comparison is with a predicate device."
+    },
+    {
+     "text": "The software improves survival in patients who have a pneumothorax",
+     "why": "Clearance does not require proof of better patient outcomes; outcome studies answer that question."
+    },
+    {
+     "text": "The software has passed the review used for the highest-risk devices",
+     "why": "That describes premarket approval (PMA), the pathway for Class III devices."
+    },
+    {
+     "text": "The software performs equally well at each hospital that installs it",
+     "why": "Performance can vary with local scanners and patients, so sites still need local checks."
+    },
+    {
+     "text": "The software is substantially equivalent to a legally marketed device",
+     "why": "Correct: substantial equivalence to a predicate is the legal test for 510(k) clearance."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The stem describes comparison with a predicate. The 510(k) question is whether the new device is substantially equivalent: same intended use, and either the same technology or different technology that raises no different questions of safety and effectiveness and performs comparably. \"Cleared\" is therefore a narrower claim than \"improves outcomes\" or \"will work here,\" and it is also a different word from \"approved,\" which is used for PMA.",
+   "objective": "State that 510(k) clearance means substantial equivalence to a legally marketed predicate, not proof of better outcomes, superiority to radiologists or local performance.",
+   "source": "FDA guidance, The 510(k) Program: Evaluating Substantial Equivalence in Premarket Notifications, 2014",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q2",
+   "skill": "Application",
+   "topic": "Matching exams to an AI tool's indications for use",
+   "stem": "A hospital is setting up an FDA-cleared tool that flags possible intracranial hemorrhage (bleeding inside the skull) on CT. The PACS team, which runs the image archive and viewing system, must write a routing rule so that the tool receives only exams that match its indications for use, the FDA-reviewed statement of whom and what a device is for. The figure shows that statement in shortened form. Hospital policy is to send the tool only exams that meet every line of it.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Item",
+     "Indications for use"
+    ],
+    "rows": [
+     [
+      "Patients",
+      "Adults aged 22 years or older"
+     ],
+     [
+      "Exam",
+      "Head CT without intravenous contrast"
+     ],
+     [
+      "Setting",
+      "Acute care, for suspected hemorrhage"
+     ],
+     [
+      "Output",
+      "Flag to reorder the reading list; not for diagnosis"
+     ]
+    ],
+    "caption": "Shortened indications for use for a hypothetical triage tool."
+   },
+   "leadIn": "Which of the following exams should the routing rule send to the tool?",
+   "choices": [
+    {
+     "text": "Noncontrast sinus CT in a 35-year-old with 3 months of congestion",
+     "why": "This is a noncontrast CT in an adult, but it is not a head CT and hemorrhage is not suspected."
+    },
+    {
+     "text": "Noncontrast head CT in a 9-year-old who was struck by a car today",
+     "why": "The exam and setting match, but the patient is younger than 22, so performance in this group was not covered."
+    },
+    {
+     "text": "Noncontrast head CT in a 70-year-old who fell while taking warfarin",
+     "why": "Correct: the age, exam type and acute suspicion of bleeding all match the statement."
+    },
+    {
+     "text": "Contrast-enhanced head CT in a 58-year-old with a new severe headache",
+     "why": "The age and setting match, but intravenous contrast makes vessels and some lesions bright, which can resemble blood; contrast exams are not covered."
+    },
+    {
+     "text": "Brain MRI without contrast in a 66-year-old with sudden arm weakness",
+     "why": "The age and setting match, but the tool is for CT, and MR images are made in a completely different way."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Check each exam against every line of the figure. The 70-year-old is over 22, is having a head CT without contrast and has acute suspected bleeding after a fall on an anticoagulant, so all lines match. Each other exam fails at least one line: age (9-year-old), contrast (58-year-old), scan type (MRI), or body region and setting (sinus CT). Software may still accept some of these images without an error, but that does not show that it is accurate on them. Requests to use a tool outside its indications should go to the hospital's AI governance group.",
+   "objective": "Use an AI tool's indications for use (patient age, exam type, setting and output) to decide which exams should be routed to it.",
+   "source": "FDA device labeling requirements (21 CFR Part 801); FDA classification for radiological computer aided triage and notification software (21 CFR 892.2080)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q3",
+   "skill": "Calculation",
+   "topic": "Collecting enough positive cases for local validation",
+   "stem": "Before turning on a pulmonary embolism (PE) detection tool, a radiology department plans a silent trial: the software runs in the background, but nobody caring for patients sees its output. The department wants at least 60 PE-positive scans so that its estimate of sensitivity is reasonably precise. It performs 25 CT pulmonary angiograms per day, and 8% of them show PE.",
+   "figure": null,
+   "leadIn": "Which of the following is the expected number of days needed to collect 60 positive scans?",
+   "choices": [
+    {
+     "text": "3 days",
+     "why": "This is about 60 ÷ (25 × 0.8), which uses 80% in place of 8%."
+    },
+    {
+     "text": "30 days",
+     "why": "Correct: 25 × 0.08 = 2 positive scans per day, and 60 ÷ 2 = 30 days."
+    },
+    {
+     "text": "12 days",
+     "why": "This is about 60 ÷ 5, a rough guess at the daily positive count; 25 × 0.08 is 2, not 5."
+    },
+    {
+     "text": "750 days",
+     "why": "This is 60 ÷ 0.08, the total number of scans needed, mislabeled as days."
+    },
+    {
+     "text": "2.4 days",
+     "why": "This is 60 ÷ 25, which treats every scan as positive."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Positive scans per day = 25 × 0.08 = 2. Days needed = 60 ÷ 2 = 30. As a check, 60 positives at 8% prevalence need 60 ÷ 0.08 = 750 scans in total, and 750 ÷ 25 = 30 days. Prevalence, not total scan volume, limits how fast sensitivity can be measured, because sensitivity uses only patients who have the disease.",
+   "objective": "Estimate how long a silent validation must run by dividing the required number of positive cases by daily volume × prevalence.",
+   "source": "Standard diagnostic test statistics; general guidance on local acceptance testing of radiology AI",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "Setting an upper control limit for alert rate",
+   "stem": "A quality team tracks an AI tool that flags suspected lung nodules on chest radiographs. The figure shows the percentage of radiographs flagged each week. During the stable baseline period, the average alert rate was 10%, with a standard error of 3 percentage points for a week's sample. The team uses the usual control chart rule: the upper control limit is the average plus 3 standard errors.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Week",
+    "yLabel": "Radiographs flagged (%)",
+    "series": [
+     {
+      "label": "Weekly alert rate",
+      "points": [
+       [
+        1,
+        9
+       ],
+       [
+        2,
+        11
+       ],
+       [
+        3,
+        10
+       ],
+       [
+        4,
+        8
+       ],
+       [
+        5,
+        12
+       ],
+       [
+        6,
+        10
+       ],
+       [
+        7,
+        11
+       ],
+       [
+        8,
+        17
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 8,
+      "y": 17,
+      "label": "Week 8: 17%"
+     }
+    ],
+    "caption": "Weekly alert rate of a chest radiograph AI tool. Control limits are not drawn."
+   },
+   "leadIn": "Which of the following gives the correct upper control limit and the status of week 8?",
+   "choices": [
+    {
+     "text": "16%; week 8 is outside the limit",
+     "why": "This uses 2 standard errors (10 + 6), a warning level on some charts, not the 3-standard-error rule stated."
+    },
+    {
+     "text": "19%; week 8 is inside the limit",
+     "why": "Correct: 10 + 3 × 3 = 19, and 17 is below 19."
+    },
+    {
+     "text": "13%; week 8 is outside the limit",
+     "why": "This uses only 1 standard error (10 + 3)."
+    },
+    {
+     "text": "30%; week 8 is inside the limit",
+     "why": "This multiplies the average by 3 instead of adding 3 standard errors."
+    },
+    {
+     "text": "19%; week 8 is outside the limit",
+     "why": "The limit is right, but 17% is less than 19%."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Upper control limit = 10% + 3 × 3% = 19%. The figure shows week 8 at 17%, which is below 19%, so by this rule it is not a signal of a special cause. It is still more than 2 standard errors above the average (10 + 6 = 16), so watching the next weeks closely is sensible. Some programs add rules for warning zones or runs of points.",
+   "objective": "Calculate an upper control limit as the baseline mean plus 3 standard errors and compare a new monitoring point with it.",
+   "source": "Standard statistical process control (Shewhart control chart) methods",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q5",
+   "skill": "Interpretation",
+   "topic": "Subgroup performance hidden by an overall average",
+   "stem": "Six months after go-live, a department audits an AI tool that detects intracranial hemorrhage on head CT. The department has three CT scanners, and Scanner C was installed last. The figure shows, for each scanner, how many scans with a confirmed hemorrhage the tool flagged. The vendor's summary e-mail reports only the overall sensitivity, 90%, and calls performance \"stable.\"",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Scanner",
+     "Scans with hemorrhage",
+     "Flagged by AI",
+     "Missed by AI"
+    ],
+    "rows": [
+     [
+      "A",
+      "100",
+      "95",
+      "5"
+     ],
+     [
+      "B",
+      "80",
+      "76",
+      "4"
+     ],
+     [
+      "C",
+      "20",
+      "9",
+      "11"
+     ],
+     [
+      "All",
+      "200",
+      "180",
+      "20"
+     ]
+    ],
+    "caption": "Audit of confirmed hemorrhages by CT scanner."
+   },
+   "leadIn": "Which of the following is the best interpretation of the audit?",
+   "choices": [
+    {
+     "text": "Hemorrhage is less common in patients scanned on Scanner C",
+     "why": "The table gives counts of hemorrhages, not the total scans done, so prevalence is unknown."
+    },
+    {
+     "text": "Sensitivity is acceptable, because the overall value is 90%",
+     "why": "The average is dominated by Scanners A and B and hides the failure on C."
+    },
+    {
+     "text": "Sensitivity is much lower on Scanner C and needs investigation",
+     "why": "Correct: 9 of 20 is 45%, compared with 95% on Scanners A and B."
+    },
+    {
+     "text": "Scanner C has too few cases for the result to deserve any action",
+     "why": "Twenty cases give an imprecise estimate, but 45% versus 95% is too large a gap to ignore for a dangerous finding."
+    },
+    {
+     "text": "Specificity is much lower on Scanner C than on Scanners A and B",
+     "why": "Specificity needs scans without hemorrhage, which the table does not include."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Sensitivity is flagged hemorrhages divided by all hemorrhages. Scanner A: 95/100 = 95%. Scanner B: 76/80 = 95%. Scanner C: 9/20 = 45%. Overall: 180/200 = 90%. Scanner C supplies only 10% of the cases, yet accounts for 11 of the 20 misses. The team should check how Scanner C's images differ (for example slice thickness or reconstruction settings), tell radiologists, consider pausing the tool for that scanner and contact the vendor.",
+   "objective": "Break down AI performance by scanner or patient subgroup, because a good overall sensitivity can hide failure in a small subgroup.",
+   "source": "Standard diagnostic test statistics; FDA/Health Canada/MHRA Good Machine Learning Practice guiding principles, 2021 (monitoring of deployed models)",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q6",
+   "skill": "Interpretation",
+   "topic": "Finding the delay in an AI integration",
+   "stem": "A triage tool is supposed to alert radiologists to a large vessel occlusion (a blocked major brain artery) before they open the scan. Radiologists complain that alerts arrive after they have finished reading. In this hospital, the CT scanner sends images to a router, software that forwards copies both to PACS (the image archive and viewer) and to the AI server. The figure shows the time stamps for a typical case. All clocks are synchronized.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Event",
+     "Time"
+    ],
+    "rows": [
+     [
+      "Scan ends; images leave the CT scanner",
+      "14:00"
+     ],
+     [
+      "Router has all images",
+      "14:02"
+     ],
+     [
+      "Images available in PACS",
+      "14:03"
+     ],
+     [
+      "AI server has all images",
+      "14:19"
+     ],
+     [
+      "AI analysis finishes",
+      "14:21"
+     ],
+     [
+      "Alert reaches the radiologist",
+      "14:22"
+     ],
+     [
+      "Radiologist signs the report",
+      "14:15"
+     ]
+    ],
+    "caption": "Time stamps for one CT angiogram of the head and neck."
+   },
+   "leadIn": "Which of the following steps should the team investigate first?",
+   "choices": [
+    {
+     "text": "Delivery of the finished alert to the radiologist",
+     "why": "This took only 1 minute (14:21 to 14:22)."
+    },
+    {
+     "text": "Transfer of images from the router to PACS",
+     "why": "This took only 1 minute (14:02 to 14:03), and it does not feed the AI server."
+    },
+    {
+     "text": "Transfer of images from the CT scanner to the router",
+     "why": "This took only 2 minutes."
+    },
+    {
+     "text": "Computation by the AI model on its server",
+     "why": "This took only 2 minutes (14:19 to 14:21), so faster hardware would help little."
+    },
+    {
+     "text": "Transfer of images from the router to the AI server",
+     "why": "Correct: this step took 17 minutes, from 14:02 to 14:19, far longer than any other."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Subtract consecutive time stamps along the AI path: scanner to router 2 minutes, router to AI server 17 minutes, analysis 2 minutes, alert delivery 1 minute. The total is 22 minutes, and 17 of them are spent between the router and the AI server. The report was signed at 14:15, before the AI server even had the images. Possible causes include a queue on the router, a rule that waits before forwarding or a slow network link. An accurate model has no triage value if its result arrives after the read.",
+   "objective": "Locate a delay in an AI integration by comparing time stamps step by step, rather than assuming that the model itself is slow.",
+   "source": "General imaging integration architecture (DICOM image transfer, PACS and routing); IHE Radiology AI Workflow for Imaging profile",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Limits of a predetermined change control plan",
+   "stem": "A company sells an FDA-authorized AI tool that marks rib fractures on chest radiographs of adults. FDA also authorized its predetermined change control plan (PCCP), a document that lists specific future updates and how each will be tested. The plan covers two updates: retraining the rib fracture model on more adult radiographs, and adding X-ray machines from other manufacturers, each with preset test methods and pass criteria. The company is now preparing its next release.",
+   "figure": null,
+   "leadIn": "Which of the following planned changes would most clearly need a new FDA marketing submission?",
+   "choices": [
+    {
+     "text": "Retraining the model on additional adult rib radiographs",
+     "why": "This update is listed in the plan and can proceed if it passes the preset tests."
+    },
+    {
+     "text": "Adding an X-ray machine that passes the plan's test criteria",
+     "why": "This is the second update described in the plan."
+    },
+    {
+     "text": "Updating the user labeling to report the retrained model's results",
+     "why": "Labeling is expected to be updated as authorized changes are made."
+    },
+    {
+     "text": "Repeating the plan's test protocol on a newer set of adult images",
+     "why": "Testing under the plan is part of carrying it out, not a change to the device's use."
+    },
+    {
+     "text": "Adding detection of pneumothorax on the same radiographs",
+     "why": "Correct: a new finding is a new function outside the authorized plan, and it changes what the device is used for."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "A PCCP works like a list of pre-agreed changes. The stem lists two: retraining for rib fractures in adults, and adding X-ray machines, both under stated tests. Detecting pneumothorax is not on the list and gives the device a new clinical purpose. FDA guidance explains that modifications outside the authorized plan that could significantly affect safety or effectiveness, or that change the intended use, generally need a new marketing submission.",
+   "objective": "Recognize that a PCCP covers only its prespecified, tested modifications; a new clinical function generally needs a new marketing submission.",
+   "source": "FDA guidance, Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, 2025",
+   "domain": "Deployment"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Omission errors in automation bias",
+   "stem": "A resident reads chest CTs with an AI tool that marks possible lung nodules. On one scan the tool places no marks. The resident scrolls through the lungs quickly, dictates \"no pulmonary nodules\" and moves on. At review, the attending physician points out a 9-mm nodule beside the heart that is clearly visible. On the previous day, when the tool was offline for maintenance, the resident had found several smaller nodules in similar locations.",
+   "figure": null,
+   "leadIn": "Which of the following best describes the resident's error?",
+   "choices": [
+    {
+     "text": "Alert fatigue from excessive false marks",
+     "why": "Alert fatigue means ignoring prompts because there are too many; here there were none."
+    },
+    {
+     "text": "Concept shift in the deployed AI model",
+     "why": "This is a change in the relationship between images and labels over time, not a human reading error."
+    },
+    {
+     "text": "Omission error from automation bias",
+     "why": "Correct: the resident missed a visible finding because the tool did not prompt for it."
+    },
+    {
+     "text": "Commission error from automation bias",
+     "why": "This would be acting on a wrong AI prompt, such as reporting a nodule because the tool marked a normal vessel."
+    },
+    {
+     "text": "Satisfaction of search after another finding",
+     "why": "This means missing a second abnormality after finding a first; no first finding is described."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The key clues are that the tool gave no mark, the resident searched less carefully, and the nodule was clearly visible. The resident could find smaller nodules without the tool, so skill is not the explanation. Automation bias is over-reliance on an automated aid. It has two forms: omission (failing to act because the aid is silent) and commission (acting on incorrect advice). A blank AI result means \"nothing detected,\" not \"nothing there,\" and a full independent search is still needed.",
+   "objective": "Distinguish the two forms of automation bias: omission errors, when the aid is silent and a finding is missed, and commission errors, when wrong advice is followed.",
+   "source": "Human factors literature on automation bias (Parasuraman and Manzey, Human Factors, 2010)",
+   "domain": "Deployment"
+  }
+ ],
+ "article": {
+  "title": "510(k), De Novo or PMA: what an AI tool's FDA label tells you",
+  "dek": "The pathway behind an imaging AI tool tells you what was compared, what was proven and what your hospital still has to check.",
+  "sections": [
+   {
+    "heading": "Why this matters in the reading room",
+    "markdown": "On a radiology rotation you may see a small colored flag beside a head CT on the reading list. Software has looked at the scan and suspects bleeding. Someone will say, \"It's FDA cleared.\" That is true and useful, but it is often taken to mean more than it does.\n\nSoftware that analyzes medical images to help find or diagnose disease is generally regulated as a **medical device**, just like a catheter or a CT scanner. When the software is a device on its own, not part of a machine, it is called **software as a medical device (SaMD)**.\n\nFDA first asks two questions: how risky is the device, and is there already something like it on the market? The answers lead to one of three main pathways.",
+    "figure": null
+   },
+   {
+    "heading": "Start with risk, then look for a predicate",
+    "markdown": "FDA sorts devices into three classes. **Class I** is low risk. **Class II** is moderate risk and needs extra rules called *special controls*, such as required performance testing. **Class III** is the highest risk. Most imaging AI on the market today is Class II.\n\nThe second idea is the **predicate**: a similar device already legally marketed in the US that a new device can be compared with. Figure 1 shows how the two ideas lead to a pathway.\n\n- **510(k)** asks: is the new device *substantially equivalent* to a predicate? It needs the same intended use. Its technology may differ if that raises no different questions of safety and effectiveness and the data show it is as safe and effective. The result is called **clearance**.\n- **De Novo** is for a new type of device with low to moderate risk and no predicate. FDA reviews the device on its own merits and, if it agrees, creates a new device category with its rules. The result is called **granting**.\n- **PMA (premarket approval)** is for Class III devices. The company must provide valid scientific evidence, usually including clinical data, that the device itself is safe and effective. Only this result is properly called **approval**.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Pathway",
+      "Typical risk",
+      "Predicate?",
+      "Main question",
+      "Result is called"
+     ],
+     "rows": [
+      [
+       "510(k)",
+       "Mostly Class II",
+       "Yes",
+       "Is it substantially equivalent?",
+       "Cleared"
+      ],
+      [
+       "De Novo",
+       "Class I or II",
+       "None exists",
+       "Can controls manage the risk of this new type?",
+       "Granted"
+      ],
+      [
+       "PMA",
+       "Class III",
+       "Not used",
+       "Is it shown to be safe and effective?",
+       "Approved"
+      ]
+     ],
+     "caption": "Figure 1. The three main FDA pathways for imaging AI."
+    }
+   },
+   {
+    "heading": "How one new idea opens a path for others",
+    "markdown": "De Novo matters because of what happens next. Once a De Novo request is granted, that device can serve as a **predicate**, so later products of the same type can use the 510(k) pathway. Figure 2 shows the sequence.\n\nStroke triage software is a real example. In 2018, FDA granted a De Novo request for software that notifies a specialist about a suspected large vessel occlusion (a blocked major brain artery) on CT angiography. That created a category for radiology triage and notification software. Many later triage tools, including tools for other urgent findings, have been cleared through 510(k) in that category.\n\nA triage tool has a modest job: it changes the **order** of the reading list. It does not make the diagnosis, and an unflagged scan still needs a full read.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "New device type",
+       "sub": "no predicate"
+      },
+      {
+       "label": "De Novo granted",
+       "sub": "category and special controls created"
+      },
+      {
+       "label": "First device marketed",
+       "sub": "can now be a predicate"
+      },
+      {
+       "label": "Later similar device",
+       "sub": "510(k) comparison"
+      },
+      {
+       "label": "Cleared",
+       "sub": "substantially equivalent"
+      }
+     ],
+     "caption": "Figure 2. A De Novo decision can open the 510(k) route for later devices."
+    }
+   },
+   {
+    "heading": "A worked example: cleared does not mean proven here",
+    "markdown": "Suppose a hemorrhage triage tool was tested on 200 head CTs, of which 100 showed bleeding. These numbers are invented. It flagged 90 of the 100 with bleeding, and 10 of the 100 without.\n\n- Sensitivity = 90/100 = **90%**\n- Specificity = 90/100 = **90%**\n- Positive predictive value (PPV), the share of flags that are correct = 90/(90 + 10) = **90%**\n\nNow your hospital turns it on. Of 1,000 head CTs, 50 show bleeding, a prevalence of 5%. If sensitivity and specificity hold up, Figure 3 shows the result: 45 true flags and 95 false flags.\n\n- PPV = 45/(45 + 95) = 45/140 = about **32%**\n\nNothing broke, and the clearance is still valid. But two of every three flags are now false alarms, because the test set held far more disease than your emergency department. Sensitivity and specificity may also differ on your scanners. This is why departments run a **local validation** before go-live and keep monitoring afterward.",
+    "figure": {
+     "type": "confusion",
+     "tp": 45,
+     "fp": 95,
+     "fn": 5,
+     "tn": 855,
+     "caption": "Figure 3. Expected results in 1,000 local head CTs at 5% prevalence, 90% sensitivity and 90% specificity."
+    }
+   },
+   {
+    "heading": "What to read on the label, and what happens after updates",
+    "markdown": "The most useful line in the FDA paperwork is the **indications for use**: which patients, which scan type, which finding and what the output is for. If it says adults, running the tool on children is outside what FDA reviewed. For cleared and De Novo devices, FDA posts public decision summaries that usually describe the test data.\n\nAI models are often retrained. A change that could significantly affect safety or effectiveness normally needs a new submission. A **predetermined change control plan (PCCP)** is the exception. The company describes specific future changes, how each will be tested and the risks. If FDA authorizes the plan, those changes can be made without a new submission each time. A PCCP can be part of a 510(k), De Novo or PMA submission.\n\nAs a new resident, ask three questions about any AI flag: What is it indicated for? Is it for triage or diagnosis? Has it been checked on our patients?",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "FDA's pathway depends mainly on device risk and on whether a suitable predicate exists.",
+   "A 510(k) shows substantial equivalence to a predicate, and the device is \"cleared.\"",
+   "De Novo is for new low-to-moderate risk device types, and a granted device can become a predicate.",
+   "PMA is for Class III devices and is the only one of the three properly called \"approval.\"",
+   "None of these pathways guarantees the same performance on your hospital's scanners and patients.",
+   "Read the indications for use before trusting or extending a tool, and give every unflagged scan a full read."
+  ],
+  "glossary": [
+   {
+    "term": "SaMD",
+    "definition": "Software as a medical device: software with a medical purpose that is not part of a hardware device."
+   },
+   {
+    "term": "Predicate",
+    "definition": "A legally marketed device that a new device is compared with in a 510(k)."
+   },
+   {
+    "term": "Substantial equivalence",
+    "definition": "The 510(k) finding that a new device has the same intended use as a predicate and is as safe and effective."
+   },
+   {
+    "term": "Special controls",
+    "definition": "Extra requirements for Class II devices, such as specific performance testing or labeling."
+   },
+   {
+    "term": "Indications for use",
+    "definition": "The statement of which patients, condition and purpose a device is meant for."
+   },
+   {
+    "term": "Triage software",
+    "definition": "Software that flags or reorders urgent studies without replacing the radiologist's reading."
+   },
+   {
+    "term": "PCCP",
+    "definition": "Predetermined change control plan: an FDA-authorized list of specific future changes with the methods for testing them."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A company builds the first software of its kind to estimate a new, moderate-risk measurement from knee MRI. No similar device is on the market. Which pathway fits best?",
+    "a": "De Novo, because the risk is moderate and there is no predicate for a 510(k)."
+   },
+   {
+    "q": "A brochure says a triage tool is \"FDA approved.\" The FDA database shows a 510(k). What is wrong with the wording?",
+    "a": "It should say \"cleared\": a 510(k) shows substantial equivalence, while \"approved\" applies to PMA."
+   },
+   {
+    "q": "A cleared tool had a PPV of 90% in its test set but 32% at your hospital. Does this prove that the tool is failing?",
+    "a": "No. Lower prevalence alone can lower PPV; check sensitivity and specificity on local cases before deciding."
+   }
+  ],
+  "furtherReading": [
+   "FDA guidance: The 510(k) Program: Evaluating Substantial Equivalence in Premarket Notifications (2014)",
+   "FDA guidance: De Novo Classification Process (Evaluation of Automatic Class III Designation)",
+   "FDA guidance: Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions (2025)",
+   "21 CFR 892.2080: Radiological computer aided triage and notification software",
+   "FDA web page: Artificial Intelligence-Enabled Medical Devices (public list of authorized devices)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "drift",
+  "seed": 1840362600
+ }
+}

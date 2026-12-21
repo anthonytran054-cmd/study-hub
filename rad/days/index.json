@@ -430,5 +430,22 @@
    "Describe the current federal status of the Medicare AUC program (paused and regulations rescinded by CMS in the CY 2024 Physician Fee Schedule final rule) while recognizing that local clinical decision support continues.",
    "Recognize that wRVU-based productivity counts only billable services and misses non-interpretive work such as protocoling and clinician consultation."
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "themeId": "deploy",
+  "themeName": "Deployment, regulation and monitoring",
+  "anchor": "FDA pathways for imaging AI: 510(k), De Novo and PMA",
+  "level": "ms4",
+  "objectives": [
+   "State that 510(k) clearance means substantial equivalence to a legally marketed predicate, not proof of better outcomes, superiority to radiologists or local performance.",
+   "Use an AI tool's indications for use (patient age, exam type, setting and output) to decide which exams should be routed to it.",
+   "Estimate how long a silent validation must run by dividing the required number of positive cases by daily volume × prevalence.",
+   "Calculate an upper control limit as the baseline mean plus 3 standard errors and compare a new monitoring point with it.",
+   "Break down AI performance by scanner or patient subgroup, because a good overall sensitivity can hide failure in a small subgroup.",
+   "Locate a delay in an AI integration by comparing time stamps step by step, rather than assuming that the model itself is slow.",
+   "Recognize that a PCCP covers only its prespecified, tested modifications; a new clinical function generally needs a new marketing submission.",
+   "Distinguish the two forms of automation bias: omission errors, when the aid is silent and a finding is missed, and commission errors, when wrong advice is followed."
+  ]
  }
 ]

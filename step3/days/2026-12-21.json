@@ -1,0 +1,1371 @@
+{
+ "kind": "day",
+ "date": "2026-12-21",
+ "theme": {
+  "id": "em",
+  "name": "Emergency medicine & toxicology + Biostatistics"
+ },
+ "anchor": "anaphylaxis",
+ "source": "daily",
+ "createdAt": 1797833564123,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Multiple comparisons and type I error",
+   "stem": "An emergency physician reviews a randomized trial of a new antidote for poisoned patients. The primary outcome, 28-day mortality, did not differ between groups (p = 0.61). The authors then compared the groups on 5 secondary outcomes that were not adjusted for multiple testing: length of stay, ventilator days, delirium, readmission and vasopressor use. Each test used a two-sided alpha of 0.05. Only vasopressor use reached significance (p = 0.04), and the abstract concludes that the drug is effective. Assume that the 5 secondary tests are independent and that the drug truly has no effect on any of these outcomes. (0.95 to the 5th power = 0.774.)",
+   "leadIn": "Which of the following is the probability that at least one of the 5 secondary comparisons would be statistically significant by chance alone?",
+   "choices": [
+    {
+     "text": "4.0%",
+     "why": "This is the observed p value for vasopressor use, which applies to one test in isolation."
+    },
+    {
+     "text": "77.4%",
+     "why": "This is 0.95^5, the probability that none of the 5 tests is falsely significant."
+    },
+    {
+     "text": "1.0%",
+     "why": "This is 0.05 ÷ 5, the Bonferroni-corrected threshold for each test, not the chance of a false-positive result."
+    },
+    {
+     "text": "22.6%",
+     "why": "Correct: 1 − 0.95^5 = 1 − 0.774 = 0.226."
+    },
+    {
+     "text": "5.0%",
+     "why": "This is the type I error risk for a single test; it grows when several tests are performed."
+    },
+    {
+     "text": "95.0%",
+     "why": "This is the probability that one single test is correctly nonsignificant when the null hypothesis is true."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "With no true effect, each independent test has a 0.95 chance of being correctly nonsignificant. The chance that all 5 are nonsignificant is 0.95^5 = 0.774, so the chance of at least one false-positive result is 1 − 0.774 = 0.226, or 22.6%. The lone p value of 0.04 among 5 unadjusted secondary outcomes, after a negative primary outcome (p = 0.61), is therefore weak evidence and should be treated as hypothesis-generating. A Bonferroni correction would require p < 0.01 for each test.",
+   "objective": "Calculate the family-wise type I error rate for several independent tests as 1 − (1 − alpha)^n, and treat an isolated significant secondary outcome with caution.",
+   "source": "CONSORT statement on reporting randomized trials (multiplicity of analyses); standard biostatistics"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Sample size and confidence interval width",
+   "stem": "A hospital sepsis committee reviews a pilot randomized trial comparing two resuscitation protocols in adults with septic shock. There were 100 patients in each group. The mean reduction in intensive care unit stay with the new protocol was 6 hours, with a 95% confidence interval of −2 to 14 hours. The committee plans a larger trial with 400 patients in each group. Assume that the observed mean difference and the standard deviation in each group stay the same, and that a normal approximation is used.",
+   "leadIn": "Which of the following is the expected 95% confidence interval for the mean difference in the larger trial?",
+   "choices": [
+    {
+     "text": "−1 to 7 hours",
+     "why": "This halves both limits, which wrongly changes the point estimate from 6 to 3 hours."
+    },
+    {
+     "text": "−0.5 to 3.5 hours",
+     "why": "This divides both limits by 4, which wrongly changes the point estimate as well as the width."
+    },
+    {
+     "text": "−10 to 22 hours",
+     "why": "This doubles the margin of error; a larger sample narrows the interval."
+    },
+    {
+     "text": "−2 to 14 hours",
+     "why": "This would be expected only if sample size had no effect on precision."
+    },
+    {
+     "text": "2 to 10 hours",
+     "why": "Correct: four times the sample size halves the standard error, so the margin of error falls from 8 to 4 hours."
+    },
+    {
+     "text": "4 to 8 hours",
+     "why": "This divides the margin of error by 4, but the margin shrinks with the square root of the sample size, not in direct proportion."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The pilot interval of −2 to 14 hours is centered on 6 hours with a margin of error of 8 hours. The margin equals about 1.96 × standard error, and the standard error is proportional to 1/√n. Going from 100 to 400 per group is a fourfold increase, so the standard error is divided by √4 = 2 and the margin becomes 4 hours. The new interval is 6 ± 4, or 2 to 10 hours. It excludes 0, so the same observed difference would now be statistically significant at the 0.05 level.",
+   "objective": "Predict how sample size changes a confidence interval: the margin of error is proportional to 1/√n, so quadrupling the sample halves the width without moving the point estimate.",
+   "source": "Standard biostatistics: confidence interval for a difference in means"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Disclosure of a medication error",
+   "stem": "A 29-year-old woman is treated in the emergency department for anaphylaxis after eating cashews. The physician orders 0.3 mg of epinephrine intramuscularly, but the dose is given undiluted as a rapid intravenous push. She develops crushing chest pain, and the monitor shows a 20-second run of ventricular tachycardia that stops on its own. One hour later she feels well. Temperature is 36.9°C (98.4°F), pulse 88/min, respirations 14/min, blood pressure 122/74 mm Hg and SpO2 99% on room air. A repeat ECG and serial troponins are normal. She is alert, has decision-making capacity and says, \"That chest pain was scary. Is that what an allergy feels like?\" The nurse who gave the drug is distressed and asks that nothing be said, because no lasting harm occurred.",
+   "leadIn": "Which of the following is the most appropriate response by the physician?",
+   "choices": [
+    {
+     "text": "Tell her now that the drug was given by the wrong route, apologize and explain the follow-up",
+     "why": "Correct: prompt, honest disclosure with an apology is owed even when the harm was temporary."
+    },
+    {
+     "text": "Record the event in the chart and disclose it only if she later requests her medical records",
+     "why": "Documentation is needed, but disclosure should not depend on the patient discovering the error."
+    },
+    {
+     "text": "File an incident report and let the safety committee decide whether she needs to be informed",
+     "why": "Reporting is appropriate in addition, but it does not replace or delay the clinician's duty to tell the patient."
+    },
+    {
+     "text": "Ask the hospital attorney to speak with her before any clinician discusses what happened",
+     "why": "Risk management can be notified, but the treating physician should not delay telling her the known facts."
+    },
+    {
+     "text": "Tell her that chest pain and brief arrhythmias are recognized effects of severe allergic reactions",
+     "why": "This is misleading, because it attributes the event to her illness and hides the error."
+    },
+    {
+     "text": "Have the nurse who gave the dose tell her about it alone, as the person directly responsible",
+     "why": "The responsible physician should lead disclosure; leaving a distressed nurse to do it alone is inappropriate and assigns blame."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "An order for intramuscular epinephrine was given as an undiluted intravenous push and caused chest pain and ventricular tachycardia. This is a harmful error that reached the patient, even though she recovered. She has capacity and is asking directly about the symptom. The physician should promptly tell her the known facts in plain language, apologize, explain what monitoring she needs and what will be done to prevent recurrence, and then report the event through the safety system and support the nurse.",
+   "objective": "Disclose a harmful medical error to the patient promptly and honestly, with an apology and a follow-up plan, even when the harm was temporary.",
+   "source": "AMA Code of Medical Ethics, Opinion 8.6 (Promoting Patient Safety)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Mechanism",
+   "topic": "Glucagon in beta-blocker–treated anaphylaxis",
+   "stem": "A 61-year-old man is brought to the emergency department 15 minutes after a hornet sting. He has generalized urticaria, wheezing and light-headedness. He takes propranolol for essential tremor. Temperature is 36.8°C (98.2°F), pulse 58/min, respirations 28/min, blood pressure 74/40 mm Hg and SpO2 91% on room air. He receives oxygen, 2 L of isotonic crystalloid and three appropriate doses of intramuscular epinephrine, but his blood pressure is 78/42 mm Hg and his pulse is 60/min. An intravenous drug is then given, and within minutes his pulse and blood pressure rise and his wheezing lessens. He vomits once.",
+   "leadIn": "Which of the following best explains the hemodynamic effect of the drug that was given?",
+   "choices": [
+    {
+     "text": "Activation of vascular V1 receptors with calcium release in arterial smooth muscle",
+     "why": "This describes vasopressin, which raises vascular resistance but not heart rate."
+    },
+    {
+     "text": "Blockade of cardiac muscarinic M2 receptors with reduced vagal tone at the sinus node",
+     "why": "This describes atropine, which can raise heart rate but does not reverse the vasodilation or wheezing."
+    },
+    {
+     "text": "Inhibition of phosphodiesterase 3 with reduced breakdown of cyclic AMP in cardiac myocytes",
+     "why": "This describes milrinone, which also raises cAMP but causes vasodilation and would risk worsening hypotension."
+    },
+    {
+     "text": "Inhibition of guanylate cyclase with reduced nitric oxide–mediated vasodilation",
+     "why": "This describes methylene blue, a rescue drug for refractory vasoplegia that does not typically raise the heart rate."
+    },
+    {
+     "text": "Competitive displacement of propranolol from cardiac beta-1 adrenergic receptors",
+     "why": "This describes high-dose beta agonists such as isoproterenol; glucagon does not bind beta receptors."
+    },
+    {
+     "text": "Stimulation of cardiac adenylyl cyclase through a nonadrenergic Gs-coupled receptor",
+     "why": "Correct: glucagon raises cAMP through its own receptor, bypassing the blocked beta receptors."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Hypotension with an inappropriately slow pulse (58–60/min) despite three doses of epinephrine in a patient taking propranolol points to beta-blockade blunting the epinephrine response. Glucagon is the rescue drug, and vomiting is its typical adverse effect. It binds its own Gs-coupled receptor, activates adenylyl cyclase and raises intracellular cAMP, producing inotropic and chronotropic effects without needing beta receptors.",
+   "objective": "Explain that glucagon treats anaphylaxis refractory to epinephrine in patients taking beta-blockers by raising cAMP through its own Gs-coupled receptor, bypassing beta-adrenergic receptors.",
+   "source": "Joint Task Force on Practice Parameters (AAAAI/ACAAI), Anaphylaxis: A 2023 Practice Parameter Update; standard pharmacology"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Pediatrics",
+   "task": "Next best step",
+   "topic": "Acetaminophen: when to stop acetylcysteine",
+   "stem": "A 16-year-old girl is in the pediatric intensive care unit after an intentional ingestion of acetaminophen. She arrived 14 hours after the ingestion and was started at once on intravenous acetylcysteine. She is now completing the standard 21-hour infusion. She reports mild nausea and right upper quadrant discomfort. Temperature is 37.0°C (98.6°F), pulse 92/min, respirations 16/min, blood pressure 112/68 mm Hg and SpO2 99% on room air. She is alert and oriented without asterixis. The right upper quadrant is mildly tender. Laboratory studies now show an undetectable acetaminophen concentration, ALT 3,840 U/L (1,120 U/L twelve hours ago), INR 2.4, creatinine 0.8 mg/dL, glucose 94 mg/dL and arterial pH 7.40.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Continue the acetylcysteine infusion",
+     "why": "Correct: rising ALT and an INR of 2.4 mean stopping criteria are not met, even though acetaminophen is undetectable."
+    },
+    {
+     "text": "Give fresh frozen plasma",
+     "why": "Without bleeding or a planned procedure, plasma does not improve outcome and obscures INR, a key prognostic marker."
+    },
+    {
+     "text": "Start intermittent hemodialysis",
+     "why": "Dialysis is considered for massive ingestion with very high concentrations, altered mental status and acidosis; none is present."
+    },
+    {
+     "text": "Stop acetylcysteine and recheck ALT in 24 hours",
+     "why": "This would be reasonable only if ALT were normal or clearly falling, INR were below 2 and she were clinically well."
+    },
+    {
+     "text": "Start oral lactulose and rifaximin",
+     "why": "These treat hepatic encephalopathy, and she is alert and oriented without asterixis."
+    },
+    {
+     "text": "Give a dose of activated charcoal",
+     "why": "Charcoal helps early after ingestion, while drug remains in the gut; the drug has already been absorbed and cleared."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Acetylcysteine is stopped by clinical criteria, not by the clock. At the end of the 21-hour infusion the acetaminophen concentration should be below 10 mcg/mL, the INR below 2.0, the ALT normal or clearly decreased from its peak, and the patient clinically well. Here acetaminophen is undetectable, but ALT has more than tripled (1,120 to 3,840 U/L) and INR is 2.4. The infusion should continue, with serial ALT, INR, creatinine and mental status checks and early discussion with a poison center and a liver transplant center. A psychiatric evaluation follows once she is medically stable.",
+   "objective": "Continue acetylcysteine beyond the 21-hour protocol until acetaminophen is below 10 mcg/mL, INR is below 2, ALT is normal or falling and the patient is clinically well.",
+   "source": "Dart RC et al., Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement, JAMA Network Open, 2023"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Emergency medicine",
+   "task": "Diagnosis",
+   "topic": "Chronic salicylate toxicity",
+   "stem": "A 76-year-old woman is brought to the emergency department by her daughter because of 2 days of confusion and fast breathing. She has osteoarthritis and hypertension. For 3 weeks she has been treating a flare of knee pain with several over-the-counter pain and cold products and a topical muscle rub. She has complained that her hearing is muffled. Temperature is 38.1°C (100.6°F), pulse 108/min, respirations 30/min, blood pressure 118/66 mm Hg and SpO2 95% on room air. She is disoriented and breathing deeply. The neck is supple, the lungs are clear, and there is no focal weakness. Laboratory studies show sodium 140 mEq/L, chloride 102 mEq/L, bicarbonate 14 mEq/L, creatinine 1.3 mg/dL, glucose 88 mg/dL, lactate 2.4 mmol/L and leukocytes 10,200/mm³. Serum ketones are trace. Arterial blood gas shows pH 7.44 and PaCO2 21 mm Hg. Urinalysis and chest radiograph are normal.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Sepsis from occult pneumonia",
+     "why": "Sepsis can cause the same acid–base pattern, but the clear radiograph, near-normal lactate and hearing change argue against it."
+    },
+    {
+     "text": "Methanol poisoning",
+     "why": "Methanol causes a high anion gap acidosis with visual symptoms, usually with a low pH and without a primary respiratory alkalosis."
+    },
+    {
+     "text": "Starvation ketoacidosis",
+     "why": "Ketones are only trace, and ketoacidosis would not produce a respiratory alkalosis or hearing symptoms."
+    },
+    {
+     "text": "Thyroid storm",
+     "why": "Fever, tachycardia and confusion can occur, but a high anion gap acidosis and hearing change are not expected."
+    },
+    {
+     "text": "Anticholinergic toxicity",
+     "why": "Cold products can cause delirium and fever, but not an anion gap acidosis with a respiratory alkalosis."
+    },
+    {
+     "text": "Acetaminophen-induced liver failure",
+     "why": "This can cause confusion and lactic acidosis in late stages, but hearing change and early hyperventilation are not explained by it."
+    },
+    {
+     "text": "Chronic salicylate toxicity",
+     "why": "Correct: a mixed anion gap acidosis and respiratory alkalosis with confusion, muffled hearing and fever fits repeated salicylate use."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "The anion gap is 140 − (102 + 14) = 24, so there is a high anion gap metabolic acidosis. By Winters' formula the expected PaCO2 is 1.5 × 14 + 8 = 29 ± 2 mm Hg; the measured 21 mm Hg is lower, so there is also a primary respiratory alkalosis. That mixed pattern with confusion, muffled hearing and mild fever in an older adult using several over-the-counter pain and cold products plus a topical rub (which may contain methyl salicylate) points to chronic salicylate toxicity. It is often mistaken for sepsis or delirium. Order a serum salicylate concentration; toxicity can be serious at lower levels than in an acute overdose.",
+   "objective": "Recognize chronic salicylate toxicity in an older adult with confusion, hearing change and a mixed anion gap metabolic acidosis and respiratory alkalosis that mimics sepsis.",
+   "source": "American College of Medical Toxicology, Guidance Document: Management Priorities in Salicylate Toxicity"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Trauma primary survey in late pregnancy",
+   "stem": "A 27-year-old woman, gravida 1, para 0, at 34 weeks' gestation is brought to the trauma bay after a low-speed motor vehicle collision. She was a restrained passenger and was transported flat on a long backboard. She feels faint and nauseated. She is speaking in full sentences, and breath sounds are equal bilaterally. She is receiving oxygen by mask, two large-bore intravenous lines are in place, and a crystalloid bolus is running. Temperature is 36.7°C (98.1°F), pulse 114/min, respirations 20/min, blood pressure 82/48 mm Hg and SpO2 98%. The skin is pale and clammy, and there is no external bleeding. The uterus is soft and nontender, the pelvis is stable, and there is no vaginal bleeding. Focused ultrasonography shows no free fluid and no pericardial effusion. The fetal heart rate is 140/min.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Displace the uterus manually to the left",
+     "why": "Correct: relieving compression of the inferior vena cava restores venous return at once and is part of the circulation step in late pregnancy."
+    },
+    {
+     "text": "Perform exploratory laparotomy",
+     "why": "This is indicated for hypotension with free fluid on ultrasonography, which is absent here."
+    },
+    {
+     "text": "Apply a circumferential pelvic binder",
+     "why": "A binder is used for suspected unstable pelvic fracture; her pelvis is stable."
+    },
+    {
+     "text": "Start a norepinephrine infusion",
+     "why": "A vasopressor does not correct the obstructed venous return and can reduce uterine blood flow; it is not the first step."
+    },
+    {
+     "text": "Obtain contrast CT of the abdomen and pelvis",
+     "why": "Imaging should not be withheld in pregnancy when needed, but an unstable patient should first have reversible causes corrected."
+    },
+    {
+     "text": "Perform emergency cesarean delivery",
+     "why": "This is used for maternal cardiac arrest or a nonreassuring fetal status after maternal resuscitation; the fetal heart rate is normal."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Airway and breathing are intact, and bleeding has been looked for: no external bleeding, a stable pelvis and a negative focused ultrasound. She is at 34 weeks and lying flat on a backboard, so the gravid uterus can compress the inferior vena cava and sharply reduce venous return. Manual left uterine displacement, or tilting the board 15 to 30 degrees to the left while spinal motion restriction is maintained, is immediate and harmless and can reverse the hypotension. Resuscitation and the search for concealed bleeding, including placental abruption, continue at the same time.",
+   "objective": "During the primary survey of a hypotensive trauma patient in the second half of pregnancy, relieve aortocaval compression at once with left uterine displacement while resuscitation continues.",
+   "source": "American College of Surgeons, Advanced Trauma Life Support (ATLS), 10th edition, 2018: Trauma in Pregnancy"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Classic heat stroke",
+   "stem": "An 83-year-old man is brought to the emergency department after a neighbor found him confused in his apartment on the fourth day of a heat wave. The apartment has no air conditioning. He has hypertension, depression and urinary urgency, and takes hydrochlorothiazide, oxybutynin and sertraline at unchanged doses. Temperature is 41.4°C (106.5°F) rectally, pulse 124/min, respirations 28/min, blood pressure 104/58 mm Hg and SpO2 96% on room air. He is disoriented and mumbling. The skin is hot and dry. The neck is supple, muscle tone and reflexes are normal, and there is no clonus. Fingerstick glucose is 118 mg/dL. His airway is patent, cardiac monitoring has begun, and intravenous access has been obtained.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Mist the skin with water and direct fans at him",
+     "why": "Correct: rapid external cooling started at once is the treatment that determines outcome in heat stroke."
+    },
+    {
+     "text": "Obtain CT of the head without contrast",
+     "why": "Imaging can follow if confusion persists after cooling, but it must not delay cooling."
+    },
+    {
+     "text": "Give intravenous acetaminophen",
+     "why": "Antipyretics act on a raised hypothalamic set point, which is not the problem in heat stroke, and may add liver injury."
+    },
+    {
+     "text": "Give oral cyproheptadine",
+     "why": "This is an adjunct for serotonin syndrome, which would cause clonus, hyperreflexia and tremor."
+    },
+    {
+     "text": "Perform lumbar puncture for culture and cell count",
+     "why": "Central nervous system infection is considered if fever or confusion persists, but cooling comes first."
+    },
+    {
+     "text": "Give intravenous dantrolene",
+     "why": "Dantrolene treats malignant hyperthermia; it does not improve cooling in heat stroke, and his muscle tone is normal."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "A rectal temperature of 41.4°C with confusion during a heat wave, in an older man without air conditioning who takes an anticholinergic and a diuretic, is classic heat stroke. Hot, dry skin supports it. Normal tone and the absence of clonus argue against neuroleptic malignant syndrome and serotonin syndrome. The duration of extreme hyperthermia drives organ injury, so cooling starts before imaging or further tests. Evaporative and convective cooling (misting with fans) is well tolerated in older adults; cold-water immersion is the fastest method and is preferred in exertional heat stroke. Cooling is stopped at about 38 to 39°C to avoid overshoot.",
+   "objective": "Start rapid external cooling immediately in classic heat stroke, before imaging or other tests, and do not rely on antipyretics or dantrolene.",
+   "source": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness, 2024 update"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Second vasopressor in septic shock",
+   "stem": "A 58-year-old man with type 2 diabetes mellitus is in the intensive care unit with septic shock from an obstructing ureteral stone, which was decompressed with a nephrostomy tube 3 hours ago. He has received broad-spectrum antibiotics, 30 mL/kg of balanced crystalloid and intravenous hydrocortisone. Over the past 2 hours, the norepinephrine infusion has been increased to 0.35 mcg/kg/min. Temperature is 38.6°C (101.5°F), pulse 118/min in sinus rhythm, respirations 22/min on mechanical ventilation, blood pressure 78/46 mm Hg (mean arterial pressure 57 mm Hg) and SpO2 96%. The extremities are warm. Bedside echocardiography shows hyperdynamic left ventricular function, and passive leg raising does not increase stroke volume. Lactate is 4.1 mmol/L.",
+   "leadIn": "Which of the following is the most appropriate drug to add?",
+   "choices": [
+    {
+     "text": "Milrinone",
+     "why": "This inotrope is a vasodilator and would worsen vasodilatory hypotension."
+    },
+    {
+     "text": "Dobutamine",
+     "why": "This is for persistent hypoperfusion with cardiac dysfunction; his left ventricle is hyperdynamic, and it may lower blood pressure."
+    },
+    {
+     "text": "Sodium bicarbonate",
+     "why": "This is considered for severe metabolic acidemia with acute kidney injury, not as a treatment for low vascular tone."
+    },
+    {
+     "text": "Vasopressin",
+     "why": "Correct: it is the suggested second agent when mean arterial pressure stays low on escalating norepinephrine."
+    },
+    {
+     "text": "Dopamine",
+     "why": "It causes more arrhythmias than norepinephrine and is not preferred, particularly with a pulse of 118/min."
+    },
+    {
+     "text": "Epinephrine",
+     "why": "This is usually added after norepinephrine and vasopressin; it worsens tachycardia and raises lactate."
+    },
+    {
+     "text": "Terlipressin",
+     "why": "It is not recommended for septic shock because of ischemic adverse effects; in the US it is used for hepatorenal syndrome."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Mean arterial pressure is 57 mm Hg despite source control, fluids, hydrocortisone and norepinephrine at 0.35 mcg/kg/min. Warm extremities and a hyperdynamic ventricle show that the problem is low vascular tone, and the negative passive leg raise shows that more fluid would not help. The Surviving Sepsis Campaign suggests adding vasopressin rather than continuing to escalate norepinephrine alone. It acts on V1 receptors, so it does not depend on adrenergic receptors that are downregulated in sepsis.",
+   "objective": "Add vasopressin when septic shock persists despite escalating norepinephrine, adequate fluids and preserved cardiac function.",
+   "source": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock, 2021 and 2026"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Multisystem",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Venom immunotherapy after sting anaphylaxis",
+   "stem": "A 36-year-old landscaper comes to the office 5 weeks after an emergency department visit for a yellow jacket sting. Within 10 minutes of the sting he had generalized hives, throat tightness and syncope, with a recorded blood pressure of 76/42 mm Hg. He recovered after two doses of intramuscular epinephrine. He now feels well. He carries two epinephrine autoinjectors, demonstrates the correct technique and has a written action plan. He has no other medical conditions and takes no medications. He works outdoors every day and cannot change jobs. Temperature is 36.8°C (98.2°F), pulse 70/min, respirations 14/min, blood pressure 124/78 mm Hg and SpO2 99% on room air. Examination is normal, and a baseline serum tryptase concentration is normal.",
+   "leadIn": "Which of the following is the most appropriate step to reduce his risk of another severe reaction?",
+   "choices": [
+    {
+     "text": "Prescribe a prednisone pack to be taken immediately after any future sting",
+     "why": "Glucocorticoids act slowly and do not prevent or treat the early phase of anaphylaxis."
+    },
+    {
+     "text": "Prescribe omalizumab injections for as long as he continues to work outdoors",
+     "why": "Omalizumab is not standard prevention for sting anaphylaxis; disease-modifying immunotherapy is available."
+    },
+    {
+     "text": "Order a broad serum IgE panel to foods, pollens, molds and animal danders",
+     "why": "Unselected panels produce irrelevant positive results; testing should target the suspected trigger."
+    },
+    {
+     "text": "Prescribe daily cetirizine for the whole of each outdoor working season",
+     "why": "Antihistamines may lessen hives but do not prevent anaphylaxis, and could give false reassurance."
+    },
+    {
+     "text": "Advise no further evaluation because he already carries two autoinjectors",
+     "why": "Autoinjectors treat a reaction but do not lower the chance of one; he remains at substantial risk."
+    },
+    {
+     "text": "Test for venom-specific IgE and offer venom immunotherapy",
+     "why": "Correct: a systemic sting reaction with evidence of venom sensitization is the indication for immunotherapy, which is highly protective."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "He had a systemic reaction to a yellow jacket sting with syncope and a blood pressure of 76/42 mm Hg, and he will keep being exposed at work. Autoinjectors, training and an action plan are already in place, so the remaining gap is prevention. Referral to an allergist for venom-specific IgE testing (skin or serum), followed by venom immunotherapy if sensitization is confirmed, greatly reduces the risk of another systemic reaction. Testing several weeks after the sting is suitable, because results can be falsely negative in the first weeks.",
+   "objective": "Refer adults with systemic reactions to insect stings for venom-specific IgE testing and venom immunotherapy, in addition to prescribing epinephrine autoinjectors.",
+   "source": "Joint Task Force on Practice Parameters (AAAAI/ACAAI), Stinging Insect Hypersensitivity: A Practice Parameter Update, 2016"
+  }
+ ],
+ "article": {
+  "title": "Anaphylaxis: epinephrine first, everything else second",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Anaphylaxis is a rapid, systemic hypersensitivity reaction that can kill through airway swelling, bronchospasm or shock. Foods are the leading trigger in children. Drugs and insect stings cause a larger share of severe reactions in adults.\n\nIt is a **clinical diagnosis**. It is highly likely in either of these situations:\n\n- Sudden skin or mucosal signs (hives, flushing, lip or tongue swelling) **plus** respiratory compromise, hypotension or end-organ symptoms such as syncope, or severe gastrointestinal symptoms.\n- Hypotension, bronchospasm or laryngeal involvement soon after exposure to a known or probable allergen, **even without skin findings**.\n\nTwo features mislead people. Skin signs can be absent, especially in rapid shock. And a normal or slow pulse does not exclude the diagnosis, particularly in a patient taking a beta-blocker.\n\nClose mimics are vasovagal syncope (pallor and bradycardia, no hives or wheeze), asthma, panic attack, and hereditary or ACE inhibitor angioedema (swelling without hives or itching, and little response to epinephrine)."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Decide at the bedside.** If the criteria fit, treat now. No test is needed first.\n2. **Check airway, breathing and circulation.** Hoarseness, stridor or tongue swelling means the airway may close; call the most experienced operator early.\n3. **Give epinephrine, then attach monitors.** Place oxygen, IV access, a cardiac monitor and a pulse oximeter.\n4. **Look for the trigger and stop it.** Stop the infusion, or remove a retained stinger.\n5. **Ask about factors that worsen outcome:** asthma, cardiovascular disease, beta-blockers, ACE inhibitors, delayed epinephrine.\n6. **Draw serum tryptase**, ideally within 2 hours of onset, when the diagnosis is uncertain or the reaction is severe. A normal value does not rule out anaphylaxis, especially from food.\n7. **Repeat tryptase after recovery.** An acute value above (1.2 × baseline) + 2 ng/mL supports mast cell activation. A persistently raised baseline suggests hereditary alpha-tryptasemia or mastocytosis."
+   },
+   {
+    "heading": "Management",
+    "markdown": "1. **Epinephrine, intramuscularly, in the anterolateral thigh.** The dose is 0.01 mg/kg of the 1 mg/mL solution, up to 0.5 mg in adults and 0.3 mg in children. There is no absolute contraindication.\n2. **Lay the patient flat with legs raised**, if breathing allows. Sudden standing can precipitate arrest.\n3. **Give oxygen and rapid isotonic crystalloid** for hypotension.\n4. **Repeat epinephrine every 5 to 15 minutes** if symptoms persist. If shock continues after repeated doses and fluids, start a monitored epinephrine infusion.\n5. **On a beta-blocker and not responding?** Give IV glucagon. Expect vomiting and protect the airway.\n6. **Add adjuncts only after epinephrine.** Albuterol helps residual wheeze. Antihistamines relieve itching. Glucocorticoids act slowly and have not been shown to prevent biphasic reactions.\n\n**Observation.** About 1 hour without symptoms may be enough after a mild reaction that resolves with one dose. Observe for 6 hours or longer after a severe reaction or more than one dose of epinephrine. Admit patients with refractory shock or airway involvement.\n\n**Discharge bundle.** Prescribe an epinephrine autoinjector (two devices), teach its use, give a written action plan and refer to an allergist. After a systemic sting reaction, venom immunotherapy greatly reduces future risk."
+   },
+   {
+    "heading": "Special populations and a statistics link",
+    "markdown": "**Pregnancy.** Epinephrine is still first-line at the usual dose. Add left uterine displacement in the second half of pregnancy.\n\n**Infants.** Look for hives, vomiting, sudden lethargy or persistent crying. An autoinjector of 0.1 or 0.15 mg is suggested below 15 kg.\n\n**Reading the evidence.** Imagine a small study in which glucocorticoids give a relative risk of 0.90 for biphasic reactions, with a 95% confidence interval of 0.55 to 1.47 (invented numbers). The interval includes 1.0, so p is greater than 0.05. It also includes both a useful benefit and real harm. The right conclusion is \"uncertain\", not \"proven useless\". Biphasic reactions are uncommon, so small studies have low power and a high risk of type II error."
+   }
+  ],
+  "traps": [
+   "The first step is intramuscular epinephrine, not diphenhydramine, methylprednisolone, albuterol or a tryptase level.",
+   "Hypotension minutes after a known allergen is anaphylaxis even when the skin is clear.",
+   "The site is the anterolateral thigh, not the deltoid, and the route is intramuscular, not subcutaneous.",
+   "An undiluted intravenous push in a patient with a pulse is a dangerous error; intravenous epinephrine is a titrated infusion.",
+   "Persistent hypotension with a slow pulse in a patient on propranolol calls for glucagon.",
+   "Older age or coronary disease is not a reason to withhold epinephrine.",
+   "Discharge without an autoinjector, training and an allergy referral is incomplete care."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Best next step",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Hives and wheeze after a food",
+     "Intramuscular epinephrine in the thigh",
+     "Treats airway, breathing and circulation together"
+    ],
+    [
+     "Still hypotensive at 5 to 15 minutes",
+     "Repeat epinephrine and give fluids",
+     "Ongoing mediator release and capillary leak"
+    ],
+    [
+     "Shock after repeated doses and fluids",
+     "Epinephrine infusion with monitoring",
+     "Allows titration"
+    ],
+    [
+     "Refractory and taking a beta-blocker",
+     "IV glucagon",
+     "Raises cAMP without beta receptors"
+    ],
+    [
+     "Stridor or tongue swelling progressing",
+     "Early intubation, surgical airway ready",
+     "Edema makes later attempts harder"
+    ],
+    [
+     "Recovered after a sting reaction",
+     "Autoinjectors and venom testing",
+     "Immunotherapy prevents recurrence"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 24-year-old woman has vomiting, wheezing and a blood pressure of 78/40 mm Hg ten minutes after eating shrimp. She has a known shrimp allergy and no rash. What is the next step?",
+    "a": "Intramuscular epinephrine: hypotension and bronchospasm after a known allergen meet the criteria without skin signs."
+   },
+   {
+    "q": "A 60-year-old man with coronary artery disease has hives, stridor and hypotension after IV ceftriaxone. The team worries about epinephrine. What should you do?",
+    "a": "Stop the infusion and give intramuscular epinephrine now, because untreated anaphylaxis is the greater threat to his heart."
+   },
+   {
+    "q": "A patient needed three doses of epinephrine but has been free of symptoms for 1 hour and wants to go home. What do you advise?",
+    "a": "Observe for at least 6 hours or admit, because severe reactions and multiple doses raise the risk of a biphasic reaction."
+   }
+  ],
+  "guidelines": [
+   "AAAAI/ACAAI Joint Task Force on Practice Parameters: Anaphylaxis: A 2023 Practice Parameter Update",
+   "AAAAI/ACAAI Joint Task Force on Practice Parameters: Anaphylaxis: A 2020 Practice Parameter Update, Systematic Review and GRADE Analysis",
+   "World Allergy Organization: Anaphylaxis Guidance, 2020",
+   "AAAAI/ACAAI Joint Task Force on Practice Parameters: Stinging Insect Hypersensitivity, 2016 update"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Hives and trouble breathing in a 44-year-old man",
+  "patient": {
+   "age": 44,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "15:20",
+  "chiefComplaint": "\"I can't catch my breath and I'm itching all over.\"",
+  "history": "A 44-year-old man is brought in by a coworker 15 minutes after he was stung on the right forearm by a wasp at a construction site. Within 5 minutes he developed diffuse itching and hives, followed by throat tightness, wheezing, one episode of vomiting and light-headedness. He has received no treatment. Past history: essential tremor. No asthma or known heart disease. A wasp sting 2 years ago caused hives on his trunk that went away without treatment. Medications: propranolol 80 mg twice daily; last dose this morning. Allergies: no known drug allergies. Social: married, drinks alcohol on weekends, does not smoke, no drug use. Family history: father has hypertension.",
+  "exam": {
+   "General": "Anxious, sitting forward, speaking in short phrases; weight 82 kg",
+   "HEENT": "Mild lip swelling; tongue and uvula not swollen; no drooling; voice slightly hoarse",
+   "Neck": "No stridor; trachea midline; neck veins flat",
+   "Chest/Lungs": "Diffuse expiratory wheezes with mildly reduced air entry bilaterally",
+   "Cardiac": "Regular rhythm, no murmurs, weak radial pulses",
+   "Abdomen": "Soft, mild diffuse tenderness, no guarding",
+   "Extremities": "Single sting site on the right forearm with local swelling, no retained stinger; capillary refill 4 seconds",
+   "Neuro": "Alert and oriented, no focal deficits; mild postural tremor",
+   "Skin": "Generalized urticaria and flushing of the trunk and limbs",
+   "Genitourinary/Pelvic": "Normal external genitalia",
+   "Rectal": "Deferred",
+   "Psychiatric": "Anxious, thought process normal"
+  },
+  "trueDiagnosis": "Anaphylaxis from a wasp sting, refractory to epinephrine because of beta-blocker (propranolol) use",
+  "states": {
+   "baseline": {
+    "label": "Hives, wheezing, hypotension",
+    "status": "He is covered in hives, wheezing and says he feels faint.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 72,
+     "sbp": 82,
+     "dbp": 44,
+     "rr": 28,
+     "temp": 36.8,
+     "spo2": 91
+    }
+   },
+   "partial": {
+    "label": "Partial response",
+    "status": "His breathing is a little easier, but he is still light-headed and his blood pressure is still low.",
+    "terminal": false,
+    "exam": {
+     "General": "Tired and pale, speaking in full sentences",
+     "Chest/Lungs": "Scattered expiratory wheezes, improved air entry",
+     "Skin": "Urticaria persists, less intense"
+    },
+    "vitals": {
+     "hr": 68,
+     "sbp": 84,
+     "dbp": 46,
+     "rr": 24,
+     "temp": 36.8,
+     "spo2": 94
+    }
+   },
+   "worse": {
+    "label": "Worsening shock",
+    "status": "He is more short of breath, drowsy and his voice is hoarser.",
+    "terminal": false,
+    "exam": {
+     "General": "Drowsy, pale and diaphoretic",
+     "HEENT": "Marked lip and tongue swelling, hoarse voice",
+     "Chest/Lungs": "Loud diffuse wheezes, poor air entry",
+     "Extremities": "Cool, capillary refill 5 seconds"
+    },
+    "vitals": {
+     "hr": 64,
+     "sbp": 68,
+     "dbp": 36,
+     "rr": 34,
+     "temp": 36.7,
+     "spo2": 86
+    }
+   },
+   "critical": {
+    "label": "Impending arrest",
+    "status": "He is barely responsive, there is stridor, and I can hardly feel a pulse.",
+    "terminal": false,
+    "exam": {
+     "General": "Responds only to pain, cyanotic",
+     "HEENT": "Severe tongue swelling, inspiratory stridor",
+     "Chest/Lungs": "Nearly silent chest",
+     "Neuro": "Glasgow Coma Scale 8"
+    },
+    "vitals": {
+     "hr": 50,
+     "sbp": 54,
+     "dbp": 28,
+     "rr": 38,
+     "temp": 36.6,
+     "spo2": 76
+    }
+   },
+   "improved": {
+    "label": "Shock resolving",
+    "status": "He is alert, his blood pressure is up and the wheezing is almost gone. He vomited once after the glucagon.",
+    "terminal": false,
+    "exam": {
+     "General": "Alert, comfortable, speaking in full sentences",
+     "HEENT": "Mild residual lip swelling, normal voice",
+     "Chest/Lungs": "Good air entry, rare end-expiratory wheeze",
+     "Cardiac": "Regular rhythm, strong radial pulses",
+     "Extremities": "Warm, capillary refill 2 seconds; local swelling at the sting site",
+     "Skin": "Fading urticaria"
+    },
+    "vitals": {
+     "hr": 88,
+     "sbp": 114,
+     "dbp": 68,
+     "rr": 18,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He has no pulse. The monitor shows pulseless electrical activity.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 8,
+    "unless": [
+     "epinephrine_im",
+     "epinephrine_infusion"
+    ],
+    "toState": "worse",
+    "message": "He is getting drowsy, his voice is hoarser and his pressure is 68/36."
+   },
+   {
+    "atMin": 16,
+    "unless": [
+     "epinephrine_im",
+     "epinephrine_infusion"
+    ],
+    "toState": "critical",
+    "message": "He has stridor and is barely responsive. I can hardly feel a pulse."
+   },
+   {
+    "atMin": 28,
+    "unless": [
+     "epinephrine_im",
+     "epinephrine_infusion"
+    ],
+    "toState": "arrest",
+    "message": "Code blue: he has lost his pulse."
+   },
+   {
+    "atMin": 50,
+    "unless": [
+     "glucagon"
+    ],
+    "toState": "worse",
+    "message": "His blood pressure has dropped to 68/36 again and he is wheezing more, even after the epinephrine."
+   },
+   {
+    "atMin": 90,
+    "unless": [
+     "glucagon"
+    ],
+    "toState": "critical",
+    "message": "He is barely responsive and his pressure is 54/28. The epinephrine is not holding him."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "epinephrine_im"
+    ],
+    "delayMin": 3,
+    "toState": "partial",
+    "message": "His breathing is a little easier after the epinephrine, but his pressure is still 84/46 and his pulse is only 68."
+   },
+   {
+    "after": [
+     "epinephrine_im",
+     "glucagon"
+    ],
+    "delayMin": 6,
+    "toState": "improved",
+    "message": "His pressure is up to 114/68, his pulse is 88 and the wheezing is nearly gone. He vomited once."
+   },
+   {
+    "after": [
+     "epinephrine_infusion",
+     "glucagon"
+    ],
+    "delayMin": 8,
+    "toState": "improved",
+    "message": "His pressure is up to 114/68, his pulse is 88 and the wheezing is nearly gone. He vomited once."
+   }
+  ],
+  "orders": [
+   {
+    "key": "epinephrine_im",
+    "name": "Epinephrine, intramuscular (thigh)",
+    "aliases": [
+     "epinephrine im",
+     "im epinephrine",
+     "epinephrine",
+     "epi",
+     "epipen",
+     "adrenaline"
+    ],
+    "category": "med",
+    "delayMin": 1,
+    "result": "Epinephrine 0.5 mg (1 mg/mL) given intramuscularly in the anterolateral thigh.",
+    "class": "required",
+    "why": "First-line treatment for anaphylaxis."
+   },
+   {
+    "key": "epinephrine_im_repeat",
+    "name": "Epinephrine, repeat intramuscular dose",
+    "aliases": [
+     "repeat epinephrine",
+     "second dose epinephrine",
+     "epinephrine second dose",
+     "repeat epi"
+    ],
+    "category": "med",
+    "delayMin": 1,
+    "result": "Second dose of epinephrine 0.5 mg given intramuscularly in the thigh. Blood pressure changes little and the pulse stays inappropriately slow.",
+    "stateResults": {
+     "improved": "Second dose given. He feels jittery; blood pressure 126/74 mm Hg."
+    },
+    "class": "required",
+    "why": "Repeat every 5 to 15 minutes when symptoms persist."
+   },
+   {
+    "key": "glucagon",
+    "name": "Glucagon, IV",
+    "aliases": [
+     "glucagon",
+     "iv glucagon",
+     "glucagon infusion"
+    ],
+    "category": "med",
+    "delayMin": 3,
+    "result": "Glucagon given slowly intravenously over 5 minutes, followed by an infusion titrated to blood pressure. Placed on his side because of vomiting risk.",
+    "class": "required",
+    "why": "Bypasses the blocked beta receptors in a patient taking propranolol."
+   },
+   {
+    "key": "epinephrine_infusion",
+    "name": "Epinephrine infusion, IV",
+    "aliases": [
+     "epinephrine drip",
+     "epi drip",
+     "epinephrine infusion",
+     "iv epinephrine infusion"
+    ],
+    "category": "med",
+    "delayMin": 8,
+    "result": "Epinephrine infusion started through a pump and titrated with continuous monitoring. Response is limited while beta receptors are blocked.",
+    "class": "appropriate",
+    "why": "Reasonable for shock that persists after intramuscular doses and fluids."
+   },
+   {
+    "key": "epinephrine_iv_push",
+    "name": "Epinephrine, undiluted IV push",
+    "aliases": [
+     "epinephrine iv push",
+     "iv push epinephrine",
+     "epinephrine bolus iv"
+    ],
+    "category": "med",
+    "delayMin": 1,
+    "result": "Undiluted epinephrine 0.5 mg given by rapid intravenous push. He has severe chest pain and a run of ventricular tachycardia that stops on its own.",
+    "class": "harmful",
+    "why": "Undiluted intravenous boluses in a patient with a pulse can cause arrhythmia and myocardial ischemia."
+   },
+   {
+    "key": "supine_position",
+    "name": "Supine position with legs raised",
+    "aliases": [
+     "lay flat",
+     "supine",
+     "leg raise",
+     "trendelenburg",
+     "recumbent position"
+    ],
+    "category": "nursing",
+    "delayMin": 0,
+    "result": "Placed supine with legs raised and head slightly up for comfort; told not to stand or sit up suddenly.",
+    "class": "appropriate",
+    "why": "Preserves venous return; sudden standing can precipitate arrest."
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 1,
+    "result": "High-flow oxygen started by nonrebreather mask. SpO2 rises by a few points.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 3,
+    "result": "Two large-bore peripheral intravenous lines placed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Isotonic crystalloid 1 L infused rapidly. Blood pressure rises only slightly.",
+    "stateResults": {
+     "improved": "Isotonic crystalloid 1 L infused. Blood pressure 118/70 mm Hg."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "Sinus rhythm at 70/min, unexpectedly slow for the degree of hypotension.",
+    "stateResults": {
+     "improved": "Sinus rhythm at 88/min."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 1,
+    "result": "SpO2 91% on room air.",
+    "stateResults": {
+     "improved": "SpO2 98%.",
+     "partial": "SpO2 94%.",
+     "worse": "SpO2 86%.",
+     "critical": "SpO2 76%."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 5,
+    "result": "Sinus rhythm at 70/min, normal intervals, no ST-segment changes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "albuterol",
+    "name": "Albuterol, nebulized",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Nebulized albuterol given. Wheezing eases slightly; blood pressure unchanged.",
+    "class": "appropriate",
+    "why": "Adjunct for bronchospasm; it does not treat shock or airway edema."
+   },
+   {
+    "key": "diphenhydramine",
+    "name": "Diphenhydramine, IV",
+    "aliases": [
+     "benadryl",
+     "diphenhydramine",
+     "h1 blocker",
+     "antihistamine"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Diphenhydramine given intravenously. Itching lessens; blood pressure and wheezing unchanged.",
+    "class": "neutral",
+    "why": "Relieves itching and hives only; must not delay epinephrine."
+   },
+   {
+    "key": "cetirizine",
+    "name": "Cetirizine, oral",
+    "aliases": [
+     "zyrtec",
+     "cetirizine"
+    ],
+    "category": "med",
+    "delayMin": 20,
+    "result": "Cetirizine 10 mg given by mouth. Itching lessens over time.",
+    "class": "neutral",
+    "why": "A nonsedating option for skin symptoms after stabilization."
+   },
+   {
+    "key": "famotidine",
+    "name": "Famotidine, IV",
+    "aliases": [
+     "pepcid",
+     "famotidine",
+     "h2 blocker"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Famotidine given intravenously. No hemodynamic change.",
+    "class": "neutral",
+    "why": "Adjunct for skin symptoms only."
+   },
+   {
+    "key": "methylpred",
+    "name": "Methylprednisolone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Methylprednisolone given intravenously. No immediate effect.",
+    "class": "neutral",
+    "why": "Slow onset and no proven prevention of biphasic reactions."
+   },
+   {
+    "key": "tryptase",
+    "name": "Serum tryptase",
+    "aliases": [
+     "tryptase",
+     "mast cell tryptase"
+    ],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Serum tryptase 24 ng/mL (elevated).",
+    "class": "appropriate",
+    "why": "Best drawn within 2 hours of onset; supports the diagnosis but never delays treatment."
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "WBC 9,800/mm³, hemoglobin 16.4 g/dL, hematocrit 49%, platelets 262,000/mm³.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 139, K 3.8, Cl 104, HCO3 19 mEq/L, BUN 15, creatinine 1.0, glucose 148 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 3.6 mmol/L.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "abg",
+    "name": "Arterial blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "On oxygen: pH 7.37, PaCO2 34 mm Hg, PaO2 82 mm Hg, HCO3 19 mEq/L.",
+    "stateResults": {
+     "critical": "pH 7.12, PaCO2 62 mm Hg, PaO2 48 mm Hg, HCO3 20 mEq/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "High-sensitivity troponin within normal limits.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 20,
+    "result": "Mild hyperinflation. No infiltrate, edema or pneumothorax.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 10,
+    "result": "Performed by the most experienced operator with a surgical airway kit open at the bedside. Airway secured.",
+    "stateResults": {
+     "worse": "Difficult because of tongue swelling, but successful with video laryngoscopy. Airway secured.",
+     "critical": "Very difficult because of severe edema; airway secured on the third attempt."
+    },
+    "class": "neutral",
+    "why": "Needed early if stridor, voice change or airway swelling progresses; not needed if he responds to treatment."
+   },
+   {
+    "key": "norepinephrine",
+    "name": "Norepinephrine infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Norepinephrine infusion started. Blood pressure rises slightly; wheezing unchanged.",
+    "class": "neutral",
+    "why": "An add-on vasopressor for refractory shock after epinephrine, fluids and glucagon."
+   },
+   {
+    "key": "hold_propranolol",
+    "name": "Hold propranolol",
+    "aliases": [
+     "stop propranolol",
+     "discontinue propranolol",
+     "hold beta blocker",
+     "stop beta blocker"
+    ],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Propranolol held. A nonbeta-blocker plan for tremor will be arranged with his primary care physician.",
+    "class": "appropriate",
+    "why": "Nonselective beta-blockade worsens anaphylaxis and blunts epinephrine."
+   },
+   {
+    "key": "consult_icu",
+    "name": "Critical care consult",
+    "aliases": [
+     "icu consult",
+     "intensivist",
+     "critical care"
+    ],
+    "category": "consult",
+    "delayMin": 20,
+    "result": "Critical care agrees to admit him for monitoring and titration of the glucagon infusion.",
+    "class": "appropriate",
+    "why": "Refractory anaphylaxis needs critical care monitoring."
+   },
+   {
+    "key": "consult_allergy",
+    "name": "Allergy/immunology referral",
+    "aliases": [
+     "allergist",
+     "allergy referral",
+     "immunology consult",
+     "venom immunotherapy"
+    ],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "Allergy will see him in 4 to 6 weeks for venom-specific IgE testing, a baseline tryptase and discussion of venom immunotherapy.",
+    "class": "appropriate",
+    "why": "Venom immunotherapy greatly lowers the risk of another systemic reaction."
+   },
+   {
+    "key": "epinephrine_autoinjector",
+    "name": "Epinephrine autoinjector prescription",
+    "aliases": [
+     "autoinjector prescription",
+     "epipen prescription",
+     "prescribe epinephrine autoinjector"
+    ],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Two epinephrine autoinjectors prescribed for discharge.",
+    "class": "appropriate",
+    "why": "He must carry two doses at all times."
+   },
+   {
+    "key": "counsel_autoinjector",
+    "name": "Counsel: autoinjector use and action plan",
+    "aliases": [
+     "autoinjector training",
+     "anaphylaxis action plan",
+     "counsel epinephrine"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Taught autoinjector use with a trainer device; he demonstrates the technique correctly and receives a written action plan.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_sting_avoidance",
+    "name": "Counsel: sting avoidance and medical alert ID",
+    "aliases": [
+     "insect avoidance",
+     "sting avoidance",
+     "trigger avoidance",
+     "medical alert bracelet"
+    ],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Discussed avoiding stings at work, protective clothing and medical alert identification.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 5,
+    "result": "Told that symptoms can return hours later, and to use epinephrine first and call 911 if they do.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "Light-headedness is explained by hypotension; CT delays treatment."
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "No pulmonary embolism.",
+    "class": "unnecessary",
+    "why": "Hives and wheezing right after a sting make embolism very unlikely, and moving an unstable patient is unsafe."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer mildly elevated.",
+    "class": "unnecessary",
+    "why": "Nonspecific and does not change management in clear anaphylaxis."
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 2880,
+    "result": "No growth.",
+    "class": "unnecessary",
+    "why": "There is no sign of infection."
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ceftriaxone given.",
+    "class": "unnecessary",
+    "why": "Early sting-site swelling is not infection, and a new drug could confuse the picture."
+   },
+   {
+    "key": "metoprolol_iv",
+    "name": "Metoprolol, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Metoprolol given. Blood pressure falls further and wheezing worsens.",
+    "class": "harmful",
+    "why": "More beta-blockade worsens bronchospasm and shock and blunts epinephrine."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Lorazepam given. He becomes drowsy.",
+    "class": "harmful",
+    "why": "His anxiety comes from hypoxemia and shock; sedation threatens his airway and masks deterioration."
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "epinephrine_im"
+    ],
+    "label": "Intramuscular epinephrine",
+    "deadlineMin": 5,
+    "points": 20,
+    "why": "Delayed epinephrine is linked to death and to biphasic reactions."
+   },
+   {
+    "keys": [
+     "oxygen"
+    ],
+    "label": "High-flow oxygen",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "SpO2 is 91% with bronchospasm."
+   },
+   {
+    "keys": [
+     "iv"
+    ],
+    "label": "Large-bore IV access",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "He needs rapid fluids and intravenous rescue drugs."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 10,
+    "points": 5,
+    "why": "Shock and repeated epinephrine carry a risk of arrhythmia."
+   },
+   {
+    "keys": [
+     "ns_bolus"
+    ],
+    "label": "Rapid isotonic crystalloid",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "Vasodilation and capillary leak cause profound intravascular volume loss."
+   },
+   {
+    "keys": [
+     "epinephrine_im_repeat",
+     "epinephrine_infusion"
+    ],
+    "label": "Further epinephrine for persistent shock",
+    "deadlineMin": 20,
+    "points": 10,
+    "why": "Repeat every 5 to 15 minutes, or start an infusion, when hypotension persists."
+   },
+   {
+    "keys": [
+     "glucagon"
+    ],
+    "label": "Glucagon for beta-blocker–related refractory anaphylaxis",
+    "deadlineMin": 30,
+    "points": 20,
+    "why": "Propranolol blocks the receptors through which epinephrine acts; glucagon bypasses them."
+   },
+   {
+    "keys": [
+     "epinephrine_autoinjector"
+    ],
+    "label": "Epinephrine autoinjector prescription",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "He remains at risk of another sting reaction at work."
+   },
+   {
+    "keys": [
+     "consult_allergy"
+    ],
+    "label": "Allergy referral for venom testing",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "Venom immunotherapy is the main way to prevent recurrence."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "epinephrine_iv_push"
+    ],
+    "penalty": 20,
+    "why": "An undiluted intravenous push in a patient with a pulse can cause lethal arrhythmia."
+   },
+   {
+    "keys": [
+     "metoprolol_iv"
+    ],
+    "penalty": 20,
+    "why": "Beta-blockade worsens refractory anaphylaxis."
+   },
+   {
+    "keys": [
+     "lorazepam"
+    ],
+    "penalty": 10,
+    "why": "Sedation in a hypoxemic patient with airway swelling is dangerous."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_autoinjector"
+    ],
+    "label": "Autoinjector training and action plan",
+    "points": 5,
+    "why": "Patients often use the device late or incorrectly."
+   },
+   {
+    "keys": [
+     "counsel_sting_avoidance"
+    ],
+    "label": "Sting avoidance and medical alert ID",
+    "points": 5,
+    "why": "He works outdoors and has reacted twice."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Return precautions for biphasic reaction",
+    "points": 5,
+    "why": "Symptoms can recur hours after they resolve."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 120,
+   "points": 10,
+   "why": "Severe anaphylaxis that needed several epinephrine doses and a glucagon infusion requires critical care monitoring for relapse."
+  },
+  "idealManagement": [
+   "At once: recognize anaphylaxis (hives plus respiratory symptoms and hypotension minutes after a sting) and give epinephrine 0.5 mg intramuscularly in the anterolateral thigh.",
+   "Within minutes: lay him supine with legs raised, give high-flow oxygen, place two large-bore IV lines and start cardiac monitoring.",
+   "Give a rapid isotonic crystalloid bolus of 1 to 2 L, and nebulized albuterol for persistent wheezing.",
+   "Reassess at 5 minutes; if he is still hypotensive, repeat intramuscular epinephrine every 5 to 15 minutes and prepare an epinephrine infusion.",
+   "Recognize that a pulse near 70/min during shock in a patient taking propranolol signals beta-blockade; give glucagon intravenously over 5 minutes, then an infusion, and protect the airway from vomiting.",
+   "Watch the airway closely and intubate early if stridor or tongue swelling progresses.",
+   "Draw serum tryptase within about 2 hours of onset; give antihistamines only for itching, after epinephrine.",
+   "Hold propranolol and admit to the ICU for monitoring for relapse.",
+   "Before discharge: prescribe two epinephrine autoinjectors, teach their use, give a written action plan and return precautions, and review sting avoidance.",
+   "Refer to an allergist for venom-specific IgE testing, baseline tryptase and venom immunotherapy, and arrange an alternative to propranolol."
+  ],
+  "maxSimMin": 1440
+ }
+}

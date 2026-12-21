@@ -486,5 +486,23 @@
    "Treat acute bipolar I depression with a first-line agent such as quetiapine and avoid antidepressant monotherapy, which can precipitate mania.",
    "Recognize neuroleptic malignant syndrome and stop the offending antipsychotic as the first step, before supportive care and adjunctive drugs."
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "themeId": "em",
+  "themeName": "Emergency medicine & toxicology + Biostatistics",
+  "anchor": "anaphylaxis",
+  "objectives": [
+   "Calculate the family-wise type I error rate for several independent tests as 1 − (1 − alpha)^n, and treat an isolated significant secondary outcome with caution.",
+   "Predict how sample size changes a confidence interval: the margin of error is proportional to 1/√n, so quadrupling the sample halves the width without moving the point estimate.",
+   "Disclose a harmful medical error to the patient promptly and honestly, with an apology and a follow-up plan, even when the harm was temporary.",
+   "Explain that glucagon treats anaphylaxis refractory to epinephrine in patients taking beta-blockers by raising cAMP through its own Gs-coupled receptor, bypassing beta-adrenergic receptors.",
+   "Continue acetylcysteine beyond the 21-hour protocol until acetaminophen is below 10 mcg/mL, INR is below 2, ALT is normal or falling and the patient is clinically well.",
+   "Recognize chronic salicylate toxicity in an older adult with confusion, hearing change and a mixed anion gap metabolic acidosis and respiratory alkalosis that mimics sepsis.",
+   "During the primary survey of a hypotensive trauma patient in the second half of pregnancy, relieve aortocaval compression at once with left uterine displacement while resuscitation continues.",
+   "Start rapid external cooling immediately in classic heat stroke, before imaging or other tests, and do not rely on antipyretics or dantrolene.",
+   "Add vasopressin when septic shock persists despite escalating norepinephrine, adequate fluids and preserved cardiac function.",
+   "Refer adults with systemic reactions to insect stings for venom-specific IgE testing and venom immunotherapy, in addition to prescribing epinephrine autoinjectors."
+  ]
  }
 ]
