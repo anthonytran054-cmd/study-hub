@@ -447,5 +447,22 @@
    "Recognize that a PCCP covers only its prespecified, tested modifications; a new clinical function generally needs a new marketing submission.",
    "Distinguish the two forms of automation bias: omission errors, when the aid is silent and a finding is missed, and commission errors, when wrong advice is followed."
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "themeId": "nlp",
+  "themeName": "NLP, large language models and foundation models",
+  "anchor": "large language models for summaries and patient-friendly reports",
+  "level": "ms4",
+  "objectives": [
+   "Calculate precision (PPV) of a text extractor from a confusion matrix and recognize that unhandled negation inflates false positives.",
+   "Budget a context window by subtracting instruction and output tokens before dividing by the size of each input document, rounding down.",
+   "Explain that lowering temperature makes LLM output more consistent but does not make it factually correct or remove the need for review.",
+   "Interpret lexical overlap metrics such as ROUGE as measures of wording similarity, and prefer clinically judged error rates when choosing a report-generation model.",
+   "Identify a negation reversal in an LLM-generated patient summary by comparing it line by line with the source report.",
+   "Describe retrieval-augmented generation as supplying retrieved source text in the prompt at question time, which reduces but does not eliminate hallucination, and distinguish it from fine-tuning.",
+   "Route PHI-containing reports only to institution-approved LLM tools covered by a business associate agreement, recognizing that removing names alone is not de-identification.",
+   "Explain how NegEx uses trigger phrases with a word window, and why pseudo-negations such as 'no change' must be excluded to avoid false negation."
+  ]
  }
 ]

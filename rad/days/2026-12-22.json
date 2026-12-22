@@ -1,0 +1,482 @@
+{
+ "kind": "day",
+ "date": "2026-12-22",
+ "theme": {
+  "id": "nlp",
+  "name": "NLP, large language models and foundation models",
+  "short": "NLP & LLMs"
+ },
+ "anchor": "large language models for summaries and patient-friendly reports",
+ "source": "daily",
+ "createdAt": 1797920146874,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Precision of a keyword extractor for pulmonary embolism",
+   "stem": "A quality team wants to count positive CT pulmonary angiograms (CTPA, a contrast-enhanced chest CT timed to show the pulmonary arteries) without reading every report. A student writes a simple keyword search that labels a report positive if it contains the phrase 'pulmonary embolism' anywhere. A radiologist reviews 200 reports as the reference standard. The results are shown in the figure. Many of the false positives contain sentences such as 'No evidence of pulmonary embolism.'",
+   "figure": {
+    "type": "confusion",
+    "tp": 18,
+    "fp": 12,
+    "fn": 2,
+    "tn": 168,
+    "caption": "Keyword search for 'pulmonary embolism' versus radiologist review, 200 CTPA reports"
+   },
+   "leadIn": "What is the positive predictive value (precision) of the keyword search?",
+   "choices": [
+    {
+     "text": "60%",
+     "why": "PPV = TP / (TP + FP) = 18 / 30 = 60%: only 6 of every 10 reports the search flags truly describe an embolism."
+    },
+    {
+     "text": "99%",
+     "why": "This is negative predictive value, TN / (TN + FN) = 168 / 170, which answers a different question."
+    },
+    {
+     "text": "15%",
+     "why": "This is the share of all 200 reports that the search flagged (30 / 200), not the share of flagged reports that are true."
+    },
+    {
+     "text": "93%",
+     "why": "This is overall accuracy, (TP + TN) / total = 186 / 200, which looks high because most reports are negative."
+    },
+    {
+     "text": "90%",
+     "why": "This is sensitivity (recall), TP / (TP + FN) = 18 / 20, the share of true positives the search found."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Positive predictive value (called precision in natural language processing) asks: of the reports the tool flagged, how many were truly positive? The tool flagged TP + FP = 18 + 12 = 30 reports, and 18 were real, so PPV = 18 / 30 = 60%. The false positives come from negated mentions ('No evidence of pulmonary embolism'), which a plain keyword search cannot tell apart from affirmed ones. Accuracy (93%) looks reassuring only because 170 of 200 reports are negative.",
+   "objective": "Calculate precision (PPV) of a text extractor from a confusion matrix and recognize that unhandled negation inflates false positives.",
+   "source": "Chapman WW et al. A simple algorithm for identifying negated findings and diseases in discharge summaries. J Biomed Inform. 2001",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Context window budget for summarizing prior reports",
+   "stem": "A large language model (LLM) is a program that reads and writes text as tokens, which are word pieces; a long word may be split into several tokens. A radiology group is testing an LLM to summarize a patient's prior CT reports before a new read. The model's context window (the maximum number of tokens it can handle at once, counting both input and output) is 8,000 tokens. The team reserves 1,000 tokens for the model's written summary and 600 tokens for the fixed instructions. Each prior report is about 650 tokens long, and only whole reports are included.",
+   "figure": null,
+   "leadIn": "What is the largest number of complete prior reports that can be included?",
+   "choices": [
+    {
+     "text": "9",
+     "why": "(8,000 - 1,000 - 600) / 650 = 6,400 / 650 = 9.8, and only whole reports fit, so 9."
+    },
+    {
+     "text": "13",
+     "why": "This treats the window as input only and adds the output reserve to it."
+    },
+    {
+     "text": "11",
+     "why": "This forgets to reserve room for the output: (8,000 - 600) / 650 = 11.4."
+    },
+    {
+     "text": "12",
+     "why": "This ignores both reserves and divides the whole window by 650."
+    },
+    {
+     "text": "10",
+     "why": "This rounds 9.8 up; the tenth report would exceed the window and be cut off."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The context window must hold the instructions, the reports and the generated summary together. Space left for reports = 8,000 - 1,000 (output) - 600 (instructions) = 6,400 tokens. 6,400 / 650 = 9.8, so 9 whole reports fit. Rounding up to 10 would overflow the window; depending on the software, the extra text is then truncated or the request fails, and either can silently drop older history.",
+   "objective": "Budget a context window by subtracting instruction and output tokens before dividing by the size of each input document, rounding down.",
+   "source": "Jurafsky D, Martin JH. Speech and Language Processing, 3rd edition draft (chapters on tokenization and large language models)",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q3",
+   "skill": "Concept",
+   "topic": "Temperature and factual accuracy",
+   "stem": "A radiology department pilots an LLM that rewrites CT reports into patient-friendly language. When the same report is submitted twice, the wording of the outputs differs. An engineer lowers the model's temperature setting to 0. Temperature controls how much randomness the model uses when choosing each next token.",
+   "figure": null,
+   "leadIn": "Which statement about the change to temperature 0 is most accurate?",
+   "choices": [
+    {
+     "text": "It prevents the model from adding unsupported findings",
+     "why": "Hallucinations can occur at any temperature; temperature controls randomness, not grounding in the source report."
+    },
+    {
+     "text": "It makes the model check its output against the PACS images",
+     "why": "Temperature is a text-sampling setting; a text-only model does not look at images in PACS (the picture archiving and communication system)."
+    },
+    {
+     "text": "Output becomes more repeatable but can still be wrong",
+     "why": "Low temperature makes the model pick the most likely tokens, improving consistency, but a confidently wrong statement can still be the most likely one."
+    },
+    {
+     "text": "It removes the need for radiologist review of the output",
+     "why": "Consistent output is not verified output; clinical review is still required."
+    },
+    {
+     "text": "It retrains the model on the department's own reports",
+     "why": "Changing temperature changes how text is generated, not the model's learned weights."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "At each step an LLM assigns probabilities to possible next tokens. Temperature scales how much it samples from less likely options; at 0 it nearly always takes the top choice, so the same input tends to give the same output (exact repeatability can still vary by vendor and system). But determinism is not accuracy: if the most probable continuation is wrong, the model will produce the same error every time. Hallucination control needs grounding in the source text, constrained prompts and human review.",
+   "objective": "Explain that lowering temperature makes LLM output more consistent but does not make it factually correct or remove the need for review.",
+   "source": "Jurafsky D, Martin JH. Speech and Language Processing, 3rd edition draft (chapter on large language models and decoding)",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Lexical metrics versus clinical accuracy",
+   "stem": "A team compares two LLMs that write the impression (the summary conclusion at the end of a radiology report) from the findings section of 300 chest CT reports. ROUGE-L is an automatic score from 0 to 1 that measures how much the wording of the generated impression overlaps with the radiologist's original impression. Two radiologists also counted clinically significant errors, defined as a wrong, missing or invented finding that could change management. The results are shown in the table.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Model",
+     "Mean ROUGE-L",
+     "Impressions with a clinically significant error"
+    ],
+    "rows": [
+     [
+      "Model A",
+      "0.52",
+      "27 of 300 (9%)"
+     ],
+     [
+      "Model B",
+      "0.41",
+      "6 of 300 (2%)"
+     ]
+    ],
+    "caption": "Automatic word-overlap score and radiologist-judged errors for two impression generators"
+   },
+   "leadIn": "Which conclusion is best supported by these results?",
+   "choices": [
+    {
+     "text": "Model A is safer because its ROUGE-L is higher",
+     "why": "A higher overlap score can come with more dangerous errors, as here (9% vs 2%)."
+    },
+    {
+     "text": "Model B is the safer choice despite its lower ROUGE-L",
+     "why": "Model B makes far fewer clinically significant errors; word overlap does not measure clinical correctness."
+    },
+    {
+     "text": "Model A would be safer if its outputs were shortened",
+     "why": "Shortening text changes overlap scores but does nothing to fix wrong or invented findings."
+    },
+    {
+     "text": "ROUGE-L should be raised above 0.6 before any comparison",
+     "why": "No overlap threshold makes a lexical metric a measure of clinical accuracy."
+    },
+    {
+     "text": "The two models are equivalent because both scores are moderate",
+     "why": "The error rates differ more than fourfold, which matters clinically regardless of ROUGE-L."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "ROUGE-L rewards matching words, so a model that copies the radiologist's phrasing scores well even if it drops 'no' or swaps 'left' for 'right'; one small word changes meaning but barely changes overlap. Model B words things differently (lower ROUGE-L) yet makes clinically significant errors in 2% of impressions versus 9% for Model A. For patient care, the radiologist-judged error rate is the outcome that matters, so Model B is the better candidate, pending further validation.",
+   "objective": "Interpret lexical overlap metrics such as ROUGE as measures of wording similarity, and prefer clinically judged error rates when choosing a report-generation model.",
+   "source": "Lin CY. ROUGE: A package for automatic evaluation of summaries. ACL Workshop on Text Summarization Branches Out, 2004",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q5",
+   "skill": "Interpretation",
+   "topic": "Error type in an LLM patient-friendly summary",
+   "stem": "A hospital's patient portal tests an LLM that turns radiology impressions into plain language. A medical student checks one output against the original impression of a noncontrast head CT, shown in the figure.",
+   "figure": {
+    "type": "code",
+    "lang": "text",
+    "text": "ORIGINAL IMPRESSION (radiologist):\n1. No acute intracranial hemorrhage.\n2. Mild chronic small vessel ischemic changes.\n\nLLM PATIENT-FRIENDLY VERSION:\nYour head scan shows a small area of bleeding in the brain.\nThere are also some mild age-related changes in the small\nblood vessels, which are common and not an emergency.",
+    "caption": "Radiologist impression and the LLM's plain-language rewrite"
+   },
+   "leadIn": "Which best describes the main error in the LLM output?",
+   "choices": [
+    {
+     "text": "A measurement was converted to wrong units",
+     "why": "The impression contains no measurements."
+    },
+    {
+     "text": "A finding in the original was left out",
+     "why": "Both findings appear in the output; the problem is that one is reversed, not missing."
+    },
+    {
+     "text": "The side of the body was switched",
+     "why": "Neither text names a side, so there is no laterality error."
+    },
+    {
+     "text": "A negated finding was reported as present",
+     "why": "The radiologist wrote 'No acute intracranial hemorrhage', but the output tells the patient there is bleeding, reversing the meaning."
+    },
+    {
+     "text": "The wording was simplified appropriately",
+     "why": "Simplification is the goal, but this output changes a normal result into an alarming false one."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Item 1 of the original is a negated finding: hemorrhage was looked for and not seen. The LLM output states the opposite, 'a small area of bleeding in the brain.' Negation reversal is one of the most dangerous errors in report summarization because it changes meaning while keeping almost all the same words, which is also why word-overlap metrics miss it. The second finding was translated reasonably. Outputs sent to patients need a check for preserved negations before release.",
+   "objective": "Identify a negation reversal in an LLM-generated patient summary by comparing it line by line with the source report.",
+   "source": "Chapman WW et al. A simple algorithm for identifying negated findings and diseases in discharge summaries. J Biomed Inform. 2001",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Retrieval-augmented generation",
+   "stem": "A radiology department wants an LLM chatbot to answer technologists' questions about the department's contrast reaction policy. A vendor proposes retrieval-augmented generation (RAG): when a question arrives, the system searches the department's own policy documents, pulls out the most relevant passages and gives them to the LLM along with the question.",
+   "figure": null,
+   "leadIn": "Which statement best describes what RAG does?",
+   "choices": [
+    {
+     "text": "Ensures the model can never produce a wrong answer",
+     "why": "Retrieval can fetch the wrong passage, and the model can still misread or go beyond the passage."
+    },
+    {
+     "text": "Retrains the model's weights on the policy documents",
+     "why": "That is fine-tuning; RAG leaves the model unchanged and adds documents to the prompt at question time."
+    },
+    {
+     "text": "Encrypts the questions so no PHI is ever exposed",
+     "why": "RAG is a way of supplying context, not a security control; privacy depends on where the system runs and the agreements in place."
+    },
+    {
+     "text": "Removes the need to keep policy documents up to date",
+     "why": "RAG answers only as well as the documents retrieved; outdated policies produce outdated answers."
+    },
+    {
+     "text": "Grounds answers in retrieved local text",
+     "why": "RAG supplies current, local source text for the model to use, which reduces but does not eliminate unsupported answers."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "An LLM on its own answers from patterns learned during training, which may be outdated or generic and does not include a single hospital's policy. RAG adds a retrieval step: it searches a document collection and pastes the most relevant passages into the prompt, so the answer can be based on, and can cite, the department's actual policy. The model itself is not changed, which is the difference from fine-tuning. RAG reduces hallucination but cannot prevent it: retrieval may miss the right passage, and the model can still misstate what it was given.",
+   "objective": "Describe retrieval-augmented generation as supplying retrieved source text in the prompt at question time, which reduces but does not eliminate hallucination, and distinguish it from fine-tuning.",
+   "source": "Lewis P et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. NeurIPS 2020",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Privacy when using LLMs with reports",
+   "stem": "A fourth-year student on a radiology elective wants to make patient-friendly summaries of a week's MRI reports for a teaching project. She plans to paste the reports into a free public chatbot website on her personal laptop after deleting patient names. The reports still contain accession numbers (the unique ID the radiology system assigns to each exam), exam dates and referring physician names. The hospital offers an institution-approved LLM tool that runs under a business associate agreement (BAA), a HIPAA contract in which a vendor agrees to protect protected health information (PHI).",
+   "figure": null,
+   "leadIn": "What should she do?",
+   "choices": [
+    {
+     "text": "Use the institution-approved tool under its policies",
+     "why": "The approved tool is covered by a BAA and institutional controls, so PHI is handled as HIPAA requires."
+    },
+    {
+     "text": "Paste the reports into the public chatbot as planned",
+     "why": "Removing names alone leaves identifiers such as accession numbers and dates, and the public site has no BAA."
+    },
+    {
+     "text": "Use the public chatbot after also removing exam dates",
+     "why": "Accession numbers are still unique identifiers, and the site's terms may allow it to keep or reuse what is entered."
+    },
+    {
+     "text": "Ask each patient for verbal permission, then use the chatbot",
+     "why": "Verbal permission does not create a BAA or make the disclosure fit institutional policy."
+    },
+    {
+     "text": "Use the public chatbot in its private browsing mode",
+     "why": "Private browsing only stops the browser saving history locally; the text still goes to the vendor's servers."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Radiology reports are PHI. Deleting names is not de-identification: under the HIPAA Safe Harbor method, identifiers such as dates related to the patient and any unique identifying numbers (which include accession numbers) must also be removed, and even then the institution's policy governs approved tools. A free public chatbot has no BAA, and its terms may permit storing or reusing inputs. The compliant path is the hospital's approved tool running under a BAA, used as the institution's policy allows.",
+   "objective": "Route PHI-containing reports only to institution-approved LLM tools covered by a business associate agreement, recognizing that removing names alone is not de-identification.",
+   "source": "HIPAA Privacy Rule, 45 CFR 164.502(e) and 164.514(b); HHS OCR Guidance Regarding Methods for De-identification of PHI, 2012",
+   "domain": "NLP & LLMs"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "NegEx triggers and pseudo-negation",
+   "stem": "NegEx is a classic rule-based natural language processing (NLP) method for detecting negation in clinical text. It looks for trigger phrases such as 'no', 'without' or 'negative for' and treats findings within a short window of words after the trigger as negated. It also keeps a list of pseudo-negation phrases, which contain a negation word but do not negate the finding that follows. A student applies a basic version of NegEx, with no pseudo-negation list, to follow-up chest CT reports to find patients who still have a lung mass.",
+   "figure": null,
+   "leadIn": "Which sentence would this basic version most likely misclassify?",
+   "choices": [
+    {
+     "text": "The lungs are clear without a mass.",
+     "why": "'Without' correctly negates 'mass' here."
+    },
+    {
+     "text": "A 2 cm right lower lobe mass is present.",
+     "why": "There is no trigger, so the mass is correctly marked present."
+    },
+    {
+     "text": "Negative for lung mass on this exam.",
+     "why": "'Negative for' correctly negates the mass."
+    },
+    {
+     "text": "No change in the right lower lobe mass.",
+     "why": "'No change' signals a mass that is still present; without a pseudo-negation rule the trigger 'no' wrongly negates 'mass'."
+    },
+    {
+     "text": "No pulmonary nodule or mass is seen.",
+     "why": "The mass is truly absent, so marking it negated is correct."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "In 'No change in the right lower lobe mass', the word 'no' modifies 'change', not 'mass': the mass is still there and unchanged. A basic negation rule sees the trigger 'no' and negates every finding within its window, so it would wrongly mark the mass absent and miss a patient who still has a mass. Full NegEx handles this with a list of pseudo-negation phrases such as 'no change' or 'no increase' that are not treated as negation triggers. The other sentences are handled correctly by simple triggers.",
+   "objective": "Explain how NegEx uses trigger phrases with a word window, and why pseudo-negations such as 'no change' must be excluded to avoid false negation.",
+   "source": "Chapman WW et al. A simple algorithm for identifying negated findings and diseases in discharge summaries. J Biomed Inform. 2001",
+   "domain": "NLP & LLMs"
+  }
+ ],
+ "article": {
+  "title": "Large language models for report summaries and patient-friendly reports",
+  "dek": "Patients now often read their radiology reports before their doctor calls, and LLMs promise plain-language versions, but only if someone checks that the meaning survived the rewrite.",
+  "sections": [
+   {
+    "heading": "Why this matters on a rotation",
+    "markdown": "A radiology report is written for doctors. A CT report might say \"4 mm nonobstructing left renal calculus\" or \"no acute intracranial hemorrhage.\" Under US information-blocking rules that followed the 21st Century Cures Act, many hospitals release reports to the patient portal quickly, sometimes before the ordering clinician has discussed them. Patients read words like \"lesion\" or \"opacity\" and worry.\n\nRadiology departments are therefore testing **large language models (LLMs)**, programs trained on huge amounts of text to predict the next word, for two jobs:\n\n- **Summaries for clinicians**: condensing a long history of prior reports into a few lines before a new read, or drafting the impression (the conclusion section) from the findings.\n- **Patient-friendly reports**: rewriting the impression in plain language at a reading level most patients can follow.\n\nOn a rotation you may see a drafted impression appear in the dictation software, or a plain-language panel next to the official report in the portal. Knowing how these drafts fail is the useful skill.",
+    "figure": null
+   },
+   {
+    "heading": "How an LLM writes a summary",
+    "markdown": "An LLM does not look up facts. It breaks text into **tokens** (word pieces, so \"hydronephrosis\" may be split into several), then generates an output one token at a time, each time choosing a likely next token given everything before it. Everything it reads and writes must fit in its **context window**, a fixed token limit set by the model and the vendor.\n\nA typical pipeline is shown in Figure 1. The report is sent, under the hospital's privacy controls, together with instructions called a **prompt**, for example: \"Rewrite this impression at about an eighth-grade reading level. Use only information in the report. Keep every 'no' and every side (left or right).\" The model returns a draft, which is checked before anyone relies on it.\n\nTwo settings matter. **Temperature** controls randomness: lower values make output more repeatable, but not more correct. **Retrieval-augmented generation (RAG)** adds a search step that pastes relevant source text, such as the department's glossary of approved lay terms, into the prompt so the model can stay close to it.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Signed report",
+       "sub": "from the RIS or reporting system"
+      },
+      {
+       "label": "Secure transfer",
+       "sub": "approved tool under a BAA"
+      },
+      {
+       "label": "Prompt + report",
+       "sub": "instructions and rules"
+      },
+      {
+       "label": "LLM draft",
+       "sub": "plain-language text"
+      },
+      {
+       "label": "Automated checks",
+       "sub": "negations, sides, sizes"
+      },
+      {
+       "label": "Human review",
+       "sub": "radiologist or policy"
+      },
+      {
+       "label": "Patient portal",
+       "sub": "shown with the original"
+      }
+     ],
+     "caption": "Figure 1. A patient-friendly report pipeline: the draft is checked against the original before release."
+    }
+   },
+   {
+    "heading": "How the drafts go wrong",
+    "markdown": "Because an LLM writes what sounds likely, its errors are fluent and easy to miss. The main types are:\n\n- **Omission**: a finding is left out, often the incidental one, such as a small lung nodule that needs follow-up.\n- **Negation reversal**: \"no hemorrhage\" becomes \"a small bleed.\" One dropped word reverses the meaning.\n- **Hallucination**: the model adds something not in the report, such as a reassuring \"this is benign\" that the radiologist never wrote.\n- **Laterality or measurement error**: left becomes right, or 4 mm becomes 4 cm.\n\nThese errors explain why automatic scores mislead. Metrics such as **ROUGE** measure how many words the draft shares with a reference text. \"No acute hemorrhage\" and \"acute hemorrhage\" share almost every word, so ROUGE barely changes while the clinical meaning flips. Evaluation must include **clinician judgment of errors that could change care**, not just word overlap.",
+    "figure": null
+   },
+   {
+    "heading": "Worked example: auditing a pilot",
+    "markdown": "Suppose a department generates plain-language versions of 200 consecutive outpatient CT and MR impressions (an illustrative audit, not data from any product). Two radiologists compare each draft with its original and count clinically significant errors, defined as anything that could change what the patient or clinician does.\n\n1. They find 6 drafts with such errors: 3 omissions, 1 negation reversal, 1 hallucinated reassurance and 1 laterality error (Figure 2).\n2. The error rate is 6 / 200 = **3%**.\n3. If the department sends 400 reports a day to the portal, an unchecked tool would release about 400 x 0.03 = **12 misleading summaries a day**.\n4. The team adds automated checks (every negation word and every \"left\" or \"right\" in the original must appear in the draft) and requires the original report to appear next to the summary. A second audit is then run before go-live.\n\nThe lesson: a rate that sounds small becomes a daily patient-safety problem at department volume.",
+    "figure": {
+     "type": "bars",
+     "labels": [
+      "Omission",
+      "Negation reversal",
+      "Hallucination",
+      "Laterality"
+     ],
+     "series": [
+      {
+       "label": "Clinically significant errors",
+       "values": [
+        3,
+        1,
+        1,
+        1
+       ]
+      }
+     ],
+     "yLabel": "Drafts with the error (of 200)",
+     "caption": "Figure 2. Illustrative audit: 6 of 200 patient-friendly drafts (3%) contained a clinically significant error."
+    }
+   },
+   {
+    "heading": "Privacy and responsibility",
+    "markdown": "Radiology reports are **protected health information (PHI)** under HIPAA. Pasting a report into a free public chatbot sends PHI to a company that has no **business associate agreement (BAA)**, the contract that obliges a vendor to protect it. Deleting the name is not enough: dates, accession numbers (exam ID numbers) and rare findings can still identify a patient. Use only tools your institution has approved.\n\nResponsibility does not move to the software. The signed report remains the legal record, and the radiologist or the ordering clinician is still accountable for what the patient is told. Whether a given tool is regulated by the FDA depends on what it claims to do and how it is used, so check the department's policy rather than assuming.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "LLMs generate likely text token by token; they do not verify facts against the images or the chart.",
+   "Patient-friendly drafts fail through omission, negation reversal, hallucination and laterality or measurement errors.",
+   "Word-overlap metrics such as ROUGE can stay high when a single word reverses the clinical meaning.",
+   "Evaluate drafts by counting clinically significant errors judged by clinicians, then multiply by daily volume to see the real impact.",
+   "Lower temperature makes output repeatable, and RAG grounds it in source text, but neither guarantees accuracy.",
+   "Use only institution-approved LLM tools covered by a business associate agreement; removing names is not de-identification.",
+   "Show the original report alongside the summary and keep a human accountable for what patients are told."
+  ],
+  "glossary": [
+   {
+    "term": "Large language model (LLM)",
+    "definition": "A neural network trained on very large text collections to predict the next token, used to generate and rewrite text."
+   },
+   {
+    "term": "Token",
+    "definition": "A word or word piece that an LLM reads and writes; long medical words are often split into several tokens."
+   },
+   {
+    "term": "Context window",
+    "definition": "The maximum number of tokens an LLM can handle at once, counting both its input and its output."
+   },
+   {
+    "term": "Hallucination",
+    "definition": "Fluent output that is not supported by, or contradicts, the source text."
+   },
+   {
+    "term": "Retrieval-augmented generation (RAG)",
+    "definition": "A method that searches a document collection and adds the relevant passages to the prompt so answers are based on them."
+   },
+   {
+    "term": "ROUGE",
+    "definition": "An automatic score of word overlap between generated and reference text that does not measure clinical correctness."
+   },
+   {
+    "term": "Business associate agreement (BAA)",
+    "definition": "A HIPAA contract in which a vendor that handles PHI agrees to protect it."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A plain-language draft scores high on ROUGE against the radiologist's impression. Can it go to the portal without review?",
+    "a": "No: high word overlap can hide a reversed negation or wrong side, so clinically significant errors must be checked."
+   },
+   {
+    "q": "An audit finds 4 clinically significant errors in 250 drafts. How many misleading summaries per day would 500 unreviewed reports produce?",
+    "a": "4 / 250 = 1.6%, and 500 x 0.016 = 8 per day, which is too many to release unchecked."
+   },
+   {
+    "q": "A resident removes the patient's name and pastes a report with its accession number into a public chatbot. Is that acceptable?",
+    "a": "No: the accession number and dates are still identifiers, and the public site has no BAA, so this discloses PHI."
+   }
+  ],
+  "furtherReading": [
+   "ONC 21st Century Cures Act Final Rule: Interoperability, Information Blocking, and the ONC Health IT Certification Program (2020)",
+   "HHS Office for Civil Rights. Guidance Regarding Methods for De-identification of Protected Health Information in Accordance with the HIPAA Privacy Rule (2012)",
+   "Lin CY. ROUGE: A package for automatic evaluation of summaries. ACL Workshop on Text Summarization Branches Out, 2004",
+   "Lewis P et al. Retrieval-augmented generation for knowledge-intensive NLP tasks. NeurIPS 2020",
+   "FDA. Clinical Decision Support Software: Guidance for Industry and Food and Drug Administration Staff (2022)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "nlp",
+  "seed": 98906119
+ }
+}

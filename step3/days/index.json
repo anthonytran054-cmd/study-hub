@@ -504,5 +504,23 @@
    "Add vasopressin when septic shock persists despite escalating norepinephrine, adequate fluids and preserved cardiac function.",
    "Refer adults with systemic reactions to insect stings for venom-specific IgE testing and venom immunotherapy, in addition to prescribing epinephrine autoinjectors."
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "themeId": "gi",
+  "themeName": "GI & hepatology + Epidemiology",
+  "anchor": "decompensated cirrhosis",
+  "objectives": [
+   "Recognize lead-time bias when screening lengthens survival measured from diagnosis without lowering disease-specific mortality measured from randomization.",
+   "Estimate steady-state prevalence as incidence multiplied by average disease duration and convert a rate per 100,000 into a case count.",
+   "Honor an informed refusal of blood products by an adult with decision-making capacity while continuing all other acceptable treatment.",
+   "Explain that lactulose treats hepatic encephalopathy by colonic fermentation to acids, which convert NH3 to nonabsorbable NH4+ that is excreted in stool.",
+   "Give short-term antibiotic prophylaxis (ceftriaxone in advanced cirrhosis) to every patient with cirrhosis and acute GI bleeding, together with vasoactive therapy, restrictive transfusion and early endoscopy.",
+   "Diagnose spontaneous bacterial peritonitis by an ascitic neutrophil count of at least 250/mm3 with a monomicrobial culture and no Runyon criteria for secondary peritonitis.",
+   "Perform cholecystectomy during the same admission after mild gallstone pancreatitis rather than delaying it for weeks.",
+   "Perform urgent biliary drainage, preferably by ERCP, in severe acute cholangitis with organ dysfunction once resuscitation and antibiotics have begun.",
+   "Begin colonoscopy at 40 or 10 years before the youngest affected relative's diagnosis, whichever is earlier, every 5 years, when a first-degree relative had colorectal cancer before age 60.",
+   "Start rescue therapy with infliximab (or cyclosporine) when acute severe ulcerative colitis fails to improve after 3 to 5 days of intravenous corticosteroids, after excluding C difficile and CMV."
+  ]
  }
 ]

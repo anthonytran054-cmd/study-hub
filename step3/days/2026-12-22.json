@@ -1,0 +1,1298 @@
+{
+ "kind": "day",
+ "date": "2026-12-22",
+ "theme": {
+  "id": "gi",
+  "name": "GI & hepatology + Epidemiology"
+ },
+ "anchor": "decompensated cirrhosis",
+ "source": "daily",
+ "createdAt": 1797919971636,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Lead-time bias in HCC surveillance",
+   "stem": "A hepatology group reports a randomized trial in 1,200 adults with compensated cirrhosis. One arm received liver ultrasonography every 6 months; the other arm had no scheduled imaging, and hepatocellular carcinoma (HCC) was diagnosed only when symptoms appeared. Mean age at enrollment was 59 years in both arms. Tumors in the surveillance arm were smaller at diagnosis, and tumor doubling times measured on serial imaging were similar in the two arms. Every tumor detected in either arm progressed. Median survival measured from the date of HCC diagnosis was 31 months in the surveillance arm and 13 months in the comparison arm. However, HCC-specific mortality per 1,000 person-years measured from randomization was identical in the two arms, and mean age at death from HCC was the same.",
+   "leadIn": "Which of the following best explains the longer survival after diagnosis in the surveillance arm?",
+   "choices": [
+    {
+     "text": "Confounding by indication",
+     "why": "This applies when the reason for receiving an intervention is itself linked to outcome; allocation here was random."
+    },
+    {
+     "text": "Overdiagnosis bias",
+     "why": "Overdiagnosis means detecting tumors that would never cause harm; every tumor in this trial progressed."
+    },
+    {
+     "text": "Lead-time bias",
+     "why": "Earlier detection moved the date of diagnosis forward without delaying death, so survival from diagnosis lengthened while mortality from randomization did not change."
+    },
+    {
+     "text": "Recall bias",
+     "why": "Recall bias affects self-reported past exposures in case-control studies, not dates of diagnosis and death recorded prospectively."
+    },
+    {
+     "text": "Length-time bias",
+     "why": "Length-time bias arises when screening preferentially finds slow-growing tumors; here doubling times were similar in both arms."
+    },
+    {
+     "text": "Volunteer (healthy user) bias",
+     "why": "Randomization balances health-seeking behavior between arms, so self-selection cannot explain the difference."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Survival measured from diagnosis nearly tripled, yet HCC mortality from randomization and age at death were unchanged. That pattern means imaging simply started the survival clock earlier in the natural history of the tumor (lead time) without changing when patients died. Length-time bias is excluded because doubling times were similar, overdiagnosis is excluded because every tumor progressed, and randomization removes volunteer bias and confounding by indication. The way to avoid lead-time bias is to compare mortality from randomization rather than survival from diagnosis.",
+   "objective": "Recognize lead-time bias when screening lengthens survival measured from diagnosis without lowering disease-specific mortality measured from randomization.",
+   "source": "Gordis Epidemiology, 6th edition (2019), chapter on evaluating screening programs; AASLD Practice Guidance on prevention, diagnosis and treatment of hepatocellular carcinoma, 2023"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Prevalence from incidence and duration",
+   "stem": "A county health department wants to plan gastroenterology services for adults with Crohn disease. The county has a stable adult population of 250,000, with negligible migration. Surveillance data show an incidence of Crohn disease of 12 new cases per 100,000 adults per year, and this rate has been constant for decades. Crohn disease rarely shortens life in this population, and the average duration of disease among adults in the county is 25 years. Assume the population is in steady state.",
+   "leadIn": "Approximately how many adults in the county are living with Crohn disease at any given time?",
+   "choices": [
+    {
+     "text": "3,000",
+     "why": "This overestimates by a factor of 4; it corresponds to multiplying 30 new cases by 100 years."
+    },
+    {
+     "text": "75",
+     "why": "This would result from multiplying incidence by a duration of only 2.5 years."
+    },
+    {
+     "text": "7,500",
+     "why": "This is ten times the correct value and would require a duration of 250 years."
+    },
+    {
+     "text": "30",
+     "why": "This is the number of new cases per year (12 per 100,000 x 250,000), which is incidence, not prevalence."
+    },
+    {
+     "text": "750",
+     "why": "Prevalence is about incidence x duration (12/100,000 x 25 = 300 per 100,000), and 300 per 100,000 x 250,000 = 750."
+    },
+    {
+     "text": "300",
+     "why": "This is the prevalence per 100,000 adults, not the number of people in a population of 250,000."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "In a steady-state population with a low-prevalence disease, prevalence is approximately incidence multiplied by average duration. Incidence is 12 per 100,000 per year and duration is 25 years, so prevalence is 12 x 25 = 300 per 100,000 adults. With 250,000 adults, that is 300 x 2.5 = 750 people living with Crohn disease at any time. The 30 new cases per year are the incidence, a common distractor. Because Crohn disease is chronic and rarely fatal, prevalence greatly exceeds annual incidence; a treatment that prolongs life without cure would raise prevalence further.",
+   "objective": "Estimate steady-state prevalence as incidence multiplied by average disease duration and convert a rate per 100,000 into a case count.",
+   "source": "Gordis Epidemiology, 6th edition (2019), chapter on measuring the occurrence of disease: morbidity"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Refusal of blood by a capable adult",
+   "stem": "A 47-year-old man with alcohol-associated cirrhosis is brought to the emergency department after vomiting blood twice at home. He is alert, oriented and able to explain his condition and the risks of declining treatment. Pulse is 116/min and blood pressure is 94/58 mm Hg. Hemoglobin is 6.4 g/dL. Octreotide and intravenous crystalloid have been started, and the gastroenterologist is preparing for urgent endoscopy. When transfusion is proposed, the patient says that he is a Jehovah's Witness and refuses red cells, plasma and platelets under any circumstances, including if he becomes unconscious. He shows a signed advance directive stating the same. He understands that he may die without transfusion. His adult sister, who is not a Jehovah's Witness, asks the team to transfuse him anyway.",
+   "leadIn": "Which of the following is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Obtain a court order authorizing transfusion",
+     "why": "Courts may be involved for minors or when capacity is in doubt, not to override a capable adult's informed refusal."
+    },
+    {
+     "text": "Ask the sister to consent to transfusion as his surrogate",
+     "why": "A surrogate decides only when the patient lacks capacity, and must then follow the patient's known wishes."
+    },
+    {
+     "text": "Delay endoscopy until he agrees to transfusion",
+     "why": "Withholding other indicated care to pressure a patient is coercive and would worsen his outcome."
+    },
+    {
+     "text": "Honor the refusal and continue care without blood products",
+     "why": "A capable adult's informed refusal, confirmed by a written directive, must be respected while all acceptable treatment, including endoscopy, continues."
+    },
+    {
+     "text": "Transfuse red cells under the emergency exception to consent",
+     "why": "The emergency exception applies only when a patient cannot consent and his wishes are unknown; here they are clearly known."
+    },
+    {
+     "text": "Plan to transfuse if he loses consciousness",
+     "why": "His advance directive explicitly covers loss of consciousness, so transfusing then would be battery."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The patient is alert, oriented and can describe his condition and the consequences of refusal, so he has decision-making capacity. His refusal is informed, specific and backed by a signed advance directive that covers loss of consciousness. Respect for autonomy requires honoring it. The team should still provide every acceptable intervention: vasoactive therapy, urgent endoscopic band ligation, antibiotic prophylaxis and blood-sparing strategies, and ask which alternatives (for example, certain fractions or cell salvage) he would accept. The sister has no authority while he has capacity, and the emergency exception does not apply when the patient's wishes are known.",
+   "objective": "Honor an informed refusal of blood products by an adult with decision-making capacity while continuing all other acceptable treatment.",
+   "source": "AMA Code of Medical Ethics, Opinion 2.1.1 (Informed consent), Opinion 2.1.2 (Decisions for adult patients who lack capacity) and Opinion 5.3 (Withholding or withdrawing life-sustaining treatment)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Lactulose mechanism in hepatic encephalopathy",
+   "stem": "A 63-year-old woman with cirrhosis due to metabolic dysfunction-associated steatohepatitis is admitted with 2 days of confusion and daytime sleepiness. Temperature is 36.9 C (98.4 F), pulse is 84/min, respirations are 14/min and blood pressure is 112/68 mm Hg. She is disoriented to date and has asterixis. Diagnostic paracentesis, urinalysis, chest radiograph and blood glucose show no infection or hypoglycemia. Lactulose is started and titrated to 2 to 3 soft bowel movements daily. Two days later her mental status has returned to baseline.",
+   "leadIn": "Which of the following best describes the primary mechanism by which this drug improved her condition?",
+   "choices": [
+    {
+     "text": "Antagonism of central GABA-A receptors",
+     "why": "This is the action of flumazenil, which is not standard therapy for hepatic encephalopathy."
+    },
+    {
+     "text": "Increased renal excretion of ammonium",
+     "why": "Lactulose acts in the colon and does not change renal ammonium handling."
+    },
+    {
+     "text": "Activation of hepatic urea cycle enzymes",
+     "why": "This describes L-ornithine L-aspartate, which supplies substrates for urea and glutamine synthesis."
+    },
+    {
+     "text": "Binding of ammonia by an oral exchange resin",
+     "why": "No ion exchange resin is used to bind ammonia; resins such as sodium polystyrene sulfonate bind potassium."
+    },
+    {
+     "text": "Colonic trapping of ammonia as ammonium",
+     "why": "Bacterial fermentation of lactulose to short-chain acids lowers colonic pH, converting absorbable NH3 to nonabsorbable NH4+, which is then excreted."
+    },
+    {
+     "text": "Inhibition of bacterial RNA polymerase in the gut",
+     "why": "This is the mechanism of rifaximin, which is added to lactulose to prevent recurrence."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This patient had overt hepatic encephalopathy (disorientation, asterixis) with no infection or hypoglycemia found. Lactulose is a nonabsorbable disaccharide. Colonic bacteria ferment it to lactic and other short-chain acids, lowering luminal pH. In acidic conditions ammonia (NH3) is protonated to ammonium (NH4+), which crosses the colonic mucosa poorly and is trapped and excreted; the osmotic cathartic effect also shortens transit and the acid environment favors less ammonia-producing flora. Rifaximin works by inhibiting bacterial RNA polymerase, and L-ornithine L-aspartate supports hepatic ammonia detoxification.",
+   "objective": "Explain that lactulose treats hepatic encephalopathy by colonic fermentation to acids, which convert NH3 to nonabsorbable NH4+ that is excreted in stool.",
+   "source": "AASLD/EASL Practice Guideline: Hepatic Encephalopathy in Chronic Liver Disease, 2014"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Acute variceal hemorrhage: antibiotic prophylaxis",
+   "stem": "A 54-year-old man with alcohol-associated cirrhosis is brought to the emergency department 2 hours after vomiting a large amount of bright red blood. He is awake, answers questions appropriately and is protecting his airway. Temperature is 36.8 C (98.2 F), pulse is 112/min, respirations are 20/min, blood pressure is 92/58 mm Hg and SpO2 is 97% on room air. He has scleral icterus, spider angiomas and shifting dullness. Hemoglobin is 6.8 g/dL, platelet count is 68,000/mm3 and INR is 1.9. Two large-bore intravenous catheters are placed, 1 unit of packed red cells is transfused with a target hemoglobin of 7 to 8 g/dL, and an octreotide infusion and intravenous pantoprazole are started. The gastroenterologist plans upper endoscopy within the next few hours.",
+   "leadIn": "Which of the following should also be given now?",
+   "choices": [
+    {
+     "text": "Balloon tamponade of the varices",
+     "why": "Tamponade is a temporary bridge for massive bleeding not controlled by endoscopy and vasoactive drugs."
+    },
+    {
+     "text": "Intravenous propranolol",
+     "why": "Nonselective beta-blockers lower blood pressure and blunt compensation in acute hemorrhage; they are started for secondary prophylaxis after the bleed."
+    },
+    {
+     "text": "Red cell transfusion to hemoglobin above 10 g/dL",
+     "why": "A liberal threshold increases rebleeding and mortality in variceal hemorrhage compared with a restrictive threshold."
+    },
+    {
+     "text": "Intravenous ceftriaxone",
+     "why": "Short-term antibiotic prophylaxis in cirrhosis with GI bleeding lowers rates of bacterial infection, rebleeding and death."
+    },
+    {
+     "text": "Fresh frozen plasma to normalize the INR",
+     "why": "INR does not reflect bleeding risk in cirrhosis, and plasma expands volume and raises portal pressure."
+    },
+    {
+     "text": "Platelet transfusion to above 100,000/mm3",
+     "why": "There is no evidence that correcting platelets to this level improves control of variceal bleeding."
+    },
+    {
+     "text": "Transjugular intrahepatic portosystemic shunt before endoscopy",
+     "why": "Preemptive TIPS is considered after endoscopic hemostasis in high-risk patients, not in place of initial endoscopy."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This patient with cirrhosis (icterus, spider angiomas, ascites) has suspected acute variceal hemorrhage. Standard care is restrictive transfusion (target about 7 to 8 g/dL), a vasoactive drug such as octreotide, endoscopy within 12 hours and short-term antibiotic prophylaxis. Ceftriaxone is preferred in advanced cirrhosis, which he has (jaundice, ascites, coagulopathy). Prophylactic antibiotics reduce infection, early rebleeding and mortality. Correcting INR or platelets and liberal transfusion do not help and may raise portal pressure, and beta-blockers are avoided during the acute bleed.",
+   "objective": "Give short-term antibiotic prophylaxis (ceftriaxone in advanced cirrhosis) to every patient with cirrhosis and acute GI bleeding, together with vasoactive therapy, restrictive transfusion and early endoscopy.",
+   "source": "AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis, 2024; Baveno VII consensus, 2022"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Ascitic fluid interpretation",
+   "stem": "A 61-year-old woman with cirrhosis due to metabolic dysfunction-associated steatohepatitis is admitted with 2 days of diffuse abdominal discomfort and new confusion. Her medications are spironolactone and furosemide. Temperature is 37.9 C (100.2 F), pulse is 98/min, respirations are 16/min and blood pressure is 104/62 mm Hg. She is oriented to person only and has asterixis. The abdomen is distended with shifting dullness and mild diffuse tenderness without rigidity. Diagnostic paracentesis shows cloudy fluid with a white cell count of 900/mm3 (70% neutrophils), total protein 0.9 g/dL, glucose 98 mg/dL and lactate dehydrogenase 90 U/L (serum upper limit of normal 225 U/L). The serum-ascites albumin gradient is 1.8 g/dL. Gram stain shows no organisms. Two days later the ascitic fluid culture grows Escherichia coli only.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Monomicrobial nonneutrocytic bacterascites",
+     "why": "This requires a positive culture with an ascitic neutrophil count below 250/mm3."
+    },
+    {
+     "text": "Tuberculous peritonitis",
+     "why": "This typically causes lymphocyte-predominant ascites with a gradient below 1.1 g/dL."
+    },
+    {
+     "text": "Peritoneal carcinomatosis",
+     "why": "Malignant ascites usually has a low gradient and high protein, and often positive cytology."
+    },
+    {
+     "text": "Culture-negative neutrocytic ascites",
+     "why": "This label applies when the neutrophil count is at least 250/mm3 but the culture grows nothing."
+    },
+    {
+     "text": "Spontaneous bacterial peritonitis",
+     "why": "Ascitic neutrophils of 630/mm3 (at least 250/mm3) with a single organism on culture and no features of a surgical source define this diagnosis."
+    },
+    {
+     "text": "Secondary bacterial peritonitis",
+     "why": "This would be suggested by total protein above 1 g/dL, glucose below 50 mg/dL, LDH above the serum upper limit of normal or several organisms."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The ascitic neutrophil count is 900 x 0.70 = 630/mm3, above the diagnostic threshold of 250/mm3, and the culture grows a single enteric organism. The high gradient (1.8 g/dL) confirms portal hypertensive ascites. None of the Runyon criteria for secondary peritonitis is present: protein is below 1 g/dL, glucose is above 50 mg/dL and LDH is below the serum upper limit of normal, and the culture is monomicrobial. Her confusion and asterixis reflect hepatic encephalopathy precipitated by the infection. Treatment is a third-generation cephalosporin plus intravenous albumin, with diuretics held.",
+   "objective": "Diagnose spontaneous bacterial peritonitis by an ascitic neutrophil count of at least 250/mm3 with a monomicrobial culture and no Runyon criteria for secondary peritonitis.",
+   "source": "AASLD Practice Guidance: Diagnosis, evaluation and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome, 2021"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Timing of cholecystectomy after gallstone pancreatitis",
+   "stem": "A 44-year-old woman was admitted 3 days ago with epigastric pain radiating to the back. Serum lipase was more than 3 times the upper limit of normal, and abdominal ultrasonography showed multiple gallstones with a common bile duct diameter of 5 mm and no ductal stones. She received intravenous lactated Ringer solution and analgesia. She never developed fever, organ failure or hypotension. Today her pain has resolved and she is tolerating a regular diet. Temperature is 36.9 C (98.4 F), pulse is 78/min, respirations are 14/min and blood pressure is 122/76 mm Hg. The abdomen is soft and nontender. Total bilirubin, aminotransferases and alkaline phosphatase have returned to normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Endoscopic retrograde cholangiopancreatography",
+     "why": "ERCP is indicated for cholangitis or persistent biliary obstruction, neither of which is present."
+    },
+    {
+     "text": "Discharge with elective cholecystectomy in 8 weeks",
+     "why": "Delaying surgery after mild gallstone pancreatitis carries a substantial risk of recurrent pancreatitis, cholecystitis or cholangitis; delay is reserved for necrotizing pancreatitis."
+    },
+    {
+     "text": "Contrast-enhanced CT of the abdomen",
+     "why": "CT is reserved for diagnostic uncertainty or clinical deterioration after 48 to 72 hours; she is improving."
+    },
+    {
+     "text": "Magnetic resonance cholangiopancreatography",
+     "why": "With normal liver tests and a normal duct diameter, the probability of a retained duct stone is low and MRCP would not change management."
+    },
+    {
+     "text": "Cholecystectomy during this admission",
+     "why": "In mild gallstone pancreatitis, cholecystectomy before discharge prevents recurrent biliary events."
+    },
+    {
+     "text": "Discharge with oral ursodiol therapy",
+     "why": "Ursodiol dissolves only small cholesterol stones over months and does not prevent recurrent pancreatitis."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "She has mild acute biliary pancreatitis: typical pain, lipase above 3 times normal, gallstones on ultrasound, and no organ failure or local complications. Her pain has resolved, she eats, and liver tests have normalized, so there is no sign of cholangitis or retained duct stones. Guidelines recommend cholecystectomy during the index admission for mild gallstone pancreatitis, because discharge without surgery leaves a high risk of recurrent biliary events. Surgery is deferred only for necrotizing pancreatitis or when patients are unfit for surgery.",
+   "objective": "Perform cholecystectomy during the same admission after mild gallstone pancreatitis rather than delaying it for weeks.",
+   "source": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis, 2024"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Severe acute cholangitis",
+   "stem": "A 72-year-old man is brought to the emergency department with 1 day of fever, chills and right upper quadrant pain. His wife says he has been confused since this morning. Temperature is 39.2 C (102.6 F), pulse is 118/min, respirations are 24/min, blood pressure is 86/50 mm Hg after 2 L of lactated Ringer solution, and SpO2 is 95% on room air. He has scleral icterus and right upper quadrant tenderness without peritoneal signs. Leukocyte count is 19,000/mm3, total bilirubin 5.8 mg/dL, alkaline phosphatase 410 U/L and lactate 3.4 mmol/L. Ultrasonography shows gallstones and a common bile duct of 11 mm with an echogenic focus in the distal duct. Blood cultures have been drawn, piperacillin-tazobactam has been given and norepinephrine is being titrated.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Percutaneous cholecystostomy",
+     "why": "This drains the gallbladder; it does not relieve an obstruction in the distal common bile duct."
+    },
+    {
+     "text": "Urgent endoscopic biliary drainage",
+     "why": "Severe cholangitis with organ dysfunction requires biliary decompression as soon as the patient can safely tolerate the procedure."
+    },
+    {
+     "text": "Hepatobiliary iminodiacetic acid scan",
+     "why": "HIDA scanning evaluates cystic duct obstruction in suspected acute cholecystitis, not choledocholithiasis."
+    },
+    {
+     "text": "Magnetic resonance cholangiopancreatography",
+     "why": "The diagnosis is already clear from fever, jaundice, pain, ductal dilation and a visible stone; MRCP only delays drainage."
+    },
+    {
+     "text": "Emergency open cholecystectomy",
+     "why": "Surgery in a septic patient carries high mortality and does not drain the common bile duct."
+    },
+    {
+     "text": "Antibiotics for 48 hours, then elective ERCP",
+     "why": "Delayed drainage is acceptable only for mild cholangitis that responds to antibiotics; he has shock and confusion."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Fever, jaundice and right upper quadrant pain with a dilated duct and a distal stone establish acute cholangitis. Hypotension requiring norepinephrine and new confusion indicate organ dysfunction, so this is severe (grade III) cholangitis. After resuscitation and antibiotics, the decisive treatment is urgent biliary decompression, preferably by ERCP; percutaneous transhepatic drainage is the alternative if ERCP fails or is not possible. Cholecystectomy is deferred until he recovers.",
+   "objective": "Perform urgent biliary drainage, preferably by ERCP, in severe acute cholangitis with organ dysfunction once resuscitation and antibiotics have begun.",
+   "source": "Tokyo Guidelines 2018 (TG18) for acute cholangitis; ASGE guideline on the management of cholangitis, 2021"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Colorectal cancer screening with a family history",
+   "stem": "A 38-year-old man comes to the office for a health maintenance visit. He feels well and has no abdominal pain, change in bowel habits or rectal bleeding. His 50-year-old brother was diagnosed with colorectal adenocarcinoma at age 46. No other relatives have had colorectal, endometrial or other cancers, and his brother's tumor was mismatch repair proficient. He does not smoke and drinks alcohol rarely. Temperature is 36.7 C (98.1 F), pulse is 70/min and blood pressure is 124/78 mm Hg. Examination is normal. Hemoglobin is 14.6 g/dL.",
+   "leadIn": "Which of the following is the most appropriate colorectal cancer screening strategy for this patient?",
+   "choices": [
+    {
+     "text": "Colonoscopy now and every 5 years",
+     "why": "A first-degree relative diagnosed before 60 calls for colonoscopy starting at 40 or 10 years before the relative's diagnosis, whichever is earlier, repeated every 5 years."
+    },
+    {
+     "text": "Multitarget stool DNA test now and every 3 years",
+     "why": "Stool DNA testing is an average-risk option, not the preferred test for this increased-risk family history."
+    },
+    {
+     "text": "Colonoscopy at age 45 and every 10 years",
+     "why": "This is an average-risk schedule; a first-degree relative diagnosed before 60 raises his risk."
+    },
+    {
+     "text": "Colonoscopy at age 40 and every 5 years",
+     "why": "Age 40 is the start only when it is earlier than 10 years before the relative's diagnosis; here that point (age 36) has already passed."
+    },
+    {
+     "text": "CT colonography now and every 5 years",
+     "why": "CT colonography cannot remove polyps and is not the recommended test for this level of familial risk."
+    },
+    {
+     "text": "Annual fecal immunochemical testing starting now",
+     "why": "Stool-based tests are not recommended as the primary strategy for people with a first-degree relative diagnosed before 60."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "His brother, a first-degree relative, was diagnosed with colorectal cancer at 46, before age 60. For this situation the US Multi-Society Task Force recommends colonoscopy beginning at age 40 or 10 years before the youngest affected relative's diagnosis, whichever comes first, repeated every 5 years. Ten years before 46 is 36, and he is already 38, so colonoscopy is due now. The single affected relative and a mismatch repair proficient tumor make Lynch syndrome less likely, which would otherwise call for genetic evaluation and more frequent colonoscopy.",
+   "objective": "Begin colonoscopy at 40 or 10 years before the youngest affected relative's diagnosis, whichever is earlier, every 5 years, when a first-degree relative had colorectal cancer before age 60.",
+   "source": "US Multi-Society Task Force on Colorectal Cancer: Recommendations for physicians and patients, 2017"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Rescue therapy in acute severe ulcerative colitis",
+   "stem": "A 27-year-old woman with ulcerative colitis diagnosed 2 years ago is in the hospital on day 3 of intravenous methylprednisolone for a severe flare. Before admission she was taking oral mesalamine. She still has 9 bloody stools daily with cramping. Temperature is 37.8 C (100.0 F), pulse is 104/min, respirations are 16/min and blood pressure is 112/70 mm Hg. The abdomen is mildly tender without distension or peritoneal signs. Hemoglobin is 10.1 g/dL, albumin 2.8 g/dL and C-reactive protein remains elevated. Stool testing for Clostridioides difficile is negative. Flexible sigmoidoscopy showed severe continuous colitis, and biopsies were negative for cytomegalovirus. Abdominal radiography shows no colonic dilation. Interferon-gamma release assay and hepatitis B serologies are negative. A urine pregnancy test is negative.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Oral azathioprine",
+     "why": "Thiopurines take months to work and are used for maintenance, not acute rescue."
+    },
+    {
+     "text": "Scheduled loperamide",
+     "why": "Antimotility drugs can precipitate toxic megacolon in severe colitis."
+    },
+    {
+     "text": "Total proctocolectomy today",
+     "why": "Urgent surgery is for toxic megacolon, perforation, uncontrolled bleeding or failure of medical rescue; none has occurred yet."
+    },
+    {
+     "text": "Seven more days of intravenous corticosteroids",
+     "why": "Continuing steroids beyond about 3 to 5 days without response delays effective rescue therapy and raises surgical risk."
+    },
+    {
+     "text": "Intravenous vedolizumab",
+     "why": "Vedolizumab is gut-selective and slow in onset, so it is used for induction and maintenance in less acute disease, not to rescue a steroid-refractory severe flare."
+    },
+    {
+     "text": "Higher-dose oral mesalamine",
+     "why": "Aminosalicylates have no role in rescuing steroid-refractory severe colitis."
+    },
+    {
+     "text": "Intravenous infliximab",
+     "why": "Infliximab is an established rescue therapy when acute severe ulcerative colitis fails to respond to 3 to 5 days of intravenous corticosteroids."
+    }
+   ],
+   "answerIndex": 6,
+   "explanation": "She meets criteria for acute severe ulcerative colitis (at least 6 bloody stools daily with tachycardia, fever, anemia and high CRP) and has not responded after 3 days of intravenous corticosteroids. Infection with C difficile and CMV has been excluded, and tuberculosis and hepatitis B screening are negative, so she is ready for medical rescue with infliximab (cyclosporine is the alternative). There is no toxic megacolon or perforation, so immediate colectomy is not yet required, though surgery should be consulted in case rescue therapy fails.",
+   "objective": "Start rescue therapy with infliximab (or cyclosporine) when acute severe ulcerative colitis fails to improve after 3 to 5 days of intravenous corticosteroids, after excluding C difficile and CMV.",
+   "source": "ACG Clinical Guideline: Ulcerative Colitis in Adults, 2019"
+  }
+ ],
+ "article": {
+  "title": "Decompensated cirrhosis: recognizing and managing the complications",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Cirrhosis becomes **decompensated** when a patient develops ascites, variceal hemorrhage or overt hepatic encephalopathy; jaundice from worsening liver function is often counted as well. Decompensation marks a sharp drop in survival and is the usual trigger for liver transplant referral.\n\nOn Step 3 the patient is often a person with known alcohol-associated or MASH cirrhosis who arrives with one of four pictures:\n\n- **Abdominal distension**, edema and weight gain from ascites, sometimes with fever, mild diffuse tenderness or simply new confusion from spontaneous bacterial peritonitis (SBP).\n- **Hematemesis or melena** with tachycardia from variceal bleeding.\n- **Confusion, day-night reversal or asterixis** from hepatic encephalopathy (HE), almost always with a precipitant: infection, GI bleeding, constipation, dehydration or overdiuresis, hypokalemia, or sedatives.\n- **Rising creatinine** with falling urine output, from prerenal AKI or hepatorenal syndrome (HRS-AKI).\n\nOne complication frequently drives another. SBP can present only as encephalopathy or AKI, and variceal bleeding commonly triggers both infection and HE."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Stabilize first.** In bleeding or altered patients, assess the airway, place two large-bore IV lines and check a fingerstick glucose.\n2. Send CBC, CMP, INR, blood and urine cultures, urinalysis and a chest radiograph. Calculate MELD-Na to estimate prognosis.\n3. **Diagnostic paracentesis** in every hospitalized patient with ascites, and in any outpatient with ascites who has fever, abdominal pain, encephalopathy, AKI or GI bleeding. Do not delay it for an elevated INR or low platelets, and do not give plasma or platelets first.\n4. Send ascitic cell count with differential, albumin (for the serum-ascites albumin gradient) and total protein, and inoculate culture bottles at the bedside. A **SAAG of 1.1 g/dL or more** indicates portal hypertension.\n5. An **ascitic neutrophil count of 250/mm3 or more** diagnoses SBP. Look for secondary peritonitis if total protein is above 1 g/dL, glucose is below 50 mg/dL, LDH exceeds the serum upper limit of normal, or culture grows several organisms; then obtain CT and a surgical consult.\n6. HE is a clinical diagnosis. A serum ammonia level does not confirm or grade it; search for the precipitant instead, and image the head only for trauma or focal findings.\n7. For AKI, stop diuretics and nephrotoxins and give albumin. HRS-AKI is diagnosed when creatinine fails to improve after volume expansion, without shock, nephrotoxins or structural kidney disease.\n8. For suspected variceal bleeding, plan upper endoscopy within 12 hours once the patient is resuscitated."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Ascites.** Restrict dietary sodium (about 2 g daily) and use spironolactone, with or without furosemide. Fluid restriction is needed only for significant hyponatremia. Treat tense or refractory ascites with large-volume paracentesis plus albumin; TIPS is an option for selected patients. Avoid NSAIDs and ACE inhibitors.\n\n**SBP.** Start a third-generation cephalosporin (for example, ceftriaxone or cefotaxime) as soon as the neutrophil count is at least 250/mm3. Give **albumin 1.5 g/kg on day 1 and 1 g/kg on day 3** when creatinine or bilirubin is elevated, and hold diuretics. After an episode, continue lifelong antibiotic prophylaxis.\n\n**Variceal bleeding.**\n1. Transfuse red cells restrictively, to a hemoglobin of about 7 g/dL.\n2. Start a vasoactive drug (octreotide in the US) and short-term antibiotic prophylaxis, with ceftriaxone for advanced cirrhosis.\n3. Perform endoscopic band ligation within 12 hours.\n4. Consider preemptive TIPS in high-risk patients; use balloon tamponade only as a bridge for uncontrolled bleeding.\n5. Afterward, give a nonselective beta-blocker plus repeated banding for secondary prophylaxis.\n\n**Hepatic encephalopathy.** Treat the precipitant and give lactulose titrated to 2 to 3 soft stools daily. Add rifaximin after a recurrence. Avoid benzodiazepines and opioids, and do not restrict protein.\n\n**HRS-AKI.** Give albumin with a vasoconstrictor: terlipressin on the ward, or norepinephrine in the ICU. Midodrine with octreotide is a less effective alternative. Liver transplant is the definitive treatment."
+   },
+   {
+    "heading": "Prognosis, surveillance and transplant",
+    "markdown": "Refer patients for transplant evaluation at the first decompensation or when MELD-Na rises. Continue HCC surveillance with ultrasound, with or without AFP, every 6 months in anyone who would be a treatment candidate.\n\nHere is the **epidemiology link**. Surveillance finds HCC earlier, so survival measured from diagnosis looks longer even if death is not delayed. That is **lead-time bias**. The fair test of whether surveillance works is disease-specific mortality from enrollment, not survival from diagnosis. Surveillance also finds slow-growing tumors more often (length-time bias), which can make screen-detected cancers look less lethal than they are."
+   }
+  ],
+  "traps": [
+   "An elevated INR or low platelet count is not a reason to delay paracentesis or to give plasma or platelets first.",
+   "SBP may present with encephalopathy or AKI alone, without fever or abdominal pain, so tap every admitted patient with ascites.",
+   "Every patient with cirrhosis and GI bleeding gets antibiotic prophylaxis; ceftriaxone is preferred in advanced disease.",
+   "Transfusing to a hemoglobin of 10 g/dL in variceal bleeding raises portal pressure, rebleeding and mortality; target about 7 g/dL.",
+   "A serum ammonia level neither confirms nor excludes hepatic encephalopathy and should not guide lactulose dosing.",
+   "Hold diuretics and NSAIDs and give albumin before labeling AKI as hepatorenal syndrome.",
+   "Ascitic total protein above 1 g/dL, glucose below 50 mg/dL, high LDH or several organisms points to secondary peritonitis, which needs CT and surgery.",
+   "Do not start a nonselective beta-blocker during an acute variceal bleed; start it for secondary prophylaxis afterward."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Complication",
+    "Key diagnostic clue",
+    "First-line treatment",
+    "Prevention of recurrence"
+   ],
+   "rows": [
+    [
+     "Ascites",
+     "SAAG of 1.1 g/dL or more",
+     "Sodium restriction plus spironolactone with or without furosemide",
+     "Diuretics; large-volume paracentesis with albumin or TIPS if refractory"
+    ],
+    [
+     "Spontaneous bacterial peritonitis",
+     "Ascitic neutrophils of 250/mm3 or more",
+     "Third-generation cephalosporin plus albumin on days 1 and 3",
+     "Long-term antibiotic prophylaxis"
+    ],
+    [
+     "Variceal hemorrhage",
+     "Hematemesis or melena in cirrhosis",
+     "Octreotide, antibiotic prophylaxis, restrictive transfusion, band ligation within 12 hours",
+     "Nonselective beta-blocker plus repeated band ligation"
+    ],
+    [
+     "Hepatic encephalopathy",
+     "Confusion and asterixis with a precipitant",
+     "Treat the precipitant plus lactulose",
+     "Lactulose plus rifaximin"
+    ],
+    [
+     "Hepatorenal syndrome (HRS-AKI)",
+     "AKI not improving after diuretic withdrawal and albumin",
+     "Albumin plus terlipressin or norepinephrine",
+     "Liver transplant evaluation"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A man with cirrhosis and ascites is admitted with confusion. He has no fever or abdominal pain, and his INR is 2.3. What should you do before treating the encephalopathy empirically?",
+    "a": "Perform diagnostic paracentesis without giving plasma first, because SBP can present with encephalopathy alone and an elevated INR is not a contraindication."
+   },
+   {
+    "q": "A woman with cirrhosis has ascitic neutrophils of 400/mm3, total protein 2.1 g/dL, glucose 32 mg/dL and a culture with three gram-negative organisms. What is the next step?",
+    "a": "Obtain an abdominal CT and surgical consultation, because these Runyon criteria suggest secondary peritonitis from a perforation or abscess."
+   },
+   {
+    "q": "A patient with acute variceal bleeding is receiving octreotide and has undergone banding, with hemoglobin of 7.4 g/dL. Which therapy should be started for secondary prophylaxis once he is stable?",
+    "a": "A nonselective beta-blocker such as propranolol or nadolol, combined with repeated band ligation, because together they lower the risk of rebleeding."
+   }
+  ],
+  "guidelines": [
+   "AASLD Practice Guidance: Diagnosis, evaluation and management of ascites, spontaneous bacterial peritonitis and hepatorenal syndrome, 2021",
+   "AASLD Practice Guidance on risk stratification and management of portal hypertension and varices in cirrhosis, 2024",
+   "Baveno VII: Renewing consensus in portal hypertension, 2022",
+   "AASLD/EASL Practice Guideline: Hepatic Encephalopathy in Chronic Liver Disease, 2014",
+   "AASLD Practice Guidance on prevention, diagnosis and treatment of hepatocellular carcinoma, 2023"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Confusion and abdominal swelling in a 58-year-old man",
+  "patient": {
+   "age": 58,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "14:00",
+  "chiefComplaint": "Increasing confusion and abdominal swelling for 2 days",
+  "history": "A 58-year-old man is brought in by his wife because he has become increasingly confused and sleepy over 2 days. He has had more abdominal swelling, vague diffuse abdominal discomfort and chills during the same period. He has had no vomiting of blood, black stools, falls or head trauma. Past history: alcohol-associated cirrhosis diagnosed 18 months ago with ascites; one prior hospitalization for ascites. Upper endoscopy 6 months ago showed small esophageal varices. He has been abstinent from alcohol for 5 months. Medications: spironolactone 100 mg daily, furosemide 40 mg daily, propranolol 20 mg twice daily. He took ibuprofen twice this week for abdominal discomfort. Allergies: none. Social: former heavy drinker, quit 5 months ago; former smoker; no drug use. Lives with his wife. Family history: noncontributory. Vaccinations: has not had influenza vaccine this season.",
+  "exam": {
+   "General": "Drowsy but arousable to voice; oriented to person only; slow responses.",
+   "HEENT": "Scleral icterus. Dry mucous membranes. No fetor hepaticus noted.",
+   "Neck": "Supple. No jugular venous distension.",
+   "Chest/Lungs": "Clear to auscultation bilaterally. Gynecomastia.",
+   "Cardiac": "Tachycardic, regular rhythm, no murmurs.",
+   "Abdomen": "Distended with shifting dullness and a fluid wave. Mild diffuse tenderness without rigidity or rebound. Liver not palpable; spleen tip palpable.",
+   "Extremities": "1+ bilateral pitting edema to the ankles. Palmar erythema.",
+   "Neuro": "Asterixis present. Moves all extremities. No focal deficits. Pupils equal and reactive.",
+   "Skin": "Jaundice. Multiple spider angiomas on the chest. No rash.",
+   "Genitourinary/Pelvic": "Testicular atrophy.",
+   "Rectal": "Brown stool, negative for occult blood. No melena.",
+   "Psychiatric": "Inattentive and disoriented to time and place; unable to give a reliable history."
+  },
+  "trueDiagnosis": "Spontaneous bacterial peritonitis precipitating overt (grade 2) hepatic encephalopathy and early acute kidney injury in alcohol-associated cirrhosis",
+  "states": {
+   "baseline": {
+    "label": "Febrile, drowsy",
+    "status": "He is drowsy but wakes to his name and keeps asking where he is.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 104,
+     "sbp": 98,
+     "dbp": 60,
+     "rr": 18,
+     "temp": 38.1,
+     "spo2": 96
+    }
+   },
+   "improved": {
+    "label": "Improving",
+    "status": "He is more awake, knows he is in the hospital and has had several soft stools; the fever has come down.",
+    "terminal": false,
+    "exam": {
+     "General": "Alert, oriented to person and place.",
+     "Neuro": "Minimal asterixis. No focal deficits.",
+     "Psychiatric": "Attentive; follows commands reliably."
+    },
+    "vitals": {
+     "hr": 88,
+     "sbp": 108,
+     "dbp": 66,
+     "rr": 16,
+     "temp": 37.2,
+     "spo2": 97
+    }
+   },
+   "worse": {
+    "label": "Worsening sepsis",
+    "status": "He is much harder to wake, his temperature is up and he has made very little urine.",
+    "terminal": false,
+    "exam": {
+     "General": "Somnolent; opens eyes only to loud voice; disoriented.",
+     "Abdomen": "Tense ascites with diffuse tenderness, no rebound."
+    },
+    "vitals": {
+     "hr": 118,
+     "sbp": 86,
+     "dbp": 50,
+     "rr": 22,
+     "temp": 38.7,
+     "spo2": 95
+    }
+   },
+   "critical": {
+    "label": "Septic shock",
+    "status": "He only groans to painful stimulus and his blood pressure keeps dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Responds only to painful stimuli; mottled skin.",
+     "Neuro": "Responds to pain only; no focal deficits.",
+     "Extremities": "Cool and mottled."
+    },
+    "vitals": {
+     "hr": 132,
+     "sbp": 72,
+     "dbp": 40,
+     "rr": 28,
+     "temp": 39,
+     "spo2": 91
+    }
+   },
+   "death": {
+    "label": "Cardiac arrest",
+    "status": "He has no pulse. A code has been called.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 38.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 300,
+    "unless": [
+     "ceftriaxone"
+    ],
+    "toState": "worse",
+    "message": "Nurse: he is harder to arouse, his temperature is 38.7 C and the urine output has dropped."
+   },
+   {
+    "atMin": 600,
+    "unless": [
+     "ceftriaxone"
+    ],
+    "toState": "critical",
+    "message": "Nurse: his pressure is 72/40 and he only responds to pain."
+   },
+   {
+    "atMin": 960,
+    "unless": [
+     "ceftriaxone"
+    ],
+    "toState": "death",
+    "message": "Nurse: he has lost his pulse. A code has been called."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "ceftriaxone",
+     "lactulose"
+    ],
+    "delayMin": 600,
+    "toState": "improved",
+    "message": "Nurse: he is more awake and oriented, has had three soft stools and his fever has broken."
+   }
+  ],
+  "orders": [
+   {
+    "key": "paracentesis",
+    "name": "Paracentesis",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 45,
+    "result": "Diagnostic paracentesis: cloudy yellow fluid. White cells 1,100/mm3 with 65% neutrophils (absolute neutrophils 715/mm3). Albumin 0.9 g/dL (serum 2.4 g/dL; SAAG 1.5 g/dL). Total protein 0.8 g/dL. Glucose 108 mg/dL. LDH 85 U/L. Gram stain: no organisms. Culture (inoculated into blood culture bottles at bedside): Escherichia coli at 48 hours, susceptible to ceftriaxone.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ceftriaxone intravenous started.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "albumin_iv",
+    "name": "Albumin 25% intravenous",
+    "aliases": [
+     "albumin",
+     "albumin infusion",
+     "iv albumin",
+     "25% albumin"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Albumin 1.5 g/kg intravenous given today; 1 g/kg ordered for day 3.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "lactulose",
+    "name": "Lactulose",
+    "aliases": [
+     "lactulose oral",
+     "lactulose enema",
+     "kristalose"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Lactulose started, titrated to 2 to 3 soft bowel movements daily.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hold_diuretics",
+    "name": "Hold diuretics",
+    "aliases": [
+     "stop furosemide",
+     "stop spironolactone",
+     "hold furosemide",
+     "hold spironolactone",
+     "discontinue diuretics"
+    ],
+    "category": "nursing",
+    "delayMin": 0,
+    "result": "Spironolactone and furosemide held.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Blood cultures: gram-negative rods in 1 of 2 sets, identified as Escherichia coli, susceptible to ceftriaxone.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Point-of-care glucose 102 mg/dL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Na 129 mEq/L, K 4.2 mEq/L, Cl 98 mEq/L, HCO3 21 mEq/L, BUN 34 mg/dL, creatinine 1.6 mg/dL (baseline 1.0 mg/dL 2 months ago), glucose 104 mg/dL, calcium 8.4 mg/dL, albumin 2.4 g/dL, total bilirubin 4.8 mg/dL, AST 88 U/L, ALT 41 U/L, alkaline phosphatase 160 U/L.",
+    "stateResults": {
+     "worse": "Na 128 mEq/L, K 4.6 mEq/L, HCO3 18 mEq/L, BUN 46 mg/dL, creatinine 2.4 mg/dL, total bilirubin 5.3 mg/dL, albumin 2.3 g/dL.",
+     "critical": "Na 127 mEq/L, K 5.1 mEq/L, HCO3 15 mEq/L, BUN 55 mg/dL, creatinine 3.0 mg/dL, total bilirubin 5.9 mg/dL.",
+     "improved": "Na 132 mEq/L, K 4.0 mEq/L, BUN 24 mg/dL, creatinine 1.1 mg/dL, total bilirubin 4.1 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Na 129 mEq/L, K 4.2 mEq/L, Cl 98 mEq/L, HCO3 21 mEq/L, BUN 34 mg/dL, creatinine 1.6 mg/dL (baseline 1.0 mg/dL), glucose 104 mg/dL.",
+    "stateResults": {
+     "worse": "Na 128 mEq/L, K 4.6 mEq/L, HCO3 18 mEq/L, BUN 46 mg/dL, creatinine 2.4 mg/dL.",
+     "improved": "Na 132 mEq/L, K 4.0 mEq/L, BUN 24 mg/dL, creatinine 1.1 mg/dL."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "WBC 13,800/mm3 (84% neutrophils), hemoglobin 10.2 g/dL, MCV 101 fL, platelets 72,000/mm3.",
+    "stateResults": {
+     "worse": "WBC 18,200/mm3, hemoglobin 9.9 g/dL, platelets 61,000/mm3.",
+     "improved": "WBC 9,100/mm3, hemoglobin 10.0 g/dL, platelets 70,000/mm3."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "PT 22 seconds, INR 2.0, aPTT 41 seconds.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Lactate 2.1 mmol/L.",
+    "stateResults": {
+     "worse": "Lactate 3.3 mmol/L.",
+     "critical": "Lactate 5.6 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Urinalysis: specific gravity 1.020, no protein, no blood, no leukocyte esterase, no nitrite, 0 to 2 WBC/hpf, no casts.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "urine_cx",
+    "name": "Urine culture",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 1440,
+    "result": "Urine culture: no growth.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Chest radiograph: low lung volumes, no infiltrate, no effusion.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "us_abd",
+    "name": "Ultrasound, abdomen/RUQ",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "Abdominal ultrasound with Doppler: small nodular liver without focal lesion, moderate ascites, splenomegaly (15 cm), patent portal vein with hepatopetal flow, no biliary dilation.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral intravenous access placed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "Cardiac monitoring: sinus tachycardia.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "SpO2 96% on room air.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "thiamine",
+    "name": "Thiamine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Thiamine intravenous given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "rifaximin",
+    "name": "Rifaximin",
+    "aliases": [
+     "xifaxan"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Rifaximin oral started in addition to lactulose.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_gi",
+    "name": "Gastroenterology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Hepatology: agrees with antibiotics, albumin and lactulose; recommends holding propranolol while hypotensive with AKI, long-term SBP prophylaxis after treatment, and outpatient liver transplant evaluation (MELD-Na in the mid-20s).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "other",
+    "delayMin": 15,
+    "result": "ECG: sinus tachycardia at 104/min, normal intervals, no ischemic changes.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "CT head without contrast: no hemorrhage, mass or acute infarct; mild generalized atrophy.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "etoh",
+    "name": "Ethanol level, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Serum ethanol undetectable.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "uds",
+    "name": "Urine drug screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Urine drug screen negative.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Magnesium 1.8 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "phos",
+    "name": "Phosphorus, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Phosphorus 3.1 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 38 U/L (normal).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 10,
+    "result": "Urinary catheter placed; 40 mL of concentrated urine drained.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ammonia",
+    "name": "Ammonia, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Venous ammonia 118 mcg/dL.",
+    "class": "unnecessary",
+    "why": "Ammonia levels do not establish or grade hepatic encephalopathy and do not change management once it is diagnosed clinically."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "CT abdomen and pelvis: cirrhotic liver, moderate ascites, splenomegaly, no free air, no abscess.",
+    "class": "unnecessary",
+    "why": "Ascitic fluid analysis without Runyon criteria for secondary peritonitis makes CT unnecessary, and contrast adds kidney risk in early AKI."
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin within normal limits.",
+    "class": "unnecessary",
+    "why": "There are no cardiac symptoms or ischemic ECG findings."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer elevated.",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecifically elevated in cirrhosis and ascites and does not guide this evaluation."
+   },
+   {
+    "key": "ffp",
+    "name": "Fresh frozen plasma",
+    "aliases": [
+     "plasma",
+     "ffp transfusion"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "2 units of fresh frozen plasma transfused; repeat INR 1.8.",
+    "class": "unnecessary",
+    "why": "Paracentesis is safe despite an elevated INR or low platelets in cirrhosis; prophylactic plasma adds volume and transfusion risk without benefit."
+   },
+   {
+    "key": "pantoprazole",
+    "name": "Pantoprazole, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Pantoprazole intravenous given.",
+    "class": "unnecessary",
+    "why": "There is no GI bleeding, and proton pump inhibitors are linked to a higher risk of SBP and hepatic encephalopathy in cirrhosis."
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Lorazepam given; he is now difficult to arouse.",
+    "class": "harmful",
+    "why": "Benzodiazepines worsen hepatic encephalopathy and can suppress respiration."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ibuprofen given.",
+    "class": "harmful",
+    "why": "NSAIDs reduce renal perfusion in cirrhosis and precipitate AKI and hepatorenal syndrome."
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ketorolac given intravenously.",
+    "class": "harmful",
+    "why": "NSAIDs reduce renal perfusion in cirrhosis and precipitate AKI and hepatorenal syndrome."
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Furosemide given intravenously; urine output transiently increases.",
+    "class": "harmful",
+    "why": "Diuretics in SBP with hypotension and rising creatinine worsen intravascular depletion and AKI."
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Acetaminophen given (total limited to 2 g/day).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_alcohol",
+    "name": "Counsel: alcohol use",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Praised 5 months of abstinence; discussed continued lifelong abstinence and relapse-prevention support.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Counseled patient and wife to avoid NSAIDs and sedatives, to take lactulose to 2 to 3 soft stools daily, and to take long-term SBP prophylaxis as prescribed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "advance_directive",
+    "name": "Discuss advance directives",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 0,
+    "result": "Goals of care discussed; he names his wife as health care proxy and wishes full treatment while transplant evaluation proceeds.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "flu_vax",
+    "name": "Influenza vaccine",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 0,
+    "result": "Inactivated influenza vaccine given.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "glucose_poc"
+    ],
+    "label": "Check fingerstick glucose",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Hypoglycemia must be excluded immediately in any patient with altered mental status, especially with cirrhosis."
+   },
+   {
+    "keys": [
+     "paracentesis"
+    ],
+    "label": "Diagnostic paracentesis",
+    "deadlineMin": 120,
+    "points": 20,
+    "why": "Every patient with cirrhosis and ascites admitted with fever, abdominal pain, encephalopathy or AKI needs prompt diagnostic paracentesis to diagnose SBP."
+   },
+   {
+    "keys": [
+     "blood_cx"
+    ],
+    "label": "Blood cultures",
+    "deadlineMin": 180,
+    "points": 5,
+    "why": "Blood cultures before antibiotics identify bacteremia and guide therapy."
+   },
+   {
+    "keys": [
+     "ceftriaxone"
+    ],
+    "label": "Empiric third-generation cephalosporin",
+    "deadlineMin": 240,
+    "points": 20,
+    "why": "SBP is treated with a third-generation cephalosporin as soon as the ascitic neutrophil count is at least 250/mm3; delay increases mortality."
+   },
+   {
+    "keys": [
+     "albumin_iv"
+    ],
+    "label": "Intravenous albumin",
+    "deadlineMin": 480,
+    "points": 15,
+    "why": "Albumin 1.5 g/kg at diagnosis and 1 g/kg on day 3 lowers rates of AKI and death in SBP, especially with elevated creatinine or bilirubin."
+   },
+   {
+    "keys": [
+     "lactulose"
+    ],
+    "label": "Lactulose for hepatic encephalopathy",
+    "deadlineMin": 360,
+    "points": 10,
+    "why": "Overt hepatic encephalopathy is treated with lactulose while the precipitant is corrected."
+   },
+   {
+    "keys": [
+     "hold_diuretics"
+    ],
+    "label": "Hold diuretics",
+    "deadlineMin": 480,
+    "points": 5,
+    "why": "Diuretics should be stopped in SBP with hypotension and rising creatinine to protect kidney function."
+   },
+   {
+    "keys": [
+     "cmp",
+     "bmp"
+    ],
+    "label": "Electrolytes and creatinine",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Kidney function, sodium and potassium identify AKI and guide albumin and diuretic decisions."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "lorazepam"
+    ],
+    "penalty": 15,
+    "why": "Benzodiazepines worsen hepatic encephalopathy."
+   },
+   {
+    "keys": [
+     "ibuprofen",
+     "ketorolac"
+    ],
+    "penalty": 15,
+    "why": "NSAIDs precipitate AKI and hepatorenal syndrome in cirrhosis."
+   },
+   {
+    "keys": [
+     "furosemide"
+    ],
+    "penalty": 10,
+    "why": "Diuretics worsen intravascular depletion and AKI during SBP."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_alcohol"
+    ],
+    "label": "Alcohol abstinence",
+    "points": 5,
+    "why": "Sustained abstinence improves survival in alcohol-associated cirrhosis and is required for transplant candidacy."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Avoid NSAIDs and sedatives; adhere to lactulose and SBP prophylaxis",
+    "points": 5,
+    "why": "These measures prevent recurrent SBP, encephalopathy and AKI."
+   },
+   {
+    "keys": [
+     "advance_directive"
+    ],
+    "label": "Goals of care and health care proxy",
+    "points": 5,
+    "why": "Decompensated cirrhosis carries high short-term mortality, so goals of care should be addressed early."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "He needs inpatient intravenous antibiotics, albumin and encephalopathy care; he is not in shock and is protecting his airway, so a monitored ward bed is appropriate."
+  },
+  "idealManagement": [
+   "0-15 min: IV access, cardiac monitoring, pulse oximetry and fingerstick glucose for altered mental status.",
+   "0-30 min: CBC, CMP, coagulation studies, lactate, urinalysis and two sets of blood cultures; chest radiograph.",
+   "Within 1-2 hours: bedside diagnostic paracentesis with cell count, albumin, total protein, Gram stain and culture inoculated into blood culture bottles, without prophylactic plasma or platelets.",
+   "Immediately after paracentesis (ascitic neutrophils 715/mm3): start intravenous ceftriaxone.",
+   "Within 6 hours: intravenous albumin 1.5 g/kg because creatinine is elevated, with 1 g/kg planned for day 3.",
+   "Start lactulose titrated to 2 to 3 soft stools daily for grade 2 hepatic encephalopathy; give thiamine.",
+   "Hold spironolactone, furosemide and NSAIDs; avoid benzodiazepines; consider holding propranolol while hypotensive with AKI.",
+   "Admit to a monitored ward bed; consult hepatology.",
+   "Day 2-3: follow mental status, creatinine and culture results; repeat paracentesis at 48 hours if not clearly improving.",
+   "Before discharge: long-term SBP prophylaxis, rifaximin added to lactulose to prevent recurrent encephalopathy, alcohol abstinence support, vaccination, goals-of-care discussion and liver transplant referral."
+  ],
+  "maxSimMin": 2880
+ }
+}
