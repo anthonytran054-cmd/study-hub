@@ -522,5 +522,23 @@
    "Begin colonoscopy at 40 or 10 years before the youngest affected relative's diagnosis, whichever is earlier, every 5 years, when a first-degree relative had colorectal cancer before age 60.",
    "Start rescue therapy with infliximab (or cyclosporine) when acute severe ulcerative colitis fails to improve after 3 to 5 days of intravenous corticosteroids, after excluding C difficile and CMV."
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "themeId": "renal",
+  "themeName": "Nephrology & electrolytes + Patient safety",
+  "anchor": "hyponatremia",
+  "objectives": [
+   "Prefer strong system-level fixes, such as forcing functions and renal-function-based dose checks in order sets, over education, reminders or discipline after a renal dosing error.",
+   "Perform structured medication reconciliation at transitions of care, using pill bottles and every prescriber's list, to find duplicated renin-angiotensin blockade and potassium supplements in a patient with hyperkalemia.",
+   "Calculate the number needed to treat as the reciprocal of the absolute risk reduction, and distinguish it from relative risk and relative risk reduction.",
+   "Explain that thiazides cause hyponatremia more often than loop diuretics because they impair urine dilution in the distal convoluted tubule while preserving the medullary gradient for ADH-driven water reabsorption.",
+   "Give intravenous calcium first when hyperkalemia causes ECG changes, then shift potassium into cells and remove it (dialysis in end-stage kidney disease).",
+   "Treat hyponatremia with seizures by an immediate 3% saline bolus, then monitor sodium closely to avoid overcorrection, especially in primary polydipsia with dilute urine.",
+   "Diagnose distal (type 1) RTA from a hypokalemic non-anion gap acidosis with urine pH above 5.5, a positive urine anion gap and calcium phosphate stones, and recognize Sjögren disease as a cause.",
+   "Advise a fluid intake producing at least 2.5 liters of urine daily and a normal calcium intake to prevent recurrent calcium oxalate stones.",
+   "Add an SGLT2 inhibitor to maximally dosed ACE inhibitor or ARB therapy in type 2 diabetes with CKD and albuminuria to slow kidney disease progression.",
+   "Relieve acute urinary retention with bladder catheterization as the first step when postoperative AKI occurs with a distended bladder in an older man with BPH."
+  ]
  }
 ]

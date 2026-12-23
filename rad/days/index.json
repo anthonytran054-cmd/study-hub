@@ -464,5 +464,22 @@
    "Route PHI-containing reports only to institution-approved LLM tools covered by a business associate agreement, recognizing that removing names alone is not de-identification.",
    "Explain how NegEx uses trigger phrases with a word window, and why pseudo-negations such as 'no change' must be excluded to avoid false negation."
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "themeId": "lead",
+  "themeName": "Informatics leadership: governance, procurement and change",
+  "anchor": "vendor evaluation, RFPs and contracting for imaging IT",
+  "level": "ms4",
+  "objectives": [
+   "Calculate 5-year total cost of ownership by adding one-time costs and every year of recurring fees, and compare offers on that basis rather than on purchase price.",
+   "Compute a simple payback period as the one-time cost divided by net annual savings after recurring fees.",
+   "Rank vendors with a prespecified weighted scoring matrix and recognize that the heaviest criterion alone does not decide the result.",
+   "Read SLA exclusions and measurement points to decide whether an outage counts against the promised availability.",
+   "Validate a PACS migration with study-level reconciliation between source and destination and resolve exceptions before decommissioning the old archive.",
+   "Recognize that a blanket delay of imaging reports in the patient portal is likely information blocking under the Cures Act rule, while individualized and patient-requested delays can fit an exception.",
+   "Include data-ownership and standard-format export terms in imaging IT contracts to reduce vendor lock-in.",
+   "Use DICOM Conformance Statements to compare vendors' supported DICOM services, recognizing they are vendor self-descriptions that still require local testing."
+  ]
  }
 ]

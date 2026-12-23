@@ -1,0 +1,1327 @@
+{
+ "kind": "day",
+ "date": "2026-12-23",
+ "theme": {
+  "id": "renal",
+  "name": "Nephrology & electrolytes + Patient safety"
+ },
+ "anchor": "hyponatremia",
+ "source": "daily",
+ "createdAt": 1798006474330,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Renal dosing error with enoxaparin",
+   "stem": "A 79-year-old woman is admitted to the hospital with a pulmonary embolism. She weighs 52 kg and has chronic kidney disease; her serum creatinine is 2.1 mg/dL, and her estimated creatinine clearance is 21 mL/min. The admitting resident orders enoxaparin 1 mg/kg subcutaneously every 12 hours from the standard order set. The order is verified and the drug is given for 4 days. On hospital day 5, she develops a large rectus sheath hematoma, and her hemoglobin decreases from 11.8 g/dL to 7.9 g/dL. She is treated with transfusion and recovers. The event is disclosed to the patient. A root cause analysis finds that the order set displays only the standard dose, that the electronic health record calculates creatinine clearance but does not show it on the ordering screen, and that pharmacists verify about 200 orders per shift. The hospital safety committee wants the intervention most likely to prevent a similar error in the future.",
+   "leadIn": "Which of the following is the most effective intervention?",
+   "choices": [
+    {
+     "text": "Send a hospital-wide email reminding prescribers to check renal function",
+     "why": "Reminders and memos are among the weakest actions because they rely on individual attention under workload."
+    },
+    {
+     "text": "Report the resident to the residency program for disciplinary review",
+     "why": "A just culture addresses system causes of an error made in good faith; punishment discourages reporting and fixes nothing."
+    },
+    {
+     "text": "Add a dose check to the order set tied to current creatinine clearance",
+     "why": "Automated forcing functions and decision support built into the ordering process are the strongest interventions because they do not depend on memory or vigilance."
+    },
+    {
+     "text": "Switch every inpatient with venous thromboembolism to unfractionated heparin",
+     "why": "Unfractionated heparin is a reasonable choice in severe CKD, but a blanket switch removes an appropriate option and does not address the dosing process."
+    },
+    {
+     "text": "Require all residents to complete an online module on anticoagulant dosing in CKD",
+     "why": "Education is a weak intervention; knowledge fades and does not fix the order set that displayed only the standard dose."
+    },
+    {
+     "text": "Add a written policy that pharmacists must recalculate every anticoagulant dose",
+     "why": "A policy that adds work to pharmacists already verifying about 200 orders per shift relies on vigilance and is weaker than a system redesign."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The root cause analysis points to system causes: an order set that showed only the standard dose, a creatinine clearance that was calculated but hidden from the prescriber, and a pharmacist workload that makes catching errors by vigilance unreliable. Enoxaparin is cleared by the kidneys, and its labeling calls for a reduced dose (1 mg/kg once daily for treatment) when creatinine clearance is below 30 mL/min, as here (21 mL/min). In the hierarchy of safety actions, forcing functions, automation and standardization (for example, a dose check in the order set tied to current renal function) are stronger than education, reminders, policies or discipline, which rely on human memory and attention.",
+   "objective": "Prefer strong system-level fixes, such as forcing functions and renal-function-based dose checks in order sets, over education, reminders or discipline after a renal dosing error.",
+   "source": "Institute for Healthcare Improvement / National Patient Safety Foundation, RCA2: Improving Root Cause Analyses and Actions to Prevent Harm (2015); enoxaparin (Lovenox) US prescribing information"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Renal/Urinary",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Medication reconciliation and hyperkalemia",
+   "stem": "An 81-year-old man is admitted to the hospital with weakness. His serum potassium concentration is 6.6 mEq/L, and his serum creatinine is 1.9 mg/dL (baseline 1.3 mg/dL). He has heart failure with reduced ejection fraction, hypertension and chronic kidney disease. He is treated for hyperkalemia and improves. The admission medication list, taken from his last clinic note, includes lisinopril and furosemide. His daughter brings his pill bottles, which include lisinopril prescribed by his primary care physician, losartan prescribed by his cardiologist 3 weeks ago, spironolactone, furosemide and an over-the-counter potassium supplement. The patient says he thought the losartan was a replacement for a different blood pressure pill. He is to be discharged in 2 days.",
+   "leadIn": "Which of the following is the most appropriate action to prevent this problem from recurring after discharge?",
+   "choices": [
+    {
+     "text": "Ask the cardiologist to decide which of the medications to continue",
+     "why": "Involving the cardiologist is reasonable, but on its own it does not produce a single verified list or reach the patient and primary care physician."
+    },
+    {
+     "text": "Give him a printed list of the medications given during the admission",
+     "why": "The inpatient list does not reconcile home medications and does not tell him which home pills to stop."
+    },
+    {
+     "text": "Reconcile every source into one list for him and all prescribers",
+     "why": "Structured medication reconciliation across all sources, with communication of the final list to the patient and every prescriber, addresses the duplicated renin-angiotensin blocker and the supplement."
+    },
+    {
+     "text": "Schedule a serum potassium measurement 6 months after discharge",
+     "why": "Monitoring is needed, but much sooner, and it does not correct the duplicated drugs that caused the hyperkalemia."
+    },
+    {
+     "text": "Stop all of his antihypertensive and heart failure medications",
+     "why": "Stopping guideline-directed heart failure therapy causes harm; the goal is to remove the duplication and supplement while keeping indicated drugs."
+    },
+    {
+     "text": "Discharge him on the medication list from the most recent clinic note",
+     "why": "That list is incomplete; it omits losartan, spironolactone and the potassium supplement, which caused the problem."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "This patient was taking two renin-angiotensin system blockers (lisinopril and losartan from two prescribers), spironolactone and a potassium supplement, and the admission list taken from one clinic note missed most of them. The key clue is the gap between the chart list and the pill bottles. Medication reconciliation means building the most complete list from all sources (patient and family, pill bottles, pharmacy records, every prescriber), comparing it with what is intended at each transition of care, resolving discrepancies, and giving the final list to the patient and the next clinicians. Combined ACE inhibitor and ARB therapy raises the risk of hyperkalemia and acute kidney injury, so the duplication should be resolved rather than continued.",
+   "objective": "Perform structured medication reconciliation at transitions of care, using pill bottles and every prescriber's list, to find duplicated renin-angiotensin blockade and potassium supplements in a patient with hyperkalemia.",
+   "source": "The Joint Commission, National Patient Safety Goal NPSG.03.06.01 (maintain and communicate accurate medication information); 2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Renal/Urinary",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat",
+   "stem": "In a hypothetical randomized controlled trial, 2,000 adults with chronic kidney disease are randomly assigned to a new drug or placebo, 1,000 in each group, and followed for 3 years. The primary outcome is a composite of a sustained 50% decline in estimated glomerular filtration rate, kidney failure, or death from kidney causes. The primary outcome occurs in 150 patients in the placebo group and 100 patients in the drug group.",
+   "leadIn": "How many patients would need to be treated with the drug for 3 years to prevent one primary outcome event?",
+   "choices": [
+    {
+     "text": "20",
+     "why": "The number needed to treat is 1 divided by the absolute risk reduction: 1/(0.15 − 0.10) = 20."
+    },
+    {
+     "text": "3",
+     "why": "This is the inverse of the relative risk reduction expressed as a fraction (1/0.33), which is not a meaningful measure."
+    },
+    {
+     "text": "5",
+     "why": "This is the absolute risk reduction expressed as a percentage (5%), not the number needed to treat."
+    },
+    {
+     "text": "10",
+     "why": "This is the inverse of the event rate in the drug group (1/0.10), not of the risk difference."
+    },
+    {
+     "text": "33",
+     "why": "This is the relative risk reduction expressed as a percentage (33%), not the number needed to treat."
+    },
+    {
+     "text": "67",
+     "why": "This is the relative risk (0.67) expressed as a percentage."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The event rate is 150/1,000 = 15% with placebo and 100/1,000 = 10% with the drug. The absolute risk reduction is 15% − 10% = 5% (0.05). The number needed to treat is 1/ARR = 1/0.05 = 20 patients treated for 3 years to prevent one event. The relative risk is 0.10/0.15 = 0.67, and the relative risk reduction is 33%; these describe the proportional effect but not how many patients must be treated.",
+   "objective": "Calculate the number needed to treat as the reciprocal of the absolute risk reduction, and distinguish it from relative risk and relative risk reduction.",
+   "source": "Standard epidemiologic definitions of absolute risk reduction and number needed to treat (e.g., Gordis Epidemiology; CONSORT 2010 statement)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Renal/Urinary",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Thiazide-induced hyponatremia",
+   "stem": "A 74-year-old woman comes to the office because of fatigue and mild nausea for 1 week. Three weeks ago, she began taking a new medication for hypertension. She takes no other medications. Temperature is 36.8°C (98.2°F), pulse is 78/min, respirations are 14/min, and blood pressure is 128/76 mm Hg. Mucous membranes are moist, and there is no edema. Her serum sodium concentration is 124 mEq/L (it was 139 mEq/L 2 months ago), potassium is 3.2 mEq/L, and glucose is 92 mg/dL. Serum osmolality is 258 mOsm/kg H2O, and urine osmolality is 410 mOsm/kg H2O. Her physician notes that a loop diuretic, which she took briefly years ago, did not lower her sodium concentration.",
+   "leadIn": "Which of the following best explains why her new drug causes hyponatremia more often than a loop diuretic?",
+   "choices": [
+    {
+     "text": "It blocks the epithelial sodium channel in the collecting duct and retains potassium",
+     "why": "This describes amiloride or triamterene; her low potassium argues against a potassium-sparing drug."
+    },
+    {
+     "text": "It blocks NaCl cotransport in the distal convoluted tubule and spares the medullary gradient",
+     "why": "Thiazides impair dilution in the cortical diluting segment while leaving the medullary gradient intact, so ADH can still drive water reabsorption."
+    },
+    {
+     "text": "It antagonizes aldosterone at the mineralocorticoid receptor of principal cells",
+     "why": "This describes spironolactone or eplerenone, which would tend to raise, not lower, potassium."
+    },
+    {
+     "text": "It blocks Na-K-2Cl cotransport in the thick ascending limb and abolishes the medullary gradient",
+     "why": "This is the action of loop diuretics; abolishing the medullary gradient impairs urine concentration, which protects against hyponatremia."
+    },
+    {
+     "text": "It inhibits angiotensin-converting enzyme and lowers efferent arteriolar tone",
+     "why": "ACE inhibitors reduce glomerular filtration pressure and can raise potassium, but they are not a major cause of hyponatremia."
+    },
+    {
+     "text": "It inhibits carbonic anhydrase in the proximal tubule and causes bicarbonate loss",
+     "why": "Acetazolamide causes a mild non-anion gap acidosis and is not a usual cause of hyponatremia."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "The new drug is a thiazide diuretic: hyponatremia with hypokalemia began within weeks of starting an antihypertensive, and urine osmolality (410 mOsm/kg) is inappropriately high for a serum osmolality of 258 mOsm/kg. Thiazides block the Na-Cl cotransporter in the distal convoluted tubule, the cortical diluting segment, so the kidney cannot make maximally dilute urine. Because they spare the thick ascending limb, the medullary concentration gradient is preserved, and ADH can still drive water reabsorption in the collecting duct. Loop diuretics block Na-K-2Cl cotransport in the thick ascending limb, which washes out the medullary gradient and limits water reabsorption, so they rarely cause hyponatremia.",
+   "objective": "Explain that thiazides cause hyponatremia more often than loop diuretics because they impair urine dilution in the distal convoluted tubule while preserving the medullary gradient for ADH-driven water reabsorption.",
+   "source": "Verbalis JG et al, Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations, Am J Med 2013"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Hyperkalemia with ECG changes",
+   "stem": "A 61-year-old man with end-stage kidney disease is brought to the emergency department because of generalized weakness for 1 day. He receives hemodialysis three times weekly but missed his last two sessions because of a transportation problem. He has type 2 diabetes mellitus and hypertension. Temperature is 36.7°C (98.1°F), pulse is 54/min, respirations are 16/min, blood pressure is 152/88 mm Hg, and SpO2 is 96% on room air. He is alert. There are bibasilar crackles and 1+ pitting edema of the ankles. Muscle strength is 4/5 in all extremities. Serum potassium concentration is 7.4 mEq/L, bicarbonate is 18 mEq/L, and glucose is 142 mg/dL. The specimen is not hemolyzed. An ECG shows peaked T waves, flattened P waves and a QRS duration of 140 msec. The nephrology team is arranging dialysis, which can begin in about 2 hours.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Inhaled albuterol by nebulizer",
+     "why": "Albuterol is an adjunct that shifts potassium into cells; it is not the first step when the QRS is widened."
+    },
+    {
+     "text": "Intravenous sodium bicarbonate infusion",
+     "why": "Bicarbonate has an unreliable effect on potassium in dialysis patients and adds sodium and volume to a patient with crackles and edema."
+    },
+    {
+     "text": "Intravenous furosemide",
+     "why": "A patient with end-stage kidney disease on dialysis is unlikely to excrete potassium in response to a loop diuretic."
+    },
+    {
+     "text": "Repeat potassium measurement in 1 hour",
+     "why": "The value is not hemolyzed and matches the ECG; waiting delays treatment of a life-threatening arrhythmia risk."
+    },
+    {
+     "text": "Intravenous calcium gluconate",
+     "why": "Calcium stabilizes the cardiac membrane within minutes and is the first step when hyperkalemia causes ECG changes such as QRS widening."
+    },
+    {
+     "text": "Oral sodium zirconium cyclosilicate",
+     "why": "Potassium binders remove potassium over hours and are not appropriate as the first emergency treatment."
+    },
+    {
+     "text": "Intravenous regular insulin with dextrose",
+     "why": "Insulin shifts potassium into cells and should follow promptly, but it does not protect the myocardium as fast as calcium."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This patient has severe hyperkalemia (7.4 mEq/L, not hemolyzed) after missed dialysis, with ECG changes that signal imminent arrhythmia: peaked T waves, flattened P waves, bradycardia (54/min) and a QRS of 140 msec. The first step is intravenous calcium (gluconate, or chloride through a central line), which stabilizes the cardiac membrane within minutes but does not lower potassium. It is followed by measures that shift potassium into cells (insulin with dextrose, albuterol) and then by removal, here by hemodialysis, which is definitive. Calcium can be repeated if the ECG does not improve.",
+   "objective": "Give intravenous calcium first when hyperkalemia causes ECG changes, then shift potassium into cells and remove it (dialysis in end-stage kidney disease).",
+   "source": "KDIGO Controversies Conference, Potassium homeostasis and management of dyskalemia in kidney diseases (Kidney Int 2020); 2020 AHA Guidelines for CPR and ECC (life-threatening electrolyte abnormalities)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Psychiatry",
+   "task": "Next best step",
+   "topic": "Severe symptomatic hyponatremia in primary polydipsia",
+   "stem": "A 36-year-old man with schizophrenia is admitted to an inpatient psychiatric unit for worsening auditory hallucinations. Over the past day, nurses have seen him drinking large amounts of water from bathroom faucets. This morning he vomits, becomes confused and has a generalized tonic-clonic seizure lasting 2 minutes, which stops without treatment. He is transferred to the medical intensive care unit. He takes olanzapine. Temperature is 37.0°C (98.6°F), pulse is 98/min, respirations are 18/min, blood pressure is 134/82 mm Hg, and SpO2 is 97% on room air. He is drowsy and oriented only to person. Mucous membranes are moist, there is no edema, and there are no focal neurologic deficits. Serum sodium concentration is 114 mEq/L, potassium is 3.8 mEq/L, glucose is 96 mg/dL, and serum osmolality is 238 mOsm/kg H2O. Urine osmolality is 72 mOsm/kg H2O.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous levetiracetam alone",
+     "why": "The seizure is caused by acute hyponatremia; an antiseizure drug alone does not treat the cerebral edema."
+    },
+    {
+     "text": "Fluid restriction alone",
+     "why": "Restriction is part of long-term care for primary polydipsia but is too slow for a patient who has just had a seizure."
+    },
+    {
+     "text": "Intravenous desmopressin",
+     "why": "Desmopressin is used to prevent or reverse overcorrection, not as initial treatment of seizures from hyponatremia."
+    },
+    {
+     "text": "Oral sodium chloride tablets",
+     "why": "Salt tablets act too slowly and are not appropriate for severe symptomatic hyponatremia."
+    },
+    {
+     "text": "Oral tolvaptan",
+     "why": "Vasopressin antagonists are not used for severe symptomatic hyponatremia, and his ADH is already suppressed (urine osmolality 72 mOsm/kg)."
+    },
+    {
+     "text": "Bolus of 3% sodium chloride",
+     "why": "A hypertonic saline bolus quickly raises serum sodium a few mEq/L to reduce cerebral edema in hyponatremia with seizure."
+    },
+    {
+     "text": "Infusion of 0.9% sodium chloride",
+     "why": "Isotonic saline is used for hypovolemic hyponatremia; this patient is euvolemic and needs a faster rise in sodium."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Primary polydipsia (water drinking witnessed by nurses, urine osmolality 72 mOsm/kg showing suppressed ADH) has caused severe hyponatremia (114 mEq/L) with vomiting, confusion and a seizure, which signal cerebral edema. Severe symptoms call for an immediate bolus of 3% saline, repeated if symptoms persist, aiming for a rise of about 4 to 6 mEq/L, which is usually enough to stop symptoms. Because his water intake has stopped and his urine is maximally dilute, he can lose free water rapidly and overcorrect, so serum sodium must be checked frequently and the daily rise limited (no more than 8 mEq/L in 24 hours in high-risk patients); desmopressin and hypotonic fluid can be used if correction is too fast.",
+   "objective": "Treat hyponatremia with seizures by an immediate 3% saline bolus, then monitor sodium closely to avoid overcorrection, especially in primary polydipsia with dilute urine.",
+   "source": "Verbalis JG et al, Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations, Am J Med 2013; Spasovski G et al, ESE/ESICM/ERA-EDTA Clinical practice guideline on hyponatraemia, 2014"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Non-anion gap metabolic acidosis with nephrolithiasis",
+   "stem": "A 39-year-old woman comes to the office for follow-up after passing a kidney stone for the second time in a year. Analysis of the stone showed calcium phosphate. She also reports dry eyes and a dry mouth for 2 years. She takes no medications or supplements and does not have diarrhea. Temperature is 36.8°C (98.2°F), pulse is 76/min, respirations are 14/min, and blood pressure is 118/72 mm Hg. Examination shows dry oral mucosa and bilateral parotid enlargement. Serum studies: sodium 140 mEq/L, potassium 3.1 mEq/L, chloride 114 mEq/L, bicarbonate 16 mEq/L, creatinine 0.8 mg/dL, calcium 9.2 mg/dL and glucose 88 mg/dL. Urine pH is 6.6, and the urine anion gap is positive. Antinuclear antibodies and anti-Ro/SSA antibodies are present. A CT scan of the abdomen without contrast shows bilateral medullary nephrocalcinosis.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Medullary sponge kidney",
+     "why": "Medullary sponge kidney can cause stones and nephrocalcinosis but does not explain the dry eyes, dry mouth, parotid swelling and positive anti-Ro."
+    },
+    {
+     "text": "Hyperkalemic (type 4) renal tubular acidosis",
+     "why": "Type 4 RTA causes high, not low, potassium and is linked to hypoaldosteronism, often with diabetes."
+    },
+    {
+     "text": "Distal (type 1) renal tubular acidosis",
+     "why": "A non-anion gap acidosis with hypokalemia, urine pH above 5.5, calcium phosphate stones and nephrocalcinosis in Sjögren disease fits distal RTA."
+    },
+    {
+     "text": "Chronic gastrointestinal bicarbonate loss",
+     "why": "Bowel bicarbonate loss gives a negative urine anion gap and acidic urine; she has no diarrhea."
+    },
+    {
+     "text": "Proximal (type 2) renal tubular acidosis",
+     "why": "Proximal RTA lowers urine pH below 5.5 once bicarbonate falls and rarely causes stones or nephrocalcinosis."
+    },
+    {
+     "text": "Primary hyperparathyroidism",
+     "why": "Hyperparathyroidism causes calcium stones with hypercalcemia; her calcium is normal and it does not cause this acidosis."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "She has a non-anion gap metabolic acidosis (anion gap 140 − 114 − 16 = 10) with hypokalemia, an inappropriately alkaline urine pH of 6.6 and a positive urine anion gap, which shows the kidney is failing to excrete acid (ammonium). Recurrent calcium phosphate stones and medullary nephrocalcinosis are typical of distal RTA, because alkaline urine and low urinary citrate favor calcium phosphate precipitation. Sicca symptoms, parotid enlargement and anti-Ro/SSA antibodies point to Sjögren disease, a classic cause of acquired distal RTA. Treatment is alkali therapy, such as potassium citrate.",
+   "objective": "Diagnose distal (type 1) RTA from a hypokalemic non-anion gap acidosis with urine pH above 5.5, a positive urine anion gap and calcium phosphate stones, and recognize Sjögren disease as a cause.",
+   "source": "Brenner and Rector's The Kidney, 11th edition (2020), chapter on renal tubular acidosis; AUA Guideline, Medical Management of Kidney Stones (2014, amended 2019)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Prevention of recurrent calcium oxalate stones",
+   "stem": "A 44-year-old man comes to the office 6 weeks after an emergency department visit for right flank pain. He passed a 4-mm stone, which was analyzed as calcium oxalate. This was his first stone. He works outdoors as a roofer and drinks about 1 liter of fluid daily. He has no other medical problems and takes no medications. Temperature is 36.9°C (98.4°F), pulse is 72/min, respirations are 14/min, and blood pressure is 124/78 mm Hg. Body mass index is 26 kg/m2. Examination shows no abnormalities. Serum electrolytes, creatinine, calcium and uric acid concentrations are within the reference ranges. He asks what he can do to lower his chance of another stone.",
+   "leadIn": "Which of the following is the most appropriate recommendation?",
+   "choices": [
+    {
+     "text": "Begin allopurinol to lower uric acid excretion in the urine",
+     "why": "Allopurinol is for recurrent calcium oxalate stones with hyperuricosuria despite diet changes; his uric acid is normal and this is a first stone."
+    },
+    {
+     "text": "Increase animal protein intake and lower carbohydrate intake",
+     "why": "High animal protein raises urinary calcium and uric acid and lowers citrate, which increases stone risk."
+    },
+    {
+     "text": "Begin a daily vitamin C supplement to acidify the urine",
+     "why": "Vitamin C is metabolized to oxalate and can increase calcium oxalate stone risk."
+    },
+    {
+     "text": "Limit dietary calcium to less than one serving of dairy daily",
+     "why": "Restricting dietary calcium increases intestinal oxalate absorption and raises stone risk; normal calcium intake is advised."
+    },
+    {
+     "text": "Drink enough to pass at least 2.5 L of urine daily",
+     "why": "High fluid intake is the main recommendation for all stone formers and directly addresses his low intake and outdoor heat exposure."
+    },
+    {
+     "text": "Begin hydrochlorothiazide to lower urinary calcium excretion",
+     "why": "Thiazides are for recurrent calcium stones with high urinary calcium; no hypercalciuria has been shown."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This man had a first calcium oxalate stone with a low fluid intake (about 1 liter daily) despite outdoor work in heat, which concentrates his urine. For all stone formers, the AUA recommends a fluid intake that produces a urine volume of at least 2.5 liters daily. Other advice includes keeping a normal dietary calcium intake, limiting sodium and animal protein, and avoiding vitamin C supplements. Drug therapy such as thiazides, potassium citrate or allopurinol is chosen for recurrent stones according to specific abnormalities found on 24-hour urine testing.",
+   "objective": "Advise a fluid intake producing at least 2.5 liters of urine daily and a normal calcium intake to prevent recurrent calcium oxalate stones.",
+   "source": "AUA Guideline, Medical Management of Kidney Stones (2014, amended 2019)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Diabetic kidney disease with albuminuria",
+   "stem": "A 63-year-old woman with type 2 diabetes mellitus comes to the office for a follow-up visit. She has had diabetes for 12 years and hypertension for 8 years. She has no history of heart failure, diabetic ketoacidosis or recurrent genital infections. Medications are metformin and lisinopril at the maximum dose. Temperature is 36.7°C (98.1°F), pulse is 74/min, respirations are 14/min, and blood pressure is 126/76 mm Hg. Body mass index is 29 kg/m2. Examination shows decreased vibration sense in the toes. Laboratory studies show hemoglobin A1c 7.0%, serum potassium 4.5 mEq/L, bicarbonate 24 mEq/L and creatinine 1.3 mg/dL; estimated glomerular filtration rate is 46 mL/min/1.73 m2. The urine albumin-to-creatinine ratio is 480 mg/g on two occasions 3 months apart.",
+   "leadIn": "Which of the following is the most appropriate addition to her treatment to slow progression of kidney disease?",
+   "choices": [
+    {
+     "text": "Amlodipine",
+     "why": "Her blood pressure is at goal, and dihydropyridine calcium channel blockers do not lower albuminuria."
+    },
+    {
+     "text": "Glipizide",
+     "why": "Her glycemic control is at target, and sulfonylureas add hypoglycemia risk without kidney protection."
+    },
+    {
+     "text": "Losartan",
+     "why": "Adding an ARB to an ACE inhibitor increases hyperkalemia and acute kidney injury without kidney benefit."
+    },
+    {
+     "text": "Empagliflozin",
+     "why": "SGLT2 inhibitors are recommended for type 2 diabetes with CKD and eGFR of at least 20 because they slow kidney disease progression and lower cardiovascular risk."
+    },
+    {
+     "text": "Hydrochlorothiazide",
+     "why": "Her blood pressure is already controlled, and thiazides do not have a specific benefit for kidney disease progression here."
+    },
+    {
+     "text": "Sodium bicarbonate",
+     "why": "Alkali therapy is considered for metabolic acidosis in CKD; her bicarbonate is normal."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "She has diabetic kidney disease with an eGFR of 46 and persistent severely increased albuminuria (480 mg/g on two tests 3 months apart, category A3) despite a maximum-dose ACE inhibitor, with blood pressure and A1c at target. KDIGO recommends an SGLT2 inhibitor for patients with type 2 diabetes, CKD and an eGFR of at least 20 mL/min/1.73 m2, because these drugs slow loss of kidney function and reduce cardiovascular events independent of their glucose effect. Metformin can continue at this eGFR. Dual renin-angiotensin blockade should be avoided.",
+   "objective": "Add an SGLT2 inhibitor to maximally dosed ACE inhibitor or ARB therapy in type 2 diabetes with CKD and albuminuria to slow kidney disease progression.",
+   "source": "KDIGO 2022 Clinical Practice Guideline for Diabetes Management in Chronic Kidney Disease; ADA Standards of Care in Diabetes"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Renal/Urinary",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Postoperative acute kidney injury from urinary retention",
+   "stem": "A 77-year-old man is evaluated on postoperative day 1 after hemiarthroplasty for a right femoral neck fracture. The nurse reports that he has produced 60 mL of urine in the past 10 hours and that he feels lower abdominal discomfort. He has benign prostatic hyperplasia treated with tamsulosin, which was held at admission. He has received oxycodone for pain since surgery. Intraoperative blood loss was minimal, and he has received maintenance intravenous fluids. Temperature is 37.2°C (99.0°F), pulse is 92/min, respirations are 16/min, blood pressure is 142/84 mm Hg, and SpO2 is 96% on room air. Mucous membranes are moist, and jugular venous pressure is normal. There is a tender suprapubic mass that is dull to percussion to just below the umbilicus. The surgical dressing is dry. Serum creatinine is 1.7 mg/dL (1.0 mg/dL before surgery), and potassium is 4.9 mEq/L.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Consultation with nephrology for dialysis",
+     "why": "There is no indication for dialysis; the cause is reversible postrenal obstruction."
+    },
+    {
+     "text": "Measurement of urine eosinophils",
+     "why": "Urine eosinophils are of low value for interstitial nephritis and do not address the distended bladder."
+    },
+    {
+     "text": "Intravenous furosemide",
+     "why": "A diuretic cannot increase urine flow past a bladder outlet obstruction and may worsen bladder distention."
+    },
+    {
+     "text": "CT of the abdomen with intravenous contrast",
+     "why": "Contrast imaging delays relief of the obstruction and adds a nephrotoxic exposure."
+    },
+    {
+     "text": "Intravenous bolus of 1 liter of normal saline",
+     "why": "He is euvolemic with moist mucous membranes and normal JVP; fluid will not relieve an obstructed bladder."
+    },
+    {
+     "text": "Placement of a urethral catheter",
+     "why": "Catheterization relieves the obstruction and confirms urinary retention as the cause of his acute kidney injury."
+    },
+    {
+     "text": "Ultrasonography of the kidneys",
+     "why": "Renal ultrasound is useful if AKI persists after catheterization or upper tract obstruction is suspected, but it should not delay relieving retention."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "This man has postrenal acute kidney injury from acute urinary retention: very low urine output, a tender suprapubic mass dull to percussion, benign prostatic hyperplasia with tamsulosin held, and opioid use after surgery. He appears euvolemic (moist mucous membranes, normal jugular venous pressure), which argues against a prerenal cause. KDIGO advises promptly evaluating every patient with AKI for reversible causes, including obstruction. A urethral catheter both confirms the diagnosis and treats it; creatinine and urine output should then be monitored for post-obstructive diuresis.",
+   "objective": "Relieve acute urinary retention with bladder catheterization as the first step when postoperative AKI occurs with a distended bladder in an older man with BPH.",
+   "source": "KDIGO Clinical Practice Guideline for Acute Kidney Injury (2012); AUA Guideline, Management of Lower Urinary Tract Symptoms Attributed to BPH (2021, amended 2023)"
+  }
+ ],
+ "article": {
+  "title": "Hyponatremia: treat the symptoms, find the cause, respect the speed limit",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Hyponatremia (serum sodium below 135 mEq/L) is the most common electrolyte disorder in hospitalized patients. Symptoms depend more on **how fast** the sodium fell and on the patient's brain reserve than on the number alone.\n\n- **Mild to moderate symptoms:** nausea, headache, fatigue, gait instability, inattention and falls. Even \"asymptomatic\" chronic hyponatremia in older adults is linked to falls and fractures.\n- **Severe symptoms:** vomiting, confusion, somnolence, seizures, coma and respiratory arrest. These reflect cerebral edema.\n\nAcute hyponatremia (developing in less than 48 hours) carries the highest risk of brain swelling. Typical settings are marathon running, MDMA use, primary polydipsia and postoperative hypotonic fluids. Chronic hyponatremia (48 hours or more, or unknown duration) is more common, and the brain has adapted by losing osmolytes. That adaptation is why rapid correction of chronic hyponatremia can cause **osmotic demyelination syndrome**, which appears days after correction with dysarthria, dysphagia, quadriparesis or a locked-in state.\n\nCommon causes on Step 3: thiazide diuretics, SSRIs and other drugs (carbamazepine, oxcarbazepine, cyclophosphamide), SIADH from lung disease, CNS disease, pain and nausea, heart failure, cirrhosis, vomiting and diarrhea, beer potomania or \"tea and toast\" diets, hypothyroidism and adrenal insufficiency."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Assess symptoms first.** Severe symptoms mean treatment starts before the workup is complete.\n2. **Confirm hypotonicity** with serum osmolality. Normal or high osmolality points to pseudohyponatremia (severe hypertriglyceridemia or paraproteinemia) or to hyperglycemia, mannitol or other osmoles drawing water out of cells.\n3. **Check urine osmolality.** A value below 100 mOsm/kg means ADH is suppressed: primary polydipsia or low solute intake (beer potomania, tea and toast). A higher value means ADH is acting.\n4. **Assess volume status** by history, examination and urine sodium (on a spot urine, ideally before diuretics or saline).\n   - Hypovolemic with urine sodium below 30 mEq/L: extrarenal losses (vomiting, diarrhea, third spacing).\n   - Hypovolemic or euvolemic with urine sodium above 30 mEq/L: diuretics (especially thiazides), salt-wasting states or primary adrenal insufficiency.\n   - Hypervolemic: heart failure, cirrhosis or nephrotic syndrome (low effective arterial volume) or advanced kidney failure.\n   - Euvolemic with urine sodium above 30 mEq/L and concentrated urine: SIADH, hypothyroidism or glucocorticoid deficiency.\n5. **Before diagnosing SIADH,** exclude hypothyroidism (TSH) and adrenal insufficiency (cortisol), and review medications. Supporting findings include low serum uric acid and low BUN.\n6. **Look for the cause of SIADH**: medications, chest imaging for pneumonia or malignancy (especially small cell lung cancer), and CNS disease."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Severe symptoms (any sodium level):** give a bolus of 3% saline. The US expert panel suggests 100 mL over 10 minutes, repeated up to two more times if symptoms persist; European guidance uses 150 mL over 20 minutes. The aim is a rise of about 4 to 6 mEq/L, which is usually enough to reverse cerebral edema. Manage in a monitored setting.\n\n**Respect the speed limit.** In chronic hyponatremia, limit correction to about 8 mEq/L in any 24-hour period in high-risk patients (sodium 120 mEq/L or less, alcohol use disorder, malnutrition, hypokalemia, advanced liver disease). Check sodium every 2 to 4 hours during active correction. If the rise exceeds the goal, re-lower or hold the rise with desmopressin and 5% dextrose in water.\n\n**Watch for the auto-correction trap.** When the cause is removed (volume repleted, thiazide stopped, water intake stopped in primary polydipsia), ADH falls and a brisk water diuresis can raise sodium dangerously fast. Rising urine output with dilute urine is the warning sign.\n\n**By cause, once symptoms are controlled:**\n- Hypovolemia: isotonic saline.\n- SIADH: fluid restriction first; then increased solute (oral urea or salt tablets with a loop diuretic). Vasopressin antagonists are reserved for selected patients, avoided in liver disease, and never combined with hypertonic saline. Isotonic saline can worsen SIADH when urine osmolality is high.\n- Heart failure and cirrhosis: fluid restriction and treatment of the underlying disease; hyponatremia is a marker of poor prognosis.\n- Thiazide-associated: stop the thiazide, replete potassium, and avoid rechallenge.\n- Hypothyroidism and adrenal insufficiency: hormone replacement."
+   },
+   {
+    "heading": "Patient safety link",
+    "markdown": "Many inpatient cases are iatrogenic. Hypotonic maintenance fluids given after surgery, when pain, nausea and opioids raise ADH, are a classic **systems error**; standardized order sets that default to isotonic fluids reduce it. At discharge, **medication reconciliation** should flag a new thiazide or SSRI in an older adult and schedule a sodium check within weeks."
+   }
+  ],
+  "traps": [
+   "Seizure or coma from hyponatremia is treated with a 3% saline bolus immediately, not with fluid restriction, normal saline or antiseizure drugs alone.",
+   "Normal saline can lower the sodium further in SIADH, because the kidney excretes the salt and keeps the water.",
+   "Hyperglycemia causes hypertonic hyponatremia; it is not treated as true hypotonic hyponatremia.",
+   "SIADH cannot be diagnosed until hypothyroidism and adrenal insufficiency are excluded.",
+   "A urine osmolality below 100 mOsm/kg means ADH is suppressed: think primary polydipsia or beer potomania.",
+   "Overly rapid correction of chronic hyponatremia causes osmotic demyelination days later; the fix for overcorrection is desmopressin with D5W.",
+   "Thiazides, not loop diuretics, are the diuretics that typically cause hyponatremia, especially in older women.",
+   "Vasopressin antagonists should not be used with hypertonic saline or in patients with liver disease."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Cause",
+    "Volume status",
+    "Urine findings",
+    "First treatment"
+   ],
+   "rows": [
+    [
+     "Vomiting or diarrhea",
+     "Hypovolemic",
+     "Urine sodium below 30 mEq/L",
+     "Isotonic saline"
+    ],
+    [
+     "Thiazide diuretic",
+     "Hypovolemic or euvolemic",
+     "Urine sodium often above 30 mEq/L",
+     "Stop thiazide; replete potassium"
+    ],
+    [
+     "SIADH (SSRI, lung or CNS disease)",
+     "Euvolemic",
+     "Urine osmolality above 100; urine sodium above 30",
+     "Fluid restriction; treat cause"
+    ],
+    [
+     "Primary polydipsia or low solute intake",
+     "Euvolemic",
+     "Urine osmolality below 100 mOsm/kg",
+     "Limit water; add solute; watch auto-correction"
+    ],
+    [
+     "Heart failure or cirrhosis",
+     "Hypervolemic",
+     "Urine sodium usually low without diuretics",
+     "Fluid restriction; treat underlying disease"
+    ],
+    [
+     "Adrenal insufficiency or hypothyroidism",
+     "Euvolemic or hypovolemic",
+     "Concentrated urine; urine sodium above 30",
+     "Glucocorticoid or thyroid replacement"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 24-year-old woman collapses after a marathon, has a seizure, and has a sodium of 121 mEq/L. Next step?",
+    "a": "A 3% saline bolus: acute hyponatremia with seizure needs rapid reversal of cerebral edema."
+   },
+   {
+    "q": "A 68-year-old man with sodium 116 mEq/L is given hypertonic saline; 12 hours later his sodium is 127 mEq/L and he has passed 3 liters of dilute urine. Next step?",
+    "a": "Desmopressin with 5% dextrose in water to stop and partly reverse overcorrection beyond the 8 mEq/L limit."
+   },
+   {
+    "q": "A euvolemic woman has sodium 126 mEq/L, serum osmolality 260 mOsm/kg, urine osmolality 520 mOsm/kg and urine sodium 55 mEq/L. What must be checked before diagnosing SIADH?",
+    "a": "TSH and cortisol, because hypothyroidism and adrenal insufficiency mimic SIADH."
+   }
+  ],
+  "guidelines": [
+   "Verbalis JG et al, Diagnosis, evaluation, and treatment of hyponatremia: expert panel recommendations, Am J Med 2013",
+   "Spasovski G et al, ESE/ESICM/ERA-EDTA Clinical practice guideline on diagnosis and treatment of hyponatraemia, Eur J Endocrinol 2014",
+   "American Academy of Pediatrics, Clinical practice guideline: maintenance intravenous fluids in children, 2018"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Confusion and vomiting in a 71-year-old woman",
+  "patient": {
+   "age": 71,
+   "sex": "F"
+  },
+  "setting": "ED",
+  "startClock": "09:30",
+  "chiefComplaint": "Confusion, headache and vomiting since yesterday",
+  "history": "A 71-year-old woman is brought to the emergency department by her son because she has been confused since last evening. She has had a headache, nausea and three episodes of vomiting, and this morning she was unsteady walking to the bathroom. She has had no fever, head trauma, chest pain, diarrhea or recent change in fluid intake. Past history: hypertension, osteoarthritis and depression after her husband's death 4 months ago. Medications: amlodipine 5 mg daily, acetaminophen as needed, and sertraline 50 mg daily, started 3 weeks ago. She takes no diuretics. Allergies: none. Social: lives alone; never smoked; one glass of wine a week; no drug use. Family history: noncontributory.",
+  "exam": {
+   "General": "Elderly woman, drowsy but arousable, answers slowly.",
+   "HEENT": "Moist mucous membranes. Pupils equal and reactive. No papilledema.",
+   "Neck": "Supple, no meningismus. Jugular venous pressure normal.",
+   "Chest/Lungs": "Clear to auscultation bilaterally.",
+   "Cardiac": "Regular rate and rhythm, no murmurs or gallops.",
+   "Abdomen": "Soft, nontender, normal bowel sounds.",
+   "Extremities": "No edema. Normal skin turgor.",
+   "Neuro": "Oriented to person and place but not date. Moves all extremities symmetrically; no focal deficits. Gait not tested because of unsteadiness. Reflexes 2+ and symmetric.",
+   "Skin": "Warm and dry. No rash.",
+   "Genitourinary/Pelvic": "Deferred.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Inattentive; flat affect; denies suicidal thoughts."
+  },
+  "trueDiagnosis": "Severe symptomatic hyponatremia from SSRI (sertraline)-associated syndrome of inappropriate antidiuretic hormone secretion (SIADH)",
+  "states": {
+   "baseline": {
+    "label": "Drowsy, vomiting",
+    "status": "She is drowsy, says her head hurts, and just vomited again.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 84,
+     "sbp": 146,
+     "dbp": 82,
+     "rr": 16,
+     "temp": 36.8,
+     "spo2": 97
+    }
+   },
+   "improved": {
+    "label": "Improving",
+    "status": "She is more alert, knows the date, and her headache and nausea are better.",
+    "terminal": false,
+    "exam": {
+     "General": "Alert, conversant.",
+     "Neuro": "Oriented to person, place and date. No focal deficits.",
+     "Psychiatric": "Attentive; mildly flat affect."
+    },
+    "vitals": {
+     "hr": 78,
+     "sbp": 138,
+     "dbp": 78,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 98
+    }
+   },
+   "seizure": {
+    "label": "Seizure",
+    "status": "She just had a generalized tonic-clonic seizure lasting about 2 minutes and is now postictal.",
+    "terminal": false,
+    "exam": {
+     "General": "Postictal, responds only to painful stimuli.",
+     "Neuro": "Responds to pain only; no focal deficits; tongue laceration."
+    },
+    "vitals": {
+     "hr": 112,
+     "sbp": 168,
+     "dbp": 94,
+     "rr": 22,
+     "temp": 37.1,
+     "spo2": 92
+    }
+   },
+   "critical": {
+    "label": "Obtunded",
+    "status": "She is unresponsive, breathing slowly and has had another seizure.",
+    "terminal": false,
+    "exam": {
+     "General": "Unresponsive.",
+     "Neuro": "Unresponsive to pain; pupils sluggish; extensor posturing."
+    },
+    "vitals": {
+     "hr": 58,
+     "sbp": 178,
+     "dbp": 98,
+     "rr": 8,
+     "temp": 37.2,
+     "spo2": 86
+    }
+   },
+   "overcorrected": {
+    "label": "Overcorrected",
+    "status": "She feels well, but her urine output has been very high and the latest sodium has risen faster than planned.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 80,
+     "sbp": 136,
+     "dbp": 76,
+     "rr": 14,
+     "temp": 36.8,
+     "spo2": 98
+    }
+   },
+   "arrest": {
+    "label": "Respiratory arrest",
+    "status": "She has stopped breathing and has no pulse. A code has been called.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 60,
+    "unless": [
+     "hypertonic_saline"
+    ],
+    "toState": "seizure",
+    "message": "Nurse: she is having a generalized seizure."
+   },
+   {
+    "atMin": 150,
+    "unless": [
+     "hypertonic_saline"
+    ],
+    "toState": "critical",
+    "message": "Nurse: she is unresponsive, her breathing is slow and she just had another seizure."
+   },
+   {
+    "atMin": 240,
+    "unless": [
+     "hypertonic_saline"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: she has stopped breathing and I cannot find a pulse."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "hypertonic_saline"
+    ],
+    "delayMin": 90,
+    "toState": "improved",
+    "message": "Nurse: she is more awake, the headache is better and she has stopped vomiting."
+   },
+   {
+    "after": [
+     "hypertonic_saline",
+     "tolvaptan"
+    ],
+    "delayMin": 480,
+    "toState": "overcorrected",
+    "message": "Nurse: she has passed a lot of dilute urine and the latest sodium is 131, up 14 since this morning."
+   },
+   {
+    "after": [
+     "hypertonic_saline",
+     "ns_bolus"
+    ],
+    "delayMin": 300,
+    "toState": "baseline",
+    "message": "Nurse: she is drowsy again and the repeat sodium has fallen back to 118."
+   }
+  ],
+  "orders": [
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Sodium 117 mEq/L, potassium 3.9 mEq/L, chloride 84 mEq/L, bicarbonate 24 mEq/L, BUN 7 mg/dL, creatinine 0.6 mg/dL, glucose 104 mg/dL, calcium 9.1 mg/dL.",
+    "stateResults": {
+     "improved": "Sodium 122 mEq/L, potassium 3.8 mEq/L, chloride 89 mEq/L, bicarbonate 24 mEq/L, BUN 7 mg/dL, creatinine 0.6 mg/dL, glucose 101 mg/dL.",
+     "seizure": "Sodium 115 mEq/L, potassium 3.9 mEq/L, chloride 83 mEq/L, bicarbonate 20 mEq/L, BUN 7 mg/dL, creatinine 0.6 mg/dL, glucose 118 mg/dL.",
+     "overcorrected": "Sodium 131 mEq/L, potassium 3.6 mEq/L, chloride 97 mEq/L, bicarbonate 25 mEq/L, BUN 6 mg/dL, creatinine 0.5 mg/dL, glucose 98 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Sodium 117 mEq/L, potassium 3.9 mEq/L, chloride 84 mEq/L, bicarbonate 24 mEq/L, BUN 7 mg/dL, creatinine 0.6 mg/dL, glucose 104 mg/dL, calcium 9.1 mg/dL. Albumin 4.0 g/dL, total protein 7.1 g/dL, AST 22 U/L, ALT 19 U/L, alkaline phosphatase 74 U/L, total bilirubin 0.6 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "osm",
+    "name": "Osmolality, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Serum osmolality 246 mOsm/kg H2O.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "urine_osm",
+    "name": "Urine osmolality",
+    "aliases": [
+     "urine osmolality",
+     "urine osm",
+     "uosm"
+    ],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Urine osmolality 468 mOsm/kg H2O.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "urine_na",
+    "name": "Urine sodium",
+    "aliases": [
+     "urine sodium",
+     "urine na",
+     "spot urine sodium",
+     "urine electrolytes"
+    ],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Urine sodium 62 mEq/L.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Fingerstick glucose 106 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Leukocytes 7,200/mm3, hemoglobin 12.9 g/dL, platelets 241,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "TSH 2.1 μU/mL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cortisol",
+    "name": "Cortisol, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Morning serum cortisol 16 μg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uric_acid",
+    "name": "Uric acid, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Serum uric acid 2.6 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Magnesium 2.0 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Urinalysis: specific gravity 1.016, pH 6.0, no protein, glucose, blood or leukocyte esterase.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 10,
+    "result": "Normal sinus rhythm at 84/min, normal intervals, no ST-segment or T-wave changes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Cardiac monitoring and continuous pulse oximetry started.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "SpO2 97% on room air.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral intravenous catheter placed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Chest x-ray: clear lungs, normal heart size, no mass, effusion or pneumonia.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Noncontrast CT of the head: no hemorrhage, mass or acute infarct; mild age-appropriate atrophy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "hypertonic_saline",
+    "name": "3% sodium chloride bolus",
+    "aliases": [
+     "3% saline",
+     "hypertonic saline",
+     "3% nacl",
+     "hypertonic sodium chloride",
+     "3 percent saline"
+    ],
+    "category": "med",
+    "delayMin": 20,
+    "result": "3% sodium chloride 100 mL given intravenously over 10 minutes; a second dose is ordered if symptoms persist.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "sodium_q2h",
+    "name": "Serial serum sodium every 2 hours",
+    "aliases": [
+     "serial sodium",
+     "sodium q2h",
+     "repeat sodium",
+     "sodium checks",
+     "frequent sodium"
+    ],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "Serial serum sodium: checks every 2 hours ordered with a correction goal of 4 to 6 mEq/L in the first 24 hours and a limit of 8 mEq/L.",
+    "stateResults": {
+     "improved": "Serial sodium: 117 at baseline, 121 at 2 hours, 122 at 4 hours, 123 at 6 hours mEq/L; rise is within the planned limit.",
+     "overcorrected": "Serial sodium: 117 at baseline, 124 at 4 hours, 131 at 10 hours mEq/L; rise exceeds the 24-hour limit."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "stop_sertraline",
+    "name": "Discontinue sertraline",
+    "aliases": [
+     "stop sertraline",
+     "hold sertraline",
+     "discontinue ssri",
+     "stop ssri",
+     "hold zoloft"
+    ],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Sertraline discontinued; added to the allergy and adverse-reaction list as a cause of hyponatremia.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "fluid_restriction",
+    "name": "Fluid restriction",
+    "aliases": [
+     "fluid restriction",
+     "free water restriction",
+     "restrict fluids"
+    ],
+    "category": "nursing",
+    "delayMin": 10,
+    "result": "Free water restricted to less than 1 liter per day.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ondansetron 4 mg intravenously given; nausea improves.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lorazepam",
+    "name": "Lorazepam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Lorazepam 2 mg intravenously given.",
+    "stateResults": {
+     "seizure": "Lorazepam 2 mg intravenously given; the seizure stops after 2 minutes."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "desmopressin",
+    "name": "Desmopressin",
+    "aliases": [
+     "ddavp",
+     "desmopressin",
+     "dDAVP"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Desmopressin 2 μg intravenously given; urine output decreases.",
+    "stateResults": {
+     "overcorrected": "Desmopressin 2 μg intravenously given with 5% dextrose in water; urine output falls and the next sodium is 129 mEq/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "0.9% sodium chloride 1 liter infused.",
+    "class": "harmful",
+    "why": "In SIADH with urine osmolality above the infused fluid, the sodium is excreted and the water retained, which can lower the serum sodium further."
+   },
+   {
+    "key": "tolvaptan",
+    "name": "Tolvaptan",
+    "aliases": [
+     "tolvaptan",
+     "samsca",
+     "vaptan",
+     "conivaptan"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Tolvaptan 15 mg given orally.",
+    "class": "harmful",
+    "why": "Starting a vasopressin antagonist together with hypertonic saline in acute symptomatic hyponatremia risks overcorrection and osmotic demyelination."
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Furosemide 20 mg intravenously given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer 0.38 μg/mL FEU (normal).",
+    "class": "unnecessary",
+    "why": "There is no clinical suspicion of venous thromboembolism."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 32 U/L.",
+    "class": "unnecessary",
+    "why": "She has no abdominal pain or findings to suggest pancreatitis."
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "MRI of the brain: no acute abnormality.",
+    "class": "unnecessary",
+    "why": "A normal CT and a clear metabolic cause make urgent MRI unnecessary; MRI findings of osmotic demyelination, if it occurs, appear days later."
+   },
+   {
+    "key": "lp",
+    "name": "Lumbar puncture",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 60,
+    "result": "Lumbar puncture: opening pressure normal, CSF clear, 1 leukocyte/mm3, protein 38 mg/dL, glucose 64 mg/dL.",
+    "class": "unnecessary",
+    "why": "She is afebrile with no meningeal signs, and her symptoms are explained by hyponatremia."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "CT of the abdomen and pelvis: no acute abnormality.",
+    "class": "unnecessary",
+    "why": "Nothing in the history or examination points to an abdominal process."
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Troponin I below the 99th percentile.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "consult_psych",
+    "name": "Psychiatry consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Psychiatry: recommends stopping sertraline and, once sodium is stable, considering mirtazapine for depression with sodium checks after starting.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_neph",
+    "name": "Nephrology consultation",
+    "aliases": [
+     "nephrology",
+     "renal consult",
+     "consult nephrology"
+    ],
+    "category": "consult",
+    "delayMin": 120,
+    "result": "Nephrology: agrees with SSRI-associated SIADH; recommends sodium checks every 2 hours, stopping hypertonic saline once symptoms resolve, and desmopressin if the rise approaches the daily limit.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "You explain that sertraline likely caused the low sodium, that similar drugs can do the same, and that a sodium level should be checked within weeks of starting any new antidepressant or diuretic.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_falls",
+    "name": "Counsel: fall prevention",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "You review fall risk from hyponatremia and confusion and arrange a home safety check.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_return",
+    "name": "Counsel: return precautions / call 911",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "You explain warning symptoms (headache, nausea, confusion, unsteadiness) that should prompt urgent return.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "intubation",
+    "name": "Endotracheal intubation",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 15,
+    "result": "Patient intubated.",
+    "stateResults": {
+     "seizure": "Patient intubated after the seizure; airway secured."
+    },
+    "class": "harmful",
+    "why": "She is protecting her airway; intubation exposes her to risk without benefit unless she cannot protect her airway."
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Serum electrolytes",
+    "deadlineMin": 30,
+    "points": 10,
+    "why": "A metabolic panel confirms severe hyponatremia as the cause of her confusion and vomiting."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac and pulse oximetry monitoring",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Severe symptomatic hyponatremia can progress to seizures and respiratory arrest."
+   },
+   {
+    "keys": [
+     "hypertonic_saline"
+    ],
+    "label": "3% saline bolus",
+    "deadlineMin": 60,
+    "points": 20,
+    "why": "Severe symptoms (vomiting, confusion) with sodium of 117 mEq/L need a hypertonic saline bolus to raise sodium by 4 to 6 mEq/L and reduce cerebral edema."
+   },
+   {
+    "keys": [
+     "osm"
+    ],
+    "label": "Serum osmolality",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Low serum osmolality confirms hypotonic hyponatremia."
+   },
+   {
+    "keys": [
+     "urine_osm"
+    ],
+    "label": "Urine osmolality",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Urine osmolality above 100 mOsm/kg shows ADH activity and separates SIADH from primary polydipsia or low solute intake."
+   },
+   {
+    "keys": [
+     "urine_na"
+    ],
+    "label": "Urine sodium",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Urine sodium above 30 mEq/L in a euvolemic patient supports SIADH over hypovolemia."
+   },
+   {
+    "keys": [
+     "sodium_q2h"
+    ],
+    "label": "Serial sodium checks",
+    "deadlineMin": 180,
+    "points": 15,
+    "why": "Frequent sodium checks prevent overcorrection beyond 8 mEq/L in 24 hours and osmotic demyelination."
+   },
+   {
+    "keys": [
+     "stop_sertraline"
+    ],
+    "label": "Stop the offending SSRI",
+    "deadlineMin": 240,
+    "points": 10,
+    "why": "SSRIs are a common cause of SIADH in older adults; stopping the drug removes the cause."
+   },
+   {
+    "keys": [
+     "tsh"
+    ],
+    "label": "Thyroid function",
+    "deadlineMin": 360,
+    "points": 5,
+    "why": "Hypothyroidism must be excluded before diagnosing SIADH."
+   },
+   {
+    "keys": [
+     "cortisol"
+    ],
+    "label": "Adrenal function",
+    "deadlineMin": 360,
+    "points": 5,
+    "why": "Adrenal insufficiency must be excluded before diagnosing SIADH."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "ns_bolus"
+    ],
+    "penalty": 10,
+    "why": "Isotonic saline can worsen hyponatremia in SIADH because the kidney excretes the salt and retains the water."
+   },
+   {
+    "keys": [
+     "tolvaptan"
+    ],
+    "penalty": 15,
+    "why": "A vasopressin antagonist given with hypertonic saline risks rapid overcorrection and osmotic demyelination."
+   },
+   {
+    "keys": [
+     "intubation"
+    ],
+    "penalty": 10,
+    "why": "Intubation without airway compromise adds risk without benefit."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Medication-induced hyponatremia",
+    "points": 5,
+    "why": "She should avoid restarting an SSRI without a plan and have sodium checked after starting drugs that cause SIADH."
+   },
+   {
+    "keys": [
+     "counsel_falls"
+    ],
+    "label": "Fall prevention",
+    "points": 5,
+    "why": "Even mild chronic hyponatremia raises fall and fracture risk in older adults who live alone."
+   },
+   {
+    "keys": [
+     "counsel_return"
+    ],
+    "label": "Return precautions",
+    "points": 5,
+    "why": "Recurrent headache, nausea or confusion may signal recurrent hyponatremia."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 180,
+   "points": 10,
+   "why": "Severe symptomatic hyponatremia treated with hypertonic saline needs close neurologic and sodium monitoring in an intensive care setting."
+  },
+  "idealManagement": [
+   "0–10 min: place IV, start cardiac and pulse oximetry monitoring, check fingerstick glucose.",
+   "0–30 min: send basic metabolic panel, serum osmolality, urine osmolality and urine sodium.",
+   "As soon as sodium of 117 mEq/L returns with severe symptoms: give 100 mL of 3% saline over 10 minutes, repeating up to two more times if symptoms persist.",
+   "Target a rise of 4 to 6 mEq/L in the first hours; check sodium every 2 hours and limit the rise to 8 mEq/L in 24 hours in this high-risk patient.",
+   "Stop sertraline and avoid isotonic saline and vasopressin antagonists.",
+   "Exclude hypothyroidism and adrenal insufficiency with TSH and cortisol; obtain chest x-ray and head CT to look for other causes of SIADH and of confusion.",
+   "Admit to the ICU; give desmopressin with 5% dextrose if correction exceeds the limit.",
+   "Once symptoms resolve, restrict free water and involve psychiatry to choose a safer antidepressant.",
+   "Before discharge: counsel on medication-induced hyponatremia, fall prevention and return precautions."
+  ],
+  "maxSimMin": 1440
+ }
+}

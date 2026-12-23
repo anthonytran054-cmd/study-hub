@@ -1,0 +1,554 @@
+{
+ "kind": "day",
+ "date": "2026-12-23",
+ "theme": {
+  "id": "lead",
+  "name": "Informatics leadership: governance, procurement and change",
+  "short": "Leadership"
+ },
+ "anchor": "vendor evaluation, RFPs and contracting for imaging IT",
+ "source": "daily",
+ "createdAt": 1798006485306,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Five-year total cost of ownership",
+   "stem": "Your hospital is replacing its PACS (picture archiving and communication system, the software that stores and displays images such as CT scans and radiographs). On a radiology elective, you sit in on the selection committee. Two finalists have submitted price quotes, shown in the table. The committee compares the 5-year total cost of ownership (TCO), meaning every cost the hospital will pay over the period, not just the purchase price. Assume no other costs and no price increases.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Cost item",
+     "Vendor A (perpetual license)",
+     "Vendor B (subscription)"
+    ],
+    "rows": [
+     [
+      "One-time license",
+      "$400,000",
+      "None"
+     ],
+     [
+      "One-time implementation",
+      "$50,000",
+      "Included"
+     ],
+     [
+      "Annual support and maintenance",
+      "18% of license, paid in each of years 1–5",
+      "None (included)"
+     ],
+     [
+      "Annual subscription fee",
+      "None",
+      "$170,000 in each of years 1–5"
+     ]
+    ],
+    "caption": "Price quotes from two PACS vendors over a 5-year contract."
+   },
+   "leadIn": "Which statement correctly compares the 5-year TCO of the two offers?",
+   "choices": [
+    {
+     "text": "Vendor A is cheaper by $112,000",
+     "why": "This counts support for only 4 years, as if year 1 were free under warranty, which the quote does not say."
+    },
+    {
+     "text": "Vendor A is cheaper by $400,000",
+     "why": "This compares only the license and implementation with B's subscription and ignores 5 years of support fees."
+    },
+    {
+     "text": "Vendor A is cheaper by $90,000",
+     "why": "This leaves out Vendor A's $50,000 implementation fee."
+    },
+    {
+     "text": "Vendor B is cheaper by $40,000",
+     "why": "The difference is right but the direction is reversed; B's total is the higher one."
+    },
+    {
+     "text": "Vendor A is cheaper by $40,000",
+     "why": "A costs $400,000 + $50,000 + 5 × $72,000 = $810,000; B costs 5 × $170,000 = $850,000."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Vendor A: license $400,000 + implementation $50,000 + support 0.18 × $400,000 = $72,000 per year × 5 years = $360,000, for a total of $810,000. Vendor B: $170,000 × 5 = $850,000, with implementation included. A is cheaper by $850,000 − $810,000 = $40,000. The large up-front price of A hides most of its true cost, which comes from recurring support; TCO puts one-time and recurring costs on the same footing.",
+   "objective": "Calculate 5-year total cost of ownership by adding one-time costs and every year of recurring fees, and compare offers on that basis rather than on purchase price.",
+   "source": "General principles of IT procurement and total cost of ownership; SIIM-endorsed informatics texts such as Branstetter BF (ed), Practical Imaging Informatics (Springer)",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Payback period for an AI tool",
+   "stem": "A radiology department is considering an AI tool that flags normal chest radiographs so they can be read faster. The vendor charges a one-time integration fee of $90,000 plus a subscription of $30,000 per year. The department estimates the tool will reduce overnight reads sent to an outside teleradiology group by $60,000 per year (gross savings, before paying the subscription). The finance office defines the payback period as the one-time fee divided by net annual savings, meaning gross savings minus the yearly subscription. Assume savings and the subscription are spread evenly over each year and ignore interest.",
+   "figure": null,
+   "leadIn": "Using the finance office's definition, what is the payback period?",
+   "choices": [
+    {
+     "text": "6 years",
+     "why": "This divides the fee by half the net savings; there is no reason to halve them."
+    },
+    {
+     "text": "3 years",
+     "why": "Net savings are $60,000 − $30,000 = $30,000 per year, and $90,000 ÷ $30,000 = 3 years."
+    },
+    {
+     "text": "4 years",
+     "why": "This would be right only if net savings were $22,500 per year."
+    },
+    {
+     "text": "2 years",
+     "why": "This adds one year of subscription to the one-time fee and divides by gross savings, which mixes one-time and recurring costs."
+    },
+    {
+     "text": "1.5 years",
+     "why": "This divides the one-time fee by gross savings ($90,000 ÷ $60,000) and ignores the subscription, which the definition subtracts."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "Payback period = one-time investment ÷ net annual savings. Net annual savings = $60,000 saved − $30,000 subscription = $30,000. Payback = $90,000 ÷ $30,000 = 3 years. After year 3 the tool saves $30,000 per year, as long as the savings estimate holds, which is why departments should measure the savings after go-live rather than rely on the vendor's estimate.",
+   "objective": "Compute a simple payback period as the one-time cost divided by net annual savings after recurring fees.",
+   "source": "General principles of return-on-investment analysis in health IT",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Weighted vendor scoring",
+   "stem": "A committee evaluating three vendors of a radiology reporting system agreed on criteria and weights before seeing any demonstrations. Each committee member scored each vendor from 1 (poor) to 5 (excellent), and the average scores are shown. A radiologist on the committee says Vendor X should win because it scored best on clinical workflow, the criterion she cares about most.",
+   "figure": {
+    "type": "table",
+    "columns": [
+     "Criterion (weight)",
+     "Vendor X",
+     "Vendor Y",
+     "Vendor Z"
+    ],
+    "rows": [
+     [
+      "Clinical workflow (40%)",
+      "5",
+      "4",
+      "3"
+     ],
+     [
+      "Integration and standards (30%)",
+      "2",
+      "4",
+      "5"
+     ],
+     [
+      "5-year cost (20%)",
+      "4",
+      "3",
+      "5"
+     ],
+     [
+      "Vendor support (10%)",
+      "4",
+      "3",
+      "2"
+     ]
+    ],
+    "caption": "Average committee scores (1–5) for three vendors, with prespecified weights."
+   },
+   "leadIn": "Based on the prespecified weights, which vendor ranks first?",
+   "choices": [
+    {
+     "text": "Vendor Y, weighted score 3.7",
+     "why": "Y: 1.6 + 1.2 + 0.6 + 0.3 = 3.7, the lowest of the three."
+    },
+    {
+     "text": "Vendor X, weighted score 3.8",
+     "why": "X: 2.0 + 0.6 + 0.8 + 0.4 = 3.8; its weak integration score pulls it below Z."
+    },
+    {
+     "text": "Vendor Z, weighted score 3.9",
+     "why": "Z: 0.4 × 3 + 0.3 × 5 + 0.2 × 5 + 0.1 × 2 = 1.2 + 1.5 + 1.0 + 0.2 = 3.9, the highest."
+    },
+    {
+     "text": "Vendor X, because clinical workflow has the largest weight",
+     "why": "The heaviest criterion does not decide the result alone; every weighted criterion counts."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Multiply each score by its weight and add. X = 0.4(5) + 0.3(2) + 0.2(4) + 0.1(4) = 3.8. Y = 0.4(4) + 0.3(4) + 0.2(3) + 0.1(3) = 3.7. Z = 0.4(3) + 0.3(5) + 0.2(5) + 0.1(2) = 3.9. Z ranks first. Agreeing on weights before demonstrations keeps the decision from being driven by one person's priority or by an impressive demo; the close scores also suggest the committee should check references and test integration before signing.",
+   "objective": "Rank vendors with a prespecified weighted scoring matrix and recognize that the heaviest criterion alone does not decide the result.",
+   "source": "General procurement practice for weighted evaluation of RFP responses",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Reading a service-level agreement",
+   "stem": "Your hospital uses a cloud-hosted image viewer under the service-level agreement (SLA, the contract section that defines promised performance) excerpted in the figure. On a Saturday, the vendor takes the viewer offline from 06:00 to 10:00 for an upgrade it announced by email 7 days earlier. Emergency department physicians cannot view images for those 4 hours, and the radiology chair asks whether the hospital is owed a service credit.",
+   "figure": {
+    "type": "code",
+    "lang": "text",
+    "text": "SECTION 4. SERVICE AVAILABILITY\n4.1 Target: 99.9% availability per calendar month.\n4.2 Availability is measured at the Provider's data center.\n4.3 Excluded from the calculation:\n    (a) Scheduled maintenance announced at least\n        72 hours in advance;\n    (b) Outages caused by the Customer's network.\n4.4 Service credit: 5% of the monthly fee for each\n    0.1% (or part thereof) below the target.",
+    "caption": "Excerpt from a cloud image viewer service-level agreement."
+   },
+   "leadIn": "How does the Saturday outage count under this agreement?",
+   "choices": [
+    {
+     "text": "It is excluded because it happened on a weekend",
+     "why": "The excerpt has no weekend exclusion; the reason it does not count is the advance notice."
+    },
+    {
+     "text": "It earns credit because clinicians could not view images",
+     "why": "Clinical impact does not matter under this wording; the contract defines availability narrowly."
+    },
+    {
+     "text": "It earns credit because 4 hours exceeds the monthly allowance",
+     "why": "Four hours would exceed the roughly 43 minutes allowed in a 30-day month, but this outage is excluded from the calculation."
+    },
+    {
+     "text": "It earns credit only if the hospital network was working",
+     "why": "The network exclusion is irrelevant here; the outage was the vendor's planned upgrade."
+    },
+    {
+     "text": "It is excluded as announced scheduled maintenance",
+     "why": "Clause 4.3(a) excludes maintenance announced at least 72 hours ahead; this was announced 7 days ahead."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Clause 4.3(a) removes scheduled maintenance announced at least 72 hours in advance from the availability calculation. The upgrade was announced 7 days ahead, so it does not count, even though the emergency department lost access for 4 hours. The lesson for contracting is that the uptime percentage matters less than its exclusions and where it is measured (here at the vendor's data center, not at the reading workstation). A hospital can negotiate limits on maintenance windows, such as caps on hours per month or times of low clinical volume, and a downtime viewing plan.",
+   "objective": "Read SLA exclusions and measurement points to decide whether an outage counts against the promised availability.",
+   "source": "General principles of IT service-level agreements; vendor-specific terms vary by contract",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q5",
+   "skill": "Application",
+   "topic": "PACS migration validation",
+   "stem": "Your hospital is moving 12 years of images from an old PACS archive to a new one. Cutover to the new system happened last month, and the old archive is scheduled to be switched off in 2 weeks. On your medicine rotation, a resident asks you to pull up a patient's prior chest CT from 3 years ago, but the new PACS shows no prior exams for her. The PACS team finds that her medical record number was merged with a duplicate record 2 years ago, and her older studies in the old archive are still filed under the retired number.",
+   "figure": null,
+   "leadIn": "Which action should the PACS team take before the old archive is switched off?",
+   "choices": [
+    {
+     "text": "Migrate the entire archive again from the beginning with the same settings",
+     "why": "Repeating the same process with the same rules will miss the same studies."
+    },
+    {
+     "text": "Fix this patient's record and keep the planned switch-off date",
+     "why": "Fixing one patient treats a symptom; record merges affect many patients, and others are likely missing too."
+    },
+    {
+     "text": "Reconcile study counts between archives and fix every exception found",
+     "why": "A study-level reconciliation finds all studies missed by the migration, such as those under merged or retired record numbers, so they can be corrected before the source is gone."
+    },
+    {
+     "text": "Ask clinicians to report any other missing priors they come across",
+     "why": "Relying on clinicians to notice gaps finds only a fraction of missing studies, and only after care is affected."
+    },
+    {
+     "text": "Keep the old archive running indefinitely as a second viewer for priors",
+     "why": "Running two systems forever adds cost and makes clinicians search two places; the gaps should be fixed."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Migration errors are rarely limited to one patient. Record merges, mismatched identifiers and studies with incomplete data commonly fail to migrate or land under the wrong patient. The safe practice is a systematic reconciliation that compares the source and destination archives study by study (for example, by the unique study identifier that DICOM, the imaging file standard, assigns to every exam) and works an exception list. The old archive should stay available, at least read-only, until that reconciliation is complete; migration contracts should spell out who performs it and what counts as acceptance.",
+   "objective": "Validate a PACS migration with study-level reconciliation between source and destination and resolve exceptions before decommissioning the old archive.",
+   "source": "DICOM PS3.3 (Study Instance UID as the unique study identifier); general PACS migration practice",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Information blocking and patient access",
+   "stem": "Under the 21st Century Cures Act information blocking rules, patients can see their imaging reports in the patient portal as soon as the reports are final. A group of ordering physicians asks the radiology informatics committee to hold every imaging report from the portal for 7 days so they can discuss results with patients first.",
+   "figure": null,
+   "leadIn": "Which response best reflects the federal rules?",
+   "choices": [
+    {
+     "text": "A delay is allowed because physicians own the reports they order",
+     "why": "The rules center on the patient's access to their own electronic health information, not on clinician ownership."
+    },
+    {
+     "text": "A delay is allowed if the portal shows a notice explaining it",
+     "why": "A notice does not turn a practice that interferes with access into a permitted one."
+    },
+    {
+     "text": "A delay is required by HIPAA until the ordering physician signs off",
+     "why": "HIPAA gives patients a right of access; it does not require clinician sign-off before release."
+    },
+    {
+     "text": "A blanket delay of all reports is likely information blocking",
+     "why": "Routine, across-the-board delays interfere with patient access; exceptions such as preventing harm require an individualized determination."
+    },
+    {
+     "text": "A delay is allowed for any report that contains a new cancer finding",
+     "why": "A category-wide delay for a type of finding is still not an individualized determination of harm."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The ONC information blocking rule, implementing the 21st Century Cures Act, treats practices that are likely to interfere with access to electronic health information as information blocking unless an exception applies. The preventing harm exception requires a licensed professional's individualized determination about a specific patient, not a blanket policy. A patient's own request to delay or not receive results can be honored. Departments respond instead by making reports understandable and giving clinicians timely alerts about significant results.",
+   "objective": "Recognize that a blanket delay of imaging reports in the patient portal is likely information blocking under the Cures Act rule, while individualized and patient-requested delays can fit an exception.",
+   "source": "ONC 21st Century Cures Act Final Rule, 45 CFR Part 171 (information blocking), 2020",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q7",
+   "skill": "Concept",
+   "topic": "Exit and data-portability terms",
+   "stem": "A hospital is negotiating a 7-year contract for a cloud-based vendor neutral archive (VNA, a long-term image store meant to hold images from many systems). The legal team asks the radiology informatics lead which contract term best protects the hospital if it later leaves the vendor.",
+   "figure": null,
+   "leadIn": "Which contract term best protects against being locked in to the vendor?",
+   "choices": [
+    {
+     "text": "An automatic renewal clause with a 1-year notice period to cancel",
+     "why": "Automatic renewal tends to extend lock-in rather than protect against it."
+    },
+    {
+     "text": "Storage of images in the vendor's own compressed format to save space",
+     "why": "A proprietary format increases lock-in, because other systems may not be able to read the images."
+    },
+    {
+     "text": "A guaranteed price freeze for the full length of the contract",
+     "why": "Price protection is useful but does nothing to get the data out at the end."
+    },
+    {
+     "text": "Export of all images in standard DICOM format at a set cost on exit",
+     "why": "A defined right to export every image and its data in a standard, non-proprietary format, with known cost and timeline, makes leaving practical."
+    },
+    {
+     "text": "A promise of 99.99% availability with service credits for outages",
+     "why": "Availability protects daily operations, not the ability to move the archive."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Image archives grow for years, so the hardest part of changing vendors is moving the data. The strongest protection is an exit clause that guarantees export of all images and related data (such as annotations and key images) in standard DICOM format, with a defined fee, timeline and level of assistance, and that confirms the hospital owns its data. Other terms such as price protection and uptime guarantees matter but do not solve lock-in.",
+   "objective": "Include data-ownership and standard-format export terms in imaging IT contracts to reduce vendor lock-in.",
+   "source": "DICOM standard (PS3); IHE Radiology Technical Framework; general imaging IT contracting practice",
+   "domain": "Leadership"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "DICOM Conformance Statements in an RFP",
+   "stem": "As part of a request for proposal (RFP, a formal document asking vendors to describe how their product meets the hospital's needs), a radiology department asks every CT scanner vendor for its DICOM Conformance Statement. DICOM is the standard format and network protocol for medical images. A committee member asks what this document will tell them.",
+   "figure": null,
+   "leadIn": "Which statement best describes what a DICOM Conformance Statement provides?",
+   "choices": [
+    {
+     "text": "FDA clearance confirming that the scanner is safe for clinical use",
+     "why": "Regulatory clearance is separate and does not describe DICOM support."
+    },
+    {
+     "text": "A guarantee that the scanner will work with any PACS that uses DICOM",
+     "why": "Two products can both claim DICOM conformance yet not support the same services or options, so local testing is still needed."
+    },
+    {
+     "text": "The vendor's own account of the DICOM services it supports",
+     "why": "It is the vendor's own description of supported DICOM services, roles and data, used to predict and check compatibility."
+    },
+    {
+     "text": "An independent certification that the scanner passed DICOM testing",
+     "why": "DICOM has no official certification program; the statement is written by the vendor."
+    },
+    {
+     "text": "A record of how the scanner was configured at the hospital's site",
+     "why": "Site configuration is done and documented during installation, not in the vendor's generic statement."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "DICOM PS3.2 defines the Conformance Statement as the document in which a vendor describes how its product implements DICOM: which services it supports (for example, sending images or receiving a worklist), in which roles, and with which data and options. Comparing statements helps predict whether two systems can work together, but it is not a certification or a guarantee. RFPs therefore ask for the statement and then require testing during acceptance, often guided by IHE integration profiles and the vendor's IHE Integration Statement.",
+   "objective": "Use DICOM Conformance Statements to compare vendors' supported DICOM services, recognizing they are vendor self-descriptions that still require local testing.",
+   "source": "DICOM PS3.2 Conformance; IHE Radiology Technical Framework",
+   "domain": "Leadership"
+  }
+ ],
+ "article": {
+  "title": "Buying imaging IT: how radiology departments choose and contract with vendors",
+  "dek": "The PACS, reporting and AI tools you use on every radiology rotation were chosen through a procurement process, and the quality of that process shapes what works, what breaks and what it costs for years.",
+  "sections": [
+   {
+    "heading": "Why procurement matters to a clinician",
+    "markdown": "On a radiology rotation you will use a **PACS** (picture archiving and communication system: the software that stores CT, MR, mammography and radiograph images and shows them on reading screens), a speech-recognition reporting system, and perhaps an AI tool that flags urgent findings. Each was bought from a vendor under a contract that may run 5 to 10 years.\n\nThose contracts decide everyday things: whether a prior exam from another hospital can be imported, how long the system can be down for upgrades, and whether the hospital can take its images with it if it changes vendors. When a scan is \"not in PACS,\" the root cause is sometimes a decision made years earlier in a contract or an interface specification. Clinicians, including radiologists and residents, are increasingly asked to sit on selection committees, because only the people who use a system can judge its workflow.",
+    "figure": null
+   },
+   {
+    "heading": "The procurement process step by step",
+    "markdown": "Most hospitals follow a version of the process in Figure 1, although names and steps vary by institution.\n\n1. **Define needs.** A team of radiologists, technologists, IT staff, finance and security writes down what the system must do, separating must-haves (for example, support for the hospital's breast imaging workflow) from nice-to-haves.\n2. **Request for information (RFI).** A short questionnaire to many vendors to learn what the market offers.\n3. **Request for proposal (RFP).** A detailed document sent to a shortlist, asking each vendor to explain how it meets each requirement and to quote prices. Good RFPs ask for evidence, such as the vendor's DICOM Conformance Statement (the vendor's own description of which parts of DICOM, the imaging standard, its product supports) and IHE Integration Statements (which IHE profiles, or standard recipes for connecting systems, it implements).\n4. **Demonstrations and reference calls.** Scripted demos using the hospital's own scenarios work better than the vendor's polished tour. Calls to current customers of similar size reveal what the sales team will not.\n5. **Scoring.** A weighted matrix, agreed before demos, turns opinions into a defensible ranking.\n6. **Contract negotiation**, then **acceptance testing** after installation, before final payment.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "Define needs",
+       "sub": "must-haves vs nice-to-haves"
+      },
+      {
+       "label": "RFI",
+       "sub": "scan the market"
+      },
+      {
+       "label": "RFP",
+       "sub": "detailed answers and prices"
+      },
+      {
+       "label": "Demos and references",
+       "sub": "scripted, local scenarios"
+      },
+      {
+       "label": "Weighted scoring",
+       "sub": "weights set in advance"
+      },
+      {
+       "label": "Contract",
+       "sub": "SLA, exit, data rights"
+      },
+      {
+       "label": "Acceptance testing",
+       "sub": "before final payment"
+      }
+     ],
+     "caption": "Figure 1. A typical imaging IT procurement sequence. Steps and names vary by institution."
+    }
+   },
+   {
+    "heading": "Comparing vendors fairly",
+    "markdown": "A **weighted scoring matrix** lists criteria, gives each a weight that adds to 100%, and has evaluators score each vendor (often 1 to 5). The weighted score is the sum of weight × score. Setting weights **before** demonstrations matters: otherwise the committee tends to adjust them after the fact to favor the vendor it already likes.\n\nPrice should be compared as **total cost of ownership (TCO)**: every cost over the contract, not just the purchase price. A traditional **perpetual license** (pay once to own the right to use the software) usually comes with annual support fees, often a percentage of the license. A **subscription** bundles software, support and sometimes hosting into a yearly fee.\n\n**Worked example.** Vendor A charges a $300,000 license, $60,000 for implementation and 20% of the license ($60,000) per year for support. Vendor B charges $140,000 per year with implementation included. Over 5 years:\n\n- Vendor A: $300,000 + $60,000 + 5 × $60,000 = **$660,000**\n- Vendor B: 5 × $140,000 = **$700,000**\n\nVendor A looks far more expensive in year 1 ($420,000 vs $140,000) but is cheaper over 5 years. Figure 2 shows the cumulative cost each year; the lines cross during year 4. Hidden costs, such as interface fees, extra storage, training and the staff time for migration, should be added to both sides.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Contract year",
+     "yLabel": "Cumulative cost ($ thousands)",
+     "series": [
+      {
+       "label": "Vendor A (license)",
+       "points": [
+        [
+         1,
+         420
+        ],
+        [
+         2,
+         480
+        ],
+        [
+         3,
+         540
+        ],
+        [
+         4,
+         600
+        ],
+        [
+         5,
+         660
+        ]
+       ]
+      },
+      {
+       "label": "Vendor B (subscription)",
+       "points": [
+        [
+         1,
+         140
+        ],
+        [
+         2,
+         280
+        ],
+        [
+         3,
+         420
+        ],
+        [
+         4,
+         560
+        ],
+        [
+         5,
+         700
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 5,
+       "y": 660,
+       "label": "5-year TCO A"
+      }
+     ],
+     "caption": "Figure 2. Cumulative cost of the worked example. A costs more early but less by year 5."
+    }
+   },
+   {
+    "heading": "What to look for in the contract",
+    "markdown": "A few clauses deserve clinical attention.\n\n- **Service-level agreement (SLA):** the promised availability, often stated as a percentage. 99.9% sounds high but allows about 43 minutes of downtime in a 30-day month, and the fine print usually **excludes** announced maintenance and measures uptime at the vendor's data center rather than at the reading room. Ask for limits on maintenance windows and a downtime plan.\n- **Data ownership and exit:** the hospital should own its images and reports and have the right to export them in standard formats (DICOM for images, HL7 or similar for reports) at a set cost and timeline when the contract ends. Proprietary storage formats make leaving expensive.\n- **Interfaces and standards:** list the interfaces required (orders from the EHR, results back to the EHR, worklists to scanners) and who pays for each.\n- **Security and privacy:** vendors that handle protected health information on the hospital's behalf need a HIPAA business associate agreement, plus agreed security controls and breach notification terms.\n- **AI-specific terms:** for AI tools, ask what the FDA-cleared indications are, whether the vendor may use local data to retrain models, how updates are communicated, and what performance monitoring is provided. These terms vary widely by vendor.",
+    "figure": null
+   },
+   {
+    "heading": "After signing: acceptance and change",
+    "markdown": "**Acceptance testing** checks the installed system against the contract before final payment: images arrive complete, hanging protocols (the rules for arranging images on screen) work, and interfaces pass real orders and reports. For a PACS replacement, this includes reconciling every migrated study against the old archive.\n\nEven a well-chosen system can fail if users are not prepared. Early involvement of radiologists and technologists, training before go-live and on-site support during the first weeks are part of the project, not extras. As a student or resident, you can help by reporting problems precisely (patient, accession number, time, what you expected) rather than saying \"PACS is broken.\"",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Imaging IT contracts often run 5 to 10 years, so procurement decisions shape daily workflow long after the purchase.",
+   "An RFP asks shortlisted vendors to show how they meet specific requirements, ideally with evidence such as DICOM Conformance and IHE Integration Statements.",
+   "Set the weights of a scoring matrix before demonstrations to keep the comparison fair and defensible.",
+   "Compare price as total cost of ownership, adding one-time costs and every year of recurring fees.",
+   "Read SLA exclusions and measurement points, not just the availability percentage.",
+   "Protect the exit: the hospital should own its data and be able to export it in standard formats at a known cost.",
+   "Acceptance testing and change management are part of the purchase, not afterthoughts."
+  ],
+  "glossary": [
+   {
+    "term": "RFP (request for proposal)",
+    "definition": "A formal document asking selected vendors to describe how their product meets listed requirements and to quote prices."
+   },
+   {
+    "term": "Total cost of ownership (TCO)",
+    "definition": "All costs of a system over a defined period, including licenses, implementation, support, hosting and internal staff time."
+   },
+   {
+    "term": "Service-level agreement (SLA)",
+    "definition": "The part of a contract that defines promised performance, such as availability and response times, and the remedies if it is missed."
+   },
+   {
+    "term": "DICOM Conformance Statement",
+    "definition": "A vendor-written document describing which DICOM services, roles and options its product supports."
+   },
+   {
+    "term": "Vendor lock-in",
+    "definition": "Dependence on one vendor because leaving would be too costly or difficult, often because data are in proprietary formats."
+   },
+   {
+    "term": "Acceptance testing",
+    "definition": "Structured testing of an installed system against contract requirements before the hospital formally accepts it."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A quote lists a $250,000 license with 20% annual support for 5 years and no other costs. What is the 5-year TCO?",
+    "a": "$500,000: $250,000 plus 5 × $50,000 of support."
+   },
+   {
+    "q": "An SLA promises 99.9% availability but excludes maintenance announced 72 hours ahead. A 3-hour announced upgrade takes down image viewing. Does it count against the SLA?",
+    "a": "No; announced maintenance is excluded, which is why maintenance windows should be negotiated."
+   },
+   {
+    "q": "Why should the weights in a vendor scoring matrix be set before demonstrations?",
+    "a": "So that the weights reflect the department's needs rather than being adjusted afterward to favor a preferred vendor."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard, PS3.2: Conformance (NEMA)",
+   "IHE Radiology Technical Framework (IHE International)",
+   "Branstetter BF, ed. Practical Imaging Informatics: Foundations and Applications for Medical Imaging (SIIM, Springer)",
+   "HHS, HIPAA business associate guidance and sample business associate agreement provisions"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "workflow",
+  "seed": 3923228078
+ }
+}
