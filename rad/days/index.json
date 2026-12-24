@@ -481,5 +481,22 @@
    "Include data-ownership and standard-format export terms in imaging IT contracts to reduce vendor lock-in.",
    "Use DICOM Conformance Statements to compare vendors' supported DICOM services, recognizing they are vendor self-descriptions that still require local testing."
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "themeId": "metrics",
+  "themeName": "Diagnostic performance: ROC, PR and operating points",
+  "anchor": "precision–recall curves under class imbalance",
+  "level": "ms4",
+  "objectives": [
+   "Calculate F1 as the harmonic mean of precision and recall from a confusion matrix and explain why it ignores true negatives.",
+   "Compute PPV from sensitivity, specificity and prevalence with a 2×2 table and recognize that low prevalence lowers PPV.",
+   "Compare crossing ROC curves at the clinically required false positive rate rather than by overall AUC.",
+   "Interpret a precision–recall curve against its no-skill baseline, which equals the prevalence rather than 0.5.",
+   "Explain that a low false positive rate can coexist with low precision when negatives vastly outnumber positives, which PR curves reveal and ROC curves hide.",
+   "Identify sensitivity, specificity and likelihood ratios as prevalence-independent, and PPV, NPV, F1 and accuracy as prevalence-dependent.",
+   "Address alert fatigue after deploying an AI tool at a lower-prevalence site by auditing local precision and recall and resetting the operating point with clinicians.",
+   "Explain that MRMC reader studies account for reader and case variability so that the effect of an AI aid generalizes beyond the specific readers and cases."
+  ]
  }
 ]

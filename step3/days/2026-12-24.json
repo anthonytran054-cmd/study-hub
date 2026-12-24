@@ -1,0 +1,1303 @@
+{
+ "kind": "day",
+ "date": "2026-12-24",
+ "theme": {
+  "id": "id",
+  "name": "Infectious disease + Epidemiology"
+ },
+ "anchor": "infective endocarditis",
+ "source": "daily",
+ "createdAt": 1798092764820,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Outbreak investigation: food-specific attack rates",
+   "stem": "A county health officer investigates an outbreak of vomiting and diarrhea among the 100 guests at a holiday banquet. Every guest is interviewed, and 50 became ill within 2 to 8 hours of the meal. The food-specific results are:\n- Roast turkey: ate it, 30 of 60 ill; did not eat it, 20 of 40 ill\n- Potato salad: ate it, 45 of 55 ill; did not eat it, 5 of 45 ill\n- Green beans: ate it, 25 of 50 ill; did not eat it, 25 of 50 ill\n- Dinner rolls: ate it, 40 of 80 ill; did not eat it, 10 of 20 ill\n- Custard pie: ate it, 20 of 40 ill; did not eat it, 30 of 60 ill",
+   "leadIn": "Which of the following is the relative risk of illness for the food item most likely responsible for this outbreak?",
+   "choices": [
+    {
+     "text": "1.6",
+     "why": "This divides the attack rate among potato salad eaters (82%) by the overall attack rate (50%), which is not a relative risk."
+    },
+    {
+     "text": "9.0",
+     "why": "This is the ratio of ill people who ate the food to ill people who did not (45/5), which ignores the size of each group."
+    },
+    {
+     "text": "7.4",
+     "why": "Correct: attack rate in those who ate potato salad (45/55 = 81.8%) divided by the attack rate in those who did not (5/45 = 11.1%) is 7.4."
+    },
+    {
+     "text": "36",
+     "why": "This is the odds ratio (45 x 40) / (10 x 5); in a cohort of known attendees the relative risk is the appropriate measure and is smaller than the odds ratio when illness is common."
+    },
+    {
+     "text": "1.0",
+     "why": "This is the relative risk for turkey, green beans, rolls and pie, which therefore are not associated with illness."
+    },
+    {
+     "text": "0.82",
+     "why": "This is the attack rate among guests who ate the potato salad (45/55), not a ratio of two attack rates."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "A banquet with a complete guest list is a retrospective cohort, so the food-specific attack rates can be compared directly. Only the potato salad separates ill from well guests: the attack rate is 45/55 = 81.8% among those who ate it and 5/45 = 11.1% among those who did not, giving a relative risk of 0.818 / 0.111 = 7.4. Every other food has equal attack rates in eaters and non-eaters (50% vs 50%), a relative risk of 1.0. The short incubation of 2 to 8 hours also fits a preformed toxin in a food held at room temperature.",
+   "objective": "Calculate food-specific attack rates in a point-source outbreak and identify the vehicle as the food with the highest relative risk of illness.",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice, 3rd edition (Lesson 6, Investigating an Outbreak)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Cardiovascular",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Case-control study: odds ratio",
+   "stem": "Investigators at a regional hospital conduct a case-control study of risk factors for infective endocarditis. Cases are 60 adults with definite infective endocarditis by the modified Duke criteria; controls are 120 adults admitted during the same period for other conditions. Injection drug use within the preceding year is documented in 40 of the 60 cases and in 30 of the 120 controls.",
+   "leadIn": "Which of the following is the odds ratio for infective endocarditis associated with injection drug use in this study?",
+   "choices": [
+    {
+     "text": "6.0",
+     "why": "Correct: the odds of exposure among cases (40/20 = 2.0) divided by the odds of exposure among controls (30/90 = 0.33) is 6.0."
+    },
+    {
+     "text": "2.7",
+     "why": "This is the ratio of the proportions exposed (40/60 = 67% vs 30/120 = 25%), which is not an odds ratio."
+    },
+    {
+     "text": "1.3",
+     "why": "This divides exposed cases by exposed controls (40/30) without accounting for the unexposed in each group."
+    },
+    {
+     "text": "3.1",
+     "why": "This treats the data as a cohort and computes a relative risk, which is invalid because the investigators chose the number of cases and controls."
+    },
+    {
+     "text": "0.17",
+     "why": "This is the inverse of the correct odds ratio, obtained by placing the unexposed rather than the exposed in the numerator."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "In a case-control study, subjects are selected by outcome, so incidence and relative risk cannot be calculated directly; the odds ratio is the correct measure. Set up the 2x2 table: exposed cases a = 40, unexposed cases c = 20, exposed controls b = 30, unexposed controls d = 90. The odds ratio is ad / bc = (40 x 90) / (30 x 20) = 3,600 / 600 = 6.0. Because endocarditis is rare, the odds ratio approximates the relative risk in the source population.",
+   "objective": "Compute the odds ratio as ad/bc in a case-control study and recognize that relative risk cannot be calculated when subjects are sampled by outcome.",
+   "source": "CDC, Principles of Epidemiology in Public Health Practice, 3rd edition (Lesson 3, Measures of Risk)"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "New HIV diagnosis: partner notification",
+   "stem": "A 27-year-old man comes to the office to discuss test results. Two weeks ago he requested testing after condomless sex with a new partner. A fourth-generation HIV-1/2 antigen/antibody immunoassay was reactive, and an HIV-1/HIV-2 antibody differentiation immunoassay confirms HIV-1 infection. He has been in a monogamous relationship with his wife for the past 3 months and they do not use condoms. He agrees to start antiretroviral therapy today but says he will not tell his wife about the diagnosis because he fears she will leave him. After a long discussion of the risk to his wife, he still refuses to disclose or to allow the physician to speak with her.",
+   "leadIn": "Which of the following is the most appropriate action by the physician?",
+   "choices": [
+    {
+     "text": "Call the wife today and tell her the patient's name and diagnosis",
+     "why": "Disclosing the patient's identity is not the preferred first route; partner services notify exposed partners without naming the source."
+    },
+    {
+     "text": "Ask the patient to sign a waiver releasing the physician from any duty to warn",
+     "why": "A waiver cannot remove the physician's legal reporting obligation or the partner's right to be informed of exposure."
+    },
+    {
+     "text": "Decline to start antiretroviral therapy until the patient discloses",
+     "why": "Withholding therapy is coercive and harmful; viral suppression on treatment also protects his partner."
+    },
+    {
+     "text": "Keep the diagnosis confidential and readdress disclosure at the next visit",
+     "why": "Confidentiality is not absolute when an identifiable partner is at ongoing risk; waiting leaves the wife exposed without any notification."
+    },
+    {
+     "text": "Report the case to the health department for confidential notification",
+     "why": "Correct: HIV is reportable, and health department partner services can notify the wife and offer testing without revealing the patient's identity."
+    },
+    {
+     "text": "Transfer the patient's care to another physician who will respect his wishes",
+     "why": "Transferring care abandons the patient and does not resolve the obligation to report the infection."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The patient has a confirmed HIV-1 diagnosis and an identifiable partner, his wife, with ongoing condomless exposure, and he refuses to disclose after counseling. HIV infection is reportable to public health authorities in every US state. Health department partner services contact exposed partners, offer testing and prevention (including postexposure or preexposure prophylaxis as appropriate) and do not reveal the identity of the index patient. The physician should tell the patient that the report will be made, continue to encourage disclosure, start antiretroviral therapy and counsel condom use. State laws differ on whether a physician may notify a partner directly, so the health department route is the safest and most widely accepted action.",
+   "objective": "When a patient with newly diagnosed HIV refuses to disclose to an at-risk partner, report the case to the health department and use its confidential partner notification services while continuing care.",
+   "source": "CDC, Recommendations for Partner Services Programs for HIV Infection, Syphilis, Gonorrhea, and Chlamydial Infection (MMWR 2008); AMA Code of Medical Ethics Opinion 8.2"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Vancomycin-resistant enterococcal endocarditis",
+   "stem": "A 74-year-old man who had a transurethral resection of the prostate 3 weeks ago is admitted with fever, fatigue and a new diastolic murmur at the left sternal border. Temperature is 38.6°C (101.5°F), pulse is 98/min, respirations are 18/min, blood pressure is 132/58 mm Hg and SpO2 is 97% on room air. Transesophageal echocardiography shows a 9-mm vegetation on the aortic valve. Three of three sets of blood cultures grow Enterococcus faecium. Susceptibility testing shows the isolate is resistant to ampicillin and to vancomycin.",
+   "leadIn": "Which of the following best explains this organism's resistance to vancomycin?",
+   "choices": [
+    {
+     "text": "Production of a beta-lactamase that hydrolyzes the drug's ring",
+     "why": "Vancomycin is a glycopeptide without a beta-lactam ring, so beta-lactamases do not inactivate it."
+    },
+    {
+     "text": "Methylation of 23S ribosomal RNA at the drug's binding site on the large subunit",
+     "why": "Ribosomal methylation (erm genes) causes macrolide, lincosamide and streptogramin B resistance; vancomycin does not act on the ribosome."
+    },
+    {
+     "text": "Enzymatic acetylation of the drug by a plasmid-encoded transferase",
+     "why": "Acetylation, adenylation and phosphorylation by modifying enzymes inactivate aminoglycosides, not vancomycin."
+    },
+    {
+     "text": "Mutation of DNA gyrase and topoisomerase IV",
+     "why": "Topoisomerase mutations cause fluoroquinolone resistance; vancomycin acts on cell wall synthesis."
+    },
+    {
+     "text": "Replacement of terminal D-alanyl-D-alanine with D-alanyl-D-lactate",
+     "why": "Correct: van genes change the peptidoglycan precursor terminus so vancomycin binds with far lower affinity."
+    },
+    {
+     "text": "Expression of an altered penicillin-binding protein with low affinity",
+     "why": "Altered penicillin-binding proteins (such as PBP2a in MRSA, or PBP5 in E. faecium) cause beta-lactam resistance, not glycopeptide resistance."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Vancomycin binds the D-alanyl-D-alanine terminus of peptidoglycan precursors and blocks transglycosylation and transpeptidation of the cell wall. In vancomycin-resistant enterococci, acquired van gene clusters (most often vanA or vanB) direct synthesis of precursors ending in D-alanyl-D-lactate, to which vancomycin binds poorly. This patient's enterococcal endocarditis after a genitourinary procedure, with an E. faecium isolate resistant to vancomycin, illustrates the mechanism; treatment then relies on agents such as daptomycin or linezolid with infectious diseases consultation.",
+   "objective": "Explain that vancomycin resistance in enterococci results from substitution of D-alanyl-D-lactate for the D-alanyl-D-alanine terminus of cell wall precursors.",
+   "source": "AHA Scientific Statement, Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications (Baddour et al., Circulation 2015)"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Septic shock: vasopressor timing",
+   "stem": "A 71-year-old woman is brought to the emergency department from home because of fever, flank pain and confusion for 1 day. She has type 2 diabetes mellitus. On arrival, temperature is 39.2°C (102.6°F), pulse is 118/min, respirations are 24/min, blood pressure is 78/44 mm Hg (mean arterial pressure 55 mm Hg) and SpO2 is 95% on room air. She has right costovertebral angle tenderness. Urinalysis shows many leukocytes and bacteria. Serum lactate is 4.6 mmol/L. Two sets of blood cultures and a urine culture are obtained, and intravenous ceftriaxone is given within the first hour through an 18-gauge antecubital catheter. Over the next 2 hours she receives 30 mL/kg of lactated Ringer solution. Blood pressure is now 82/46 mm Hg (mean arterial pressure 58 mm Hg) and pulse is 112/min. New bibasilar crackles are heard, and SpO2 has fallen to 91% on 2 L/min of oxygen by nasal cannula. Repeat lactate is 3.9 mmol/L. Renal ultrasonography shows no hydronephrosis. Central venous access has not been placed.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Give intravenous hydrocortisone as the only additional therapy",
+     "why": "Hydrocortisone is suggested when shock persists despite ongoing vasopressor therapy, not in place of a vasopressor."
+    },
+    {
+     "text": "Delay any vasopressor until a central venous catheter has been placed in the internal jugular vein",
+     "why": "Delaying vasopressors to obtain central access prolongs hypotension; peripheral initiation is acceptable for a short period."
+    },
+    {
+     "text": "Give a second 30 mL/kg bolus of lactated Ringer solution",
+     "why": "She has new crackles and worsening oxygenation, so further large-volume fluid without evidence of fluid responsiveness risks pulmonary edema."
+    },
+    {
+     "text": "Start norepinephrine through the existing peripheral catheter",
+     "why": "Correct: norepinephrine is the first-line vasopressor for persistent hypotension after initial fluids, and it may be started peripherally rather than delayed."
+    },
+    {
+     "text": "Start a dopamine infusion through the existing peripheral catheter",
+     "why": "Dopamine causes more tachyarrhythmias than norepinephrine and is not recommended as first-line therapy in septic shock."
+    },
+    {
+     "text": "Give 25% albumin as the next resuscitation fluid",
+     "why": "Albumin may be added when patients need large volumes of crystalloid, but it does not treat vasodilatory hypotension that persists after fluid loading."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This patient has septic shock from pyelonephritis: hypotension with a mean arterial pressure of 58 mm Hg and a lactate above 2 mmol/L despite 30 mL/kg of crystalloid. Cultures and an appropriate antibiotic were already given, and ultrasonography excludes obstruction that would need source control. The new bibasilar crackles and falling SpO2 argue against more large-volume fluid. The Surviving Sepsis Campaign recommends norepinephrine as the first-line vasopressor, targeting a mean arterial pressure of 65 mm Hg, and suggests starting it through a peripheral line rather than delaying until central access is obtained.",
+   "objective": "Start norepinephrine, through a peripheral line if needed, when septic shock persists after initial fluid resuscitation, especially when signs of fluid overload appear.",
+   "source": "Surviving Sepsis Campaign, International Guidelines for Management of Sepsis and Septic Shock 2021 (SCCM/ESICM)"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "New HIV: opportunistic infection prophylaxis",
+   "stem": "A 32-year-old man comes to the office to begin care after a new diagnosis of HIV-1 infection confirmed by an HIV-1/HIV-2 antibody differentiation immunoassay. He feels well. He has no known drug allergies. Temperature is 36.9°C (98.4°F), pulse is 76/min, respirations are 14/min, blood pressure is 122/78 mm Hg and SpO2 is 99% on room air. There is no oral thrush or lymphadenopathy. CD4 count is 150/µL (11%) and HIV-1 RNA is 85,000 copies/mL. Toxoplasma IgG is positive. Hepatitis B surface antigen is negative and hepatitis B surface antibody is positive. An interferon-gamma release assay is negative. Chest radiograph is normal. He will start bictegravir, emtricitabine and tenofovir alafenamide today.",
+   "leadIn": "Which of the following additional medications is most appropriate at this time?",
+   "choices": [
+    {
+     "text": "Isoniazid with pyridoxine daily",
+     "why": "Tuberculosis preventive therapy is indicated for latent infection or close contact; his interferon-gamma release assay is negative and he has no known exposure."
+    },
+    {
+     "text": "Trimethoprim-sulfamethoxazole daily",
+     "why": "Correct: a CD4 count below 200/µL (and a CD4 percentage below 14%) is an indication for Pneumocystis prophylaxis, and this drug is the preferred agent."
+    },
+    {
+     "text": "Dapsone with pyrimethamine and leucovorin",
+     "why": "This is an alternative for Pneumocystis and Toxoplasma prophylaxis in patients who cannot take sulfonamides; this patient has no allergy."
+    },
+    {
+     "text": "Fluconazole daily",
+     "why": "Primary antifungal prophylaxis against Candida or Cryptococcus is not routinely recommended."
+    },
+    {
+     "text": "Azithromycin once weekly",
+     "why": "Primary Mycobacterium avium complex prophylaxis is not recommended when ART is started immediately, and it was previously reserved for CD4 counts below 50/µL."
+    },
+    {
+     "text": "Valganciclovir daily",
+     "why": "Primary prophylaxis against cytomegalovirus disease is not recommended in people with HIV."
+    },
+    {
+     "text": "Atovaquone suspension daily",
+     "why": "Atovaquone is an alternative Pneumocystis prophylaxis agent reserved for intolerance of trimethoprim-sulfamethoxazole."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "His CD4 count of 150/µL and CD4 percentage of 11% are below the thresholds (200/µL or 14%) for primary Pneumocystis jirovecii prophylaxis. Trimethoprim-sulfamethoxazole is the preferred agent, and he has no sulfonamide allergy. Toxoplasma prophylaxis is specifically indicated when the CD4 count is below 100/µL with a positive Toxoplasma IgG; he does not yet meet that threshold, but trimethoprim-sulfamethoxazole would also cover it. MAC prophylaxis is not recommended because he is starting antiretroviral therapy immediately, and his negative IGRA and normal chest radiograph mean he does not need TB preventive therapy now.",
+   "objective": "Start trimethoprim-sulfamethoxazole for Pneumocystis prophylaxis in newly diagnosed HIV with a CD4 count below 200/µL, and omit MAC prophylaxis when ART begins immediately.",
+   "source": "NIH/CDC/IDSA HIV Medicine Association, Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV (current update)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Streptococcus gallolyticus endocarditis",
+   "stem": "A 67-year-old man is hospitalized with 3 weeks of fevers, night sweats and a 4-kg (9-lb) weight loss. He has hypertension and takes amlodipine. He has had no recent dental work and does not use injection drugs. Temperature is 38.4°C (101.1°F), pulse is 94/min, respirations are 16/min, blood pressure is 138/62 mm Hg and SpO2 is 98% on room air. There is a grade 2/6 early diastolic murmur at the left sternal border and splinter hemorrhages under two fingernails. Lungs are clear and there is no peripheral edema. Hemoglobin is 10.4 g/dL with a mean corpuscular volume of 74 fL. Four of four sets of blood cultures grow Streptococcus gallolyticus (formerly S. bovis biotype I), susceptible to penicillin. Transesophageal echocardiography shows a 7-mm vegetation on the aortic valve with mild regurgitation and no abscess. Intravenous ceftriaxone is started, and repeat blood cultures on day 3 are negative. He remains hemodynamically stable.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Whole-body positron emission tomography",
+     "why": "PET/CT is used mainly for suspected prosthetic valve or device infection; it does not replace direct examination and biopsy of the bowel."
+    },
+    {
+     "text": "Addition of gentamicin to ceftriaxone",
+     "why": "Gentamicin adds nephrotoxicity and is not needed for a penicillin-susceptible streptococcus treated with ceftriaxone."
+    },
+    {
+     "text": "Serum carcinoembryonic antigen level",
+     "why": "CEA is used to monitor known colorectal cancer and is neither sensitive nor specific enough to exclude a lesion."
+    },
+    {
+     "text": "Panoramic dental radiography",
+     "why": "A dental source is classic for viridans group streptococci, not for S. gallolyticus."
+    },
+    {
+     "text": "Colonoscopy",
+     "why": "Correct: S. gallolyticus bacteremia or endocarditis is strongly associated with colorectal neoplasia, and his microcytic anemia adds to the concern."
+    },
+    {
+     "text": "Urgent aortic valve replacement",
+     "why": "He has no heart failure, abscess, persistent bacteremia or large embolizing vegetation, so there is no current surgical indication."
+    },
+    {
+     "text": "Esophagogastroduodenoscopy",
+     "why": "Upper endoscopy evaluates the esophagus, stomach and duodenum, but the neoplasia linked to this organism is colorectal."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Blood cultures growing S. gallolyticus with an aortic valve vegetation establish native valve endocarditis that is responding to ceftriaxone (cleared cultures, stable hemodynamics, no heart failure or abscess). This organism is associated with colorectal adenomas and carcinoma, and his weight loss and microcytic anemia raise concern for a bowel source. The AHA statement recommends colonoscopy for patients with S. gallolyticus endocarditis; it can be done during the admission once he is stable, and it allows biopsy or polypectomy.",
+   "objective": "Perform colonoscopy in a patient with Streptococcus gallolyticus (S. bovis) bacteremia or endocarditis because of its association with colorectal neoplasia.",
+   "source": "AHA Scientific Statement, Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications (Baddour et al., Circulation 2015)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Nervous system",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Suspected bacterial meningitis: imaging before LP",
+   "stem": "A 66-year-old man is brought to the emergency department by his wife because of fever, severe headache and increasing confusion over the past 18 hours. He has hypertension and no recent travel, head trauma or seizures. Temperature is 39.4°C (102.9°F), pulse is 112/min, respirations are 20/min, blood pressure is 128/76 mm Hg and SpO2 is 97% on room air. He is drowsy, oriented only to person, and has a Glasgow Coma Scale score of 13. He has nuchal rigidity. Pupils are equal and reactive, the fundi cannot be visualized well, and there is no focal motor deficit. There is no rash. A peripheral intravenous line is in place. Head CT is available but the scanner is in use for the next 30 minutes.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Empiric antibiotics now, with dexamethasone added only if the CSF Gram stain later shows pneumococci",
+     "why": "Dexamethasone must be given shortly before or with the first antibiotic dose; starting it after antibiotics have been given offers no proven benefit."
+    },
+    {
+     "text": "MRI of the brain with gadolinium before any treatment",
+     "why": "MRI takes longer than CT and is not needed before treatment; delaying antibiotics for any imaging is harmful."
+    },
+    {
+     "text": "Intravenous acyclovir alone until CSF results return",
+     "why": "Acyclovir may be added if HSV encephalitis is suspected, but it does not treat bacterial meningitis."
+    },
+    {
+     "text": "Head CT, then lumbar puncture, then empiric antibiotics",
+     "why": "Withholding antibiotics until imaging and lumbar puncture are done delays treatment and worsens outcomes."
+    },
+    {
+     "text": "Blood cultures, then dexamethasone and empiric antibiotics",
+     "why": "Correct: when imaging must precede lumbar puncture, blood cultures are drawn and dexamethasone and antibiotics are given immediately, before the CT."
+    },
+    {
+     "text": "Lumbar puncture now, then antibiotics guided by the Gram stain",
+     "why": "His altered mental status and age above 60 call for imaging before lumbar puncture, and antibiotics should never wait for CSF results."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Fever, headache, nuchal rigidity and confusion suggest acute bacterial meningitis. Because he is older than 60 and has altered mental status, and the fundi cannot be assessed, IDSA advises head CT before lumbar puncture. When imaging will delay the lumbar puncture, blood cultures should be drawn and dexamethasone and empiric antibiotics given at once. For an adult over 50, empiric therapy is vancomycin plus a third-generation cephalosporin (ceftriaxone or cefotaxime) plus ampicillin for Listeria. Dexamethasone is given 10 to 20 minutes before or with the first antibiotic dose. Lumbar puncture follows the CT, and CSF culture often remains positive within the first hours of therapy.",
+   "objective": "In suspected bacterial meningitis that requires head CT before lumbar puncture, draw blood cultures and give dexamethasone and empiric antibiotics before imaging.",
+   "source": "IDSA Practice Guidelines for the Management of Bacterial Meningitis (Tunkel et al., Clin Infect Dis 2004)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Screening/Prevention",
+   "topic": "Tdap vaccination in pregnancy",
+   "stem": "A 29-year-old woman, gravida 2, para 1, comes to the office for a routine prenatal visit at 28 weeks' gestation. The pregnancy has been uncomplicated. She received a pertussis-containing vaccine during her first pregnancy 3 years ago. She received inactivated influenza and COVID-19 vaccines earlier this season. She completed the hepatitis B vaccine series in childhood and her hepatitis B surface antibody is positive. Her prenatal laboratory results show she is not immune to rubella and is immune to varicella. Temperature is 36.8°C (98.2°F), pulse is 84/min, respirations are 14/min and blood pressure is 112/70 mm Hg. Fundal height is 28 cm and fetal heart tones are 140/min.",
+   "leadIn": "Which of the following is the most appropriate vaccine to give at this visit?",
+   "choices": [
+    {
+     "text": "Recombinant zoster vaccine",
+     "why": "Recombinant zoster vaccine is recommended for adults 50 years and older or for immunocompromised adults 19 years and older, not for healthy pregnant women."
+    },
+    {
+     "text": "Varicella vaccine",
+     "why": "Varicella vaccine is live and contraindicated in pregnancy, and she is already immune."
+    },
+    {
+     "text": "Td vaccine",
+     "why": "Td lacks the pertussis component, so it does not transfer protective pertussis antibody to the infant."
+    },
+    {
+     "text": "Tdap vaccine",
+     "why": "Correct: Tdap is recommended during every pregnancy, ideally early in the 27- to 36-week window, regardless of prior Tdap doses."
+    },
+    {
+     "text": "Pneumococcal conjugate vaccine",
+     "why": "She has no age-based or risk-based indication for pneumococcal vaccination."
+    },
+    {
+     "text": "Measles-mumps-rubella vaccine",
+     "why": "MMR is a live vaccine and is contraindicated in pregnancy; she should receive it postpartum before discharge."
+    },
+    {
+     "text": "Human papillomavirus vaccine",
+     "why": "HPV vaccination is delayed until after pregnancy."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "ACIP recommends one dose of Tdap during each pregnancy, preferably in the early part of 27 through 36 weeks' gestation, to maximize transfer of maternal pertussis antibody to the newborn. A dose in a previous pregnancy does not count for this one, so at 28 weeks she should receive Tdap today. She is already up to date on influenza and COVID-19 vaccines for the season and is immune to hepatitis B. Her rubella non-immunity is addressed with MMR postpartum because live vaccines are contraindicated in pregnancy.",
+   "objective": "Give Tdap during every pregnancy, preferably early in the 27- to 36-week window, and defer live vaccines such as MMR until postpartum.",
+   "source": "CDC/ACIP, Adult Immunization Schedule and Tdap Vaccination for Pregnant Women recommendations (current)"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Infectious disease",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "TB-associated immune reconstitution inflammatory syndrome",
+   "stem": "A 38-year-old man with HIV is admitted with fever and painful neck swelling. Seven weeks ago he was diagnosed with pulmonary tuberculosis and HIV at the same time; his CD4 count was 40/µL and HIV-1 RNA was 250,000 copies/mL. He began rifampin, isoniazid, pyrazinamide and ethambutol, and 2 weeks later started dolutegravir (twice daily, adjusted for rifampin) with emtricitabine and tenofovir disoproxil fumarate. Directly observed therapy records show no missed doses. His cough had improved, but over the past 5 days he has had fevers to 39.0°C (102.2°F) and rapidly enlarging, tender cervical lymph nodes. Temperature is 38.9°C (102.0°F), pulse is 104/min, respirations are 18/min, blood pressure is 118/72 mm Hg and SpO2 is 96% on room air. There are fluctuant 3-cm left cervical lymph nodes. Chest radiograph shows new right paratracheal adenopathy and a new right middle lobe infiltrate. CD4 count is now 145/µL and HIV-1 RNA is 650 copies/mL. Drug susceptibility testing of his original Mycobacterium tuberculosis isolate shows susceptibility to all first-line drugs, and his most recent sputum smear is negative for acid-fast bacilli.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Drug fever from first-line tuberculosis therapy",
+     "why": "Drug fever does not produce new fluctuant lymphadenitis and new pulmonary infiltrates."
+    },
+    {
+     "text": "Treatment failure from subtherapeutic dolutegravir levels",
+     "why": "His viral load has fallen sharply, which shows effective ART despite the rifampin interaction."
+    },
+    {
+     "text": "Non-Hodgkin lymphoma",
+     "why": "Lymphoma can cause adenopathy in HIV, but the rapid, tender, fluctuant nodes shortly after ART initiation point to an inflammatory process."
+    },
+    {
+     "text": "Multidrug-resistant tuberculosis",
+     "why": "His isolate is susceptible to all first-line drugs, his sputum smear has converted and adherence is documented."
+    },
+    {
+     "text": "Disseminated Mycobacterium avium complex infection",
+     "why": "MAC causes fever and adenopathy with a very low CD4 count, but the timing after ART, the immune recovery and the known TB favor IRIS."
+    },
+    {
+     "text": "Paradoxical immune reconstitution inflammatory syndrome",
+     "why": "Correct: new or worsening inflammatory TB lesions weeks after starting ART, with a rising CD4 count and falling viral load, define paradoxical TB-IRIS."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "He has HIV with a very low baseline CD4 count and drug-susceptible pulmonary TB that was improving on therapy. Within weeks of starting ART, his CD4 count rose and his viral load fell, and he developed fever, enlarging tender lymph nodes and new intrathoracic adenopathy and infiltrate. Documented adherence, a negative follow-up smear and a pan-susceptible isolate make TB treatment failure or resistance unlikely. This is paradoxical TB-associated IRIS, caused by recovering immune responses against mycobacterial antigens. Low baseline CD4 count and early ART are risk factors. Management is to continue both TB therapy and ART, drain fluctuant nodes if needed, and use anti-inflammatory therapy (an NSAID, or prednisone for moderate to severe cases) after other causes are excluded.",
+   "objective": "Diagnose paradoxical TB-IRIS when TB lesions worsen weeks after ART initiation despite immune recovery and adherence, and continue both TB therapy and ART.",
+   "source": "NIH/CDC/IDSA HIV Medicine Association, Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: Mycobacterium tuberculosis Infection and Disease (current update)"
+  }
+ ],
+ "article": {
+  "title": "Infective endocarditis: from fever and a murmur to the operating room",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Infective endocarditis (IE) is infection of the endocardial surface, usually a valve. Think of it in any patient with **fever plus a risk factor**: injection drug use, a prosthetic valve or intracardiac device, prior IE, congenital or rheumatic heart disease, hemodialysis, or a long-term intravascular catheter.\n\nThe presentation ranges from acute to subacute:\n- **Acute** (classically Staphylococcus aureus): days of high fever, rigors and sepsis, often with early emboli or valve destruction.\n- **Subacute** (classically viridans group streptococci): weeks of low-grade fever, night sweats, fatigue, weight loss and anemia.\n\nA new regurgitant murmur is the key cardiac finding, though it may be absent early or in right-sided disease. Embolic and immunologic signs support the diagnosis: splinter hemorrhages, Janeway lesions, Osler nodes, Roth spots, conjunctival petechiae and glomerulonephritis with hematuria.\n\nComplications often bring the patient in: stroke or brain abscess, splenic or renal infarcts, septic arthritis or vertebral osteomyelitis, acute heart failure from a perforated leaflet, and heart block from a perivalvular abscess. In people who inject drugs, tricuspid valve IE commonly presents with cough, pleuritic pain and multiple peripheral cavitating nodules on chest imaging (septic pulmonary emboli)."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Draw at least three sets of blood cultures** from separate venipunctures before the first antibiotic dose. In a stable subacute presentation, they can be spaced out before therapy starts; in sepsis, draw them quickly and do not delay antibiotics.\n2. Obtain an ECG (look for new PR prolongation or heart block, which suggests a perivalvular abscess), chest radiograph, CBC, metabolic panel, urinalysis, and ESR or CRP.\n3. **Transthoracic echocardiography (TTE) first** in most patients.\n4. **Transesophageal echocardiography (TEE)** when TTE is negative but suspicion remains, when a prosthetic valve or device is present, when TTE images are poor, or when a complication such as abscess is suspected. Most patients with S. aureus bacteremia need echocardiography, and many need TEE.\n5. Apply the **Duke criteria (2023 Duke-ISCVID update)**. Major: typical organisms in blood cultures (or persistent bacteremia) and imaging evidence of endocardial involvement. Minor: predisposition, fever, vascular phenomena, immunologic phenomena and microbiologic evidence short of a major criterion. **Definite IE** = 2 major, or 1 major plus 3 minor, or 5 minor.\n6. If cultures stay negative, ask about antibiotics before cultures, then consider Coxiella and Bartonella serologies and organism-specific testing with infectious diseases input.\n7. Look for complications guided by symptoms: brain imaging for neurologic findings, abdominal imaging for flank or left upper quadrant pain, spine MRI for back pain."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Empiric therapy** after cultures: vancomycin is the usual backbone because it covers MRSA, streptococci and most enterococci; regimens are adjusted for prosthetic material and local resistance. Once the organism is known, narrow to a targeted, bactericidal regimen. Typical courses last 4 to 6 weeks from the first negative blood culture, and infectious diseases consultation improves outcomes in S. aureus bacteremia.\n\n- MSSA: an antistaphylococcal beta-lactam (nafcillin, oxacillin or cefazolin) is superior to vancomycin.\n- MRSA: vancomycin or daptomycin.\n- Penicillin-susceptible viridans streptococci or S. gallolyticus: penicillin G or ceftriaxone.\n- Enterococcus faecalis: ampicillin plus ceftriaxone, or ampicillin plus gentamicin.\n\n**Repeat blood cultures** until they are negative; persistent bacteremia suggests an abscess or a need for surgery. Selected stable patients with left-sided IE may step down to oral therapy, a practice supported by the European Society of Cardiology 2023 guideline.\n\n**Early surgery** (with a heart team including cardiac surgery) is indicated for:\n1. Heart failure from valve dysfunction.\n2. Uncontrolled infection: perivalvular abscess, heart block, persistent bacteremia despite appropriate therapy, or fungal or highly resistant organisms.\n3. Prevention of embolism: large mobile vegetations, especially with emboli already present.\n4. Most early prosthetic valve IE.\n\nDo not start anticoagulation or aspirin to treat IE itself, and **never give thrombolysis** for an embolic stroke caused by IE because of the risk of intracranial hemorrhage.\n\nFor people who inject drugs, treat the addiction as part of the infection: offer buprenorphine or methadone, prescribe naloxone, link to syringe services and test for HIV and hepatitis C."
+   },
+   {
+    "heading": "Special populations and prevention",
+    "markdown": "- **S. gallolyticus (S. bovis):** perform colonoscopy because of the association with colorectal neoplasia.\n- **Enterococcus:** older men after genitourinary procedures; check susceptibility to ampicillin and vancomycin.\n- **Cardiac devices:** device infection requires complete removal of the generator and leads, not antibiotics alone.\n- **Dental prophylaxis (AHA 2021):** limited to the highest-risk patients (prosthetic valve or prosthetic material used in valve repair, prior IE, certain congenital heart disease, cardiac transplant with valvulopathy) before procedures that manipulate gingival tissue or the periapical region. Amoxicillin is first-line; clindamycin is no longer recommended. Mitral valve prolapse, bicuspid aortic valve without prior IE, and GI or GU procedures do not warrant prophylaxis.\n- **Epidemiology link:** IE is uncommon, so risk factors are often studied with case-control designs. These yield an odds ratio, which approximates relative risk only because the disease is rare."
+   }
+  ],
+  "traps": [
+   "Antibiotics given before blood cultures in a stable patient can leave you with culture-negative IE, so draw the cultures first unless the patient is septic.",
+   "A negative TTE does not exclude IE when suspicion is high, especially with a prosthetic valve; the next step is TEE.",
+   "New PR prolongation or heart block in a patient with aortic valve IE points to a perivalvular abscess and is an indication for surgery.",
+   "For MSSA, switch from vancomycin to nafcillin, oxacillin or cefazolin, because vancomycin is inferior for susceptible staphylococci.",
+   "Embolic stroke from IE is a contraindication to thrombolysis.",
+   "Streptococcus gallolyticus in blood cultures means colonoscopy, even if the patient has no GI symptoms.",
+   "Patients with mitral valve prolapse or a bicuspid aortic valve and no prior IE do not need dental prophylaxis.",
+   "Multiple peripheral cavitating lung nodules in a febrile person who injects drugs suggest tricuspid valve IE with septic emboli, not pulmonary embolism needing anticoagulation."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Organism",
+    "Typical setting",
+    "Clue",
+    "Key action"
+   ],
+   "rows": [
+    [
+     "Staphylococcus aureus",
+     "Injection drug use, catheters, hemodialysis, prosthetic valves",
+     "Acute sepsis; tricuspid IE with septic pulmonary emboli",
+     "Echocardiography, ID consult, beta-lactam for MSSA or vancomycin/daptomycin for MRSA"
+    ],
+    [
+     "Viridans group streptococci",
+     "Native valve disease, poor dentition",
+     "Subacute fever, weight loss, immunologic signs",
+     "Penicillin G or ceftriaxone; dental evaluation"
+    ],
+    [
+     "Streptococcus gallolyticus",
+     "Older adults",
+     "Bacteremia with or without GI symptoms",
+     "Colonoscopy"
+    ],
+    [
+     "Enterococcus faecalis",
+     "Older men after GU procedures",
+     "Subacute course",
+     "Ampicillin plus ceftriaxone (or gentamicin)"
+    ],
+    [
+     "Coagulase-negative staphylococci",
+     "Prosthetic valves, cardiac devices",
+     "Early prosthetic valve IE",
+     "TEE, cardiac surgery evaluation, device removal"
+    ],
+    [
+     "Coxiella, Bartonella, HACEK",
+     "Animal exposure, homelessness, oral flora",
+     "Culture-negative IE",
+     "Serologies and ID consult"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 45-year-old woman with a mechanical mitral valve has 2 weeks of fever and 3 of 3 blood cultures growing Staphylococcus epidermidis. TTE shows no vegetation. What next?",
+    "a": "TEE, because TTE is insensitive for prosthetic valve IE and the bacteremia with a prosthetic valve keeps suspicion high."
+   },
+   {
+    "q": "A man with MRSA aortic valve IE on vancomycin develops a new PR interval of 300 ms on day 4. What does this suggest, and what is the next step?",
+    "a": "A perivalvular (aortic root) abscess; obtain TEE and urgent cardiac surgery consultation."
+   },
+   {
+    "q": "A woman with mitral valve IE has sudden right arm weakness 90 minutes ago; CT shows no hemorrhage. Should she receive alteplase?",
+    "a": "No; thrombolysis is contraindicated in stroke from septic emboli because of a high risk of intracranial hemorrhage. Consider thrombectomy and surgical evaluation."
+   }
+  ],
+  "guidelines": [
+   "AHA Scientific Statement, Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications (Baddour et al., Circulation 2015)",
+   "2023 Duke-ISCVID Criteria for Infective Endocarditis (Fowler et al., Clin Infect Dis 2023)",
+   "ESC Guidelines for the Management of Endocarditis (European Society of Cardiology, 2023)",
+   "AHA Scientific Statement, Prevention of Viridans Group Streptococcal Infective Endocarditis (Wilson et al., Circulation 2021)",
+   "IDSA Clinical Practice Guidelines for the Treatment of MRSA Infections (Liu et al., Clin Infect Dis 2011)"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Fever and pleuritic chest pain in a 31-year-old man",
+  "patient": {
+   "age": 31,
+   "sex": "M"
+  },
+  "setting": "ED",
+  "startClock": "14:20",
+  "chiefComplaint": "Fever, chills and sharp chest pain for 5 days",
+  "history": "A 31-year-old man has had fevers, shaking chills and malaise for 5 days. For the past 2 days he has had a cough with small amounts of blood-streaked sputum and sharp right- and left-sided chest pain that worsens with deep breaths. He injects heroin and fentanyl several times daily, sometimes reusing and sharing needles; last use was 6 hours ago. He has had no recent travel or sick contacts. Past history: two prior skin abscesses drained in the ED; no known heart disease. Medications: none. Allergies: none known. Social: smokes 1 pack of cigarettes daily, drinks alcohol occasionally, has sex with women and uses condoms inconsistently. He lives with a friend. Family history: noncontributory. He has never been tested for HIV or hepatitis C.",
+  "exam": {
+   "General": "Thin man who appears ill and is shivering; alert and cooperative.",
+   "HEENT": "Small conjunctival petechiae on the left lower lid; poor dentition without abscess.",
+   "Neck": "Prominent jugular venous pulsations with large v waves; no lymphadenopathy; supple.",
+   "Chest/Lungs": "Scattered crackles at both bases; pleural rub at the right lower posterior chest.",
+   "Cardiac": "Tachycardic, regular rhythm; grade 3/6 holosystolic murmur at the left lower sternal border that increases with inspiration; no gallop.",
+   "Abdomen": "Soft, nontender; liver edge palpable 2 cm below the costal margin; no splenomegaly.",
+   "Extremities": "Track marks on both antecubital fossae and forearms; no abscess or cellulitis; no edema.",
+   "Neuro": "Alert and oriented; cranial nerves intact; strength and sensation normal in all extremities.",
+   "Skin": "Several splinter hemorrhages under the fingernails; no Janeway lesions or Osler nodes.",
+   "Genitourinary/Pelvic": "Normal external genitalia; no lesions or discharge.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Anxious; mildly restless; requests something for withdrawal."
+  },
+  "trueDiagnosis": "Tricuspid valve infective endocarditis due to methicillin-resistant Staphylococcus aureus with septic pulmonary emboli, in a patient with opioid use disorder",
+  "states": {
+   "baseline": {
+    "label": "Febrile, tachycardic",
+    "status": "He is shivering and says his chest hurts when he breathes in.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 118,
+     "sbp": 104,
+     "dbp": 62,
+     "rr": 22,
+     "temp": 39.3,
+     "spo2": 93
+    }
+   },
+   "improved": {
+    "label": "Improving on therapy",
+    "status": "His fever is down and he says the chest pain is a little better.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 96,
+     "sbp": 116,
+     "dbp": 70,
+     "rr": 18,
+     "temp": 38.1,
+     "spo2": 96
+    }
+   },
+   "worse": {
+    "label": "Sepsis progressing",
+    "status": "He is more lethargic, his blood pressure is falling and his breathing is faster.",
+    "terminal": false,
+    "exam": {
+     "General": "Lethargic, diaphoretic and ill-appearing.",
+     "Extremities": "Cool, mottled knees; track marks on both forearms."
+    },
+    "vitals": {
+     "hr": 132,
+     "sbp": 86,
+     "dbp": 50,
+     "rr": 28,
+     "temp": 39.9,
+     "spo2": 90
+    }
+   },
+   "critical": {
+    "label": "Septic shock",
+    "status": "He is barely responsive, his pressure is in the 70s and his oxygen is dropping.",
+    "terminal": false,
+    "exam": {
+     "General": "Obtunded; responds only to pain.",
+     "Chest/Lungs": "Diffuse crackles bilaterally."
+    },
+    "vitals": {
+     "hr": 146,
+     "sbp": 72,
+     "dbp": 40,
+     "rr": 34,
+     "temp": 40.1,
+     "spo2": 85
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "He has no pulse. The monitor shows pulseless electrical activity.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 39.5,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 180,
+    "unless": [
+     "vancomycin",
+     "daptomycin"
+    ],
+    "toState": "worse",
+    "message": "Nurse: his blood pressure is now 86/50 and he is more lethargic."
+   },
+   {
+    "atMin": 420,
+    "unless": [
+     "vancomycin",
+     "daptomycin"
+    ],
+    "toState": "critical",
+    "message": "Nurse: he is barely responsive, his pressure is 72/40 and his oxygen saturation is 85%."
+   },
+   {
+    "atMin": 720,
+    "unless": [
+     "vancomycin",
+     "daptomycin"
+    ],
+    "toState": "arrest",
+    "message": "Nurse: he has lost his pulse. Code team is responding."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "vancomycin"
+    ],
+    "delayMin": 480,
+    "toState": "improved",
+    "message": "Nurse: his fever is coming down and his heart rate has improved."
+   },
+   {
+    "after": [
+     "daptomycin"
+    ],
+    "delayMin": 480,
+    "toState": "improved",
+    "message": "Nurse: his fever is coming down and his heart rate has improved."
+   }
+  ],
+  "orders": [
+   {
+    "key": "blood_cx",
+    "name": "Blood cultures x2",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 960,
+    "result": "Gram-positive cocci in clusters in 3 of 3 sets at 16 hours. Final identification: Staphylococcus aureus, methicillin-resistant (oxacillin resistant); vancomycin MIC 1 µg/mL; susceptible to daptomycin.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "WBC 17,800/µL (88% neutrophils, 6% bands); hemoglobin 11.6 g/dL; MCV 86 fL; platelets 138,000/µL.",
+    "stateResults": {
+     "critical": "WBC 23,400/µL (82% neutrophils, 12% bands); hemoglobin 10.9 g/dL; platelets 84,000/µL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 134 mEq/L, K 3.9 mEq/L, Cl 100 mEq/L, HCO3 21 mEq/L, BUN 22 mg/dL, creatinine 1.0 mg/dL, glucose 108 mg/dL.",
+    "stateResults": {
+     "critical": "Na 133 mEq/L, K 4.6 mEq/L, Cl 101 mEq/L, HCO3 15 mEq/L, BUN 38 mg/dL, creatinine 2.3 mg/dL, glucose 96 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 134 mEq/L, K 3.9 mEq/L, Cl 100 mEq/L, HCO3 21 mEq/L, BUN 22 mg/dL, creatinine 1.0 mg/dL, glucose 108 mg/dL, albumin 3.1 g/dL, total bilirubin 1.0 mg/dL, AST 48 U/L, ALT 56 U/L, alkaline phosphatase 92 U/L.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lactate",
+    "name": "Lactate, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 20,
+    "result": "Lactate 2.4 mmol/L.",
+    "stateResults": {
+     "worse": "Lactate 3.8 mmol/L.",
+     "critical": "Lactate 6.2 mmol/L."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "procalcitonin",
+    "name": "Procalcitonin",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Procalcitonin 4.8 ng/mL (elevated).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Specific gravity 1.020; protein 1+; blood 2+; RBC 6-10/hpf; WBC 2-5/hpf; no casts; nitrite negative.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "uds",
+    "name": "Urine drug screen",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Positive for opiates and fentanyl; negative for cocaine, amphetamines and benzodiazepines.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "hiv",
+    "name": "HIV-1/2 antigen/antibody test",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "HIV-1/2 antigen/antibody immunoassay: nonreactive.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "hep_panel",
+    "name": "Hepatitis panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "HBsAg negative; anti-HBs negative; anti-HBc negative; hepatitis A IgM negative; HCV antibody reactive, with HCV RNA 1.2 million IU/mL.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "esr",
+    "name": "Erythrocyte sedimentation rate",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "ESR 68 mm/h.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "crp",
+    "name": "C-reactive protein",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "CRP 14.2 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin T 8 ng/L (within normal limits).",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer 2.9 µg/mL FEU (elevated).",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecific and expected to be elevated in sepsis, so it does not help distinguish septic emboli from thromboembolism."
+   },
+   {
+    "key": "lipase",
+    "name": "Lipase, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Lipase 32 U/L (normal).",
+    "class": "unnecessary",
+    "why": "He has no abdominal pain or findings suggesting pancreatitis."
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 30,
+    "result": "Multiple bilateral, predominantly peripheral and lower-lobe nodular opacities, several with central cavitation; small right pleural effusion; normal heart size.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 10,
+    "result": "Sinus tachycardia at 118/min; PR interval 160 ms; normal QRS and QT; no ST changes.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 180,
+    "result": "Transthoracic echocardiogram: 1.4-cm mobile vegetation on the anterior tricuspid leaflet with moderate to severe tricuspid regurgitation; normal right ventricular size and function; left ventricular ejection fraction 60%; aortic and mitral valves appear normal.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "tee",
+    "name": "Echocardiogram, transesophageal",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 360,
+    "result": "Transesophageal echocardiogram: 1.4-cm mobile tricuspid vegetation with moderate to severe regurgitation; no perivalvular abscess; aortic and mitral valves normal without vegetation.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_chest_angio",
+    "name": "CT angiography, chest",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "Multiple peripheral nodules in both lungs, several cavitated, some with feeding vessels, consistent with septic emboli; no filling defect in the central or segmental pulmonary arteries; small right effusion.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "Noncontrast head CT: normal.",
+    "class": "unnecessary",
+    "why": "He has no neurologic symptoms or deficits, and tricuspid IE does not embolize to the brain without a right-to-left shunt."
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 0,
+    "result": "Continuous cardiac monitoring started: sinus tachycardia.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV placed in the left hand after two attempts.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Oxygen by nasal cannula at 2 L/min; SpO2 rises to 96%.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "1-liter normal saline bolus infused; heart rate 110/min, blood pressure 110/66 mm Hg.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "acetaminophen",
+    "name": "Acetaminophen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 45,
+    "result": "Acetaminophen given; temperature down to 38.4°C.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "vancomycin",
+    "name": "Vancomycin, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Vancomycin loading dose infusing, weight-based, with pharmacy-guided AUC dosing to follow.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "daptomycin",
+    "name": "Daptomycin IV",
+    "aliases": [
+     "daptomycin",
+     "cubicin",
+     "dapto"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Daptomycin infusing, weight-based dosing.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ceftriaxone",
+    "name": "Ceftriaxone, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ceftriaxone given.",
+    "class": "neutral",
+    "why": "Ceftriaxone does not cover MRSA, the leading pathogen in IE among people who inject drugs, so it cannot be used alone."
+   },
+   {
+    "key": "pip_tazo",
+    "name": "Piperacillin-tazobactam, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Piperacillin-tazobactam given.",
+    "class": "neutral",
+    "why": "It does not cover MRSA and, combined with vancomycin, raises the risk of acute kidney injury."
+   },
+   {
+    "key": "buprenorphine",
+    "name": "Buprenorphine (medication for opioid use disorder)",
+    "aliases": [
+     "buprenorphine",
+     "buprenorphine-naloxone",
+     "suboxone",
+     "moud",
+     "subutex",
+     "methadone"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Buprenorphine started once moderate withdrawal is documented; withdrawal symptoms ease and he agrees to stay for treatment.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "naloxone",
+    "name": "Naloxone",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Naloxone given IV; he becomes agitated, vomits and develops severe withdrawal symptoms.",
+    "class": "unnecessary",
+    "why": "He has no opioid toxicity (alert, normal respirations), so naloxone only precipitates withdrawal."
+   },
+   {
+    "key": "heparin",
+    "name": "Heparin, unfractionated IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Heparin infusion started.",
+    "class": "harmful",
+    "why": "His lung lesions are septic emboli, not thromboembolism; anticoagulation does not treat IE and increases bleeding risk."
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Enoxaparin injected.",
+    "class": "harmful",
+    "why": "Therapeutic anticoagulation for septic emboli is not indicated and raises hemorrhage risk."
+   },
+   {
+    "key": "tenecteplase",
+    "name": "Fibrinolytic (tenecteplase/alteplase)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Tenecteplase given; he develops brisk hemoptysis.",
+    "class": "harmful",
+    "why": "Thrombolysis is contraindicated in infective endocarditis because of the risk of hemorrhage from septic emboli."
+   },
+   {
+    "key": "aspirin",
+    "name": "Aspirin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Aspirin given.",
+    "class": "unnecessary",
+    "why": "Antiplatelet therapy does not reduce embolic events in IE and may increase bleeding."
+   },
+   {
+    "key": "consult_id",
+    "name": "Infectious diseases consultation",
+    "aliases": [
+     "infectious disease consult",
+     "id consult",
+     "infectious diseases",
+     "consult id"
+    ],
+    "category": "consult",
+    "delayMin": 240,
+    "result": "ID: agrees with vancomycin for MRSA tricuspid IE; recommends repeat blood cultures every 24 to 48 hours until negative, a planned 6-week course, and addiction medicine involvement.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 360,
+    "result": "Cardiothoracic surgery: no current indication for surgery; would reconsider for persistent bacteremia, enlarging vegetation with recurrent emboli, or right heart failure.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_cardiology",
+    "name": "Cardiology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 360,
+    "result": "Cardiology: agrees with diagnosis; no heart block; recommends heart team discussion if bacteremia persists.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "naloxone_kit",
+    "name": "Take-home naloxone kit",
+    "aliases": [
+     "naloxone kit",
+     "narcan kit",
+     "take home naloxone",
+     "naloxone prescription",
+     "nasal naloxone"
+    ],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Nasal naloxone kit provided with instructions for him and his roommate.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_harm_reduction",
+    "name": "Harm reduction counseling (syringe services, safer injection)",
+    "aliases": [
+     "harm reduction",
+     "syringe services",
+     "needle exchange",
+     "safer injection counseling",
+     "clean needles"
+    ],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled on not sharing or reusing equipment, skin cleaning and syringe services programs; given referral information.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_safe_sex",
+    "name": "Counsel: safe sex",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Counseled on condom use; HIV preexposure prophylaxis discussed for after hospitalization; hepatitis B vaccination and HCV treatment referral planned.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 15,
+    "result": "Advised to quit smoking; offered nicotine replacement during admission.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "blood_cx"
+    ],
+    "label": "Blood cultures before antibiotics",
+    "deadlineMin": 60,
+    "points": 15,
+    "why": "At least three sets of blood cultures before antibiotics establish the organism and the major microbiologic Duke criterion."
+   },
+   {
+    "keys": [
+     "vancomycin",
+     "daptomycin"
+    ],
+    "label": "MRSA-active antibiotic",
+    "deadlineMin": 120,
+    "points": 20,
+    "why": "Suspected IE with sepsis in a person who injects drugs needs prompt empiric MRSA coverage."
+   },
+   {
+    "keys": [
+     "cbc"
+    ],
+    "label": "CBC",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Baseline blood counts assess the severity of infection."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Metabolic panel",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Renal function guides vancomycin dosing and sepsis assessment."
+   },
+   {
+    "keys": [
+     "cxr"
+    ],
+    "label": "Chest radiograph",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Chest imaging reveals septic pulmonary emboli that point to right-sided IE."
+   },
+   {
+    "keys": [
+     "echo",
+     "tee"
+    ],
+    "label": "Echocardiography",
+    "deadlineMin": 1440,
+    "points": 15,
+    "why": "Echocardiography confirms the vegetation and assesses valve function and complications."
+   },
+   {
+    "keys": [
+     "hiv"
+    ],
+    "label": "HIV test",
+    "deadlineMin": 2880,
+    "points": 5,
+    "why": "People who inject drugs should be tested for HIV, and the result affects management."
+   },
+   {
+    "keys": [
+     "hep_panel"
+    ],
+    "label": "Hepatitis B and C testing",
+    "deadlineMin": 2880,
+    "points": 5,
+    "why": "Injection drug use is a major risk for hepatitis C and B; results guide treatment and vaccination."
+   },
+   {
+    "keys": [
+     "consult_id"
+    ],
+    "label": "Infectious diseases consultation",
+    "deadlineMin": 1440,
+    "points": 10,
+    "why": "ID consultation improves outcomes in S. aureus bacteremia and endocarditis."
+   },
+   {
+    "keys": [
+     "buprenorphine"
+    ],
+    "label": "Medication for opioid use disorder",
+    "deadlineMin": 2880,
+    "points": 10,
+    "why": "Treating opioid use disorder in hospital improves retention in care and reduces overdose and reinfection."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "tenecteplase"
+    ],
+    "penalty": 20,
+    "why": "Thrombolysis in infective endocarditis risks life-threatening hemorrhage."
+   },
+   {
+    "keys": [
+     "heparin",
+     "enoxaparin"
+    ],
+    "penalty": 10,
+    "why": "Anticoagulation does not treat septic emboli and increases bleeding risk."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "naloxone_kit"
+    ],
+    "label": "Take-home naloxone",
+    "points": 5,
+    "why": "Naloxone distribution prevents overdose deaths after discharge, when tolerance is lower."
+   },
+   {
+    "keys": [
+     "counsel_harm_reduction"
+    ],
+    "label": "Harm reduction and syringe services",
+    "points": 5,
+    "why": "Sterile equipment reduces recurrent endocarditis, HIV and hepatitis C transmission."
+   },
+   {
+    "keys": [
+     "counsel_safe_sex"
+    ],
+    "label": "Sexual health and HIV prevention",
+    "points": 5,
+    "why": "He is at risk for HIV and hepatitis B; PrEP and vaccination prevent infection."
+   }
+  ],
+  "disposition": {
+   "location": "Ward",
+   "byMin": 360,
+   "points": 10,
+   "why": "A stable patient with right-sided IE needs inpatient intravenous antibiotics and monitoring; ICU care is needed only if shock develops."
+  },
+  "idealManagement": [
+   "0-15 min: IV access, cardiac monitor, oxygen for SpO2 93%, ECG.",
+   "0-30 min: Draw three sets of blood cultures from separate sites, CBC, metabolic panel, lactate, urinalysis.",
+   "Within 60 min: Start vancomycin (or daptomycin) after cultures; give a crystalloid bolus and acetaminophen.",
+   "Within 60 min: Chest radiograph showing septic pulmonary emboli.",
+   "Within a few hours: Transthoracic echocardiography showing a tricuspid vegetation.",
+   "Within hours: Test for HIV and hepatitis B and C.",
+   "Day 1: Infectious diseases consultation; cardiothoracic surgery input for the heart team.",
+   "Day 1: Start buprenorphine for opioid use disorder once withdrawal begins.",
+   "Day 1: Admit to the ward; repeat blood cultures until negative.",
+   "Before discharge planning: Take-home naloxone, harm reduction and syringe services, sexual health counseling and smoking cessation."
+  ],
+  "maxSimMin": 2880
+ }
+}

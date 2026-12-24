@@ -1,0 +1,665 @@
+{
+ "kind": "day",
+ "date": "2026-12-24",
+ "theme": {
+  "id": "metrics",
+  "name": "Diagnostic performance: ROC, PR and operating points",
+  "short": "Performance metrics"
+ },
+ "anchor": "precision–recall curves under class imbalance",
+ "source": "daily",
+ "createdAt": 1798092964934,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "F1 score from a confusion matrix",
+   "stem": "A hospital tests an AI tool that flags intracranial hemorrhage on noncontrast head CT (computed tomography) scans so radiologists can read flagged scans first. On 1,000 consecutive emergency head CTs, the tool's output is compared with the final radiologist reports, giving the confusion matrix shown in the figure. A confusion matrix is a 2×2 table of true positives, false positives, false negatives and true negatives.",
+   "figure": {
+    "type": "confusion",
+    "tp": 45,
+    "fp": 95,
+    "fn": 5,
+    "tn": 855,
+    "caption": "AI hemorrhage flag vs final report on 1,000 emergency head CTs."
+   },
+   "leadIn": "What is the tool's F1 score (the harmonic mean of precision and recall)?",
+   "choices": [
+    {
+     "text": "0.05",
+     "why": "This is the prevalence of hemorrhage (50 / 1,000), not a performance measure."
+    },
+    {
+     "text": "0.32",
+     "why": "This is precision alone (45 / 140), not the harmonic mean of precision and recall."
+    },
+    {
+     "text": "0.90",
+     "why": "This is recall (45 / 50), and also the accuracy (900 / 1,000), which is inflated by the many true negatives."
+    },
+    {
+     "text": "0.61",
+     "why": "This is the simple average of precision (0.32) and recall (0.90); the harmonic mean is pulled toward the smaller value."
+    },
+    {
+     "text": "0.47",
+     "why": "Correct: F1 = 2TP / (2TP + FP + FN) = 90 / 190 = 0.47."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "From the figure, TP = 45, FP = 95, FN = 5 and TN = 855. Precision (positive predictive value) = 45 / (45 + 95) = 0.32. Recall (sensitivity) = 45 / (45 + 5) = 0.90. F1 = 2 × precision × recall / (precision + recall) = 2 × 0.32 × 0.90 / 1.22 = 0.47, or directly 2TP / (2TP + FP + FN) = 90 / (90 + 95 + 5) = 90 / 190 = 0.47. F1 ignores true negatives, so it is not inflated by the 855 normal scans the way accuracy (0.90) is.",
+   "objective": "Calculate F1 as the harmonic mean of precision and recall from a confusion matrix and explain why it ignores true negatives.",
+   "source": "Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS One, 2015",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "PPV at low prevalence",
+   "stem": "A lung nodule detection AI tool was validated on chest radiographs with a sensitivity of 90% and a specificity of 95%. Your outpatient imaging center plans to run it on 10,000 routine chest radiographs a year, in which the prevalence of a clinically significant nodule is 1%. Positive predictive value (PPV) is the proportion of flagged studies that truly have a nodule.",
+   "figure": null,
+   "leadIn": "Assuming sensitivity and specificity are unchanged, what PPV should the center expect?",
+   "choices": [
+    {
+     "text": "90%",
+     "why": "This is the sensitivity; PPV and sensitivity have different denominators."
+    },
+    {
+     "text": "18%",
+     "why": "This divides true positives by false positives only (90 / 495) and leaves true positives out of the denominator."
+    },
+    {
+     "text": "67%",
+     "why": "This is the PPV you would get at 10% prevalence, not at the center's 1% prevalence."
+    },
+    {
+     "text": "95%",
+     "why": "This is the specificity, which describes performance in studies without a nodule."
+    },
+    {
+     "text": "15%",
+     "why": "Correct: 90 true positives / (90 + 495 false positives) = 15%."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Build the 2×2 table for 10,000 radiographs. With 1% prevalence, 100 have a nodule and 9,900 do not. Sensitivity 90% gives 90 true positives (and 10 false negatives). Specificity 95% gives 9,405 true negatives, so 5% of 9,900 = 495 false positives. PPV = 90 / (90 + 495) = 90 / 585 = 15%. Even a tool with good sensitivity and specificity produces mostly false alarms when the condition is rare.",
+   "objective": "Compute PPV from sensitivity, specificity and prevalence with a 2×2 table and recognize that low prevalence lowers PPV.",
+   "source": "Fawcett T. An introduction to ROC analysis. Pattern Recognition Letters, 2006",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Choosing between ROC curves at an operating point",
+   "stem": "A radiology AI committee compares two pulmonary embolism detection models on the same test set of CT pulmonary angiograms. The ROC (receiver operating characteristic) curves are shown in the figure; each curve plots the true positive rate (sensitivity) against the false positive rate (1 − specificity) as the model's threshold changes. Model A's area under the curve (AUC) is 0.84 and Model B's is 0.82. Because each alert interrupts the on-call radiologist, the committee has decided that the false positive rate must not exceed 10%.",
+   "figure": {
+    "type": "roc",
+    "curves": [
+     {
+      "label": "Model A (AUC 0.84)",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        0.3
+       ],
+       [
+        0.1,
+        0.45
+       ],
+       [
+        0.2,
+        0.75
+       ],
+       [
+        0.3,
+        0.88
+       ],
+       [
+        0.5,
+        0.95
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     },
+     {
+      "label": "Model B (AUC 0.82)",
+      "points": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        0.55
+       ],
+       [
+        0.1,
+        0.65
+       ],
+       [
+        0.2,
+        0.72
+       ],
+       [
+        0.3,
+        0.78
+       ],
+       [
+        0.5,
+        0.88
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.1,
+      "y": 0.45,
+      "label": "A at FPR 0.10"
+     },
+     {
+      "x": 0.1,
+      "y": 0.65,
+      "label": "B at FPR 0.10"
+     }
+    ],
+    "caption": "ROC curves for two PE detection models on the same test set."
+   },
+   "leadIn": "Which conclusion is best supported by the figure?",
+   "choices": [
+    {
+     "text": "Either model, because their AUCs differ by only 0.02",
+     "why": "Similar AUCs can hide large differences in the region that matters clinically, here a false positive rate of 10% or less."
+    },
+    {
+     "text": "Model A, because a higher AUC means better performance at every threshold",
+     "why": "AUC summarizes the whole curve; the curves cross, so a higher AUC does not mean better performance in every region."
+    },
+    {
+     "text": "Model B, because it is more sensitive at the allowed false positive rate",
+     "why": "Correct: at a false positive rate of 0.10, Model B's sensitivity is 0.65 versus 0.45 for Model A."
+    },
+    {
+     "text": "Model A, because its curve is higher at a false positive rate of 0.30",
+     "why": "Performance at a false positive rate of 0.30 is outside the committee's limit and is irrelevant to this deployment."
+    },
+    {
+     "text": "Neither model, because ROC curves cannot guide threshold choice",
+     "why": "Each point on an ROC curve is a threshold, so ROC curves are exactly the tool for choosing an operating point."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The committee fixed the constraint first: false positive rate of 0.10 or less. Reading up from 0.10 on the x-axis, Model B reaches a sensitivity of 0.65 while Model A reaches only 0.45. Model A's slightly higher AUC comes from the region to the right (false positive rates of 0.2 to 0.5), which the committee will not use. When ROC curves cross, compare models at the operating point (or partial range) that fits the clinical use rather than by total AUC.",
+   "objective": "Compare crossing ROC curves at the clinically required false positive rate rather than by overall AUC.",
+   "source": "Fawcett T. An introduction to ROC analysis. Pattern Recognition Letters, 2006",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Precision–recall curve baseline",
+   "stem": "A team evaluates a model that flags pneumothorax (collapsed lung) on chest radiographs in a test set where 2% of the images are positive. They plot a precision–recall (PR) curve, shown in the figure: recall (sensitivity) on the x-axis and precision (positive predictive value) on the y-axis as the threshold changes. The area under the PR curve (average precision) is about 0.35. A colleague says the model is worse than chance because a random model has an ROC AUC of 0.5.",
+   "figure": {
+    "type": "line",
+    "xLabel": "Recall (sensitivity)",
+    "yLabel": "Precision (PPV)",
+    "series": [
+     {
+      "label": "Pneumothorax model",
+      "points": [
+       [
+        0.1,
+        0.8
+       ],
+       [
+        0.2,
+        0.7
+       ],
+       [
+        0.4,
+        0.5
+       ],
+       [
+        0.6,
+        0.32
+       ],
+       [
+        0.8,
+        0.16
+       ],
+       [
+        0.9,
+        0.08
+       ],
+       [
+        1,
+        0.02
+       ]
+      ]
+     },
+     {
+      "label": "No-skill model",
+      "points": [
+       [
+        0,
+        0.02
+       ],
+       [
+        1,
+        0.02
+       ]
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "x": 0.4,
+      "y": 0.5,
+      "label": "Recall 0.4"
+     }
+    ],
+    "caption": "Precision–recall curve on a test set with 2% prevalence; the flat line is a model that guesses at random."
+   },
+   "leadIn": "Which statement best interprets this PR curve?",
+   "choices": [
+    {
+     "text": "Precision of 0.02 at full recall shows the model is broken",
+     "why": "When every image is called positive, recall is 1 and precision always falls to the prevalence, for any model."
+    },
+    {
+     "text": "The no-skill baseline is 0.5, so 0.35 is worse than chance",
+     "why": "0.5 is the random baseline for ROC AUC, not for average precision; the colleague mixed up the two plots."
+    },
+    {
+     "text": "At recall 0.4, half of the true pneumothoraces are missed",
+     "why": "At recall 0.4, 60% of pneumothoraces are missed; the 0.5 on the y-axis is precision, meaning half of the flags are false."
+    },
+    {
+     "text": "The no-skill baseline is 0.02, so 0.35 beats chance",
+     "why": "Correct: on a PR curve a random model's precision equals the prevalence, here 0.02."
+    },
+    {
+     "text": "Average precision would stay the same at a 20% prevalence",
+     "why": "Precision depends on prevalence, so the PR curve and average precision would rise at higher prevalence."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "For a random classifier, precision at every recall equals the fraction of positives in the data, so the no-skill line on a PR plot sits at the prevalence (0.02 here), not at 0.5. An average precision of about 0.35 is therefore many times better than chance. The curve's right end at precision 0.02 is expected: calling every image positive gives recall 1 and precision equal to prevalence. The marked point means that at recall 0.4 the model catches 40% of pneumothoraces, and half of its flags are correct.",
+   "objective": "Interpret a precision–recall curve against its no-skill baseline, which equals the prevalence rather than 0.5.",
+   "source": "Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS One, 2015",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Why ROC can look reassuring under class imbalance",
+   "stem": "A model screens 100,000 screening mammograms (breast radiographs) for cancer; about 500 contain cancer. At its chosen threshold it produces 2,000 false positives. The vendor reports a false positive rate of about 2% and an ROC AUC above 0.9, yet radiologists complain that most flags are wrong.",
+   "figure": null,
+   "leadIn": "Which explanation best accounts for the difference between the ROC summary and the radiologists' experience?",
+   "choices": [
+    {
+     "text": "The model is miscalibrated, which lowers its sensitivity",
+     "why": "Calibration concerns whether predicted probabilities match observed rates; it does not explain the gap between FPR and precision."
+    },
+    {
+     "text": "ROC AUC is inflated because the vendor used too few cancer cases",
+     "why": "A small number of positives makes the AUC estimate imprecise, but it does not systematically inflate it."
+    },
+    {
+     "text": "The false positive rate divides by the many negatives, so precision falls",
+     "why": "Correct: 2,000 false positives are only about 2% of 99,500 negatives, yet they can outnumber the true positives among the flags."
+    },
+    {
+     "text": "Radiologists overcall false positives that the reference standard counts as true",
+     "why": "Nothing in the scenario suggests a reference standard problem; the arithmetic alone explains the complaint."
+    },
+    {
+     "text": "ROC curves ignore false positives and only measure sensitivity",
+     "why": "ROC curves include false positives on the x-axis, but as a rate among all negatives."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The false positive rate is FP / all negatives = 2,000 / 99,500, about 2%, which looks excellent. But radiologists see the flags, and precision is TP / (TP + FP). Even if the model found all 500 cancers, precision would be 500 / 2,500 = 20%, so at least four of every five flags are false. ROC curves are insensitive to prevalence because both axes are rates within the true classes; precision–recall curves expose the false alarm burden when positives are rare.",
+   "objective": "Explain that a low false positive rate can coexist with low precision when negatives vastly outnumber positives, which PR curves reveal and ROC curves hide.",
+   "source": "Davis J, Goadrich M. The relationship between precision-recall and ROC curves. Proceedings of ICML, 2006",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "Prevalence-independent metrics",
+   "stem": "An AI tool for detecting acute appendicitis on abdominal CT was validated in an emergency department where 30% of scanned patients had appendicitis. Your hospital wants to use it in an urgent care network where only 5% will have appendicitis. Assume the case mix is otherwise similar, so the tool's behavior in patients with and without appendicitis does not change.",
+   "figure": null,
+   "leadIn": "Which of the following measures should stay about the same in the new setting?",
+   "choices": [
+    {
+     "text": "Negative predictive value",
+     "why": "NPV rises as prevalence falls, because fewer negative calls are missed cases."
+    },
+    {
+     "text": "Overall accuracy",
+     "why": "Accuracy is a prevalence-weighted average of sensitivity and specificity, so it shifts when prevalence changes."
+    },
+    {
+     "text": "Positive likelihood ratio",
+     "why": "Correct: LR+ = sensitivity / (1 − specificity), built only from rates within the diseased and non-diseased groups."
+    },
+    {
+     "text": "F1 score",
+     "why": "F1 includes precision, so it changes with prevalence."
+    },
+    {
+     "text": "Positive predictive value",
+     "why": "PPV falls as prevalence falls because false positives make up a larger share of positive calls."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Sensitivity and specificity are measured within the diseased and non-diseased groups separately, so they do not depend on how many of each group are present. The positive likelihood ratio, sensitivity / (1 − specificity), combines only those two and therefore also stays the same; it tells you how much a positive result raises the odds of disease from whatever the pretest odds are. PPV, NPV, F1 and accuracy all mix the groups and move with prevalence. In practice, spectrum differences between sites can still change sensitivity and specificity, which is why local validation matters.",
+   "objective": "Identify sensitivity, specificity and likelihood ratios as prevalence-independent, and PPV, NPV, F1 and accuracy as prevalence-dependent.",
+   "source": "Fawcett T. An introduction to ROC analysis. Pattern Recognition Letters, 2006",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Re-setting an operating point after deployment",
+   "stem": "A large-vessel occlusion (stroke) detection tool sends phone alerts to the neurointerventional team. The vendor set its threshold using data from a comprehensive stroke center. After it is deployed at your community hospital, where far fewer patients scanned for stroke have an occlusion, the team reports that most alerts are false and some members have started ignoring them. The tool lets the site adjust its threshold.",
+   "figure": null,
+   "leadIn": "Which is the most appropriate next step for the imaging informatics team?",
+   "choices": [
+    {
+     "text": "Ask the vendor for its ROC AUC and keep the threshold if it is above 0.9",
+     "why": "AUC does not depend on prevalence or reflect the alert burden at this site's threshold."
+    },
+    {
+     "text": "Turn the tool off until the vendor releases a new version",
+     "why": "Stopping the tool removes any benefit without understanding the problem; local data can guide a fix first."
+    },
+    {
+     "text": "Retrain the model on the hospital's own data before any review",
+     "why": "Retraining is costly and may not be needed when the main issue is a threshold set for a different prevalence."
+    },
+    {
+     "text": "Raise the threshold until alerts drop by half, without reviewing cases",
+     "why": "Changing the threshold blindly could miss occlusions; the effect on recall must be measured."
+    },
+    {
+     "text": "Audit local precision and recall, then reset the threshold",
+     "why": "Correct: a local audit at the site's prevalence shows the trade-off, and clinicians can choose an operating point that balances missed occlusions against false alerts."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The clues are a lower prevalence than the development site and a threshold that the site can adjust. Lower prevalence lowers precision at the same threshold, which produces alert fatigue. The practical step is a local evaluation: compare a sample of alerts and non-alerts with the final reads to estimate precision and recall at the current and alternative thresholds, then choose with the clinical team an operating point that keeps missed occlusions acceptable while reducing false alerts. Repeat the monitoring after any change.",
+   "objective": "Address alert fatigue after deploying an AI tool at a lower-prevalence site by auditing local precision and recall and resetting the operating point with clinicians.",
+   "source": "ACR Data Science Institute, Assess-AI and AI-LAB resources on local validation and monitoring of radiology AI; FDA, Good Machine Learning Practice for Medical Device Development: Guiding Principles (2021)",
+   "domain": "Performance metrics"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "MRMC reader studies",
+   "stem": "A company designs a study to show that radiologists detect more breast cancers on mammograms when they use its AI tool. In the planned study, 12 radiologists each read the same 300 mammograms twice, once with and once without the tool, separated by a washout period, and each reader's AUC is calculated in both conditions. This design is called a multi-reader multi-case (MRMC) study.",
+   "figure": null,
+   "leadIn": "What is the main reason for using many readers and many cases rather than one expert reading many cases?",
+   "choices": [
+    {
+     "text": "To remove the need for a reference standard such as biopsy",
+     "why": "Every reader study still needs an independent reference standard to label cases."
+    },
+    {
+     "text": "To avoid the need to choose any operating point or threshold",
+     "why": "Readers still make calls or give ratings; the design does not remove thresholds."
+    },
+    {
+     "text": "To allow each reader to see a different set of cases for fairness",
+     "why": "In a fully crossed design all readers read all cases, which increases statistical power."
+    },
+    {
+     "text": "To allow conclusions that generalize to other readers and cases",
+     "why": "Correct: MRMC analysis accounts for variability from both readers and cases, so the result applies beyond the specific people and images studied."
+    },
+    {
+     "text": "To make sure the AI tool's standalone AUC is higher than each reader's",
+     "why": "Standalone performance is measured separately; MRMC studies measure readers aided and unaided."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Radiologists differ in skill and in how readily they call findings, and cases differ in difficulty. A single expert would tell you about that one reader. An MRMC design with readers reading the same cases with and without the aid, analyzed with methods that treat both readers and cases as random samples, estimates how a typical reader's performance would change on new cases. FDA guidance on computer-assisted detection devices describes this design for clinical performance assessment.",
+   "objective": "Explain that MRMC reader studies account for reader and case variability so that the effect of an AI aid generalizes beyond the specific readers and cases.",
+   "source": "FDA, Clinical Performance Assessment: Considerations for Computer-Assisted Detection Devices Applied to Radiology Images and Radiology Device Data in Premarket Notification (510(k)) Submissions (guidance)",
+   "domain": "Performance metrics"
+  }
+ ],
+ "article": {
+  "title": "Precision–recall curves: what an AI tool's ROC curve won't tell you about false alarms",
+  "dek": "When the finding is rare, as most findings in radiology are, the precision–recall curve shows the false-alarm burden that a reassuring ROC curve hides.",
+  "sections": [
+   {
+    "heading": "Why this matters in a reading room",
+    "markdown": "Many radiology departments now run AI tools in the background. A typical one reads every head CT (computed tomography, a cross-sectional X-ray scan) as it arrives in PACS (the picture archiving and communication system, where images are stored and viewed) and flags those it thinks show bleeding, so a radiologist reads them first. On a rotation you may see these flags as colored icons on the radiologist's **worklist**, the queue of studies waiting to be read.\n\nWhether a tool helps depends on a simple question: **when it raises a flag, how often is it right?** That is precision, the same quantity you learned as positive predictive value (PPV). Most findings are rare in the populations we scan, so even a tool with excellent sensitivity and specificity can produce mostly false flags. Vendors often summarize performance with an ROC curve, and ROC curves are built in a way that makes this problem nearly invisible.",
+    "figure": null
+   },
+   {
+    "heading": "Two curves, two questions",
+    "markdown": "An AI model outputs a score, and the site picks a **threshold**: scores above it become flags. Each threshold gives one 2×2 table (a **confusion matrix**) and one **operating point**.\n\n- The **ROC curve** (receiver operating characteristic) plots sensitivity (true positives / all diseased) against the false positive rate (false positives / all non-diseased) across thresholds. Both axes are rates within a true class, so the curve does not change with prevalence.\n- The **precision–recall (PR) curve** plots precision (true positives / all flags) against recall, which is just another name for sensitivity. Precision mixes the diseased and non-diseased groups, so it **does** change with prevalence.\n\nThe ROC curve answers \"how well does the score separate sick from well?\" The PR curve answers \"of the flags I will actually see, how many are real, at each level of sensitivity?\" The second question is the one a radiologist lives with.",
+    "figure": null
+   },
+   {
+    "heading": "Worked example: same model, two hospitals",
+    "markdown": "Take a pulmonary nodule model with sensitivity 0.90 and specificity 0.95 at its chosen threshold.\n\n**Emergency department, prevalence 10%.** Out of 1,000 chest CTs, 100 have the finding. The model finds 90 (true positives) and misses 10. Of the 900 without it, 5% = 45 are false positives. Precision = 90 / (90 + 45) = 0.67.\n\n**Outpatient center, prevalence 1%.** Out of 10,000 studies, 100 have the finding; again 90 true positives and 10 misses. Of the 9,900 without it, 5% = 495 are false positives (Figure 1). Precision = 90 / (90 + 495) = 0.15.\n\nNothing about the model changed: same sensitivity, same specificity, the same point on the ROC curve. But at the outpatient center about **85% of flags are false**. Figure 2 shows how precision climbs with prevalence for this one operating point. This is the arithmetic behind alert fatigue, when clinicians start ignoring alerts because most are wrong.\n\nThe F1 score, the harmonic mean of precision and recall, summarizes both: at the outpatient site, F1 = 2 × 0.15 × 0.90 / (0.15 + 0.90) ≈ 0.26. Like precision, F1 ignores true negatives, which is why it is popular for rare findings.",
+    "figure": {
+     "type": "confusion",
+     "tp": 90,
+     "fp": 495,
+     "fn": 10,
+     "tn": 9405,
+     "caption": "Figure 1. Outpatient center, 10,000 studies at 1% prevalence: sensitivity 0.90 and specificity 0.95 still give precision of only 0.15."
+    }
+   },
+   {
+    "heading": "How prevalence moves precision",
+    "markdown": "Figure 2 plots precision against prevalence for a fixed sensitivity of 0.90 and specificity of 0.95. The curve is steep at the low end, where most radiology findings live: going from 0.5% to 2% prevalence more than triples precision. This is why a tool validated at a busy trauma or stroke center can disappoint at a community hospital or screening site, and why vendors' published PPVs only apply at the prevalence where they were measured.\n\nWhen you read an AI validation paper, look for the prevalence of the test set. If it was enriched (for example, half positive cases), the reported precision will be far higher than what your site will see.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Prevalence (%)",
+     "yLabel": "Precision / PPV (%)",
+     "series": [
+      {
+       "label": "Sensitivity 0.90, specificity 0.95",
+       "points": [
+        [
+         0.5,
+         8.3
+        ],
+        [
+         1,
+         15.4
+        ],
+        [
+         2,
+         26.9
+        ],
+        [
+         5,
+         48.6
+        ],
+        [
+         10,
+         66.7
+        ],
+        [
+         20,
+         81.8
+        ],
+        [
+         30,
+         88.5
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 1,
+       "y": 15.4,
+       "label": "Outpatient"
+      },
+      {
+       "x": 10,
+       "y": 66.7,
+       "label": "ED"
+      }
+     ],
+     "caption": "Figure 2. Precision rises steeply with prevalence even though the model's sensitivity and specificity are fixed."
+    }
+   },
+   {
+    "heading": "Reading a PR curve",
+    "markdown": "Figure 3 shows the PR curve for the nodule model on the outpatient data. Three things to check:\n\n1. **The baseline is the prevalence, not 0.5.** A model that guesses at random has precision equal to the fraction of positives at every recall, here 0.01. On an ROC plot the random line is the diagonal with an AUC of 0.5; do not carry that number over to a PR plot.\n2. **The right end always drops to the prevalence.** Calling every study positive gives recall 1 and precision 0.01 for any model.\n3. **Find the operating point.** The marked point (recall 0.90, precision 0.15) is the threshold from the worked example. Moving left along the curve (a stricter threshold) raises precision but misses more cases.\n\nThe area under the PR curve, often reported as **average precision**, summarizes the curve; compare it with the prevalence baseline, not with 0.5.",
+    "figure": {
+     "type": "line",
+     "xLabel": "Recall (sensitivity)",
+     "yLabel": "Precision (PPV)",
+     "series": [
+      {
+       "label": "Nodule model, outpatient data",
+       "points": [
+        [
+         0.1,
+         0.8
+        ],
+        [
+         0.3,
+         0.62
+        ],
+        [
+         0.5,
+         0.45
+        ],
+        [
+         0.7,
+         0.28
+        ],
+        [
+         0.9,
+         0.15
+        ],
+        [
+         1,
+         0.01
+        ]
+       ]
+      },
+      {
+       "label": "No-skill baseline",
+       "points": [
+        [
+         0,
+         0.01
+        ],
+        [
+         1,
+         0.01
+        ]
+       ]
+      }
+     ],
+     "marks": [
+      {
+       "x": 0.9,
+       "y": 0.15,
+       "label": "Current threshold"
+      }
+     ],
+     "caption": "Figure 3. PR curve at 1% prevalence; the flat line is the no-skill baseline, equal to prevalence."
+    }
+   },
+   {
+    "heading": "Choosing an operating point",
+    "markdown": "No curve picks the threshold for you. The choice depends on the cost of a miss versus the cost of a false alarm:\n\n- A **triage tool** for intracranial hemorrhage might accept many false flags, because a radiologist reviews every study anyway and a missed bleed is serious.\n- A tool that **pages a team at night** needs higher precision, or people stop answering.\n\nBefore go-live, a site can sample its own studies, build local 2×2 tables at a few thresholds, and choose with the clinicians who receive the alerts. Thresholds and their adjustability vary by vendor and product, so check what the site can change. Recheck after deployment, because prevalence and case mix drift over time.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "Precision is the same as positive predictive value: the fraction of flags that are real.",
+   "ROC curves do not change with prevalence, so they can look excellent while most flags at a low-prevalence site are false.",
+   "PR curves plot precision against recall and reveal the false-alarm burden when positives are rare.",
+   "The no-skill baseline of a PR curve equals the prevalence, not 0.5.",
+   "The same sensitivity and specificity give precision of 0.67 at 10% prevalence but only 0.15 at 1%.",
+   "Check the prevalence of any validation test set before trusting a reported PPV.",
+   "Choose and revisit the operating point locally, with the clinicians who receive the alerts."
+  ],
+  "glossary": [
+   {
+    "term": "PACS",
+    "definition": "Picture archiving and communication system: the software that stores radiology images and displays them to radiologists and clinicians."
+   },
+   {
+    "term": "Worklist",
+    "definition": "The radiologist's queue of studies waiting to be read, which AI triage tools can reorder or flag."
+   },
+   {
+    "term": "Operating point",
+    "definition": "The single sensitivity–specificity (or precision–recall) pair produced by one chosen threshold."
+   },
+   {
+    "term": "Precision",
+    "definition": "True positives divided by all positive calls; identical to positive predictive value."
+   },
+   {
+    "term": "Recall",
+    "definition": "True positives divided by all truly positive cases; identical to sensitivity."
+   },
+   {
+    "term": "Average precision",
+    "definition": "A summary of the area under the precision–recall curve, judged against a baseline equal to prevalence."
+   },
+   {
+    "term": "Alert fatigue",
+    "definition": "The tendency of clinicians to ignore alerts when most of them are false."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A vendor reports PPV 0.80 for a fracture detector tested on a set that was 50% fractures. Your urgent care sees fractures on 10% of radiographs. Will your PPV be higher, lower or the same?",
+    "a": "Lower; PPV depends on prevalence, and your prevalence is much lower than the enriched test set."
+   },
+   {
+    "q": "A PR curve for a rare finding (prevalence 3%) has an average precision of 0.25. Is that worse than random?",
+    "a": "No; the random baseline on a PR curve is the prevalence, 0.03, so 0.25 is far better than chance."
+   },
+   {
+    "q": "Two thresholds give the same sensitivity of 0.85 but different false positive rates of 2% and 4%. At 1% prevalence, which gives higher precision?",
+    "a": "The 2% false positive rate threshold, because it produces about half as many false flags for the same true positives."
+   }
+  ],
+  "furtherReading": [
+   "Saito T, Rehmsmeier M. The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets. PLoS One, 2015.",
+   "Davis J, Goadrich M. The relationship between precision-recall and ROC curves. Proceedings of the 23rd International Conference on Machine Learning (ICML), 2006.",
+   "Fawcett T. An introduction to ROC analysis. Pattern Recognition Letters, 2006.",
+   "Mongan J, Moy L, Kahn CE Jr. Checklist for Artificial Intelligence in Medical Imaging (CLAIM): a guide for authors and reviewers. Radiology: Artificial Intelligence, 2020."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "threshold",
+  "seed": 4231348386
+ }
+}

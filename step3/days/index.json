@@ -540,5 +540,23 @@
    "Add an SGLT2 inhibitor to maximally dosed ACE inhibitor or ARB therapy in type 2 diabetes with CKD and albuminuria to slow kidney disease progression.",
    "Relieve acute urinary retention with bladder catheterization as the first step when postoperative AKI occurs with a distended bladder in an older man with BPH."
   ]
+ },
+ {
+  "date": "2026-12-24",
+  "themeId": "id",
+  "themeName": "Infectious disease + Epidemiology",
+  "anchor": "infective endocarditis",
+  "objectives": [
+   "Calculate food-specific attack rates in a point-source outbreak and identify the vehicle as the food with the highest relative risk of illness.",
+   "Compute the odds ratio as ad/bc in a case-control study and recognize that relative risk cannot be calculated when subjects are sampled by outcome.",
+   "When a patient with newly diagnosed HIV refuses to disclose to an at-risk partner, report the case to the health department and use its confidential partner notification services while continuing care.",
+   "Explain that vancomycin resistance in enterococci results from substitution of D-alanyl-D-lactate for the D-alanyl-D-alanine terminus of cell wall precursors.",
+   "Start norepinephrine, through a peripheral line if needed, when septic shock persists after initial fluid resuscitation, especially when signs of fluid overload appear.",
+   "Start trimethoprim-sulfamethoxazole for Pneumocystis prophylaxis in newly diagnosed HIV with a CD4 count below 200/µL, and omit MAC prophylaxis when ART begins immediately.",
+   "Perform colonoscopy in a patient with Streptococcus gallolyticus (S. bovis) bacteremia or endocarditis because of its association with colorectal neoplasia.",
+   "In suspected bacterial meningitis that requires head CT before lumbar puncture, draw blood cultures and give dexamethasone and empiric antibiotics before imaging.",
+   "Give Tdap during every pregnancy, preferably early in the 27- to 36-week window, and defer live vaccines such as MMR until postpartum.",
+   "Diagnose paradoxical TB-IRIS when TB lesions worsen weeks after ART initiation despite immune recovery and adherence, and continue both TB therapy and ART."
+  ]
  }
 ]
