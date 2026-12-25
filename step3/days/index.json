@@ -558,5 +558,23 @@
    "Give Tdap during every pregnancy, preferably early in the 27- to 36-week window, and defer live vaccines such as MMR until postpartum.",
    "Diagnose paradoxical TB-IRIS when TB lesions worsen weeks after ART initiation despite immune recovery and adherence, and continue both TB therapy and ART."
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "themeId": "surg",
+  "themeName": "Surgery & perioperative care + Ethics",
+  "anchor": "preoperative cardiac risk assessment",
+  "objectives": [
+   "Apply the emergency exception to informed consent and proceed with life-saving surgery when an incapacitated patient has no available surrogate and no known prior refusal.",
+   "Respect the informed refusal of blood products by an adult with decision-making capacity, even when a family member requests transfusion and the anemia is life-threatening.",
+   "Calculate positive predictive value as true positives divided by all positive results and distinguish it from sensitivity, specificity, negative predictive value and prevalence.",
+   "Explain that malignant hyperthermia results from uncontrolled sarcoplasmic reticulum calcium release through an abnormal ryanodine receptor after exposure to volatile anesthetics or succinylcholine, which dantrolene blocks.",
+   "Proceed to elevated-risk noncardiac surgery without stress testing when an asymptomatic patient has functional capacity of at least 4 METs and no active cardiac condition.",
+   "Order noncontrast MRI when ultrasound is nondiagnostic for suspected appendicitis in a pregnant patient, avoiding gadolinium and ionizing radiation.",
+   "Obtain contrast-enhanced CT of the abdomen and pelvis in a hemodynamically stable blunt trauma patient with a positive FAST, reserving laparotomy for instability or peritonitis.",
+   "Diagnose gallstone ileus from the triad of small bowel obstruction, pneumobilia and an ectopic gallstone in an older patient with prior biliary symptoms.",
+   "Start intravenous unfractionated heparin immediately in acute limb ischemia, unless contraindicated, while arranging urgent revascularization.",
+   "Extend low-molecular-weight heparin prophylaxis to 4 weeks after major abdominal or pelvic surgery for cancer in patients without high bleeding risk."
+  ]
  }
 ]

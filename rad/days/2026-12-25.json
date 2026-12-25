@@ -1,0 +1,460 @@
+{
+ "kind": "day",
+ "date": "2026-12-25",
+ "theme": {
+  "id": "dicom",
+  "name": "DICOM and pixel data: tags, Hounsfield units and windowing",
+  "short": "DICOM & pixels"
+ },
+ "anchor": "DICOM tags, value representations and transfer syntaxes",
+ "source": "daily",
+ "createdAt": 1798179265484,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Calculation",
+   "topic": "Rescale slope and intercept to Hounsfield units",
+   "stem": "On a radiology rotation you open a contrast-enhanced abdominal CT in a free DICOM viewer that shows raw stored pixel values instead of Hounsfield units (HU, the CT density scale on which water is 0 and air is about -1000). A pixel inside the aorta has a stored value of 1,264. The header lists Rescale Slope = 1 and Rescale Intercept = -1024. DICOM defines the output value as stored value × slope + intercept.",
+   "figure": null,
+   "leadIn": "What is the attenuation of this pixel in Hounsfield units?",
+   "choices": [
+    {
+     "text": "1,264 HU",
+     "why": "This is the stored value before the rescale is applied."
+    },
+    {
+     "text": "-240 HU",
+     "why": "This subtracts in the wrong order (intercept minus stored value)."
+    },
+    {
+     "text": "1,024 HU",
+     "why": "This is the size of the intercept, not the pixel's value."
+    },
+    {
+     "text": "240 HU",
+     "why": "Correct: 1,264 × 1 + (-1024) = 240 HU, a value typical of contrast-enhanced blood."
+    },
+    {
+     "text": "2,288 HU",
+     "why": "This adds 1,024 instead of adding the negative intercept."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "CT scanners often store pixel values as unsigned integers that cannot be negative, so the header carries a linear rescale that converts stored values to HU: HU = stored value × Rescale Slope + Rescale Intercept = 1,264 × 1 + (-1024) = 240 HU. That is consistent with iodinated contrast in the aorta. The slope and intercept vary by scanner and series, so software should always read them from the header rather than assume -1024.",
+   "objective": "Convert a stored CT pixel value to Hounsfield units with HU = stored value × rescale slope + rescale intercept.",
+   "source": "DICOM PS3.3, C.11.1 Modality LUT Module and C.8.2.1 CT Image Module (Rescale Slope, Rescale Intercept)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q2",
+   "skill": "Calculation",
+   "topic": "Window level and width",
+   "stem": "A radiology resident shows you a head-to-pelvis trauma CT and switches the abdomen to a soft-tissue window with window level (center) 40 HU and window width 400 HU. In a linear window, pixels below the lower edge of the window are displayed black, pixels above the upper edge are displayed white, and values in between are spread across the gray scale.",
+   "figure": null,
+   "leadIn": "Which range of attenuation is displayed as shades of gray, approximately?",
+   "choices": [
+    {
+     "text": "0 to 400 HU",
+     "why": "This treats the width as the upper limit and starts at water."
+    },
+    {
+     "text": "40 to 440 HU",
+     "why": "This starts the window at the level instead of centering it there."
+    },
+    {
+     "text": "-160 to 240 HU",
+     "why": "Correct: level ± half the width = 40 ± 200 HU."
+    },
+    {
+     "text": "-200 to 200 HU",
+     "why": "This centers the window on 0 HU and ignores the level."
+    },
+    {
+     "text": "-360 to 440 HU",
+     "why": "This uses the full width on each side of the level instead of half."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The window level is the center of the displayed range and the width is its total span. Lower edge = 40 - 400/2 = -160 HU; upper edge = 40 + 400/2 = 240 HU. Fat (about -100 HU) is dark gray, liver and muscle are mid-gray, contrast-filled vessels are near white, and bone above 240 HU is pure white. (The DICOM formula includes small half-unit offsets, which do not change the answer.)",
+   "objective": "Calculate the displayed HU range of a CT window as window level plus or minus half the window width.",
+   "source": "DICOM PS3.3, C.11.2 VOI LUT Module (Window Center and Window Width)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Reading the transfer syntax in a DICOM header",
+   "stem": "An AI vendor rejects a batch of chest radiographs that your hospital's research team exported from a teaching file. You open one file's header with a DICOM dump tool. An excerpt is shown in the figure. The transfer syntax is the part of the file that states how the data, including the pixel data, are encoded.",
+   "figure": {
+    "type": "code",
+    "lang": "dicom",
+    "text": "(0002,0010) UI =1.2.840.10008.1.2.4.50   # Transfer Syntax UID: JPEG Baseline (Process 1)\n(0008,0016) UI =1.2.840.10008.5.1.4.1.1.1.1   # SOP Class: Digital X-Ray Image Storage - For Presentation\n(0008,0060) CS [DX]                           # Modality\n(0028,0002) US 1                              # Samples per Pixel\n(0028,0010) US 2048                           # Rows\n(0028,0011) US 2048                           # Columns\n(0028,0100) US 8                              # Bits Allocated\n(0028,0101) US 8                              # Bits Stored\n(0028,2110) CS [01]                           # Lossy Image Compression\n(7FE0,0010) OB (encapsulated JPEG fragments)  # Pixel Data",
+    "caption": "Header excerpt from one exported chest radiograph."
+   },
+   "leadIn": "What does this excerpt indicate about the image's pixel data?",
+   "choices": [
+    {
+     "text": "They contain only a scanned image of a paper film",
+     "why": "A scanned film would usually be stored as a Secondary Capture SOP class, not Digital X-Ray Image Storage."
+    },
+    {
+     "text": "They were losslessly compressed and are fully recoverable",
+     "why": "Lossless syntaxes include JPEG-LS lossless and JPEG 2000 lossless; JPEG Baseline discards information."
+    },
+    {
+     "text": "They are encoded with implicit value representations",
+     "why": "The VR codes are written in the header, and the file meta group is always explicit VR; the issue is compression."
+    },
+    {
+     "text": "They are uncompressed with the full detector bit depth",
+     "why": "Uncompressed data would use a native syntax such as Explicit VR Little Endian, not encapsulated JPEG fragments."
+    },
+    {
+     "text": "They were irreversibly compressed with a lossy method",
+     "why": "Correct: JPEG Baseline is a lossy 8-bit syntax, and the Lossy Image Compression flag is set to 01."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The Transfer Syntax UID ends in .4.50, which the dump labels JPEG Baseline (Process 1): a lossy method limited to 8 bits per sample. Bits Stored = 8 (digital radiographs are usually acquired at higher bit depth), the Lossy Image Compression attribute is 01, and the pixel data are encapsulated JPEG fragments. Information discarded by lossy compression cannot be recovered, which is why many AI developers and research protocols require original or losslessly compressed images. Whether an export tool compresses images depends on its settings and vendor.",
+   "objective": "Use the transfer syntax and lossy compression attributes in a DICOM header to recognize that pixel data were irreversibly compressed.",
+   "source": "DICOM PS3.5, Section 10 and Annex A (Transfer Syntaxes); DICOM PS3.6 (Registry of UIDs); DICOM PS3.3, C.7.6.1.1.5 Lossy Image Compression",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q4",
+   "skill": "Interpretation",
+   "topic": "Choosing a window to show a subtle liver lesion",
+   "stem": "A surgical attending asks you whether a contrast-enhanced abdominal CT shows a liver lesion. The image shown is displayed at window level -600 HU and window width 1500 HU, the setting last used to look at the lung bases. The liver, spleen and kidneys all appear nearly the same flat light gray.",
+   "figure": {
+    "type": "ct",
+    "wl": -600,
+    "ww": 1500,
+    "caption": "Axial contrast-enhanced CT of the upper abdomen at window level -600 HU, width 1500 HU."
+   },
+   "leadIn": "Which display change would best show subtle differences in attenuation within the liver?",
+   "choices": [
+    {
+     "text": "Level near 400 HU with width near 1800 HU",
+     "why": "This is close to a bone window: soft tissues sit near the dark end with little contrast."
+    },
+    {
+     "text": "Level near 1000 HU with width near 1500 HU",
+     "why": "This window lies far above liver attenuation, so the liver is displayed black."
+    },
+    {
+     "text": "Level near -600 HU with width near 150 HU",
+     "why": "A narrow window centered on aerated lung makes all soft tissue pure white."
+    },
+    {
+     "text": "Level near 60 HU with width near 150 HU",
+     "why": "Correct: a narrow window centered on liver attenuation spreads small HU differences across many gray shades."
+    },
+    {
+     "text": "Level near -600 HU with width near 3000 HU",
+     "why": "Widening the window further compresses soft-tissue contrast even more."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "In the lung window shown, 1500 HU of range is spread across the gray scale, and the window's upper edge is -600 + 750 = 150 HU, so liver (roughly 50-70 HU after contrast) and a lesion that differs by a few tens of HU land on nearly the same light gray near the white end. Centering the window on liver attenuation and narrowing it to about 150 HU (about -15 to 135 HU) assigns many more gray levels to that small range, so a subtle low-attenuation lesion becomes visible. Windowing changes only the display, not the stored data.",
+   "objective": "Choose a narrow window centered on the tissue's attenuation to increase displayed contrast for subtle soft-tissue lesions.",
+   "source": "DICOM PS3.3, C.11.2 VOI LUT Module; general CT physics texts (e.g., Bushberg et al., The Essential Physics of Medical Imaging)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q5",
+   "skill": "Concept",
+   "topic": "Value representation in implicit VR files",
+   "stem": "A fellow student writes a short program to read DICOM files from a research archive. Each data element in a DICOM file has a tag (a group and element number that names the attribute) and a value representation, or VR (a two-letter code such as DA for date, PN for person name or US for unsigned short integer, which says how the value is formatted). The archive's files use the Implicit VR Little Endian transfer syntax.",
+   "figure": null,
+   "leadIn": "How must the program determine the VR of each data element in these files?",
+   "choices": [
+    {
+     "text": "Query the PACS for the VR of each element",
+     "why": "PACS does not provide per-element VRs; the standard's dictionary defines them."
+    },
+    {
+     "text": "Read the two-letter VR code written after each tag",
+     "why": "That works for explicit VR transfer syntaxes, where the VR is written in the file."
+    },
+    {
+     "text": "Treat every element as a text string",
+     "why": "Binary VRs such as US and pixel data would be misread as text."
+    },
+    {
+     "text": "Infer the VR from the length of each value",
+     "why": "Many VRs share lengths, so length alone cannot identify the format."
+    },
+    {
+     "text": "Look up each tag in the DICOM data dictionary",
+     "why": "Correct: implicit VR files omit the VR code, so the reader infers it from the tag's dictionary entry."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "In Implicit VR Little Endian, the default DICOM transfer syntax, each element is written as tag, length and value, with no VR code. Software therefore looks up the tag in the data dictionary in DICOM PS3.6 to learn the VR. In explicit VR syntaxes, such as Explicit VR Little Endian, the two-letter VR is written after the tag. Private tags (odd group numbers) are a known weak point of implicit VR files, because their VR is not in the standard dictionary.",
+   "objective": "Explain that implicit VR transfer syntaxes omit the VR, so readers rely on the data dictionary, whereas explicit VR syntaxes write the VR in the file.",
+   "source": "DICOM PS3.5, Section 7.1 (Data Elements, explicit and implicit VR) and Section 6.2 (Value Representation); DICOM PS3.6 (Data Dictionary)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q6",
+   "skill": "Concept",
+   "topic": "DICOM UID hierarchy",
+   "stem": "A CT technologist tells you that a patient's chest CT contains three series: a soft-tissue reconstruction, a lung reconstruction and a coronal reformat, each with hundreds of images. The PACS (picture archiving and communication system, the hospital's image storage and viewing system) keeps each image as a separate DICOM object and uses unique identifiers (UIDs) at several levels to organize them.",
+   "figure": null,
+   "leadIn": "Which identifier distinguishes one individual image object from every other image?",
+   "choices": [
+    {
+     "text": "SOP Instance UID",
+     "why": "Correct: each DICOM object, such as one CT image, receives its own globally unique SOP Instance UID."
+    },
+    {
+     "text": "Accession number",
+     "why": "This is the order-level number from the RIS, shared by the whole exam, and is not a DICOM UID."
+    },
+    {
+     "text": "Study Instance UID",
+     "why": "This is shared by every series and image of the whole examination."
+    },
+    {
+     "text": "Series Instance UID",
+     "why": "This is shared by all images in one series, such as the lung reconstruction."
+    },
+    {
+     "text": "SOP Class UID",
+     "why": "This identifies the type of object, such as CT Image Storage, and is the same for all CT images."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "DICOM organizes images in a hierarchy: patient, study (Study Instance UID), series (Series Instance UID) and instance (SOP Instance UID). Every image in this exam shares one Study Instance UID; images within each reconstruction share a Series Instance UID; and each individual image has its own SOP Instance UID. The SOP Class UID describes what kind of object it is rather than which one. If two different images were sent with the same SOP Instance UID, a PACS could reject one or overwrite the other; handling of such conflicts varies by vendor.",
+   "objective": "Distinguish the study, series and SOP instance UIDs in the DICOM hierarchy from the SOP Class UID and the accession number.",
+   "source": "DICOM PS3.3, Annex A and C.7 (Patient, Study, Series and SOP Common Modules); DICOM PS3.5, Chapter 9 (Unique Identifiers)",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "Hounsfield units after DICOM-to-NIfTI conversion",
+   "stem": "A medical student on a research elective helps an AI project that segments abdominal fat on CT. The team converted the DICOM series to NIfTI (a research file format that stores a whole 3-D volume in one file with a much smaller header). Their preprocessing code keeps voxels between -190 and -30 HU as fat, but the resulting masks are nearly empty. A check shows that voxels in the air outside the patient have values near 0 and voxels in fat are near 900.",
+   "figure": null,
+   "leadIn": "What is the most appropriate next step?",
+   "choices": [
+    {
+     "text": "Apply a soft-tissue window before thresholding",
+     "why": "Windowing changes display, and applying it to these values would still be on the wrong scale."
+    },
+    {
+     "text": "Widen the fat threshold to include all values",
+     "why": "Changing thresholds hides the scaling error instead of fixing it."
+    },
+    {
+     "text": "Check that rescale slope and intercept were applied",
+     "why": "Correct: air near 0 and fat near 900 suggest raw stored values offset by about 1024, not HU."
+    },
+    {
+     "text": "Retrain the model on more annotated cases",
+     "why": "More data will not fix inputs that are on the wrong scale."
+    },
+    {
+     "text": "Convert the volumes back to 8-bit JPEG images",
+     "why": "Lossy 8-bit conversion discards information and does not restore HU."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Air should be about -1000 HU and fat about -100 HU, but the volume shows about 0 and 900: every value is roughly 1,024 too high, which matches unconverted stored values from a series with Rescale Intercept -1024. Some converters apply the slope and intercept to the voxel data, while others keep raw values and record the scaling in the NIfTI header fields scl_slope and scl_inter, which some reading code ignores. Behavior varies by tool, version and option, so the team should confirm in the header and in a few known tissues (air, fat, water) that values are in HU before thresholding.",
+   "objective": "Verify that rescale slope and intercept are applied, either in the voxels or in the NIfTI scaling fields, before using HU thresholds on converted CT data.",
+   "source": "DICOM PS3.3, C.11.1 Modality LUT Module; NIfTI-1 data format specification (NIfTI Data Format Working Group), scl_slope and scl_inter",
+   "domain": "DICOM & pixels"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "Windowing as a display-only transformation",
+   "stem": "On a body imaging rotation you place a circular region of interest (ROI, a cursor tool that reports the average value of the pixels inside it) on a renal mass in a noncontrast CT viewed at window level 40 HU and width 400 HU. The ROI reads 18 HU. The resident then switches the same image to a bone window (level 400 HU, width 1800 HU), and the mass now looks almost the same dark gray as the surrounding fat. You measure the same ROI again on the same image.",
+   "figure": null,
+   "leadIn": "What will the ROI most likely report now?",
+   "choices": [
+    {
+     "text": "About 18 HU, unchanged from before",
+     "why": "Correct: window settings change only how values are displayed, not the stored values or the HU derived from them."
+    },
+    {
+     "text": "About 4.5 times the original value",
+     "why": "Changing window width rescales gray shades on screen, not the underlying pixel values."
+    },
+    {
+     "text": "About -100 HU, the same as fat",
+     "why": "Looking as dark as fat on a wide window does not change the mass's measured attenuation."
+    },
+    {
+     "text": "About 0 HU, because it is now displayed dark",
+     "why": "Gray shade depends on the window; the measured HU does not."
+    },
+    {
+     "text": "About 400 HU, the new window level",
+     "why": "The window level is the center of the displayed range, not a value assigned to pixels."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "HU values are computed from the stored pixel data with the rescale slope and intercept, a step that does not depend on the display. Windowing (the VOI, or value of interest, transformation) then maps a chosen HU range to gray shades for viewing. In the bone window the displayed range is 400 ± 900 HU, or -500 to 1,300 HU, so soft tissue and fat fall into a few nearly identical dark grays, but the ROI still averages the same pixel values and reports about 18 HU. This is why attenuation measurements, such as deciding whether a renal lesion is a simple cyst, can be made at any window setting.",
+   "objective": "Explain that window level and width change only the displayed gray scale, so HU measurements are the same at any window setting.",
+   "source": "DICOM PS3.3, C.11.1 Modality LUT Module and C.11.2 VOI LUT Module",
+   "domain": "DICOM & pixels"
+  }
+ ],
+ "article": {
+  "title": "Inside a DICOM file: tags, value representations and transfer syntaxes",
+  "dek": "Every image you scroll through in PACS is a labeled list of facts plus pixels, and knowing how that list is written explains many 'the scan looks wrong' and 'it won't load' problems.",
+  "sections": [
+   {
+    "heading": "Why this matters on a rotation",
+    "markdown": "When you open a CT in PACS (the picture archiving and communication system, the hospital's image store and viewer), the viewer already knows the patient's name, the date, the slice thickness and how to turn numbers into gray shades. All of that comes from inside the image file itself. **DICOM** (Digital Imaging and Communications in Medicine) is the standard that defines both how imaging devices talk to each other and how each image file is written.\n\nYou will meet DICOM details sooner than you expect: a scan that \"won't open\" on a research workstation, an outside CD whose images look washed out, or an AI tool that rejects images because they were compressed. Each of these traces back to three ideas: **tags**, **value representations** and **transfer syntaxes**.",
+    "figure": null
+   },
+   {
+    "heading": "Tags: a labeled list of facts",
+    "markdown": "A DICOM file is mostly a long list of **data elements**. Each element has a **tag**, written as two four-digit hexadecimal numbers in parentheses, `(group,element)`. The tag names the attribute, so `(0010,0010)` is Patient's Name and `(0028,0010)` is Rows, the image height in pixels. You do not need to memorize numbers; viewers and dump tools print the attribute name next to each tag, as in Figure 1.\n\nA few useful patterns:\n- Elements that belong together share a **group**: group 0010 holds patient information, group 0028 describes the pixels, and the pixel data themselves sit at the end in `(7FE0,0010)`.\n- **Private tags** have odd group numbers. Vendors use them for their own information, and their meaning is documented, if at all, by the vendor, not the standard.\n- A **sequence** (VR `SQ`) is an element that contains nested lists of elements, much like a folder inside a folder.\n\nThe file starts with a 128-byte preamble, the letters `DICM`, and a small **file meta information** group (group 0002) that states, among other things, how the rest of the file is encoded.",
+    "figure": {
+     "type": "code",
+     "lang": "dicom",
+     "text": "(0002,0010) UI =1.2.840.10008.1.2.1     # Transfer Syntax UID: Explicit VR Little Endian\n(0008,0020) DA [20261224]               # Study Date\n(0008,0060) CS [CT]                     # Modality\n(0010,0010) PN [DOE^JANE]               # Patient's Name\n(0018,0050) DS [2.5]                    # Slice Thickness (mm)\n(0020,000D) UI =1.2.826.0.1.3680043...  # Study Instance UID\n(0028,0010) US 512                      # Rows\n(0028,0011) US 512                      # Columns\n(0028,0100) US 16                       # Bits Allocated\n(0028,0101) US 12                       # Bits Stored\n(0028,1050) DS [40]                     # Window Center\n(0028,1051) DS [400]                    # Window Width\n(0028,1052) DS [-1024]                  # Rescale Intercept\n(0028,1053) DS [1]                      # Rescale Slope\n(7FE0,0010) OW (524288 bytes)           # Pixel Data",
+     "caption": "Figure 1. A dump of selected elements from a fictional CT image: tag, VR, value and attribute name."
+    }
+   },
+   {
+    "heading": "Value representations: how each value is written",
+    "markdown": "The two letters after each tag in Figure 1 are the **value representation (VR)**: the data type of the value. The VR tells software whether to read the value as text, a date, a number stored as text, or binary integers. Figure 2 lists common ones.\n\nVRs explain everyday quirks. Patient names use `PN`, which separates family and given names with a caret, which is why some systems display \"DOE^JANE\". Dates use `DA` in the form YYYYMMDD with no punctuation. Slice thickness and rescale values use `DS` (decimal string), meaning the number is stored as text and must be converted before arithmetic.\n\n**Worked example.** In Figure 1, Rescale Slope is \"1\" and Rescale Intercept is \"-1024\", both `DS`. A pixel stored as 1,064 becomes 1,064 × 1 + (-1024) = **40 Hounsfield units (HU)**, the CT density scale on which water is 0 and air is about -1000. Rows and Columns are `US` (unsigned 16-bit integers) with value 512 each. With Bits Allocated = 16, each pixel takes 2 bytes, so the pixel data hold 512 × 512 × 2 = 524,288 bytes, which matches the length shown for Pixel Data. Checking arithmetic like this is a quick way to spot a damaged or truncated file.",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "VR",
+      "Meaning",
+      "Example from a CT header"
+     ],
+     "rows": [
+      [
+       "PN",
+       "Person name, parts separated by ^",
+       "DOE^JANE"
+      ],
+      [
+       "DA",
+       "Date as YYYYMMDD",
+       "20261224"
+      ],
+      [
+       "CS",
+       "Code string from a defined list",
+       "CT"
+      ],
+      [
+       "UI",
+       "Unique identifier (dotted numbers)",
+       "Study Instance UID"
+      ],
+      [
+       "DS",
+       "Decimal number stored as text",
+       "Rescale Intercept -1024"
+      ],
+      [
+       "US",
+       "Unsigned 16-bit binary integer",
+       "Rows 512"
+      ],
+      [
+       "SQ",
+       "Sequence of nested items",
+       "Referenced images"
+      ],
+      [
+       "OB / OW",
+       "Raw bytes or 16-bit words",
+       "Pixel Data"
+      ]
+     ],
+     "caption": "Figure 2. Common DICOM value representations and where you might see them."
+    }
+   },
+   {
+    "heading": "Transfer syntaxes: the rules for writing the file",
+    "markdown": "A **transfer syntax** is the set of encoding rules for the data set: whether VR codes are written out, the byte order, and whether and how the pixel data are compressed. It is identified by a UID (a dotted-number identifier) in the file meta information, as in the first line of Figure 1.\n\n- **Implicit VR Little Endian** is the default syntax every DICOM device must support. The VR is not written in the file, so the reader looks each tag up in the DICOM data dictionary. \"Little endian\" refers to byte order: the least significant byte comes first.\n- **Explicit VR Little Endian** writes the two-letter VR after each tag, which makes files easier to read correctly, especially for private tags.\n- **Compressed syntaxes** wrap the pixel data in compressed fragments. Some are **lossless**, so the original pixel values can be restored exactly (for example JPEG-LS lossless or JPEG 2000 lossless). Others are **lossy**, which discards information to make files smaller (for example JPEG Baseline, which also limits pixels to 8 bits).\n\nWhen two systems connect, they **negotiate** a transfer syntax both support during the network handshake, called an association. Which syntaxes a PACS or modality supports, and which it prefers, varies by vendor and site configuration; its DICOM Conformance Statement lists them. If a sender and receiver share no common syntax, the transfer fails, which is one way a study ends up \"not in PACS.\"",
+    "figure": null
+   },
+   {
+    "heading": "How it shows up in practice",
+    "markdown": "- **Outside CDs.** Images burned by another hospital may use a syntax or private tags your viewer handles poorly; the PACS team usually imports them through a tool that converts as needed.\n- **Research and AI projects.** Teams often need original or losslessly compressed pixel data. A header showing a lossy transfer syntax, or the Lossy Image Compression attribute set to \"01\", means the values have been altered and cannot be restored.\n- **De-identification.** Removing patient information means more than blanking Patient's Name; identifiers can hide in dates, UIDs, private tags and even text burned into the pixels. The DICOM standard includes de-identification profiles (PS3.15) for this.\n\nOn a rotation, if an image looks wrong, ask what the header says before assuming the scanner failed.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "A DICOM file is a list of data elements, each identified by a (group,element) tag and followed by its value, ending with the pixel data.",
+   "The value representation (VR) is the data type of an element, such as PN for names, DA for dates, DS for decimal numbers stored as text and US for binary integers.",
+   "The transfer syntax, named in the file meta information, sets byte order, whether VRs are written explicitly and whether pixel data are compressed.",
+   "In Implicit VR transfer syntaxes the reader must look up each tag's VR in the data dictionary, which is unreliable for private tags.",
+   "Lossless compression restores pixel values exactly, while lossy compression such as JPEG Baseline permanently alters them.",
+   "Systems negotiate a common transfer syntax when they connect, and supported syntaxes vary by vendor and configuration.",
+   "Simple header arithmetic, such as rows × columns × bytes per pixel, can confirm that pixel data are complete."
+  ],
+  "glossary": [
+   {
+    "term": "DICOM",
+    "definition": "The international standard that defines how medical images are stored in files and exchanged between devices."
+   },
+   {
+    "term": "Tag",
+    "definition": "A pair of four-digit hexadecimal numbers, (group,element), that identifies a DICOM attribute such as Patient's Name."
+   },
+   {
+    "term": "Value representation (VR)",
+    "definition": "A two-letter code that defines the data type and format of a data element's value."
+   },
+   {
+    "term": "Transfer syntax",
+    "definition": "The encoding rules for a DICOM data set, including byte order, explicit or implicit VR, and pixel compression."
+   },
+   {
+    "term": "Private tag",
+    "definition": "A data element in an odd-numbered group whose meaning is defined by a vendor rather than the standard."
+   },
+   {
+    "term": "UID",
+    "definition": "A globally unique dotted-number identifier for things such as studies, series, images and transfer syntaxes."
+   },
+   {
+    "term": "Lossy compression",
+    "definition": "Compression that shrinks files by permanently discarding some image information."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A research script reads Slice Thickness and tries to multiply it, but gets an error that the value is text. Why?",
+    "a": "Slice Thickness has VR DS, a decimal number stored as a text string, so it must be converted to a number first."
+   },
+   {
+    "q": "A CT image has 512 rows, 512 columns and 16 bits allocated. How many bytes should its uncompressed pixel data contain?",
+    "a": "524,288 bytes, because 512 × 512 pixels × 2 bytes per pixel = 524,288."
+   },
+   {
+    "q": "An AI vendor asks whether your exported mammograms were stored losslessly. Where do you look?",
+    "a": "At the Transfer Syntax UID in the file meta information and the Lossy Image Compression attribute, which show whether a lossy method was used."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard PS3.5: Data Structures and Encoding (NEMA)",
+   "DICOM Standard PS3.6: Data Dictionary (NEMA)",
+   "DICOM Standard PS3.15: Security and System Management Profiles, Annex E Attribute Confidentiality Profiles (NEMA)",
+   "Pianykh OS. Digital Imaging and Communications in Medicine (DICOM): A Practical Introduction and Survival Guide. Springer."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 1,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "window",
+  "seed": 845718859
+ }
+}

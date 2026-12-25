@@ -498,5 +498,22 @@
    "Address alert fatigue after deploying an AI tool at a lower-prevalence site by auditing local precision and recall and resetting the operating point with clinicians.",
    "Explain that MRMC reader studies account for reader and case variability so that the effect of an AI aid generalizes beyond the specific readers and cases."
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "themeId": "dicom",
+  "themeName": "DICOM and pixel data: tags, Hounsfield units and windowing",
+  "anchor": "DICOM tags, value representations and transfer syntaxes",
+  "level": "ms4",
+  "objectives": [
+   "Convert a stored CT pixel value to Hounsfield units with HU = stored value × rescale slope + rescale intercept.",
+   "Calculate the displayed HU range of a CT window as window level plus or minus half the window width.",
+   "Use the transfer syntax and lossy compression attributes in a DICOM header to recognize that pixel data were irreversibly compressed.",
+   "Choose a narrow window centered on the tissue's attenuation to increase displayed contrast for subtle soft-tissue lesions.",
+   "Explain that implicit VR transfer syntaxes omit the VR, so readers rely on the data dictionary, whereas explicit VR syntaxes write the VR in the file.",
+   "Distinguish the study, series and SOP instance UIDs in the DICOM hierarchy from the SOP Class UID and the accession number.",
+   "Verify that rescale slope and intercept are applied, either in the voxels or in the NIfTI scaling fields, before using HU thresholds on converted CT data.",
+   "Explain that window level and width change only the displayed gray scale, so HU measurements are the same at any window setting."
+  ]
  }
 ]

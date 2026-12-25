@@ -1,0 +1,1285 @@
+{
+ "kind": "day",
+ "date": "2026-12-25",
+ "theme": {
+  "id": "surg",
+  "name": "Surgery & perioperative care + Ethics"
+ },
+ "anchor": "preoperative cardiac risk assessment",
+ "source": "daily",
+ "createdAt": 1798179087727,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Multisystem",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Emergency exception to informed consent",
+   "stem": "A 31-year-old man is brought to the emergency department 20 minutes after his motorcycle struck a guardrail. He was unresponsive at the scene and was intubated by paramedics. He carries no identification, and police have been unable to identify or contact any family member. Temperature is 36.1°C (97.0°F), pulse is 138/min, and blood pressure is 74/40 mm Hg despite 2 units of uncrossmatched packed red blood cells. There is no medical alert bracelet, wallet card or other document indicating treatment preferences. The abdomen is distended. A focused assessment with sonography for trauma (FAST) shows free fluid in the right upper quadrant and pelvis. The trauma surgeon recommends immediate exploratory laparotomy.",
+   "leadIn": "Which of the following is the most appropriate next step regarding consent for the operation?",
+   "choices": [
+    {
+     "text": "Proceed with laparotomy under the emergency exception",
+     "why": "Correct: an incapacitated patient faces imminent death, no surrogate is available and there is no known refusal, so consent is presumed."
+    },
+    {
+     "text": "Perform CT of the abdomen to confirm the need for surgery",
+     "why": "CT is reserved for hemodynamically stable patients; an unstable patient with a positive FAST goes to the operating room."
+    },
+    {
+     "text": "Obtain an ethics committee consultation before surgery",
+     "why": "An ethics consultation helps with conflicts or unclear values but must not delay emergency care."
+    },
+    {
+     "text": "Request an emergency court order authorizing surgery",
+     "why": "Courts are involved for disputes or ongoing incapacity without a surrogate in nonurgent care, not for life-saving emergencies."
+    },
+    {
+     "text": "Delay surgery until police locate a family member",
+     "why": "Waiting for a surrogate is appropriate only when delay will not cause serious harm; this patient is in hemorrhagic shock."
+    },
+    {
+     "text": "Obtain consent from the hospital risk management office",
+     "why": "Risk management staff are not legal surrogates and cannot consent on a patient's behalf."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The emergency exception (implied consent) allows physicians to provide treatment without consent when the patient lacks decision-making capacity (intubated, unresponsive), delay would risk death or serious harm (hypotension of 74/40 mm Hg despite transfusion with free intraperitoneal fluid on FAST), no surrogate is available (no identification, family cannot be reached), and there is no known prior refusal of the intervention. A reasonable person would want life-saving surgery. The physician should document the emergency and the reasons consent could not be obtained, and inform the family when they are located.",
+   "objective": "Apply the emergency exception to informed consent and proceed with life-saving surgery when an incapacitated patient has no available surrogate and no known prior refusal.",
+   "source": "American Medical Association Code of Medical Ethics, Opinion 2.1.1 Informed Consent; American College of Surgeons ATLS, 10th edition (2018)"
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Ethics",
+   "topic": "Refusal of blood products by a competent adult",
+   "stem": "A 46-year-old woman is in the surgical intensive care unit on postoperative day 1 after an open right hemicolectomy for adenocarcinoma. She is a Jehovah's Witness and, before surgery, signed a hospital form refusing transfusion of whole blood, red cells, platelets and plasma; she also carries a signed card stating the same. Overnight her hemoglobin decreased from 10.2 g/dL to 6.9 g/dL; repeat CT shows a small, stable hematoma without active extravasation. Pulse is 104/min and blood pressure is 112/68 mm Hg. She is alert, oriented and able to describe the risk of death from severe anemia. She again declines transfusion after a private discussion with the surgeon, without family present. Her husband, who is not a Jehovah's Witness, asks the team to transfuse her.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Sedate her so the decision passes to her husband",
+     "why": "Deliberately inducing incapacity to override a refusal is unethical and is battery."
+    },
+    {
+     "text": "Request psychiatric evaluation to confirm her competence",
+     "why": "Capacity is assessed by the treating physician; she clearly understands and reasons about the consequences, so a psychiatric consult adds nothing."
+    },
+    {
+     "text": "Transfuse red cells because her husband requests it",
+     "why": "A surrogate decides only when the patient lacks capacity; her capacity is intact and her own decision governs."
+    },
+    {
+     "text": "Transfuse red cells because her anemia is life-threatening",
+     "why": "Life-threatening risk does not override an informed refusal by an adult with capacity."
+    },
+    {
+     "text": "Honor her refusal and continue blood-sparing measures",
+     "why": "Correct: a competent adult's informed refusal of transfusion must be respected, even if the refusal may lead to death."
+    },
+    {
+     "text": "Seek a court order allowing transfusion of red cells",
+     "why": "A court order would be considered for a minor child, not for a competent adult making an informed refusal."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "She has decision-making capacity: she is alert and oriented, understands her condition and the risk of death, and gives a consistent choice that matches her prior written directive and her religious values. She confirmed the refusal privately, which addresses concern about coercion. An adult with capacity may refuse any treatment, including life-saving transfusion, and a spouse's wishes do not override hers. The team should respect the refusal and use acceptable alternatives (minimizing phlebotomy, treating iron deficiency, and discussing which fractions or cell-salvage techniques she would accept).",
+   "objective": "Respect the informed refusal of blood products by an adult with decision-making capacity, even when a family member requests transfusion and the anemia is life-threatening.",
+   "source": "American Medical Association Code of Medical Ethics, Opinion 2.1.1 Informed Consent and Opinion 5.2 Advance Directives"
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Gastrointestinal",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Positive predictive value of ultrasound for appendicitis",
+   "stem": "A pediatric emergency department evaluates the accuracy of graded-compression ultrasound for acute appendicitis. Over one year, 300 children with acute right lower quadrant pain undergo ultrasound; the final diagnosis is established by surgical pathology or by clinical follow-up. Of the 100 children with appendicitis, 85 have a positive ultrasound. Of the 200 children without appendicitis, 20 have a positive ultrasound.",
+   "leadIn": "In this population, which of the following is the probability that a child with a positive ultrasound has appendicitis?",
+   "choices": [
+    {
+     "text": "81%",
+     "why": "Correct: positive predictive value = true positives/all positives = 85/(85 + 20) = 85/105, about 81%."
+    },
+    {
+     "text": "33%",
+     "why": "This is the prevalence of appendicitis in the sample (100/300), not the post-test probability."
+    },
+    {
+     "text": "85%",
+     "why": "This is sensitivity, 85/100: the probability of a positive test among children who have appendicitis."
+    },
+    {
+     "text": "95%",
+     "why": "No calculation from these data gives this value."
+    },
+    {
+     "text": "90%",
+     "why": "This is specificity, 180/200: the probability of a negative test among children without appendicitis."
+    },
+    {
+     "text": "92%",
+     "why": "This is negative predictive value, 180/195: the probability of no appendicitis given a negative test."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Build the 2 × 2 table: true positives 85, false negatives 15, false positives 20, true negatives 180. The question asks for the probability of disease given a positive test, which is the positive predictive value: 85/(85 + 20) = 85/105 ≈ 81%. Sensitivity (85%) and specificity (90%) are properties of the test; predictive values also depend on the prevalence in the population tested (here 33%).",
+   "objective": "Calculate positive predictive value as true positives divided by all positive results and distinguish it from sensitivity, specificity, negative predictive value and prevalence.",
+   "source": "Standard epidemiologic definitions of diagnostic test accuracy (e.g., CDC Principles of Epidemiology in Public Health Practice, 3rd edition)"
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Musculoskeletal/Rheumatology",
+   "discipline": "Surgery",
+   "task": "Mechanism",
+   "topic": "Malignant hyperthermia",
+   "stem": "A 22-year-old man undergoes laparoscopic appendectomy for acute appendicitis. Anesthesia is induced with propofol and succinylcholine and maintained with sevoflurane. Twenty-five minutes into the operation, end-tidal CO2 rises steadily despite increased minute ventilation. Pulse increases to 142/min, the masseter and limb muscles become rigid, and temperature rises from 37.0°C (98.6°F) to 39.4°C (102.9°F). Arterial blood gas shows a mixed respiratory and metabolic acidosis, and serum potassium is 6.1 mEq/L. A maternal uncle had a 'reaction to anesthesia' during a knee operation.",
+   "leadIn": "Which of the following is the most likely underlying mechanism of this patient's condition?",
+   "choices": [
+    {
+     "text": "Release of bacterial endotoxin from the inflamed appendix",
+     "why": "Bacteremia from appendicitis would not cause abrupt muscle rigidity and hypercarbia during anesthesia."
+    },
+    {
+     "text": "Excess serotonergic activity at central 5-HT receptors",
+     "why": "Serotonin syndrome follows serotonergic drugs and causes clonus and hyperreflexia rather than intraoperative rigidity with rising CO2."
+    },
+    {
+     "text": "Uncontrolled calcium release from the sarcoplasmic reticulum",
+     "why": "Correct: a ryanodine receptor (RYR1) variant lets volatile agents and succinylcholine trigger sustained calcium release and hypermetabolism."
+    },
+    {
+     "text": "Deficiency of plasma pseudocholinesterase activity",
+     "why": "Pseudocholinesterase deficiency prolongs paralysis after succinylcholine; it does not cause rigidity or hyperthermia."
+    },
+    {
+     "text": "Central dopamine D2 receptor blockade in the hypothalamus",
+     "why": "This describes neuroleptic malignant syndrome, which follows antipsychotics and develops over days, not minutes."
+    },
+    {
+     "text": "Excess thyroid hormone release from the thyroid gland",
+     "why": "Thyroid storm can cause fever and tachycardia but not masseter rigidity or a sudden rise in end-tidal CO2."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "Exposure to a volatile anesthetic (sevoflurane) and succinylcholine followed within minutes by rising end-tidal CO2 despite increased ventilation, tachycardia, muscle rigidity, rapidly rising temperature, acidosis and hyperkalemia is malignant hyperthermia. The family history of an anesthetic 'reaction' fits its autosomal dominant inheritance, most often from RYR1 variants (less often CACNA1S). The abnormal channel causes uncontrolled calcium release from the sarcoplasmic reticulum, producing sustained contraction, accelerated metabolism, heat and CO2 production, and muscle breakdown with potassium release. Treatment is stopping the trigger and giving dantrolene, which blocks this calcium release.",
+   "objective": "Explain that malignant hyperthermia results from uncontrolled sarcoplasmic reticulum calcium release through an abnormal ryanodine receptor after exposure to volatile anesthetics or succinylcholine, which dantrolene blocks.",
+   "source": "Malignant Hyperthermia Association of the United States (MHAUS), Emergency Therapy for Malignant Hyperthermia; GeneReviews: RYR1-Related Malignant Hyperthermia Susceptibility"
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Preoperative evaluation with good functional capacity",
+   "stem": "A 69-year-old man comes to the office for evaluation before an elective open repair of a large symptomatic ventral hernia, scheduled in 3 weeks. He has type 2 diabetes treated with insulin glargine and metformin, hypertension and hyperlipidemia. He has never had chest pain, heart failure, stroke or a myocardial infarction. He walks 3 miles most mornings and carries groceries up two flights of stairs to his apartment without chest discomfort or dyspnea. Medications also include lisinopril and atorvastatin. Pulse is 66/min and blood pressure is 132/78 mm Hg. Cardiac examination shows a regular rhythm without murmurs, and the lungs are clear. There is no peripheral edema. Serum creatinine is 1.0 mg/dL. ECG shows sinus rhythm with no Q waves or ST-segment changes.",
+   "leadIn": "Which of the following is the most appropriate next step before surgery?",
+   "choices": [
+    {
+     "text": "Invasive coronary angiography",
+     "why": "Revascularization before noncardiac surgery is indicated only when it would be indicated regardless of surgery, as in an acute coronary syndrome."
+    },
+    {
+     "text": "Transthoracic echocardiography",
+     "why": "Echocardiography is indicated for dyspnea of unknown cause, suspected significant valve disease or a change in heart failure status, none of which is present."
+    },
+    {
+     "text": "Start metoprolol on the morning of surgery",
+     "why": "Starting a beta-blocker on the day of surgery increases stroke and mortality; continuation applies only to patients already taking one."
+    },
+    {
+     "text": "Coronary CT angiography",
+     "why": "Anatomic coronary imaging is not recommended for routine preoperative risk assessment in an asymptomatic patient."
+    },
+    {
+     "text": "Exercise treadmill ECG",
+     "why": "His excellent exercise tolerance already provides the prognostic information an exercise test would give."
+    },
+    {
+     "text": "Proceed with surgery without further cardiac testing",
+     "why": "Correct: functional capacity of at least 4 METs without symptoms means stress testing would not change management."
+    },
+    {
+     "text": "Pharmacologic nuclear stress test",
+     "why": "Stress testing is considered only for elevated-risk patients with poor or unknown functional capacity when results would change care."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "He is having elevated-risk intraperitoneal surgery and has insulin-treated diabetes, so his estimated risk of a major adverse cardiac event is not low. The next question in the stepwise approach is functional capacity: walking several miles and climbing two flights of stairs carrying groceries exceeds 4 metabolic equivalents (METs) without symptoms. Patients with good functional capacity can proceed to surgery without stress testing or coronary imaging, because testing would not change management. He has no active cardiac condition (unstable angina, decompensated heart failure, significant arrhythmia or severe valve disease) that would warrant delay. He should continue his statin.",
+   "objective": "Proceed to elevated-risk noncardiac surgery without stress testing when an asymptomatic patient has functional capacity of at least 4 METs and no active cardiac condition.",
+   "source": "2024 ACC/AHA/multisociety Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery"
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Suspected appendicitis in pregnancy",
+   "stem": "A 27-year-old woman, gravida 2, para 1, at 22 weeks' gestation comes to the emergency department because of 18 hours of abdominal pain that began around the umbilicus and is now in the right side of the abdomen, with nausea and anorexia. Temperature is 38.1°C (100.6°F), pulse is 104/min, respirations are 18/min, and blood pressure is 114/70 mm Hg. The abdomen is tender in the right mid-abdomen with voluntary guarding; the uterus is nontender and the fundus is at the umbilicus. Fetal heart rate is 150/min. Leukocyte count is 15,800/mm3. Urinalysis shows no leukocyte esterase, nitrites or blood. Graded-compression ultrasonography does not visualize the appendix; no adnexal mass, free fluid or hydronephrosis is seen.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Repeat abdominal ultrasonography in 24 hours",
+     "why": "Waiting a day risks perforation, which greatly increases fetal loss; the diagnosis should be settled promptly."
+    },
+    {
+     "text": "Abdominal radiography in two views",
+     "why": "Plain radiographs are insensitive for appendicitis and add radiation without useful information."
+    },
+    {
+     "text": "MRI of the abdomen and pelvis with gadolinium",
+     "why": "Gadolinium crosses the placenta and is avoided in pregnancy unless essential; it is not needed to diagnose appendicitis."
+    },
+    {
+     "text": "CT of the abdomen and pelvis with IV contrast",
+     "why": "CT is accurate but involves ionizing radiation; it is used in pregnancy when MRI is not available promptly."
+    },
+    {
+     "text": "Discharge with a return visit in 1 week",
+     "why": "Fever, leukocytosis and migratory pain need same-day evaluation, not outpatient follow-up."
+    },
+    {
+     "text": "MRI of the abdomen and pelvis without contrast",
+     "why": "Correct: when ultrasound is nondiagnostic in pregnancy, noncontrast MRI is the preferred next imaging test for appendicitis."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Migratory periumbilical-to-right-sided pain, anorexia, fever and leukocytosis suggest appendicitis; in the second trimester the appendix is displaced upward, so tenderness is in the right mid-abdomen. Ultrasound is the first test in pregnancy, but it often fails to visualize the appendix. When ultrasound is nondiagnostic, MRI without gadolinium is the preferred next step because it is accurate and avoids ionizing radiation. Prompt diagnosis matters because perforation sharply raises the risk of fetal loss. Appendectomy, when indicated, can be performed in any trimester.",
+   "objective": "Order noncontrast MRI when ultrasound is nondiagnostic for suspected appendicitis in a pregnant patient, avoiding gadolinium and ionizing radiation.",
+   "source": "ACR Appropriateness Criteria: Right Lower Quadrant Pain (2022 revision); ACOG Committee Opinion 723, Guidelines for Diagnostic Imaging During Pregnancy and Lactation (2017, reaffirmed)"
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Emergency medicine",
+   "task": "Next best step",
+   "topic": "Blunt abdominal trauma in a stable patient",
+   "stem": "A 38-year-old woman is brought to the emergency department 40 minutes after she was the restrained driver in a frontal car collision at highway speed. She reports left upper abdominal and left shoulder pain. She is alert and oriented. Temperature is 36.8°C (98.2°F), pulse is 94/min, respirations are 18/min, blood pressure is 128/80 mm Hg, and SpO2 is 98% on room air. A seat-belt abrasion crosses the lower chest and abdomen. The abdomen is tender in the left upper quadrant without rigidity or distension. Pelvis is stable. After 1 L of crystalloid her vital signs remain unchanged over 30 minutes. A FAST examination shows a small amount of free fluid in the splenorenal recess. Chest radiograph shows no pneumothorax or hemothorax. Hemoglobin is 12.1 g/dL.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Splenic artery angiography",
+     "why": "Angioembolization may follow if CT shows a contrast blush or high-grade injury, but CT comes first."
+    },
+    {
+     "text": "Repeat FAST examination in 6 hours",
+     "why": "Repeating FAST without cross-sectional imaging delays identification of the injury's grade and any contrast blush."
+    },
+    {
+     "text": "Diagnostic peritoneal lavage",
+     "why": "DPL is largely replaced by FAST and CT; in a stable patient it is less specific and does not grade organ injuries."
+    },
+    {
+     "text": "CT of the abdomen and pelvis with IV contrast",
+     "why": "Correct: a hemodynamically stable patient with a positive FAST needs CT to define the injury and guide nonoperative care."
+    },
+    {
+     "text": "Admission for serial hemoglobin only",
+     "why": "Observation is appropriate only after CT has characterized the injury."
+    },
+    {
+     "text": "Immediate exploratory laparotomy",
+     "why": "Laparotomy is indicated for hemodynamic instability with a positive FAST or for peritonitis, which she does not have."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "She has blunt abdominal trauma with left upper quadrant pain, referred left shoulder pain (Kehr sign) and free fluid in the splenorenal recess, suggesting a splenic injury. Because she is hemodynamically stable after initial fluids, the next step is contrast-enhanced CT of the abdomen and pelvis, which grades the injury, shows active extravasation and identifies other injuries such as bowel or mesenteric injury from the seat belt. Stable patients with solid-organ injury are usually managed nonoperatively, with angioembolization for a contrast blush. A positive FAST with hemodynamic instability would instead require laparotomy.",
+   "objective": "Obtain contrast-enhanced CT of the abdomen and pelvis in a hemodynamically stable blunt trauma patient with a positive FAST, reserving laparotomy for instability or peritonitis.",
+   "source": "American College of Surgeons ATLS: Advanced Trauma Life Support, 10th edition (2018); Eastern Association for the Surgery of Trauma practice management guideline for nonoperative management of blunt splenic injury (2012)"
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Gastrointestinal",
+   "discipline": "Surgery",
+   "task": "Diagnosis",
+   "topic": "Small bowel obstruction from gallstone",
+   "stem": "A 79-year-old woman is admitted from the emergency department because of 3 days of intermittent crampy abdominal pain, bilious vomiting and abdominal distension. Her symptoms improved for a day and then recurred. She has had episodes of right upper quadrant pain after fatty meals for several years but never sought care. She has never had abdominal surgery. Temperature is 37.4°C (99.3°F), pulse is 102/min, and blood pressure is 118/72 mm Hg. The abdomen is distended and tympanitic with high-pitched bowel sounds and mild diffuse tenderness; there are no hernias. Leukocyte count is 11,900/mm3, and serum lipase is normal. CT of the abdomen shows dilated small bowel loops with a transition point in the distal ileum at a 2.8-cm laminated intraluminal mass with a calcified rim. Gas is present within the intrahepatic bile ducts, and the gallbladder is contracted and abuts the duodenum.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Ileal neuroendocrine tumor",
+     "why": "These cause obstruction through mesenteric fibrosis with a spiculated mesenteric mass, not a laminated calcified intraluminal mass with pneumobilia."
+    },
+    {
+     "text": "Gallstone ileus",
+     "why": "Correct: pneumobilia, small bowel obstruction and an ectopic stone (Rigler triad) indicate a cholecystoenteric fistula."
+    },
+    {
+     "text": "Emphysematous cholecystitis",
+     "why": "This causes gas in the gallbladder wall with sepsis, not a mechanical small bowel obstruction."
+    },
+    {
+     "text": "Adhesive small bowel obstruction",
+     "why": "Adhesions are the most common cause overall but require prior surgery and do not explain an intraluminal mass or biliary gas."
+    },
+    {
+     "text": "Acute colonic pseudo-obstruction",
+     "why": "Ogilvie syndrome dilates the colon without a transition point or obstructing lesion in the small bowel."
+    },
+    {
+     "text": "Obturator hernia",
+     "why": "An obturator hernia causes obstruction in thin older women but appears as bowel herniated through the obturator canal on CT."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "An older woman with untreated biliary colic and no prior surgery has a small bowel obstruction whose 'tumbling' course (relief then recurrence) reflects a stone moving down the bowel. CT shows the Rigler triad: small bowel obstruction, pneumobilia (gas in the intrahepatic bile ducts) and an ectopic laminated, rim-calcified gallstone at the distal ileum, where the lumen is narrowest. A contracted gallbladder adherent to the duodenum indicates the cholecystoduodenal fistula through which the stone passed. Treatment is enterolithotomy, with the fistula addressed at the same or a later operation depending on the patient's condition.",
+   "objective": "Diagnose gallstone ileus from the triad of small bowel obstruction, pneumobilia and an ectopic gallstone in an older patient with prior biliary symptoms.",
+   "source": "ACR Appropriateness Criteria: Suspected Small-Bowel Obstruction (2019 revision)"
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Cardiovascular",
+   "discipline": "Emergency medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Acute limb ischemia",
+   "stem": "A 74-year-old man comes to the emergency department 3 hours after the sudden onset of pain and coldness in the left leg. He has permanent atrial fibrillation and stopped apixaban 2 weeks ago because of its cost. He has hypertension. Temperature is 36.9°C (98.4°F), pulse is 112/min and irregularly irregular, and blood pressure is 146/88 mm Hg. The left foot and calf are pale and cool. Left popliteal, dorsalis pedis and posterior tibial pulses are absent; femoral pulses are normal bilaterally, and right leg pulses are normal. Sensation is decreased over the left toes, and toe and ankle movement is preserved. Arterial Doppler signals are absent at the left ankle; venous signals are present. There is no history of bleeding, recent surgery or stroke. Platelet count is 228,000/mm3. Vascular surgery has been called.",
+   "leadIn": "Which of the following is the most appropriate pharmacotherapy to begin now?",
+   "choices": [
+    {
+     "text": "Oral apixaban restarted at home dose",
+     "why": "A direct oral anticoagulant is appropriate long-term but cannot be titrated or reversed quickly before urgent revascularization."
+    },
+    {
+     "text": "Oral cilostazol twice daily",
+     "why": "Cilostazol treats claudication in chronic peripheral artery disease, not acute ischemia."
+    },
+    {
+     "text": "Oral aspirin and clopidogrel",
+     "why": "Antiplatelet therapy does not treat an embolic arterial occlusion from atrial fibrillation."
+    },
+    {
+     "text": "Oral warfarin with an INR goal of 2-3",
+     "why": "Warfarin takes days to become effective and is not used for acute arterial occlusion."
+    },
+    {
+     "text": "Intravenous unfractionated heparin",
+     "why": "Correct: immediate systemic anticoagulation limits clot propagation while revascularization is arranged."
+    },
+    {
+     "text": "Systemic intravenous alteplase infusion",
+     "why": "Thrombolysis for limb ischemia is catheter-directed into the clot, not systemic."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Sudden pain, pallor, coldness and pulselessness with sensory loss in a patient with atrial fibrillation off anticoagulation is acute limb ischemia from an embolus. Preserved motor function with mild sensory loss and absent arterial but present venous Doppler signals indicates a marginally threatened limb (Rutherford class IIa), which needs urgent revascularization. Unless contraindicated, systemic anticoagulation with intravenous unfractionated heparin should begin immediately to prevent clot propagation; it has a short half-life and can be adjusted around embolectomy or catheter-directed therapy. Long-term anticoagulation is resumed after revascularization.",
+   "objective": "Start intravenous unfractionated heparin immediately in acute limb ischemia, unless contraindicated, while arranging urgent revascularization.",
+   "source": "2024 ACC/AHA/multisociety Guideline for the Management of Lower Extremity Peripheral Artery Disease"
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Surgery",
+   "task": "Screening/Prevention",
+   "topic": "Extended VTE prophylaxis after cancer surgery",
+   "stem": "A 64-year-old man is being prepared for discharge on postoperative day 5 after an open sigmoid colectomy for colon adenocarcinoma. He received enoxaparin and intermittent pneumatic compression throughout his hospital stay. He is walking in the hallway several times a day, tolerating a regular diet and has normal bowel function. He has no history of bleeding, and the surgical team reports no bleeding concerns. Body mass index is 31 kg/m2. Vital signs are normal. The incision is clean. Hemoglobin is 11.8 g/dL, platelet count is 254,000/mm3, and serum creatinine is 0.9 mg/dL.",
+   "leadIn": "Which of the following is the most appropriate approach to venous thromboembolism prevention at discharge?",
+   "choices": [
+    {
+     "text": "Obtain lower-extremity duplex ultrasound before discharge",
+     "why": "Screening ultrasound in asymptomatic patients is not recommended and does not replace prophylaxis."
+    },
+    {
+     "text": "Start warfarin with an INR goal of 2-3 for 3 months",
+     "why": "This is a treatment regimen for established VTE, not prophylaxis after surgery."
+    },
+    {
+     "text": "Prescribe graduated compression stockings for 4 weeks",
+     "why": "Mechanical prophylaxis alone is reserved for patients with a high risk of bleeding."
+    },
+    {
+     "text": "Stop prophylaxis because he is now fully ambulatory",
+     "why": "Early ambulation does not remove the high VTE risk that persists for weeks after cancer surgery."
+    },
+    {
+     "text": "Place a prophylactic inferior vena cava filter",
+     "why": "Filters are not used for primary prevention and carry their own thrombotic complications."
+    },
+    {
+     "text": "Continue enoxaparin to complete 4 weeks after surgery",
+     "why": "Correct: extended low-molecular-weight heparin is recommended after major abdominal or pelvic cancer surgery without high bleeding risk."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "Major open abdominal surgery for cancer places him at high risk of venous thromboembolism, and the risk persists after discharge; obesity adds to it. He has no high bleeding risk (no bleeding history, stable hemoglobin, normal platelets and renal function). Guidelines recommend extending pharmacologic prophylaxis with low-molecular-weight heparin for up to 4 weeks after surgery in this setting rather than stopping at discharge. Ambulation, mechanical methods alone, screening ultrasound and IVC filters are not substitutes.",
+   "objective": "Extend low-molecular-weight heparin prophylaxis to 4 weeks after major abdominal or pelvic surgery for cancer in patients without high bleeding risk.",
+   "source": "ASCO Guideline Update: Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer (2023); ACCP Antithrombotic Therapy and Prevention of Thrombosis, 9th edition: Prevention of VTE in Nonorthopedic Surgical Patients (2012)"
+  }
+ ],
+ "article": {
+  "title": "Preoperative cardiac risk assessment before noncardiac surgery",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Step 3 presents preoperative evaluation as an office or consult visit: a patient is scheduled for noncardiac surgery and the surgeon asks for \"clearance.\" Your job is not to clear anyone. It is to estimate the risk of a major adverse cardiac event (MACE: death, myocardial infarction, stroke, heart failure), find any condition that should be treated first, and decide whether any test would change management.\n\nThe vignette usually hides the answer in three places:\n- **Symptoms.** New or worsening chest pain, rest angina, dyspnea, orthopnea, syncope or palpitations change everything. A \"routine\" visit can uncover an acute coronary syndrome or decompensated heart failure.\n- **Functional capacity.** Climbing two flights of stairs, walking up a hill, heavy housework or brisk walking for a few blocks without symptoms each represent at least 4 metabolic equivalents (METs). Inability to do these, or an answer limited by arthritis, means poor or unknown capacity.\n- **Risk factors and type of surgery.** History of ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes, creatinine above 2 mg/dL and elevated-risk surgery (intraperitoneal, intrathoracic or suprainguinal vascular) are the components of the Revised Cardiac Risk Index (RCRI).\n\nLow-risk procedures, such as cataract surgery, superficial skin procedures and most endoscopy, carry very low cardiac risk and need no cardiac testing."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. **Is the surgery an emergency?** If yes, proceed to surgery with perioperative monitoring and medical optimization; testing must not delay it.\n2. **Is there an active cardiac condition?** Acute coronary syndrome, decompensated heart failure, a significant arrhythmia or symptomatic severe valve disease (for example, aortic stenosis with exertional syncope) should be evaluated and treated before elective surgery, which is postponed.\n3. **Estimate the risk of MACE** using a validated tool (RCRI, the ACS NSQIP calculator or similar). If the estimated risk is low (below 1%), proceed without further testing.\n4. **If risk is elevated, assess functional capacity.** At least 4 METs without symptoms: proceed with surgery.\n5. **If capacity is poor or unknown,** consider measuring BNP or NT-proBNP, which adds prognostic information, and consider pharmacologic stress testing only if the result would change management, for example whether to operate at all or whether the patient would be a candidate for revascularization.\n6. **Revascularize only if it would be indicated regardless of surgery.** Routine coronary revascularization before noncardiac surgery does not reduce perioperative MACE.\n7. **Other tests:** a resting ECG is reasonable in patients with known cardiovascular disease having elevated-risk surgery but is not needed for low-risk surgery. Echocardiography is reserved for dyspnea of unknown cause, suspected moderate or greater valve disease, or heart failure with a change in symptoms."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Beta-blockers.** Continue them in patients already taking one. Do not start a beta-blocker on the day of surgery: in randomized trials, high-dose initiation just before surgery reduced myocardial infarction but increased stroke and death.\n\n**Statins.** Continue statins; start one when the patient has an independent indication.\n\n**Aspirin.** Do not start aspirin solely for surgery. Patients with coronary stents generally continue it through surgery unless the bleeding risk is prohibitive.\n\n**Recent coronary stents.** Delay elective surgery at least 14 days after balloon angioplasty and 30 days after a bare-metal stent. After a drug-eluting stent, delay elective surgery ideally until dual antiplatelet therapy is complete (6 months after elective PCI and 12 months after PCI for an acute coronary syndrome); if delay would cause harm, surgery may be considered after 3 months. Never stop both antiplatelet agents without discussing the case with the cardiologist.\n\n**Other medications.** SGLT2 inhibitors are held for several days before surgery to reduce the risk of euglycemic ketoacidosis. Holding an ACE inhibitor or ARB for 24 hours before surgery may be considered in patients taking it for hypertension to reduce intraoperative hypotension; restart it after surgery when the patient is stable.\n\n**After surgery.** In high-risk patients, postoperative troponin measurement may help detect myocardial injury, which is often painless and is associated with higher mortality.\n\n**Informed consent link.** The estimated cardiac risk is part of the material information a patient needs to consent. A patient told that her risk is elevated may reasonably choose a less invasive procedure or decline surgery, and that choice belongs to her, not to the consultant."
+   }
+  ],
+  "traps": [
+   "A \"preoperative visit\" with new rest angina is an acute coronary syndrome: send the patient to the emergency department and postpone surgery rather than ordering an outpatient stress test.",
+   "A patient with risk factors who climbs two flights of stairs without symptoms proceeds to surgery; no stress test is needed.",
+   "Starting metoprolol the morning of surgery is wrong; continuing a home beta-blocker is right.",
+   "Prophylactic coronary revascularization before noncardiac surgery is not indicated unless it would be indicated anyway.",
+   "Elective surgery within the first months after a drug-eluting stent should be delayed, and dual antiplatelet therapy should not be stopped early without the cardiologist.",
+   "Emergency surgery proceeds without cardiac testing, whatever the patient's risk profile.",
+   "Low-risk procedures such as cataract surgery need no ECG, echocardiogram or stress test.",
+   "Symptomatic severe aortic stenosis should be treated before elective noncardiac surgery."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Situation",
+    "Key clue",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Emergency surgery",
+     "Ruptured viscus, hemorrhage",
+     "Proceed; optimize and monitor during surgery"
+    ],
+    [
+     "Active cardiac condition",
+     "Rest angina, decompensated heart failure, symptomatic severe aortic stenosis",
+     "Postpone elective surgery; evaluate and treat"
+    ],
+    [
+     "Low estimated risk",
+     "Low-risk procedure or no RCRI factors",
+     "Proceed without testing"
+    ],
+    [
+     "Elevated risk, at least 4 METs",
+     "Climbs two flights of stairs without symptoms",
+     "Proceed without testing"
+    ],
+    [
+     "Elevated risk, poor or unknown capacity",
+     "Limited by symptoms or cannot be assessed",
+     "Consider BNP; stress test only if it would change management"
+    ],
+    [
+     "Recent drug-eluting stent",
+     "PCI within the past 6 to 12 months",
+     "Delay elective surgery; coordinate antiplatelet therapy with cardiology"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A 72-year-old man with prior myocardial infarction, no symptoms, who walks 2 miles daily is scheduled for an open colectomy. Does he need a stress test?",
+    "a": "No. His functional capacity exceeds 4 METs without symptoms, so testing would not change management."
+   },
+   {
+    "q": "A 66-year-old woman awaiting elective hip replacement reports chest pressure at rest twice this week. What is the next step?",
+    "a": "Obtain an ECG, give aspirin and send her to the emergency department; this is an acute coronary syndrome and elective surgery is postponed."
+   },
+   {
+    "q": "A patient who takes atenolol for hypertension asks whether to skip it on the morning of surgery. What do you advise?",
+    "a": "Take it; beta-blockers should be continued perioperatively in patients already receiving them."
+   }
+  ],
+  "guidelines": [
+   "2024 ACC/AHA/ACS/ASNC/HRS/SCA/SCCT/SCMR/SVM Guideline for Perioperative Cardiovascular Management for Noncardiac Surgery",
+   "2016 ACC/AHA Guideline Focused Update on Duration of Dual Antiplatelet Therapy in Patients With Coronary Artery Disease",
+   "2025 ACC/AHA/multisociety Guideline for the Management of Patients With Acute Coronary Syndromes",
+   "AMA Code of Medical Ethics, Opinion 2.1.1 Informed Consent"
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Preoperative visit in a 67-year-old woman",
+  "patient": {
+   "age": 67,
+   "sex": "F"
+  },
+  "setting": "Office",
+  "startClock": "09:00",
+  "chiefComplaint": "Evaluation before elective right total knee arthroplasty scheduled in 2 weeks",
+  "history": "A 67-year-old woman is referred by her orthopedic surgeon for medical evaluation before an elective right total knee arthroplasty for osteoarthritis. When asked about exercise tolerance, she says that over the past 10 days she has had three episodes of pressure-like substernal chest discomfort radiating to the left jaw. The first two came on while walking from the parking lot and stopped with rest after about 5 minutes. The third occurred 2 days ago while she was sitting watching television, lasted about 15 minutes and was accompanied by sweating. She has not had chest pain before this month and is pain-free now. Before these episodes, knee pain limited her to walking about one block. Past history: hypertension for 15 years, hyperlipidemia (declined a statin 3 years ago), osteoarthritis of both knees. No known diabetes, stroke or heart failure. Medications: amlodipine 10 mg daily, naproxen as needed for knee pain. Allergies: none known. Social: smokes 1 pack of cigarettes daily for 40 years; drinks 2 glasses of wine per week; retired school librarian; lives with her husband. Family: brother had a myocardial infarction at age 58. Her last ECG, 2 years ago, was normal.",
+  "exam": {
+   "General": "Overweight woman, comfortable and conversant, in no distress.",
+   "HEENT": "Normocephalic; moist mucous membranes; no xanthelasma.",
+   "Neck": "No jugular venous distension; no carotid bruits.",
+   "Chest/Lungs": "Clear to auscultation bilaterally; no crackles or wheezes.",
+   "Cardiac": "Regular rate and rhythm; normal S1 and S2; no murmurs, rubs or gallops.",
+   "Abdomen": "Soft, nontender, nondistended; normal bowel sounds; no bruits.",
+   "Extremities": "Crepitus and bony enlargement of both knees, right worse than left; no edema; distal pulses 2+ and symmetric.",
+   "Neuro": "Alert and oriented; strength and sensation normal throughout.",
+   "Skin": "Warm and dry; no rashes.",
+   "Genitourinary/Pelvic": "Deferred.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Normal mood and affect; good insight."
+  },
+  "trueDiagnosis": "Non-ST-elevation myocardial infarction (unstable coronary syndrome) found at preoperative evaluation; elective surgery must be postponed",
+  "states": {
+   "baseline": {
+    "label": "Pain-free",
+    "status": "She's sitting comfortably and is pain-free right now.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 78,
+     "sbp": 148,
+     "dbp": 86,
+     "rr": 16,
+     "temp": 36.8,
+     "spo2": 97
+    }
+   },
+   "pain": {
+    "label": "Recurrent chest pain",
+    "status": "She's having chest pressure again, going into her jaw, and she's sweating.",
+    "terminal": false,
+    "exam": {
+     "General": "Anxious, diaphoretic, holding her hand over her sternum.",
+     "Cardiac": "Regular tachycardia; S4 gallop; no murmurs."
+    },
+    "vitals": {
+     "hr": 94,
+     "sbp": 158,
+     "dbp": 92,
+     "rr": 20,
+     "temp": 36.8,
+     "spo2": 96
+    }
+   },
+   "relieved": {
+    "label": "Pain relieved",
+    "status": "Her chest pressure has eased off; she says it's gone now.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 76,
+     "sbp": 134,
+     "dbp": 80,
+     "rr": 16,
+     "temp": 36.8,
+     "spo2": 97
+    }
+   },
+   "worse": {
+    "label": "Ongoing ischemia",
+    "status": "She's still having chest pain, she looks gray and clammy, and her pressure is lower.",
+    "terminal": false,
+    "exam": {
+     "General": "Pale, diaphoretic and restless.",
+     "Chest/Lungs": "Fine bibasilar crackles.",
+     "Cardiac": "Tachycardic; S4 gallop; new soft apical holosystolic murmur."
+    },
+    "vitals": {
+     "hr": 108,
+     "sbp": 102,
+     "dbp": 62,
+     "rr": 24,
+     "temp": 36.7,
+     "spo2": 94
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "She's unresponsive and has no pulse; the monitor shows ventricular fibrillation.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 36.6,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 30,
+    "unless": [],
+    "toState": "pain",
+    "message": "The patient calls out: her chest pressure has come back while she is sitting."
+   },
+   {
+    "atMin": 75,
+    "unless": [
+     "aspirin",
+     "nitroglycerin",
+     "heparin"
+    ],
+    "toState": "worse",
+    "message": "Chest pain has persisted; she is clammy and her blood pressure is falling."
+   },
+   {
+    "atMin": 150,
+    "unless": [
+     "aspirin",
+     "heparin"
+    ],
+    "toState": "arrest",
+    "message": "The patient has collapsed; she is pulseless and the monitor shows ventricular fibrillation."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "nitroglycerin"
+    ],
+    "delayMin": 5,
+    "toState": "relieved",
+    "message": "After sublingual nitroglycerin, her chest pressure has resolved."
+   },
+   {
+    "after": [
+     "aspirin",
+     "heparin",
+     "nitroglycerin"
+    ],
+    "delayMin": 20,
+    "toState": "relieved",
+    "message": "She remains pain-free on antithrombotic therapy."
+   }
+  ],
+  "orders": [
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 5,
+    "result": "Sinus rhythm at 78/min. New 1-mm horizontal ST-segment depression and T-wave inversion in V4-V6 and lead I compared with the ECG from 2 years ago. No ST-segment elevation. No Q waves.",
+    "stateResults": {
+     "pain": "Sinus tachycardia at 94/min. Horizontal ST-segment depression of 2 mm in V3-V6, I and aVL. No ST-segment elevation.",
+     "worse": "Sinus tachycardia at 108/min. Horizontal ST-segment depression of 2-3 mm in V2-V6, I and aVL; 1-mm ST-segment elevation in aVR. No ST-segment elevation elsewhere."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "aspirin",
+    "name": "Aspirin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Non-enteric-coated aspirin 325 mg chewed.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "nitroglycerin",
+    "name": "Nitroglycerin, sublingual",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Sublingual nitroglycerin 0.4 mg given.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "High-sensitivity troponin I 64 ng/L (reference: below 20 ng/L); repeat at 2 hours 118 ng/L.",
+    "stateResults": {
+     "worse": "High-sensitivity troponin I 410 ng/L (reference: below 20 ng/L)."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Continuous cardiac monitoring started: sinus rhythm, occasional premature ventricular complexes.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Peripheral IV access established.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "SpO2 97% on room air.",
+    "stateResults": {
+     "worse": "SpO2 94% on room air."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "oxygen",
+    "name": "Oxygen, supplemental",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Supplemental oxygen by nasal cannula started.",
+    "class": "unnecessary",
+    "why": "Oxygen does not benefit patients with an acute coronary syndrome whose SpO2 is 90% or higher."
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Hemoglobin 13.4 g/dL; leukocyte count 8,600/mm3; platelet count 246,000/mm3.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Sodium 139 mEq/L; potassium 4.2 mEq/L; chloride 102 mEq/L; bicarbonate 25 mEq/L; BUN 16 mg/dL; creatinine 0.9 mg/dL; glucose 112 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "Magnesium 2.0 mg/dL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "PT 12.4 seconds; INR 1.0; aPTT 29 seconds.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "lipid",
+    "name": "Lipid panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Total cholesterol 246 mg/dL; LDL cholesterol 162 mg/dL; HDL cholesterol 41 mg/dL; triglycerides 215 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "a1c",
+    "name": "Hemoglobin A1c",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "Hemoglobin A1c 5.9%.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "tsh",
+    "name": "TSH",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 240,
+    "result": "TSH 2.1 µU/mL.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "bnp",
+    "name": "BNP / NT-proBNP",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "BNP 88 pg/mL.",
+    "stateResults": {
+     "worse": "BNP 410 pg/mL."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Normal heart size; clear lungs; no pulmonary edema, effusion or widened mediastinum.",
+    "stateResults": {
+     "worse": "Normal heart size; mild interstitial edema at the bases."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 180,
+    "result": "Left ventricular ejection fraction 50% with hypokinesis of the anterolateral wall; no significant valve disease; no pericardial effusion.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "heparin",
+    "name": "Heparin, unfractionated IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Unfractionated heparin weight-based bolus and infusion started.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "enoxaparin",
+    "name": "Enoxaparin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Enoxaparin given subcutaneously at a weight-based dose.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "atorvastatin",
+    "name": "Atorvastatin",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Atorvastatin 80 mg orally given.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "metoprolol_po",
+    "name": "Metoprolol, oral",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Oral metoprolol tartrate given; heart rate decreases to 68/min.",
+    "stateResults": {
+     "worse": "Oral metoprolol given; blood pressure falls to 88/54 mm Hg."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ticagrelor",
+    "name": "Ticagrelor",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ticagrelor loading dose given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "clopidogrel",
+    "name": "Clopidogrel",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Clopidogrel loading dose given.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "morphine",
+    "name": "Morphine, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Morphine given intravenously.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cath",
+    "name": "Coronary angiography / PCI",
+    "aliases": [],
+    "category": "procedure",
+    "delayMin": 240,
+    "result": "Coronary angiography: 90% stenosis of the proximal left circumflex artery with thrombus; 40% stenosis of the mid left anterior descending artery. Drug-eluting stent placed in the left circumflex artery with TIMI 3 flow.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "consult_cardiology",
+    "name": "Cardiology consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 30,
+    "result": "Cardiology agrees with NSTEMI, recommends anticoagulation, high-intensity statin and an early invasive strategy with coronary angiography within 24 hours.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_surgery",
+    "name": "General surgery consult",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 30,
+    "result": "The orthopedic surgeon agrees to cancel the scheduled knee arthroplasty and to reschedule after cardiology clearance.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "postpone_surgery",
+    "name": "Postpone elective knee arthroplasty",
+    "aliases": [
+     "postpone surgery",
+     "cancel surgery",
+     "delay surgery",
+     "defer surgery",
+     "cancel knee replacement"
+    ],
+    "category": "other",
+    "delayMin": 5,
+    "result": "The elective right total knee arthroplasty is postponed until the acute coronary syndrome has been evaluated and treated.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "clear_for_surgery",
+    "name": "Clear patient for surgery as scheduled",
+    "aliases": [
+     "clear for surgery",
+     "medically cleared",
+     "proceed with surgery",
+     "surgical clearance"
+    ],
+    "category": "other",
+    "delayMin": 5,
+    "result": "A note is sent stating that the patient may proceed with surgery as scheduled.",
+    "class": "harmful",
+    "why": "An active acute coronary syndrome is a reason to delay elective noncardiac surgery."
+   },
+   {
+    "key": "stress",
+    "name": "Cardiac stress test",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "During treadmill exercise the patient develops chest pain with 3-mm ST-segment depression and hypotension; the test is stopped.",
+    "class": "harmful",
+    "why": "Stress testing is contraindicated in a high-risk acute coronary syndrome with rest pain and a rising troponin."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ibuprofen given orally.",
+    "class": "harmful",
+    "why": "NSAIDs other than aspirin increase the risk of cardiovascular events in acute coronary syndromes."
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Ketorolac given intravenously.",
+    "class": "harmful",
+    "why": "NSAIDs other than aspirin increase cardiovascular risk and bleeding during anticoagulation."
+   },
+   {
+    "key": "tenecteplase",
+    "name": "Fibrinolytic (tenecteplase/alteplase)",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Tenecteplase given intravenously.",
+    "class": "harmful",
+    "why": "Fibrinolysis provides no benefit and increases bleeding in non-ST-elevation acute coronary syndromes."
+   },
+   {
+    "key": "ct_coronary",
+    "name": "Coronary CT angiography",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "Severe stenosis of the proximal left circumflex artery; moderate stenosis of the mid left anterior descending artery.",
+    "class": "unnecessary",
+    "why": "A patient with NSTEMI and a rising troponin needs invasive angiography, not noninvasive coronary imaging."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 60,
+    "result": "D-dimer 0.6 µg/mL FEU (reference: below 0.5).",
+    "class": "unnecessary",
+    "why": "There are no features of pulmonary embolism, and a mildly elevated result would prompt needless imaging."
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "No acute abdominal or pelvic abnormality; scattered aortic calcification.",
+    "class": "unnecessary",
+    "why": "She has no abdominal symptoms or findings."
+   },
+   {
+    "key": "mri_brain",
+    "name": "MRI brain",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 180,
+    "result": "Mild periventricular white matter changes; no acute infarct.",
+    "class": "unnecessary",
+    "why": "She has no neurologic symptoms or deficits."
+   },
+   {
+    "key": "nicotine",
+    "name": "Nicotine replacement therapy",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 10,
+    "result": "Nicotine patch applied.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_smoking",
+    "name": "Counsel: smoking cessation",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled on smoking cessation; she agrees to set a quit date and accepts pharmacotherapy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled to stop naproxen and to take aspirin, statin and other cardiac medications as prescribed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Patient counseled on a heart-healthy diet low in saturated fat.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cardiac_rehab",
+    "name": "Cardiac rehabilitation referral",
+    "aliases": [],
+    "category": "consult",
+    "delayMin": 30,
+    "result": "Referral placed for outpatient cardiac rehabilitation after discharge.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "12-lead ECG",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "A patient with recent rest angina needs an ECG within minutes to look for ischemia."
+   },
+   {
+    "keys": [
+     "aspirin"
+    ],
+    "label": "Aspirin",
+    "deadlineMin": 30,
+    "points": 15,
+    "why": "Aspirin reduces death and reinfarction in acute coronary syndromes and should be given as soon as the diagnosis is suspected."
+   },
+   {
+    "keys": [
+     "nitroglycerin"
+    ],
+    "label": "Nitroglycerin for chest pain",
+    "deadlineMin": 45,
+    "points": 5,
+    "why": "Sublingual nitroglycerin relieves ischemic chest pain in a patient without hypotension."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Cardiac monitoring",
+    "deadlineMin": 45,
+    "points": 5,
+    "why": "Patients with ACS are at risk of ventricular arrhythmias and need continuous monitoring."
+   },
+   {
+    "keys": [
+     "postpone_surgery"
+    ],
+    "label": "Postpone elective surgery",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "An acute coronary syndrome is an active cardiac condition that requires delaying elective noncardiac surgery."
+   },
+   {
+    "keys": [
+     "troponin"
+    ],
+    "label": "Cardiac troponin",
+    "deadlineMin": 90,
+    "points": 10,
+    "why": "Serial troponin confirms myocardial infarction and stratifies risk."
+   },
+   {
+    "keys": [
+     "heparin",
+     "enoxaparin"
+    ],
+    "label": "Parenteral anticoagulation",
+    "deadlineMin": 180,
+    "points": 10,
+    "why": "Anticoagulation is recommended for all patients with NSTE-ACS in addition to antiplatelet therapy."
+   },
+   {
+    "keys": [
+     "atorvastatin"
+    ],
+    "label": "High-intensity statin",
+    "deadlineMin": 360,
+    "points": 5,
+    "why": "High-intensity statin therapy is indicated for all patients with acute coronary syndrome."
+   },
+   {
+    "keys": [
+     "consult_cardiology"
+    ],
+    "label": "Cardiology consultation",
+    "deadlineMin": 180,
+    "points": 10,
+    "why": "Cardiology arranges an early invasive strategy for NSTEMI with dynamic ST changes."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "clear_for_surgery"
+    ],
+    "penalty": 20,
+    "why": "Proceeding with elective surgery during an acute coronary syndrome exposes the patient to a high risk of perioperative infarction and death."
+   },
+   {
+    "keys": [
+     "stress"
+    ],
+    "penalty": 15,
+    "why": "Stress testing during an unstabilized acute coronary syndrome can provoke infarction or arrhythmia."
+   },
+   {
+    "keys": [
+     "ibuprofen",
+     "ketorolac"
+    ],
+    "penalty": 10,
+    "why": "Nonaspirin NSAIDs raise cardiovascular risk in ACS."
+   },
+   {
+    "keys": [
+     "tenecteplase"
+    ],
+    "penalty": 20,
+    "why": "Fibrinolytics are not indicated without ST-segment elevation and increase intracranial bleeding."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_smoking",
+     "nicotine"
+    ],
+    "label": "Smoking cessation",
+    "points": 10,
+    "why": "Stopping smoking after an acute coronary syndrome substantially lowers the risk of recurrent events."
+   },
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Medication counseling",
+    "points": 5,
+    "why": "She should stop naproxen and adhere to secondary-prevention medications."
+   },
+   {
+    "keys": [
+     "counsel_diet",
+     "cardiac_rehab"
+    ],
+    "label": "Lifestyle and cardiac rehabilitation",
+    "points": 5,
+    "why": "Diet change and cardiac rehabilitation are part of secondary prevention after myocardial infarction."
+   }
+  ],
+  "disposition": {
+   "location": "ED",
+   "byMin": 60,
+   "points": 15,
+   "why": "Suspected acute coronary syndrome found in the office requires immediate transfer to the emergency department for monitoring, serial troponin and admission."
+  },
+  "idealManagement": [
+   "Within minutes, recognize that new rest angina makes this an unstable coronary syndrome rather than a routine preoperative visit, and obtain a 12-lead ECG.",
+   "Give chewed aspirin immediately and sublingual nitroglycerin for recurrent chest pain, with IV access and continuous cardiac monitoring.",
+   "Postpone the elective knee arthroplasty and notify the orthopedic surgeon.",
+   "Transfer the patient to the emergency department by ambulance within the first hour.",
+   "Send serial high-sensitivity troponin, CBC, basic metabolic panel, coagulation studies and chest radiograph.",
+   "Start parenteral anticoagulation (unfractionated heparin or enoxaparin) once NSTEMI is confirmed.",
+   "Start high-intensity atorvastatin and an oral beta-blocker if there are no signs of heart failure or shock.",
+   "Consult cardiology for an early invasive strategy with coronary angiography within 24 hours.",
+   "Obtain echocardiography to assess left ventricular function.",
+   "Counsel on smoking cessation with pharmacotherapy, stopping naproxen, diet, and refer to cardiac rehabilitation; reschedule the arthroplasty after revascularization and the recommended antiplatelet interval."
+  ],
+  "maxSimMin": 480
+ }
+}
