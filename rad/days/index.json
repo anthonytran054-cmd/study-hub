@@ -515,5 +515,22 @@
    "Verify that rescale slope and intercept are applied, either in the voxels or in the NIfTI scaling fields, before using HU thresholds on converted CT data.",
    "Explain that window level and width change only the displayed gray scale, so HU measurements are the same at any window setting."
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "themeId": "interop",
+  "themeName": "Interoperability: HL7 v2, FHIR, DICOMweb and IHE",
+  "anchor": "DICOMweb: QIDO-RS, WADO-RS and STOW-RS",
+  "level": "ms4",
+  "objectives": [
+   "Match DICOMweb services to tasks: QIDO-RS to search, WADO-RS to retrieve and STOW-RS to store.",
+   "Recognize a QIDO-RS search from its GET request, /studies path and query parameters, and know it returns attributes, not images.",
+   "Recognize an HL7 v2 ORU^R01 message as a radiology report result sent from the RIS to the EHR, distinct from order, ADT and DICOM traffic.",
+   "Estimate uncompressed image data size as pixels per image x bytes per pixel x number of images.",
+   "Use limit and offset to page through QIDO-RS results, computing the number of requests as total matches divided by page size, rounded up.",
+   "Use STOW-RS (HTTP POST) to store new DICOM objects, such as AI-generated structured reports, into PACS.",
+   "Explain that the modality worklist carries order and patient identifiers to the scanner, and that bypassing it with manual entry produces unmatched studies that need reconciliation.",
+   "Explain that FHIR ImagingStudy holds study metadata and identifiers that point to a DICOMweb endpoint for images, rather than the images themselves."
+  ]
  }
 ]

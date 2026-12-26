@@ -1,0 +1,492 @@
+{
+ "kind": "day",
+ "date": "2026-12-26",
+ "theme": {
+  "id": "interop",
+  "name": "Interoperability: HL7 v2, FHIR, DICOMweb and IHE",
+  "short": "Interoperability"
+ },
+ "anchor": "DICOMweb: QIDO-RS, WADO-RS and STOW-RS",
+ "source": "daily",
+ "createdAt": 1798265759826,
+ "questions": [
+  {
+   "id": "q1",
+   "skill": "Concept",
+   "topic": "Choosing the DICOMweb service for a search",
+   "stem": "On a radiology elective, you help a resident test a small research web app. The app must find every CT study for one patient from last month in the hospital's PACS (picture archiving and communication system, the server that stores and displays images). The PACS offers DICOMweb, a set of web services that let software talk to it over ordinary HTTPS, much like a website. At this first step the app only needs a list of matching studies with their dates and descriptions; it does not need any images yet.",
+   "figure": null,
+   "leadIn": "Which DICOMweb service should the app use for this step?",
+   "choices": [
+    {
+     "text": "WADO-URI",
+     "why": "WADO-URI is the older single-object retrieval interface that needs the object's UIDs; it cannot search by patient and date."
+    },
+    {
+     "text": "WADO-RS",
+     "why": "WADO-RS retrieves objects, metadata or rendered images that you already identified by UID; it is the next step after the search."
+    },
+    {
+     "text": "QIDO-RS",
+     "why": "QIDO-RS (Query based on ID for DICOM Objects) searches for studies, series or instances that match criteria and returns their descriptive attributes."
+    },
+    {
+     "text": "STOW-RS",
+     "why": "STOW-RS stores new DICOM objects into the archive; it would be right if the app were sending results to PACS."
+    },
+    {
+     "text": "UPS-RS",
+     "why": "UPS-RS manages worklist-style tasks (Unified Procedure Step), such as assigning a post-processing job, not searching for studies."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "The clue is that the app needs a list of matching studies, not images. In DICOMweb, searching is QIDO-RS: an HTTP GET with query parameters such as patient ID, modality and date range returns the matching studies' attributes (for example Study Instance UID, date and description), typically as DICOM JSON. Once the app knows the study UIDs, it uses WADO-RS to retrieve images or metadata, and STOW-RS would be used only to store new objects.",
+   "objective": "Match DICOMweb services to tasks: QIDO-RS to search, WADO-RS to retrieve and STOW-RS to store.",
+   "source": "DICOM Standard PS3.18, Web Services (Query, Retrieve and Store transactions).",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q2",
+   "skill": "Interpretation",
+   "topic": "Reading a QIDO-RS request",
+   "stem": "A PACS engineer shows you a request that the new web viewer sends when a clinician opens a patient's imaging tab, shown in the figure. She explains that the part before the question mark names what to search, and the part after it lists the search criteria. MRN means medical record number, and the base address is the PACS's DICOMweb endpoint.",
+   "figure": {
+    "type": "code",
+    "lang": "text",
+    "text": "GET https://pacs.example.org/dicom-web/studies\n    ?PatientID=MRN483921\n    &ModalitiesInStudy=CT\n    &StudyDate=20261101-20261130\n    &includefield=StudyDescription\nAccept: application/dicom+json",
+    "caption": "Request sent by the web viewer (line breaks added for readability)"
+   },
+   "leadIn": "What does the PACS return for this request?",
+   "choices": [
+    {
+     "text": "Attributes of each matching CT study, as JSON",
+     "why": "A study-level QIDO-RS search returns one entry per matching study with attributes such as UIDs, dates and the requested description, as DICOM JSON."
+    },
+    {
+     "text": "The full pixel data of every matching CT study",
+     "why": "Pixel data come from a WADO-RS retrieve on a known study UID, not from a search request."
+    },
+    {
+     "text": "A confirmation that new CT studies were stored",
+     "why": "Storing is STOW-RS, which uses POST with DICOM objects in the body, not GET with search parameters."
+    },
+    {
+     "text": "An HL7 message listing the patient's CT orders",
+     "why": "DICOMweb returns DICOM content; orders travel in HL7 messages between the EHR and the radiology information system."
+    },
+    {
+     "text": "Rendered JPEG previews of the first image in each study",
+     "why": "Rendered images come from the WADO-RS rendered resource, not from a QIDO-RS search."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The request is an HTTP GET to the /studies resource with search parameters (patient ID, modality CT, a November 2026 date range) and asks for application/dicom+json. That is a QIDO-RS study search. The archive answers with a JSON array, one object per matching study, containing matching and default study-level attributes plus the extra field requested with includefield. No images are sent; the viewer would then use each Study Instance UID in a WADO-RS request to fetch metadata or pixels.",
+   "objective": "Recognize a QIDO-RS search from its GET request, /studies path and query parameters, and know it returns attributes, not images.",
+   "source": "DICOM Standard PS3.18, Web Services (Search transaction; DICOM JSON model in Annex F).",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q3",
+   "skill": "Interpretation",
+   "topic": "Reading an HL7 v2 results message",
+   "stem": "On your rotation, a chest radiograph report appears in the EHR (electronic health record) a few minutes after the radiologist signs it. The interface analyst shows you the HL7 v2 message that carried it, shown in the figure. HL7 v2 messages are plain text: each line is a segment named by its first three letters (MSH is the message header, PID the patient, OBR the order or exam, OBX an observation), and fields are separated by the | character.",
+   "figure": {
+    "type": "code",
+    "lang": "hl7",
+    "text": "MSH|^~\\&|RIS|RADIOLOGY|EHR|HOSPITAL|20261226083015||ORU^R01|MSG00451|P|2.5.1\nPID|1||MRN483921^^^HOSP^MR||SAMPLE^ALEX||19700412|F\nOBR|1|ORD7781|ACC20261226001|71046^XR CHEST 2 VIEWS^CPT|||20261226071500|||||||||||||||20261226082900|||F\nOBX|1|TX|71046^XR CHEST 2 VIEWS^CPT||IMPRESSION: No acute cardiopulmonary abnormality.||||||F",
+    "caption": "HL7 v2.5.1 message received by the EHR (fictitious patient)"
+   },
+   "leadIn": "Which of the following best describes what this message does?",
+   "choices": [
+    {
+     "text": "Updates the patient's name and birth date in the RIS",
+     "why": "Demographic updates use ADT messages; this one carries a report."
+    },
+    {
+     "text": "Transfers the radiograph images from the scanner to PACS",
+     "why": "Images move as DICOM objects, not inside HL7 v2 text messages."
+    },
+    {
+     "text": "Adds the chest radiograph to the modality worklist",
+     "why": "The modality worklist is a DICOM service between RIS and scanner; it is not an HL7 result message to the EHR."
+    },
+    {
+     "text": "Sends a final chest radiograph report to the EHR",
+     "why": "The message type ORU^R01 is an observation result, sent from the RIS to the EHR, with the report text in OBX and a final (F) result status."
+    },
+    {
+     "text": "Places a new chest radiograph order with radiology",
+     "why": "Orders use order messages (such as ORM or OMI) that travel from the EHR to the RIS, not ORU results."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "Three clues identify the message. The header shows it comes from the RIS (radiology information system) and goes to the EHR, and its type is ORU^R01, an unsolicited observation result. The OBR describes the exam (a 2-view chest radiograph with an accession number), and the OBX carries the report text, both marked F for final. So this is the finalized report being delivered to the EHR, which is why it appeared there minutes after signing. Orders, demographic updates and image transfers use other message types or DICOM.",
+   "objective": "Recognize an HL7 v2 ORU^R01 message as a radiology report result sent from the RIS to the EHR, distinct from order, ADT and DICOM traffic.",
+   "source": "HL7 Version 2.5.1, Chapter 7 (Observation Reporting) and Chapter 2 (Control); IHE Radiology Technical Framework, Scheduled Workflow.",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q4",
+   "skill": "Calculation",
+   "topic": "Size of an uncompressed CT retrieved with WADO-RS",
+   "stem": "A research team plans to pull CT studies from PACS with WADO-RS (the DICOMweb retrieve service) to train an AI model. One chest CT has 400 axial images. Each image is 512 × 512 pixels, and each pixel is stored in 2 bytes (16 bits) without compression. Ignore header and network overhead, and use 1 MB = 1,000,000 bytes.",
+   "figure": null,
+   "leadIn": "Approximately how much pixel data will be transferred for this one study?",
+   "choices": [
+    {
+     "text": "About 0.5 MB",
+     "why": "This is the size of a single image, not of all 400 images."
+    },
+    {
+     "text": "About 420 MB",
+     "why": "This assumes 4 bytes per pixel, double the stated 2 bytes."
+    },
+    {
+     "text": "About 105 MB",
+     "why": "This assumes 1 byte per pixel; each pixel here takes 2 bytes."
+    },
+    {
+     "text": "About 1,678 MB",
+     "why": "This multiplies by 16 bits instead of 2 bytes, counting bits as if they were bytes."
+    },
+    {
+     "text": "About 210 MB",
+     "why": "512 x 512 x 2 bytes = 524,288 bytes per image, and 400 images give about 209.7 million bytes, or about 210 MB."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Pixels per image = 512 x 512 = 262,144. Bytes per image = 262,144 x 2 = 524,288 bytes. Bytes per study = 524,288 x 400 = 209,715,200 bytes, about 210 MB. Multiplying across a training set of thousands of studies shows why teams plan storage and bandwidth before bulk WADO-RS retrieval, and why compressed transfer syntaxes, when acceptable, matter.",
+   "objective": "Estimate uncompressed image data size as pixels per image x bytes per pixel x number of images.",
+   "source": "DICOM Standard PS3.3 (Image Pixel module: Rows, Columns, Bits Allocated) and PS3.18 (Retrieve transaction).",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q5",
+   "skill": "Calculation",
+   "topic": "Paging QIDO-RS search results",
+   "stem": "A PACS analyst writes a script that uses QIDO-RS to list every instance (individual image) in a large MRI study. The search matches 230 instances. The server supports the standard paging parameters: limit sets the maximum number of results returned per request, and offset sets how many matching results to skip. The server honors limit=100 and returns results in the same order each time.",
+   "figure": null,
+   "leadIn": "What is the minimum number of QIDO-RS requests the script must send to list all 230 instances?",
+   "choices": [
+    {
+     "text": "23",
+     "why": "This divides by 10 rather than by the page size of 100."
+    },
+    {
+     "text": "2",
+     "why": "Two pages cover only 200 matches, leaving 30 unlisted."
+    },
+    {
+     "text": "1",
+     "why": "With limit=100, a single response contains at most 100 of the 230 matches."
+    },
+    {
+     "text": "4",
+     "why": "A fourth request with offset 300 would return nothing; three pages already cover 230 results."
+    },
+    {
+     "text": "3",
+     "why": "Requests with offset 0, 100 and 200 return 100, 100 and 30 results, covering all 230."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "Each request returns at most 100 results. 230 / 100 = 2.3, which rounds up to 3 requests: offset=0 returns results 1-100, offset=100 returns 101-200 and offset=200 returns 201-230. Servers may also impose their own maximum page size and signal when results are truncated, so robust scripts keep paging until a request returns fewer results than the limit.",
+   "objective": "Use limit and offset to page through QIDO-RS results, computing the number of requests as total matches divided by page size, rounded up.",
+   "source": "DICOM Standard PS3.18, Web Services (Search transaction query parameters limit and offset).",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q6",
+   "skill": "Application",
+   "topic": "Returning AI results to PACS with STOW-RS",
+   "stem": "A hospital AI project runs a lung nodule detection model on chest CTs. The model's output has been packaged as a DICOM Structured Report (SR, a DICOM object that holds coded measurements and findings) that references the source CT by its Study Instance UID. Radiologists want the SR to appear alongside the CT in PACS. The PACS supports DICOMweb over HTTPS, and the project does not want to use the older DICOM network protocol.",
+   "figure": null,
+   "leadIn": "Which approach should the team use to get the SR into PACS?",
+   "choices": [
+    {
+     "text": "POST the SR to the PACS STOW-RS endpoint",
+     "why": "STOW-RS is the DICOMweb store transaction: an HTTP POST carrying the DICOM object, which PACS files under the referenced study."
+    },
+    {
+     "text": "Export screenshots as PNG files to a shared network folder",
+     "why": "Screenshots lose the coded, machine-readable findings and are not linked to the study in PACS."
+    },
+    {
+     "text": "Send the findings as an HL7 ADT message to the EHR",
+     "why": "ADT messages carry admission and demographic events, and sending to the EHR would not place the SR in PACS."
+    },
+    {
+     "text": "GET the CT study again with WADO-RS and the SR attached",
+     "why": "WADO-RS only retrieves objects from the archive; it cannot add new ones."
+    },
+    {
+     "text": "Send a QIDO-RS search that includes the findings as parameters",
+     "why": "QIDO-RS searches existing objects; query parameters do not store content."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The goal is to store a new DICOM object in the archive over HTTPS. That is STOW-RS: the client sends an HTTP POST with the DICOM SR in the body (as application/dicom), and the archive responds with which instances it accepted. Because the SR carries the same Study Instance UID as the source CT, PACS files it with that study. Exact display of SR content in the viewer varies by vendor, and IHE AI Results (AIR) describes how AI outputs such as SR and segmentation objects should be encoded and shown.",
+   "objective": "Use STOW-RS (HTTP POST) to store new DICOM objects, such as AI-generated structured reports, into PACS.",
+   "source": "DICOM Standard PS3.18, Web Services (Store transaction); IHE Radiology AI Results (AIR) Profile.",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q7",
+   "skill": "Application",
+   "topic": "A study missing from PACS after manual entry",
+   "stem": "A surgeon calls radiology because a CT scan done an hour ago is \"not in PACS\" when he searches by the patient's MRN. Normally the workflow in the figure keeps the order and the images matched. Today the scanner could not connect to the radiology information system (RIS), so the technologist typed the patient's name and MRN at the scanner console from a paper requisition. The PACS administrator finds the images stored under an MRN with two digits transposed and with no accession number (the unique number that links an exam to its order).",
+   "figure": {
+    "type": "flow",
+    "steps": [
+     {
+      "label": "EHR order",
+      "sub": "clinician orders CT"
+     },
+     {
+      "label": "HL7 order to RIS",
+      "sub": "accession number assigned"
+     },
+     {
+      "label": "Modality worklist",
+      "sub": "scanner pulls patient and order data"
+     },
+     {
+      "label": "Scan acquired",
+      "sub": "images carry the same identifiers"
+     },
+     {
+      "label": "DICOM store to PACS",
+      "sub": "images matched to the order"
+     }
+    ],
+    "caption": "Usual scheduled workflow for a CT exam"
+   },
+   "leadIn": "Which step in the figure was bypassed and most directly explains why the study could not be found?",
+   "choices": [
+    {
+     "text": "DICOM store to PACS",
+     "why": "The images did reach PACS, but under incorrect identifiers, so storage itself was not the failure."
+    },
+    {
+     "text": "HL7 order to RIS",
+     "why": "The RIS had the order and its accession number; the scanner simply could not reach the RIS."
+    },
+    {
+     "text": "Modality worklist",
+     "why": "The scanner normally pulls name, MRN and accession number electronically from the worklist; typing them by hand caused the transposed MRN and missing accession."
+    },
+    {
+     "text": "Scan acquired",
+     "why": "The images were acquired normally; only their identifying information was wrong."
+    },
+    {
+     "text": "EHR order",
+     "why": "The order existed on paper and electronically; the problem arose later, when identifiers were entered at the scanner."
+    }
+   ],
+   "answerIndex": 2,
+   "explanation": "In the IHE Scheduled Workflow, the scanner queries the DICOM modality worklist so that patient demographics and the accession number flow electronically from the order into the image headers. When the worklist was unavailable, manual entry introduced a transposed MRN and left the accession number blank, so PACS could not match the images to the patient or the order. The fix is reconciliation by the PACS team: correcting the identifiers and linking the study to its order, with corrections propagated as IHE Patient Information Reconciliation and Imaging Object Change Management describe. Exact tools and procedures vary by site and vendor.",
+   "objective": "Explain that the modality worklist carries order and patient identifiers to the scanner, and that bypassing it with manual entry produces unmatched studies that need reconciliation.",
+   "source": "IHE Radiology Technical Framework, Vol. 1: Scheduled Workflow (SWF.b) and Patient Information Reconciliation (PIR); DICOM Standard PS3.4, Annex K (Basic Worklist Management Service).",
+   "domain": "Interoperability"
+  },
+  {
+   "id": "q8",
+   "skill": "Concept",
+   "topic": "FHIR ImagingStudy and DICOMweb",
+   "stem": "A team is building an EHR app, using FHIR (Fast Healthcare Interoperability Resources, a web standard that represents clinical data as resources such as Patient, Observation and DiagnosticReport), to show a timeline of a patient's imaging. For each exam, the app reads a FHIR ImagingStudy resource from the EHR. A student on the team asks whether the CT images themselves are inside that resource.",
+   "figure": null,
+   "leadIn": "Which of the following best describes what a FHIR ImagingStudy resource provides?",
+   "choices": [
+    {
+     "text": "The full pixel data of every image encoded in the JSON",
+     "why": "ImagingStudy does not carry pixel data; images stay in the imaging archive and are retrieved through DICOM or DICOMweb."
+    },
+    {
+     "text": "Study details and UIDs, plus where to fetch images",
+     "why": "ImagingStudy summarizes the study (UIDs, modality, series and instances) and can reference an Endpoint, such as a WADO-RS server, where the images are retrieved."
+    },
+    {
+     "text": "A rendered thumbnail of each series for display",
+     "why": "Thumbnails would come from the image archive, for example the WADO-RS rendered resource, not from ImagingStudy."
+    },
+    {
+     "text": "The order placed by the clinician, with its indication",
+     "why": "Orders are represented by ServiceRequest, not ImagingStudy."
+    },
+    {
+     "text": "The radiologist's signed report text and impression",
+     "why": "The report is represented by DiagnosticReport, which can reference the ImagingStudy."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "A FHIR ImagingStudy is a manifest: it describes the study with its DICOM Study Instance UID, modality, dates, and series and instance UIDs, and it can point to an Endpoint resource whose connection type identifies a DICOMweb service such as WADO-RS. The app shows the timeline from FHIR, then uses the endpoint and UIDs to retrieve images from the archive. Reports belong in DiagnosticReport and orders in ServiceRequest. Which fields a given EHR populates varies by vendor and FHIR version.",
+   "objective": "Explain that FHIR ImagingStudy holds study metadata and identifiers that point to a DICOMweb endpoint for images, rather than the images themselves.",
+   "source": "HL7 FHIR R4 (and R5) ImagingStudy and Endpoint resources; DICOM Standard PS3.18.",
+   "domain": "Interoperability"
+  }
+ ],
+ "article": {
+  "title": "DICOMweb: how images move over the web with QIDO-RS, WADO-RS and STOW-RS",
+  "dek": "When a CT opens in the EHR, an AI result lands in PACS or a scan seems \"not in PACS\", three simple web services are usually doing, or failing to do, the work.",
+  "sections": [
+   {
+    "heading": "Why it matters on a rotation",
+    "markdown": "Every medical image you see on a radiology rotation is stored in **DICOM** (Digital Imaging and Communications in Medicine), the standard that defines both the image file format and how imaging devices and servers exchange those files. The images live in **PACS** (picture archiving and communication system), the hospital's image archive and viewing system.\n\nFor decades, devices talked to PACS with DICOM's own network protocol, often called DIMSE (DICOM Message Service Element). It works well between a scanner and an archive, but it uses special ports and software that web browsers and many modern apps cannot speak. **DICOMweb** is the part of the DICOM standard (PS3.18) that offers the same core abilities over ordinary HTTPS, the protocol your browser uses for every website. That is why a clinician can click \"View images\" in the EHR (electronic health record) and see a CT in a browser tab, and why AI tools and research scripts increasingly connect to PACS this way.\n\nYou only need three verbs to understand most of DICOMweb: **find, fetch and store**.",
+    "figure": null
+   },
+   {
+    "heading": "The three core services",
+    "markdown": "Each service is a web request to an address on the archive, called an endpoint, such as `https://pacs.example.org/dicom-web`. Figure 1 summarizes them.\n\n- **QIDO-RS** (Query based on ID for DICOM Objects) **finds** things. It is an HTTP GET with search criteria, such as patient ID, modality or date range, and it returns a list of matching studies, series or instances with their descriptive attributes, usually as JSON (a lightweight text format for structured data). No images are sent.\n- **WADO-RS** (Web Access to DICOM Objects) **fetches** things you have already identified. It is an HTTP GET to a specific study, series or instance, and it can return the original DICOM objects, only their metadata (header information without pixels) or rendered images such as JPEG or PNG ready for display.\n- **STOW-RS** (Store Over the Web) **stores** new objects. It is an HTTP POST that carries one or more DICOM objects in the request body, and the archive replies with which ones it accepted.\n\nThe \"RS\" stands for RESTful services: each study, series and instance has its own web address built from its **UIDs** (unique identifiers, the long dotted numbers that DICOM assigns to every study, series and image).",
+    "figure": {
+     "type": "table",
+     "columns": [
+      "Service",
+      "Job",
+      "HTTP method",
+      "Example path",
+      "Returns"
+     ],
+     "rows": [
+      [
+       "QIDO-RS",
+       "Find",
+       "GET",
+       "/studies?PatientID=...",
+       "Matching attributes (JSON)"
+      ],
+      [
+       "WADO-RS",
+       "Fetch",
+       "GET",
+       "/studies/{StudyUID}",
+       "DICOM objects, metadata or rendered images"
+      ],
+      [
+       "STOW-RS",
+       "Store",
+       "POST",
+       "/studies",
+       "Which objects were stored"
+      ]
+     ],
+     "caption": "Figure 1. The three core DICOMweb services"
+    }
+   },
+   {
+    "heading": "A worked example: opening a CT from the EHR",
+    "markdown": "Follow what happens when an ED physician opens last night's abdominal CT from the EHR, as shown in Figure 2.\n\n1. **Find.** The viewer sends a QIDO-RS search such as `GET /studies?PatientID=MRN483921&ModalitiesInStudy=CT`. The archive returns one JSON entry per matching study, each with its Study Instance UID, date and description.\n2. **Look before downloading.** The viewer asks WADO-RS for the study's metadata, `GET /studies/{StudyUID}/metadata`, to learn how many series and images exist and how they are ordered.\n3. **Fetch.** The viewer retrieves the images it needs first, often the series the physician clicks on, with `GET /studies/{StudyUID}/series/{SeriesUID}`, or asks for rendered frames for quick display.\n\nNow the numbers. Suppose the CT has 300 images, each 512 x 512 pixels at 2 bytes per pixel, uncompressed.\n\n- Pixels per image: 512 x 512 = 262,144.\n- Bytes per image: 262,144 x 2 = 524,288 bytes, about 0.5 MB.\n- Whole study: 524,288 x 300 = 157,286,400 bytes, about 157 MB.\n\nThe QIDO-RS answer, by contrast, is a few kilobytes of text. This is why good viewers search and read metadata first and pull pixels only when needed, and why an AI team that wants 5,000 such studies must plan for roughly 5,000 x 157 MB, about 786 GB, before compression.",
+    "figure": {
+     "type": "flow",
+     "steps": [
+      {
+       "label": "QIDO-RS search",
+       "sub": "GET /studies?PatientID=..."
+      },
+      {
+       "label": "Study list",
+       "sub": "JSON with Study UIDs"
+      },
+      {
+       "label": "WADO-RS metadata",
+       "sub": "GET /studies/{uid}/metadata"
+      },
+      {
+       "label": "WADO-RS retrieve",
+       "sub": "GET series or rendered frames"
+      },
+      {
+       "label": "Images displayed",
+       "sub": "in the browser viewer"
+      }
+     ],
+     "caption": "Figure 2. A web viewer finds, inspects and then fetches a CT study"
+    }
+   },
+   {
+    "heading": "Storing results: STOW-RS and AI",
+    "markdown": "STOW-RS is how new objects get into the archive over the web. A common example is an AI tool that reads a chest CT and produces a **DICOM Structured Report** (SR, a DICOM object holding coded findings and measurements) or a **segmentation** object (a DICOM object that outlines structures voxel by voxel). The tool sends the result with an HTTP POST to the archive's `/studies` endpoint. Because the result carries the same Study Instance UID as the source CT, PACS files it with that study, and the radiologist can see it next to the images.\n\nOther systems use STOW-RS too: a clinic uploading outside images received on a CD, or a mobile app uploading photographs of a wound for dermatology, after they are wrapped as DICOM. How each viewer displays SR and segmentation content differs by vendor; the IHE (Integrating the Healthcare Enterprise) AI Results profile describes a common approach.",
+    "figure": null
+   },
+   {
+    "heading": "Where it fits, and what it does not do",
+    "markdown": "DICOMweb moves **images and image-related objects**. It does not carry orders or reports between the EHR and the radiology information system (RIS); those travel in HL7 v2 messages or, increasingly, FHIR resources. The pieces connect: a FHIR **ImagingStudy** resource in the EHR describes a study and can point to a WADO-RS endpoint, so an app can list a patient's exams from FHIR and fetch the pixels with DICOMweb.\n\nDICOMweb also does not fix bad data. If a technologist types an MRN incorrectly at the scanner, QIDO-RS will faithfully fail to find the study under the correct MRN. That is the classic \"scan not in PACS\" call, and it is solved by the PACS team reconciling identifiers, not by the web service.\n\nFinally, archives differ. Supported search fields, paging limits, compression options and security setups (for example OAuth 2.0 tokens) vary by vendor and site, so always check the local conformance statement, the vendor's document of exactly what its system supports.",
+    "figure": null
+   }
+  ],
+  "keyPoints": [
+   "DICOMweb (DICOM PS3.18) gives web apps the core DICOM abilities over ordinary HTTPS.",
+   "QIDO-RS finds studies, series or instances with an HTTP GET and returns attributes, not pixels.",
+   "WADO-RS fetches identified objects as original DICOM, metadata only or rendered images.",
+   "STOW-RS stores new DICOM objects with an HTTP POST, which is how many AI results reach PACS.",
+   "Every study, series and instance has a web address built from its UIDs.",
+   "Search and metadata are small; pixel data are large, so efficient viewers fetch images last and selectively.",
+   "DICOMweb moves images, not orders or reports, and capabilities vary by vendor, so check the conformance statement."
+  ],
+  "glossary": [
+   {
+    "term": "DICOM",
+    "definition": "The standard for medical image files and for how imaging devices and archives exchange them."
+   },
+   {
+    "term": "PACS",
+    "definition": "The picture archiving and communication system that stores, retrieves and displays medical images."
+   },
+   {
+    "term": "DICOMweb",
+    "definition": "The part of DICOM that defines web services (search, retrieve, store) over HTTPS."
+   },
+   {
+    "term": "QIDO-RS",
+    "definition": "The DICOMweb search service that returns attributes of matching studies, series or instances."
+   },
+   {
+    "term": "WADO-RS",
+    "definition": "The DICOMweb retrieve service that returns DICOM objects, metadata or rendered images for known UIDs."
+   },
+   {
+    "term": "STOW-RS",
+    "definition": "The DICOMweb store service that uploads new DICOM objects to an archive with HTTP POST."
+   },
+   {
+    "term": "UID",
+    "definition": "A globally unique dotted number that DICOM assigns to each study, series and image instance."
+   },
+   {
+    "term": "Conformance statement",
+    "definition": "A vendor document listing exactly which DICOM and DICOMweb features a product supports."
+   }
+  ],
+  "checkYourself": [
+   {
+    "q": "A research script needs to list all MR studies from last week before deciding which to download. Which service should it call first?",
+    "a": "QIDO-RS, because searching by modality and date returns the matching studies' attributes without transferring any images."
+   },
+   {
+    "q": "An AI tool has produced a DICOM segmentation of the liver and must place it in PACS over HTTPS. Which HTTP method and service apply?",
+    "a": "An HTTP POST to STOW-RS, because storing new objects is the store transaction, not a GET."
+   },
+   {
+    "q": "A viewer must decide how many images a study has before downloading pixels. What should it request?",
+    "a": "The WADO-RS metadata resource for that study, which returns header attributes without pixel data, so it is small and fast."
+   }
+  ],
+  "furtherReading": [
+   "DICOM Standard PS3.18: Web Services (NEMA, current edition).",
+   "Genereaux BW, Dennison DK, Ho K, et al. DICOMweb: Background and Application of the Web Standard for Medical Imaging. Journal of Digital Imaging, 2018.",
+   "HL7 FHIR R4: ImagingStudy and Endpoint resources.",
+   "IHE Radiology Technical Framework and the IHE AI Results (AIR) Profile."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "level": "ms4",
+ "lab": {
+  "id": "hl7",
+  "seed": 1773749413
+ }
+}

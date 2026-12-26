@@ -1,0 +1,1424 @@
+{
+ "kind": "day",
+ "date": "2026-12-26",
+ "theme": {
+  "id": "hemeonc",
+  "name": "Hematology & oncology + Biostatistics"
+ },
+ "anchor": "tumor lysis syndrome",
+ "source": "daily",
+ "createdAt": 1798265571158,
+ "questions": [
+  {
+   "id": "q1",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Number needed to treat for cancer-associated VTE prophylaxis",
+   "stem": "A hypothetical randomized, double-blind trial enrolls 600 ambulatory adults with solid tumors who are starting chemotherapy and are judged to be at intermediate-to-high risk of venous thromboembolism (VTE). Participants are randomly assigned to an oral anticoagulant at a prophylactic dose or to placebo for 6 months. Results at 6 months are shown:\n\n- Placebo (n = 300): VTE in 30 participants; major bleeding in 3 participants\n- Anticoagulant (n = 300): VTE in 12 participants; major bleeding in 6 participants\n\nAn oncologist wants to explain the benefit of prophylaxis to her patients.",
+   "leadIn": "Approximately how many patients must be treated for 6 months to prevent one VTE?",
+   "choices": [
+    {
+     "text": "17",
+     "why": "Absolute risk reduction is 10% - 4% = 6%, and 1/0.06 is about 17."
+    },
+    {
+     "text": "10",
+     "why": "This is 1 divided by the placebo event rate (10%), not by the difference between the groups."
+    },
+    {
+     "text": "2",
+     "why": "This is roughly 1 divided by the relative risk reduction (0.60); NNT uses the absolute, not the relative, risk reduction."
+    },
+    {
+     "text": "50",
+     "why": "This is 1 divided by the absolute bleeding rate in the treated group (2%), not a benefit measure."
+    },
+    {
+     "text": "25",
+     "why": "This is 1 divided by the event rate in the treated group (4%), which ignores the comparison with placebo."
+    },
+    {
+     "text": "100",
+     "why": "This is the number needed to harm for major bleeding: 1/(2% - 1%) = 100."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "The VTE rate is 30/300 = 10% with placebo and 12/300 = 4% with the anticoagulant. The absolute risk reduction (ARR) is 10% - 4% = 6% (0.06). The number needed to treat is 1/ARR = 1/0.06 = 16.7, which rounds up to 17 patients treated for 6 months to prevent one VTE. The relative risk reduction is 6%/10% = 60%, which sounds larger but does not convey absolute benefit. The bleeding data give the number needed to harm: absolute risk increase 2% - 1% = 1%, so NNH = 100. Weighing an NNT of 17 against an NNH of 100 is how the oncologist should frame the trade-off.",
+   "objective": "Calculate the number needed to treat as the reciprocal of the absolute risk reduction and contrast it with the relative risk reduction and the number needed to harm.",
+   "source": "Standard evidence-based medicine definitions of ARR, RRR, NNT and NNH (e.g., JAMA Users' Guides to the Medical Literature, 3rd ed., 2015); data are hypothetical."
+  },
+  {
+   "id": "q2",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Biostatistics/Epidemiology",
+   "task": "Biostatistics",
+   "topic": "Interpreting a hazard ratio in survival analysis",
+   "stem": "A hypothetical phase 3 randomized trial compares a new maintenance drug with observation in 820 adults with lymphoma in remission after first-line chemotherapy. The primary end point is overall survival, analyzed with Kaplan-Meier curves and a Cox proportional hazards model. Participants lost to follow-up or alive at the end of the study are censored. The Kaplan-Meier curves separate early and do not cross. Results: hazard ratio for death, maintenance vs observation, 0.80 (95% CI, 0.68-0.94; P = .007). Median overall survival is 30 months with maintenance and 24 months with observation.",
+   "leadIn": "Which of the following is the most accurate interpretation of the hazard ratio?",
+   "choices": [
+    {
+     "text": "Maintenance lengthened median survival by 20% compared with observation",
+     "why": "Median survival rose from 24 to 30 months, a 25% increase, and the hazard ratio is not a ratio of medians."
+    },
+    {
+     "text": "The death rate with maintenance was about 20% lower at any time point",
+     "why": "A hazard ratio of 0.80 means the instantaneous rate of death in the treated group was 80% of that in the control group throughout follow-up, assuming proportional hazards."
+    },
+    {
+     "text": "The difference is not significant because the interval includes 0.80",
+     "why": "Significance depends on whether the 95% CI includes 1.0; this interval (0.68-0.94) excludes 1.0, consistent with P = .007."
+    },
+    {
+     "text": "Censoring of surviving patients biases the hazard ratio toward benefit",
+     "why": "Censoring of patients alive at study end is noninformative and is handled appropriately by Kaplan-Meier and Cox methods."
+    },
+    {
+     "text": "Overall, 20% fewer patients died with maintenance in absolute terms",
+     "why": "A hazard ratio is a relative measure of event rates over time; absolute differences require the event proportions, which are not given."
+    },
+    {
+     "text": "Eighty percent of patients receiving maintenance survived to the end of the study",
+     "why": "The hazard ratio does not describe the proportion surviving; that would be read from the Kaplan-Meier curve."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "In a Cox proportional hazards model, the hazard ratio compares the instantaneous event rate between groups at any given time, assuming the ratio is constant (supported here by curves that separate early and do not cross). An HR of 0.80 means patients receiving maintenance died at 80% of the rate of those under observation at each point in follow-up, a 20% relative reduction in the hazard. Its 95% CI (0.68-0.94) excludes 1.0, so the result is statistically significant. It is not an absolute risk difference, not a proportion surviving and not a ratio of median survival times (30 vs 24 months is a 25% increase in the median).",
+   "objective": "Interpret a hazard ratio as a relative difference in instantaneous event rates over follow-up, and distinguish it from absolute risk differences, survival proportions and median survival.",
+   "source": "Standard survival analysis principles (Kaplan-Meier and Cox proportional hazards; e.g., JAMA Guide to Statistics and Methods, 2015-2019); data are hypothetical."
+  },
+  {
+   "id": "q3",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Ethics/Patient safety",
+   "task": "Patient safety",
+   "topic": "Disclosure of a heparin infusion error",
+   "stem": "A 72-year-old man is hospitalized for an acute pulmonary embolism and is receiving a weight-based intravenous unfractionated heparin infusion. A night nurse discovers that the infusion pump had been programmed at ten times the ordered rate for the past 2 hours. The infusion is stopped immediately. Temperature is 36.9 C (98.4 F), pulse is 84/min, respirations are 16/min, blood pressure is 132/78 mm Hg and SpO2 is 96% on room air. He has no bleeding, headache or neurologic changes. Activated partial thromboplastin time is above the measurable range. Hemoglobin is unchanged from the morning value. The team adjusts his anticoagulation and plans close monitoring. The next morning, the patient asks why his blood was drawn so often overnight.",
+   "leadIn": "Which of the following is the most appropriate response by the attending physician?",
+   "choices": [
+    {
+     "text": "Tell him the labs were routine and that his clotting values were simply high",
+     "why": "This conceals an error that reached the patient and undermines trust; patients are entitled to know about errors affecting their care."
+    },
+    {
+     "text": "Disclose the dosing error, apologize, explain the plan and report it",
+     "why": "Prompt, honest disclosure with an apology, an explanation of next steps and internal reporting is the expected response to an error that reached the patient."
+    },
+    {
+     "text": "Document the event in the chart as an elevated aPTT without further comment",
+     "why": "Accurate documentation and safety reporting are required; mislabeling the event prevents learning and system improvement."
+    },
+    {
+     "text": "Wait to discuss anything until the risk management review has been completed",
+     "why": "Disclosure should not be delayed until an investigation ends; the facts known now can be shared, with a promise to update him."
+    },
+    {
+     "text": "Disclose the error only if bleeding or another complication develops later",
+     "why": "Disclosure obligations apply to errors that reach the patient even when no harm has yet occurred, especially when monitoring is needed."
+    },
+    {
+     "text": "Ask the nurse who programmed the pump to explain the event to him alone",
+     "why": "The attending physician leads disclosure; assigning blame to an individual is inconsistent with a just, systems-focused safety culture."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "A tenfold heparin infusion error reached this patient and required extra laboratory monitoring and a change in his anticoagulation, even though he has no bleeding. Professional standards call for timely, honest disclosure led by the responsible physician: state what happened, express regret (apologize), explain the consequences and the monitoring plan, describe how recurrence will be prevented and report the event through the institution's safety reporting system so the pump-programming failure can be analyzed at a systems level. Concealment, delay until an investigation is finished and blaming an individual are all inconsistent with these standards.",
+   "objective": "Disclose a medical error that reaches the patient promptly and honestly, with an apology and a plan, and report it through the institutional safety system even when no harm has yet occurred.",
+   "source": "AMA Code of Medical Ethics, Opinion 8.6 (Promoting Patient Safety); The Joint Commission standards on disclosure of unanticipated outcomes; AHRQ Communication and Optimal Resolution (CANDOR) toolkit, 2016."
+  },
+  {
+   "id": "q4",
+   "exam": "FIP",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Mechanism",
+   "topic": "Rasburicase-induced hemolysis in G6PD deficiency",
+   "stem": "A 24-year-old man with newly diagnosed Burkitt lymphoma is admitted to begin chemotherapy. His serum uric acid level is elevated and his creatinine has risen above his baseline. He is given one dose of intravenous rasburicase before chemotherapy. Twelve hours later he has dark urine, scleral icterus and dyspnea. Temperature is 37.2 C (99.0 F), pulse is 112/min, respirations are 22/min, blood pressure is 118/70 mm Hg and SpO2 is 89% on room air despite a normal chest radiograph. Hemoglobin has fallen from 13.1 to 8.6 g/dL. Lactate dehydrogenase is markedly elevated, haptoglobin is undetectable and a peripheral smear shows bite cells and blister cells. Arterial blood gas analysis shows a normal PaO2 with an elevated methemoglobin fraction. His family later reports that a brother had a similar reaction after taking an antimalarial drug.",
+   "leadIn": "Which of the following best explains this patient's hemolysis?",
+   "choices": [
+    {
+     "text": "Hydrogen peroxide from uric acid oxidation overwhelming red cell defenses",
+     "why": "Rasburicase converts uric acid to allantoin and hydrogen peroxide; with deficient G6PD, red cells lack NADPH to regenerate reduced glutathione, so oxidant injury causes hemolysis and methemoglobinemia."
+    },
+    {
+     "text": "Intravascular precipitation of uric acid crystals that rupture red cell membranes",
+     "why": "Uric acid crystals deposit in renal tubules, causing acute kidney injury, and do not lyse circulating red cells."
+    },
+    {
+     "text": "Complement-mediated lysis of red cells lacking glycosylphosphatidylinositol anchors",
+     "why": "This describes paroxysmal nocturnal hemoglobinuria, a chronic acquired disorder not triggered by an oxidant drug."
+    },
+    {
+     "text": "Drug-dependent IgG antibodies that bind red cells and trigger splenic clearance",
+     "why": "Drug-induced immune hemolytic anemia produces a positive direct antiglobulin test and spherocytes, not bite and blister cells with methemoglobinemia."
+    },
+    {
+     "text": "Mechanical fragmentation of red cells by microthrombi in small arterioles",
+     "why": "Microangiopathic hemolysis produces schistocytes and thrombocytopenia, not bite cells and methemoglobinemia."
+    },
+    {
+     "text": "Inhibition of xanthine oxidase leading to accumulation of xanthine in the kidney",
+     "why": "This describes allopurinol, which blocks uric acid formation; it does not cause oxidant hemolysis."
+    }
+   ],
+   "answerIndex": 0,
+   "explanation": "Rasburicase is a recombinant urate oxidase that converts uric acid to the more soluble allantoin, releasing hydrogen peroxide as a byproduct. Red cells protect themselves from peroxide with reduced glutathione, which is regenerated using NADPH produced by glucose-6-phosphate dehydrogenase (G6PD) in the pentose phosphate pathway. In G6PD deficiency (an X-linked disorder; note his brother's reaction to an antimalarial), the oxidant load denatures hemoglobin into Heinz bodies, which the spleen removes to form bite cells, causing acute hemolysis, and also oxidizes heme iron to produce methemoglobinemia (low SpO2 with a normal PaO2). For this reason the rasburicase label carries a boxed warning and G6PD status should be checked in at-risk patients before use.",
+   "objective": "Explain that rasburicase generates hydrogen peroxide while oxidizing uric acid to allantoin, causing oxidant hemolysis and methemoglobinemia in G6PD deficiency because red cells cannot regenerate reduced glutathione.",
+   "source": "US FDA prescribing information for rasburicase (Elitek), boxed warning; Coiffier B et al., Guidelines for the management of pediatric and adult tumor lysis syndrome, J Clin Oncol, 2008."
+  },
+  {
+   "id": "q5",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Next best step",
+   "topic": "Febrile neutropenia during AML induction",
+   "stem": "A 34-year-old man is hospitalized on day 10 of induction chemotherapy for acute myeloid leukemia. This evening he reports chills and fatigue. He has no cough, dyspnea, abdominal pain, diarrhea, dysuria or rash. He has no known MRSA colonization and no drug allergies. Temperature is 38.7 C (101.7 F), pulse is 108/min, respirations are 18/min, blood pressure is 118/72 mm Hg and SpO2 is 97% on room air. He appears tired but alert. Mucous membranes show mild mucositis without ulceration. Lungs are clear. The insertion site of his tunneled central venous catheter has no erythema, tenderness or drainage. The abdomen is soft and nontender, and the perianal skin is intact on inspection. Leukocyte count is 300/uL with an absolute neutrophil count of 100/uL. Creatinine and liver tests are normal. A chest radiograph shows no infiltrate. Blood cultures are drawn from the catheter and a peripheral vein, and a urine culture is sent.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Intravenous micafungin",
+     "why": "Empiric antifungal therapy is considered for fever persisting several days despite broad-spectrum antibiotics, not as initial therapy."
+    },
+    {
+     "text": "Intravenous ceftriaxone",
+     "why": "Ceftriaxone lacks reliable activity against Pseudomonas aeruginosa, which must be covered in febrile neutropenia."
+    },
+    {
+     "text": "Subcutaneous filgrastim alone",
+     "why": "Growth factors do not replace empiric antibiotics, and antibiotics must not be delayed in febrile neutropenia."
+    },
+    {
+     "text": "Observation pending culture results",
+     "why": "Delaying antibiotics in febrile neutropenia increases the risk of rapid progression to sepsis and death."
+    },
+    {
+     "text": "Intravenous cefepime and vancomycin",
+     "why": "Empiric vancomycin is reserved for hemodynamic instability, suspected catheter-related or skin infection, pneumonia or known MRSA colonization, none of which is present."
+    },
+    {
+     "text": "Intravenous cefepime",
+     "why": "An antipseudomonal beta-lactam given promptly as monotherapy is the recommended empiric regimen for high-risk febrile neutropenia without a specific indication for added gram-positive coverage."
+    },
+    {
+     "text": "Oral ciprofloxacin and amoxicillin-clavulanate",
+     "why": "Oral therapy is an option only for selected low-risk outpatients; prolonged profound neutropenia during AML induction is high risk."
+    }
+   ],
+   "answerIndex": 5,
+   "explanation": "This patient has febrile neutropenia (temperature 38.7 C with an absolute neutrophil count of 100/uL) during AML induction, which places him in the high-risk group because profound neutropenia is expected to last more than 7 days. High-risk patients need hospitalization and prompt empiric intravenous monotherapy with an antipseudomonal beta-lactam such as cefepime, ideally within an hour of fever recognition and after blood cultures. Vancomycin is not part of the standard initial regimen; it is added for hemodynamic instability, suspected catheter-related infection, skin or soft tissue infection, pneumonia or known MRSA colonization. His catheter site is clean, his chest radiograph is clear and he is hemodynamically stable, so none of these indications applies.",
+   "objective": "Start prompt empiric intravenous antipseudomonal beta-lactam monotherapy, such as cefepime, in high-risk febrile neutropenia, and add vancomycin only for specific indications.",
+   "source": "IDSA, Clinical Practice Guideline for the Use of Antimicrobial Agents in Neutropenic Patients with Cancer: 2010 Update (Freifeld AG et al., Clin Infect Dis, 2011)."
+  },
+  {
+   "id": "q6",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Surgery",
+   "task": "Next best step",
+   "topic": "Heparin-induced thrombocytopenia with thrombosis",
+   "stem": "A 64-year-old woman is on postoperative day 6 after an elective total knee arthroplasty. She has received subcutaneous unfractionated heparin for VTE prophylaxis since the day of surgery; she had no heparin exposure in the past year. Today she reports new swelling and aching of the left calf. Temperature is 37.0 C (98.6 F), pulse is 92/min, respirations are 16/min, blood pressure is 136/80 mm Hg and SpO2 is 97% on room air. The left calf is swollen and tender. The surgical wound is clean, and there is no bleeding or petechiae. Platelet count was 245,000/uL before surgery and is 98,000/uL today. Hemoglobin is stable. Creatinine, liver tests and coagulation studies are normal. Compression ultrasonography shows an occlusive thrombus in the left popliteal vein. A heparin-platelet factor 4 antibody immunoassay has been sent.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Stop heparin and withhold anticoagulation until the assay results",
+     "why": "Stopping heparin alone leaves a high risk of new thrombosis; a non-heparin anticoagulant is needed, especially with an established DVT."
+    },
+    {
+     "text": "Begin warfarin and continue heparin until the INR is therapeutic",
+     "why": "Continuing heparin perpetuates HIT, and starting warfarin during acute HIT can cause venous limb gangrene through protein C depletion."
+    },
+    {
+     "text": "Switch to therapeutic-dose enoxaparin",
+     "why": "Low-molecular-weight heparin cross-reacts with HIT antibodies and must be avoided in suspected HIT."
+    },
+    {
+     "text": "Place an inferior vena cava filter without anticoagulation",
+     "why": "A filter does not treat the prothrombotic state of HIT and is not a substitute for anticoagulation in a patient who can be anticoagulated."
+    },
+    {
+     "text": "Stop heparin and begin an argatroban infusion",
+     "why": "With a high pretest probability of HIT and new thrombosis, all heparin is stopped and a non-heparin anticoagulant is started without waiting for test results."
+    },
+    {
+     "text": "Transfuse platelets and continue the current heparin regimen",
+     "why": "Platelet transfusion is not indicated without bleeding and may worsen thrombosis; heparin must be stopped."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "The 4Ts score is high: a platelet fall of more than 50% (245,000 to 98,000/uL), onset on day 6 of a first heparin exposure (typical 5-10 day window), a new thrombosis (popliteal DVT) and no other evident cause. With a high pretest probability, ASH recommends stopping all heparin (including flushes) and starting a non-heparin anticoagulant immediately, while awaiting the immunoassay and, if positive, a functional assay. Argatroban is appropriate here and is hepatically cleared, and her liver tests are normal. Warfarin should be started only after platelet recovery and with overlap of a non-heparin agent, and platelet transfusion is avoided in the absence of bleeding.",
+   "objective": "In suspected HIT with high pretest probability and thrombosis, stop all heparin and start a non-heparin anticoagulant such as argatroban without waiting for confirmatory testing.",
+   "source": "American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia (Cuker A et al., Blood Adv, 2018)."
+  },
+  {
+   "id": "q7",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Diagnosis",
+   "topic": "Anemia of inflammation in rheumatoid arthritis",
+   "stem": "A 58-year-old woman comes to the office for follow-up of seropositive rheumatoid arthritis diagnosed 3 years ago. She has had morning stiffness lasting more than an hour and swollen hand joints for the past several months after stopping methotrexate on her own. She reports fatigue. She has no melena, hematochezia or other bleeding, and she is postmenopausal. Her diet includes meat several times a week. Temperature is 37.1 C (98.8 F), pulse is 82/min, respirations are 14/min and blood pressure is 124/76 mm Hg. Several metacarpophalangeal and proximal interphalangeal joints are swollen and tender. Conjunctivae are mildly pale. Laboratory studies show:\n\n- Hemoglobin: 10.4 g/dL\n- Mean corpuscular volume: 82 fL\n- Red cell distribution width: normal\n- Reticulocyte count: low for the degree of anemia\n- Serum iron: low\n- Total iron-binding capacity: low\n- Transferrin saturation: 14%\n- Ferritin: 280 ng/mL\n- C-reactive protein: elevated\n\nA colonoscopy 2 years ago was normal.",
+   "leadIn": "Which of the following is the most likely diagnosis?",
+   "choices": [
+    {
+     "text": "Vitamin B12 deficiency anemia",
+     "why": "B12 deficiency produces a macrocytic anemia with high MCV and often neurologic findings."
+    },
+    {
+     "text": "Iron deficiency anemia",
+     "why": "Iron deficiency raises TIBC and lowers ferritin; a ferritin of 280 ng/mL makes absolute iron deficiency very unlikely, even with inflammation."
+    },
+    {
+     "text": "Beta-thalassemia minor",
+     "why": "Thalassemia trait gives a more markedly low MCV with normal or high iron studies and a high red cell count, not low iron and low TIBC."
+    },
+    {
+     "text": "Anemia of inflammation",
+     "why": "Low serum iron with a low TIBC and an elevated ferritin in active inflammatory disease reflects hepcidin-mediated iron sequestration."
+    },
+    {
+     "text": "Lead poisoning",
+     "why": "Lead toxicity causes basophilic stippling and an exposure history, and iron studies are not typically low with a low TIBC."
+    },
+    {
+     "text": "Sideroblastic anemia",
+     "why": "Sideroblastic anemia shows high serum iron and transferrin saturation with ringed sideroblasts, not low iron."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "This patient has active rheumatoid arthritis (prolonged morning stiffness, synovitis and an elevated CRP after stopping methotrexate) with a mildly microcytic, hypoproliferative anemia. Her iron studies show the inflammatory pattern: low serum iron with a low total iron-binding capacity and an elevated ferritin (280 ng/mL). Inflammatory cytokines, especially IL-6, increase hepatic hepcidin, which degrades ferroportin and traps iron in macrophages and enterocytes, so iron is unavailable for erythropoiesis despite adequate stores. In iron deficiency, TIBC rises and ferritin falls. Treatment is control of the underlying disease rather than iron supplementation.",
+   "objective": "Diagnose anemia of inflammation from low serum iron, low TIBC and normal or high ferritin in a patient with active inflammatory disease, and distinguish it from iron deficiency.",
+   "source": "Weiss G, Ganz T, Goodnough LT, Anemia of inflammation, Blood, 2019; Camaschella C, Iron-deficiency anemia, N Engl J Med, 2015."
+  },
+  {
+   "id": "q8",
+   "exam": "ACM",
+   "system": "Respiratory",
+   "discipline": "Internal medicine",
+   "task": "Screening/Prevention",
+   "topic": "Lung cancer screening eligibility",
+   "stem": "A 58-year-old woman comes to the office for a routine health maintenance visit. She feels well and has no cough, hemoptysis, weight loss or dyspnea. She smoked 1 pack of cigarettes per day from age 18 to age 50 and has not smoked since. She has hypertension controlled with amlodipine. She has no history of cancer and would be willing to undergo surgery if needed. Temperature is 36.8 C (98.2 F), pulse is 74/min, respirations are 14/min, blood pressure is 128/78 mm Hg and SpO2 is 98% on room air. Lungs are clear, and the rest of the examination is normal. She is up to date on cervical, breast and colorectal cancer screening.",
+   "leadIn": "Which of the following is the most appropriate recommendation regarding lung cancer screening?",
+   "choices": [
+    {
+     "text": "Annual sputum cytology",
+     "why": "Sputum cytology, alone or with radiography, does not reduce lung cancer mortality."
+    },
+    {
+     "text": "Contrast-enhanced chest CT every 3 years",
+     "why": "Screening uses annual low-dose noncontrast CT; contrast adds risk without benefit."
+    },
+    {
+     "text": "Annual posteroanterior chest radiography",
+     "why": "Chest radiography has not been shown to reduce lung cancer mortality and is not a recommended screening test."
+    },
+    {
+     "text": "Annual low-dose chest CT",
+     "why": "She is 58, has a 32 pack-year history and quit 8 years ago, so she meets current eligibility for annual low-dose CT."
+    },
+    {
+     "text": "No screening because she quit smoking",
+     "why": "Former smokers remain eligible if they quit within the past 15 years; she quit 8 years ago."
+    },
+    {
+     "text": "Whole-body positron emission tomography",
+     "why": "PET is used to characterize nodules or stage cancer, not to screen asymptomatic patients."
+    }
+   ],
+   "answerIndex": 3,
+   "explanation": "The USPSTF (2021) recommends annual lung cancer screening with low-dose CT for adults aged 50 to 80 years who have at least a 20 pack-year smoking history and currently smoke or quit within the past 15 years. She smoked 1 pack per day for 32 years (32 pack-years) and quit 8 years ago at age 50, she is 58 and she is healthy enough and willing to undergo curative treatment. Screening should be preceded by shared decision-making. It stops once she has not smoked for 15 years or develops a health problem that substantially limits life expectancy or the ability or willingness to have curative lung surgery.",
+   "objective": "Recommend annual low-dose CT lung cancer screening for adults aged 50-80 years with at least 20 pack-years who smoke now or quit within the past 15 years.",
+   "source": "US Preventive Services Task Force, Screening for Lung Cancer: Recommendation Statement, JAMA, 2021."
+  },
+  {
+   "id": "q9",
+   "exam": "ACM",
+   "system": "Hematology/Oncology",
+   "discipline": "Internal medicine",
+   "task": "Pharmacotherapy",
+   "topic": "Anticoagulant choice for cancer-associated pulmonary embolism",
+   "stem": "A 55-year-old woman with metastatic hormone receptor-positive breast cancer to bone is admitted with 2 days of pleuritic chest pain and dyspnea. She is receiving endocrine therapy and a CDK4/6 inhibitor that has no significant interaction with oral anticoagulants. She has no history of bleeding and no gastrointestinal or genitourinary lesions. Temperature is 37.0 C (98.6 F), pulse is 96/min, respirations are 20/min, blood pressure is 128/80 mm Hg and SpO2 is 95% on room air. Examination shows no signs of right heart failure. CT pulmonary angiography shows segmental emboli in the right lower lobe. Troponin is normal, and echocardiography shows normal right ventricular size and function. Platelet count is 210,000/uL, creatinine is 0.8 mg/dL and liver tests are normal. She prefers an oral medication.",
+   "leadIn": "Which of the following is the most appropriate anticoagulant regimen for this patient?",
+   "choices": [
+    {
+     "text": "Systemic alteplase followed by heparin",
+     "why": "Systemic thrombolysis is reserved for high-risk (massive) PE with hypotension; she is hemodynamically stable with normal RV function."
+    },
+    {
+     "text": "Apixaban",
+     "why": "A direct oral anticoagulant such as apixaban is recommended for cancer-associated VTE in patients without high-risk GI or GU lesions or major drug interactions, and it meets her preference for oral therapy."
+    },
+    {
+     "text": "Warfarin overlapped with enoxaparin to a target INR",
+     "why": "Vitamin K antagonists are less effective than LMWH or DOACs for cancer-associated VTE and are used only when those are unavailable or contraindicated."
+    },
+    {
+     "text": "Aspirin alone after hospital discharge",
+     "why": "Antiplatelet therapy is not adequate treatment for acute pulmonary embolism."
+    },
+    {
+     "text": "Inferior vena cava filter without anticoagulation",
+     "why": "Filters are reserved for patients with acute VTE who cannot be anticoagulated, which is not the case here."
+    },
+    {
+     "text": "Dabigatran started without a parenteral lead-in",
+     "why": "Dabigatran requires 5-10 days of parenteral anticoagulation first and has limited data in cancer-associated VTE."
+    }
+   ],
+   "answerIndex": 1,
+   "explanation": "This patient has a hemodynamically stable segmental PE with normal troponin and RV function in the setting of active metastatic cancer. Current ASCO and ASH guidelines recommend a DOAC (apixaban, edoxaban or rivaroxaban) or low-molecular-weight heparin for cancer-associated VTE, with DOACs preferred over LMWH when the bleeding risk is acceptable and there are no significant drug interactions. Caution with DOACs applies mainly to luminal GI or GU cancers and lesions at risk of bleeding, which she does not have. Her normal platelet count, renal function and liver tests and her preference for oral therapy make apixaban the best choice. Warfarin is inferior in cancer-associated VTE.",
+   "objective": "Treat cancer-associated VTE with a direct oral anticoagulant such as apixaban, or LMWH, rather than warfarin when there are no high-risk bleeding lesions or significant drug interactions.",
+   "source": "ASCO, Venous Thromboembolism Prophylaxis and Treatment in Patients With Cancer: Guideline Update (Key NS et al., J Clin Oncol, 2023); ASH 2021 guidelines for management of VTE in patients with cancer (Lyman GH et al., Blood Adv, 2021)."
+  },
+  {
+   "id": "q10",
+   "exam": "ACM",
+   "system": "Reproductive/Pregnancy",
+   "discipline": "OB/GYN",
+   "task": "Next best step",
+   "topic": "Deep vein thrombosis in pregnancy",
+   "stem": "A 29-year-old woman, gravida 1, para 0, at 20 weeks' gestation comes to the emergency department because of 3 days of left leg swelling and aching. She has no chest pain, dyspnea or hemoptysis. Her pregnancy has been uncomplicated. She has no history of thrombosis or bleeding. Temperature is 36.9 C (98.4 F), pulse is 88/min, respirations are 16/min, blood pressure is 112/68 mm Hg and SpO2 is 99% on room air. The left calf and thigh are swollen and tender compared with the right. Fundal height is consistent with gestational age, and fetal heart tones are normal. Compression ultrasonography shows a noncompressible left common femoral vein. Platelet count is 230,000/uL, creatinine is 0.6 mg/dL and coagulation studies are normal.",
+   "leadIn": "Which of the following is the most appropriate next step in management?",
+   "choices": [
+    {
+     "text": "Oral rivaroxaban for at least 3 months",
+     "why": "Direct oral anticoagulants cross the placenta, lack safety data in pregnancy and are not recommended."
+    },
+    {
+     "text": "Oral warfarin with a target INR of 2 to 3",
+     "why": "Warfarin crosses the placenta and can cause embryopathy and fetal bleeding; it is avoided in pregnancy except in select women with mechanical heart valves."
+    },
+    {
+     "text": "Inferior vena cava filter placement",
+     "why": "A filter is considered only when anticoagulation is contraindicated or fails, which does not apply here."
+    },
+    {
+     "text": "Repeat ultrasonography in 1 week",
+     "why": "Serial imaging is used when the initial study is negative or equivocal; this study already confirms a proximal DVT."
+    },
+    {
+     "text": "Therapeutic-dose subcutaneous enoxaparin",
+     "why": "Low-molecular-weight heparin does not cross the placenta and is the preferred treatment for VTE during pregnancy."
+    },
+    {
+     "text": "Low-dose aspirin until delivery",
+     "why": "Aspirin is not adequate treatment for an acute proximal deep vein thrombosis."
+    },
+    {
+     "text": "Oral apixaban for at least 3 months",
+     "why": "Direct oral anticoagulants are avoided in pregnancy because of placental transfer and absent safety data."
+    }
+   ],
+   "answerIndex": 4,
+   "explanation": "This patient has a confirmed proximal deep vein thrombosis (noncompressible common femoral vein) at 20 weeks' gestation. ACOG and ASH recommend low-molecular-weight heparin as the anticoagulant of choice in pregnancy because it does not cross the placenta, has predictable dosing and has a lower risk of HIT and osteoporosis than unfractionated heparin. Anticoagulation continues through the remainder of pregnancy and for at least 6 weeks postpartum, for a minimum total duration of 3 months, with a plan for timing around delivery and neuraxial anesthesia. Warfarin and direct oral anticoagulants cross the placenta and are avoided.",
+   "objective": "Treat acute VTE in pregnancy with therapeutic-dose low-molecular-weight heparin, avoiding warfarin and direct oral anticoagulants, which cross the placenta.",
+   "source": "ACOG Practice Bulletin No. 196, Thromboembolism in Pregnancy, 2018; ASH 2018 guidelines for management of VTE in the context of pregnancy (Bates SM et al., Blood Adv, 2018)."
+  }
+ ],
+ "article": {
+  "title": "Tumor lysis syndrome: recognize it early, prevent it, treat the potassium first",
+  "sections": [
+   {
+    "heading": "Presentation",
+    "markdown": "Tumor lysis syndrome (TLS) is the metabolic emergency that follows rapid death of tumor cells, which release potassium, phosphate and nucleic acids into the circulation. Nucleic acids are broken down to uric acid. Phosphate binds calcium, so serum calcium falls, and calcium phosphate and uric acid crystals deposit in the renal tubules, causing acute kidney injury (AKI). AKI then impairs clearance of everything else, creating a vicious cycle.\n\nTLS usually appears within hours to a few days of starting cytotoxic therapy, but it can occur spontaneously in very proliferative tumors before any treatment. The highest-risk settings are **Burkitt lymphoma, acute lymphoblastic leukemia and acute myeloid leukemia with high white counts, and other bulky, rapidly growing lymphomas**. Risk rises with a high LDH, a large tumor burden, pre-existing kidney disease, volume depletion and oliguria. Targeted drugs such as venetoclax in CLL also carry a clinically important TLS risk and use a dose ramp-up with monitoring.\n\nSymptoms come from the electrolyte disorders: nausea, vomiting, lethargy, weakness, muscle cramps, paresthesias, tetany or seizures (hypocalcemia), palpitations or syncope (hyperkalemia), and decreasing urine output. Some patients are asymptomatic and are found on routine laboratory monitoring."
+   },
+   {
+    "heading": "Workup algorithm",
+    "markdown": "1. In any patient with a high-risk malignancy who is starting therapy, or who has new weakness, oliguria or arrhythmia, check **potassium, phosphate, calcium, uric acid, creatinine and LDH** right away.\n2. Obtain a **12-lead ECG and start telemetry** if potassium is elevated or the patient has symptoms. Peaked T waves, PR prolongation, P-wave flattening or a widened QRS make hyperkalemia an emergency.\n3. Apply the Cairo-Bishop definition. **Laboratory TLS** requires two or more of the following within the window from 3 days before to 7 days after therapy: uric acid at least 8 mg/dL, potassium at least 6 mEq/L, phosphate at least 4.5 mg/dL in adults, or calcium at most 7 mg/dL (or a 25% change from baseline).\n4. **Clinical TLS** is laboratory TLS plus one of: creatinine at least 1.5 times the upper limit of normal, arrhythmia or sudden death, or seizure.\n5. Assess volume status and urine output; place a urinary catheter if output must be measured hourly. Renal ultrasonography can exclude obstruction from a bulky mass.\n6. Check **G6PD status** in patients who may receive rasburicase, particularly those of African, Mediterranean or Asian ancestry or with a family history of hemolysis.\n7. Repeat electrolytes and creatinine every few hours until the trend is clearly improving."
+   },
+   {
+    "heading": "Management",
+    "markdown": "**Prevention** is tailored to risk. Low-risk patients receive hydration and monitoring. Intermediate-risk patients receive generous intravenous hydration and allopurinol, which blocks xanthine oxidase and prevents new uric acid formation. High-risk patients receive aggressive hydration and **rasburicase**, a recombinant urate oxidase that converts existing uric acid to soluble allantoin.\n\n**Established TLS** is treated in a monitored setting:\n\n1. **Hyperkalemia with ECG changes comes first.** Give IV calcium gluconate to stabilize the myocardium, then shift potassium into cells with IV insulin plus dextrose and inhaled albuterol, then remove potassium with a binder, diuresis once euvolemic or dialysis. Stop all potassium-containing fluids and supplements.\n2. Give **aggressive isotonic IV fluids** to raise urine flow, unless the patient is anuric or volume overloaded. Loop diuretics are added only for volume overload after adequate hydration.\n3. Give **rasburicase** for hyperuricemia in clinical TLS; it lowers uric acid within hours. It is contraindicated in G6PD deficiency because the reaction releases hydrogen peroxide, causing hemolysis and methemoglobinemia. Uric acid samples drawn after rasburicase must be sent on ice, or the enzyme keeps degrading uric acid in the tube.\n4. Treat hyperphosphatemia with phosphate restriction and binders. **Do not give calcium for asymptomatic hypocalcemia**; extra calcium in the presence of high phosphate promotes calcium phosphate deposition. Treat symptomatic hypocalcemia (tetany, seizures, arrhythmia) with the lowest effective IV calcium dose.\n5. **Do not alkalinize the urine.** Sodium bicarbonate no longer has a role in prevention or treatment; it increases calcium phosphate precipitation and can worsen hypocalcemia.\n6. Avoid nephrotoxins (NSAIDs, iodinated contrast, aminoglycosides).\n7. Consult nephrology early. Indications for **dialysis** include refractory hyperkalemia, severe hyperphosphatemia, symptomatic hypocalcemia that cannot be safely treated, volume overload, uremia and persistent oliguria.\n\n**Biostatistics link.** Suppose a hypothetical trial in high-risk patients reported clinical TLS in 20% with allopurinol and 10% with rasburicase. The absolute risk reduction would be 10 percentage points, and the number needed to treat would be 1/0.10 = 10. Comparing that NNT with the drug's cost and the number needed to harm for hemolysis is exactly the reasoning Step 3 tests in literature-interpretation items."
+   }
+  ],
+  "traps": [
+   "In TLS with peaked T waves or QRS widening, IV calcium comes before anything else, including rasburicase or dialysis planning.",
+   "Allopurinol prevents new uric acid formation but does not lower an already elevated uric acid level; established hyperuricemia with AKI calls for rasburicase.",
+   "Rasburicase is contraindicated in G6PD deficiency; a patient who develops dark urine, bite cells and low SpO2 with a normal PaO2 after rasburicase has hemolysis with methemoglobinemia.",
+   "Urinary alkalinization with sodium bicarbonate is no longer recommended because it promotes calcium phosphate precipitation.",
+   "Asymptomatic hypocalcemia in TLS is not treated with calcium; correct the phosphate instead.",
+   "TLS can occur before chemotherapy in Burkitt lymphoma or leukemia with very high white counts, so check labs at diagnosis.",
+   "Furosemide is not a substitute for hydration; diuretics are used only for volume overload once the patient is euvolemic.",
+   "Uric acid samples drawn after rasburicase must be sent on ice, or the level will be falsely low."
+  ],
+  "summaryTable": {
+   "columns": [
+    "Abnormality",
+    "Cause in TLS",
+    "Key treatment",
+    "Avoid"
+   ],
+   "rows": [
+    [
+     "Hyperkalemia",
+     "Release of intracellular potassium; AKI reduces excretion",
+     "IV calcium for ECG changes, insulin with dextrose, albuterol, binder, dialysis if refractory",
+     "Potassium in IV fluids or supplements"
+    ],
+    [
+     "Hyperuricemia",
+     "Breakdown of nucleic acids to uric acid",
+     "Rasburicase for high risk or established TLS; allopurinol for prevention",
+     "Rasburicase in G6PD deficiency"
+    ],
+    [
+     "Hyperphosphatemia",
+     "Release of intracellular phosphate",
+     "Phosphate restriction, binders, hydration, dialysis if severe",
+     "Phosphate-containing fluids; alkalinization"
+    ],
+    [
+     "Hypocalcemia",
+     "Calcium binding to phosphate",
+     "IV calcium only if symptomatic or with ECG changes",
+     "Calcium for asymptomatic hypocalcemia"
+    ],
+    [
+     "Acute kidney injury",
+     "Uric acid and calcium phosphate crystals in tubules; volume depletion",
+     "Aggressive IV hydration, nephrology consult, dialysis for standard indications",
+     "NSAIDs, iodinated contrast, early diuretics"
+    ]
+   ]
+  },
+  "checkYourself": [
+   {
+    "q": "A man with Burkitt lymphoma has a potassium of 6.8 mEq/L and peaked T waves 24 hours after chemotherapy. What is the first medication to give?",
+    "a": "IV calcium gluconate, because it stabilizes the cardiac membrane within minutes while potassium-lowering therapy takes effect."
+   },
+   {
+    "q": "A woman with ALL and clinical TLS has a uric acid of 15 mg/dL and a rising creatinine. Her G6PD status is unknown and her brother had hemolysis after an antimalarial. What should be done before giving rasburicase?",
+    "a": "Check G6PD activity, because rasburicase causes oxidant hemolysis and methemoglobinemia in G6PD deficiency; use alternatives if she is deficient."
+   },
+   {
+    "q": "A patient in TLS has a calcium of 6.9 mg/dL, a phosphate of 8 mg/dL, no symptoms and a normal ECG. Should IV calcium be given?",
+    "a": "No; asymptomatic hypocalcemia is not treated in TLS because calcium with high phosphate promotes calcium phosphate deposition, so treat the phosphate."
+   }
+  ],
+  "guidelines": [
+   "Coiffier B, Altman A, Pui CH, et al. Guidelines for the management of pediatric and adult tumor lysis syndrome: an evidence-based review. J Clin Oncol, 2008.",
+   "Cairo MS, Bishop M. Tumour lysis syndrome: new therapeutic strategies and classification. Br J Haematol, 2004.",
+   "Howard SC, Jones DP, Pui CH. The tumor lysis syndrome. N Engl J Med, 2011.",
+   "US FDA prescribing information for rasburicase (Elitek), including boxed warning for hemolysis and methemoglobinemia in G6PD deficiency.",
+   "Cairo MS, Coiffier B, Reiter A, Younes A; TLS Expert Panel. Recommendations for the evaluation of risk and prophylaxis of tumour lysis syndrome in adults and children with malignant diseases: an expert TLS panel consensus. Br J Haematol, 2010."
+  ]
+ },
+ "errors": {},
+ "review": {
+  "checked": true,
+  "replaced": 0,
+  "flaggedKept": 0
+ },
+ "ccs": {
+  "title": "Weakness and low urine output in a 41-year-old man receiving chemotherapy",
+  "patient": {
+   "age": 41,
+   "sex": "M"
+  },
+  "setting": "Ward",
+  "startClock": "06:00",
+  "chiefComplaint": "Muscle weakness, nausea and very little urine since last evening",
+  "history": "A 41-year-old man was admitted 2 days ago with newly diagnosed Burkitt lymphoma with bulky abdominal and retroperitoneal lymphadenopathy. His first cycle of combination chemotherapy began about 30 hours ago. Admission labs showed an elevated lactate dehydrogenase and a creatinine of 0.9 mg/dL. He was started on oral allopurinol and intravenous fluids, but the fluid rate was lowered yesterday afternoon after he had several episodes of vomiting and an IV infiltrated; the line was not replaced until early this morning. Overnight he has had nausea, generalized muscle weakness, tingling around the mouth and cramps in his hands. He has urinated only small amounts since yesterday evening. He has no chest pain, dyspnea or fever. Past history: none before this diagnosis. Medications: chemotherapy regimen, allopurinol, ondansetron as needed. Allergies: none. Social: works as an electrician; does not smoke; drinks alcohol occasionally; no drug use. Family history: noncontributory; no known hemolytic disorders.",
+  "exam": {
+   "General": "Tired, uncomfortable man lying in bed, alert and oriented.",
+   "HEENT": "Dry mucous membranes. No oral ulcers.",
+   "Neck": "Jugular venous pressure not elevated. No lymphadenopathy palpable.",
+   "Chest/Lungs": "Clear to auscultation bilaterally; no crackles.",
+   "Cardiac": "Regular rhythm, rate in the 60s; no murmurs, rubs or gallops.",
+   "Abdomen": "Distended with a firm, mildly tender mass in the mid-abdomen; bowel sounds present; no rebound.",
+   "Extremities": "No edema. Warm, with normal capillary refill.",
+   "Neuro": "Proximal muscle strength 4/5 bilaterally. Positive Chvostek sign. Sensation intact. No seizure activity.",
+   "Skin": "No rash, petechiae or jaundice. Peripheral IV site in the right forearm is clean.",
+   "Genitourinary/Pelvic": "Normal male genitalia. Bladder not palpable.",
+   "Rectal": "Deferred.",
+   "Psychiatric": "Anxious but cooperative; normal thought process."
+  },
+  "trueDiagnosis": "Clinical tumor lysis syndrome with acute kidney injury, hyperkalemia with ECG changes, hyperphosphatemia, hypocalcemia and hyperuricemia after chemotherapy for Burkitt lymphoma",
+  "states": {
+   "baseline": {
+    "label": "Hyperkalemic, oliguric",
+    "status": "He says his arms and legs feel weak and he has barely passed any urine overnight.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 64,
+     "sbp": 132,
+     "dbp": 80,
+     "rr": 18,
+     "temp": 37.1,
+     "spo2": 97
+    }
+   },
+   "protected": {
+    "label": "Membrane stabilized",
+    "status": "The monitor looks a little better since the calcium, but he still feels weak.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 72,
+     "sbp": 130,
+     "dbp": 78,
+     "rr": 18,
+     "temp": 37.1,
+     "spo2": 97
+    }
+   },
+   "shifted": {
+    "label": "Potassium lowered",
+    "status": "He says the cramping is easing and the T waves on the monitor look smaller.",
+    "terminal": false,
+    "exam": null,
+    "vitals": {
+     "hr": 76,
+     "sbp": 128,
+     "dbp": 78,
+     "rr": 16,
+     "temp": 37,
+     "spo2": 98
+    }
+   },
+   "improved": {
+    "label": "Recovering",
+    "status": "His urine output has picked up nicely and he feels much stronger.",
+    "terminal": false,
+    "exam": {
+     "HEENT": "Moist mucous membranes.",
+     "Neuro": "Strength 5/5 throughout. Chvostek sign absent."
+    },
+    "vitals": {
+     "hr": 78,
+     "sbp": 126,
+     "dbp": 76,
+     "rr": 16,
+     "temp": 36.9,
+     "spo2": 98
+    }
+   },
+   "worse": {
+    "label": "Bradycardic, wide QRS",
+    "status": "His heart rate is dropping and the QRS on the monitor is getting wide. He looks gray.",
+    "terminal": false,
+    "exam": {
+     "Neuro": "Drowsy but arousable; diffuse weakness 3/5."
+    },
+    "vitals": {
+     "hr": 42,
+     "sbp": 96,
+     "dbp": 58,
+     "rr": 20,
+     "temp": 37.1,
+     "spo2": 95
+    }
+   },
+   "uremic": {
+    "label": "Anuric AKI",
+    "status": "He has made almost no urine for hours, he is nauseated and confused, and his lungs sound wet.",
+    "terminal": false,
+    "exam": {
+     "Chest/Lungs": "Bibasilar crackles.",
+     "Neuro": "Somnolent and intermittently confused; asterixis present.",
+     "Extremities": "1+ bilateral ankle edema."
+    },
+    "vitals": {
+     "hr": 96,
+     "sbp": 150,
+     "dbp": 92,
+     "rr": 24,
+     "temp": 37.2,
+     "spo2": 92
+    }
+   },
+   "arrest": {
+    "label": "Cardiac arrest",
+    "status": "Code blue: the monitor shows a sine-wave rhythm and he has no pulse.",
+    "terminal": true,
+    "exam": null,
+    "vitals": {
+     "hr": 0,
+     "sbp": 0,
+     "dbp": 0,
+     "rr": 0,
+     "temp": 37,
+     "spo2": 0
+    }
+   }
+  },
+  "timeline": [
+   {
+    "atMin": 45,
+    "unless": [
+     "calcium_gluconate",
+     "insulin_iv"
+    ],
+    "toState": "worse",
+    "message": "Telemetry alarm: heart rate 42/min with a widening QRS complex."
+   },
+   {
+    "atMin": 90,
+    "unless": [
+     "calcium_gluconate",
+     "insulin_iv"
+    ],
+    "toState": "arrest",
+    "message": "The rhythm degenerates to a sine-wave pattern and he becomes pulseless."
+   },
+   {
+    "atMin": 180,
+    "unless": [
+     "insulin_iv",
+     "albuterol",
+     "szc"
+    ],
+    "toState": "worse",
+    "message": "The calcium effect is wearing off: the QRS is widening again and his heart rate is 44/min."
+   },
+   {
+    "atMin": 720,
+    "unless": [
+     "rasburicase"
+    ],
+    "toState": "uremic",
+    "message": "Urine output has been under 10 mL/hour for 6 hours. He is confused and newly short of breath."
+   }
+  ],
+  "responses": [
+   {
+    "after": [
+     "calcium_gluconate"
+    ],
+    "delayMin": 5,
+    "toState": "protected",
+    "message": "After the calcium, the QRS narrows on the monitor, but the T waves remain peaked."
+   },
+   {
+    "after": [
+     "insulin_iv",
+     "dextrose"
+    ],
+    "delayMin": 30,
+    "toState": "shifted",
+    "message": "Repeat telemetry shows smaller T waves; he says the cramps are easing."
+   },
+   {
+    "after": [
+     "rasburicase",
+     "ns_bolus",
+     "insulin_iv"
+    ],
+    "delayMin": 360,
+    "toState": "improved",
+    "message": "Urine output has risen to more than 100 mL/hour and the repeat labs are improving."
+   }
+  ],
+  "orders": [
+   {
+    "key": "bmp",
+    "name": "Basic metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 136 mEq/L, K 6.6 mEq/L, Cl 103 mEq/L, HCO3 17 mEq/L, BUN 42 mg/dL, creatinine 2.7 mg/dL (0.9 mg/dL on admission), glucose 104 mg/dL, calcium 6.8 mg/dL.",
+    "stateResults": {
+     "shifted": "Na 137 mEq/L, K 5.5 mEq/L, Cl 103 mEq/L, HCO3 18 mEq/L, BUN 44 mg/dL, creatinine 2.8 mg/dL, glucose 118 mg/dL, calcium 6.9 mg/dL.",
+     "improved": "Na 139 mEq/L, K 4.7 mEq/L, Cl 105 mEq/L, HCO3 22 mEq/L, BUN 30 mg/dL, creatinine 1.6 mg/dL, glucose 110 mg/dL, calcium 7.9 mg/dL.",
+     "worse": "Na 135 mEq/L, K 7.3 mEq/L, Cl 102 mEq/L, HCO3 16 mEq/L, BUN 46 mg/dL, creatinine 3.0 mg/dL, glucose 101 mg/dL, calcium 6.7 mg/dL.",
+     "uremic": "Na 133 mEq/L, K 6.2 mEq/L, Cl 100 mEq/L, HCO3 13 mEq/L, BUN 82 mg/dL, creatinine 4.9 mg/dL, glucose 112 mg/dL, calcium 6.5 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "cmp",
+    "name": "Comprehensive metabolic panel",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Na 136 mEq/L, K 6.6 mEq/L, Cl 103 mEq/L, HCO3 17 mEq/L, BUN 42 mg/dL, creatinine 2.7 mg/dL, glucose 104 mg/dL, calcium 6.8 mg/dL, albumin 3.9 g/dL, total bilirubin 0.7 mg/dL, AST 38 U/L, ALT 30 U/L, alkaline phosphatase 92 U/L.",
+    "stateResults": {
+     "improved": "K 4.7 mEq/L, HCO3 22 mEq/L, BUN 30 mg/dL, creatinine 1.6 mg/dL, calcium 7.9 mg/dL, albumin 3.8 g/dL, liver tests normal.",
+     "uremic": "K 6.2 mEq/L, HCO3 13 mEq/L, BUN 82 mg/dL, creatinine 4.9 mg/dL, calcium 6.5 mg/dL, liver tests normal."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "phos",
+    "name": "Phosphorus, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Phosphorus 8.4 mg/dL.",
+    "stateResults": {
+     "improved": "Phosphorus 5.1 mg/dL.",
+     "uremic": "Phosphorus 10.2 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "uric_acid",
+    "name": "Uric acid, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Uric acid 14.8 mg/dL.",
+    "stateResults": {
+     "improved": "Uric acid 1.1 mg/dL (sample transported on ice).",
+     "uremic": "Uric acid 17.2 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "mg",
+    "name": "Magnesium, serum",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "Magnesium 2.1 mg/dL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ldh",
+    "name": "Lactate dehydrogenase",
+    "aliases": [
+     "LDH",
+     "lactate dehydrogenase level"
+    ],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "LDH 2,840 U/L (reference upper limit about 250 U/L).",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "cbc",
+    "name": "CBC with differential",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "WBC 9,800/uL, hemoglobin 11.4 g/dL, platelets 172,000/uL.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ua",
+    "name": "Urinalysis",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "Specific gravity 1.022, pH 5.0, no protein, no blood, no leukocyte esterase; many uric acid crystals on microscopy.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "g6pd",
+    "name": "G6PD level",
+    "aliases": [
+     "glucose-6-phosphate dehydrogenase",
+     "G6PD screen",
+     "G6PD activity"
+    ],
+    "category": "lab",
+    "delayMin": 120,
+    "result": "G6PD activity normal.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "coags",
+    "name": "PT/INR and aPTT",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 30,
+    "result": "PT 12.6 s, INR 1.0, aPTT 31 s.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "vbg",
+    "name": "Venous blood gas",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 15,
+    "result": "pH 7.31, PCO2 34 mm Hg, HCO3 17 mEq/L.",
+    "stateResults": {
+     "uremic": "pH 7.22, PCO2 31 mm Hg, HCO3 13 mEq/L."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "glucose_poc",
+    "name": "Fingerstick glucose",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 5,
+    "result": "Fingerstick glucose 104 mg/dL.",
+    "stateResults": {
+     "shifted": "Fingerstick glucose 92 mg/dL.",
+     "protected": "Fingerstick glucose 102 mg/dL."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "ecg",
+    "name": "ECG, 12-lead",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 5,
+    "result": "Sinus rhythm at 64/min; tall, narrow, peaked T waves in V2-V5; PR interval 220 ms; QRS 106 ms; QTc 470 ms.",
+    "stateResults": {
+     "protected": "Sinus rhythm at 72/min; peaked T waves persist; PR 200 ms; QRS 94 ms.",
+     "shifted": "Sinus rhythm at 76/min; T waves less peaked; PR 180 ms; QRS 90 ms.",
+     "improved": "Sinus rhythm at 78/min; normal intervals and T waves.",
+     "worse": "Sinus bradycardia at 42/min; flattened P waves; QRS 152 ms; peaked T waves."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "monitor",
+    "name": "Cardiac monitor",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "Continuous telemetry started: sinus rhythm with peaked T waves.",
+    "stateResults": {
+     "worse": "Telemetry: bradycardia with a wide QRS complex.",
+     "improved": "Telemetry: normal sinus rhythm."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "iv",
+    "name": "IV access",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 5,
+    "result": "Second large-bore peripheral IV placed.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "foley",
+    "name": "Urinary catheter",
+    "aliases": [],
+    "category": "nursing",
+    "delayMin": 15,
+    "result": "Foley catheter placed; 60 mL of dark concentrated urine; strict hourly intake and output started.",
+    "stateResults": {
+     "improved": "Urine output 120-150 mL/hour."
+    },
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "pulse_ox",
+    "name": "Pulse oximetry, continuous",
+    "aliases": [],
+    "category": "monitor",
+    "delayMin": 2,
+    "result": "SpO2 97% on room air.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "troponin",
+    "name": "Troponin, high-sensitivity",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "High-sensitivity troponin within the reference range.",
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "cxr",
+    "name": "Chest x-ray",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 45,
+    "result": "Clear lungs; no effusion; normal cardiac silhouette.",
+    "stateResults": {
+     "uremic": "Bilateral interstitial edema and small pleural effusions."
+    },
+    "class": "neutral",
+    "why": ""
+   },
+   {
+    "key": "us_abd",
+    "name": "Ultrasound, abdomen/RUQ",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 90,
+    "result": "Kidneys normal in size with no hydronephrosis; large retroperitoneal nodal mass.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ct_abd",
+    "name": "CT abdomen/pelvis with contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 120,
+    "result": "Bulky mesenteric and retroperitoneal lymphadenopathy, unchanged from staging; no hydronephrosis.",
+    "class": "unnecessary",
+    "why": "Restaging CT does not change acute management, and iodinated contrast adds kidney risk during AKI."
+   },
+   {
+    "key": "ct_head",
+    "name": "CT head without contrast",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 60,
+    "result": "No acute intracranial abnormality.",
+    "class": "unnecessary",
+    "why": "His perioral tingling and weakness are explained by the electrolyte disorders, with no focal neurologic deficit."
+   },
+   {
+    "key": "d_dimer",
+    "name": "D-dimer",
+    "aliases": [],
+    "category": "lab",
+    "delayMin": 45,
+    "result": "D-dimer elevated.",
+    "class": "unnecessary",
+    "why": "D-dimer is nonspecific in active cancer, and he has no clinical features of venous thromboembolism."
+   },
+   {
+    "key": "echo",
+    "name": "Echocardiogram, transthoracic",
+    "aliases": [],
+    "category": "imaging",
+    "delayMin": 240,
+    "result": "Normal left and right ventricular size and function; no pericardial effusion.",
+    "class": "unnecessary",
+    "why": "His ECG changes are explained by hyperkalemia, and echocardiography does not guide this treatment."
+   },
+   {
+    "key": "calcium_gluconate",
+    "name": "Calcium gluconate, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Intravenous calcium gluconate given over several minutes with cardiac monitoring.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "insulin_iv",
+    "name": "Insulin, IV infusion",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Regular insulin given intravenously.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "dextrose",
+    "name": "Dextrose 50% IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 5,
+    "result": "Intravenous dextrose given with the insulin.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "albuterol",
+    "name": "Albuterol, nebulized",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Nebulized albuterol given; mild tremor and heart rate rise.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "szc",
+    "name": "Sodium zirconium cyclosilicate",
+    "aliases": [
+     "Lokelma",
+     "potassium binder",
+     "patiromer",
+     "Veltassa"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Oral potassium binder given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "ns_bolus",
+    "name": "Isotonic crystalloid bolus",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Isotonic crystalloid bolus given, followed by a high continuous infusion rate with close monitoring of urine output and volume status.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "rasburicase",
+    "name": "Rasburicase",
+    "aliases": [
+     "Elitek",
+     "urate oxidase",
+     "recombinant urate oxidase"
+    ],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Rasburicase given intravenously; subsequent uric acid samples to be sent on ice.",
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "allopurinol",
+    "name": "Allopurinol",
+    "aliases": [
+     "Zyloprim",
+     "xanthine oxidase inhibitor"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Allopurinol continued.",
+    "class": "neutral",
+    "why": "Allopurinol only prevents new uric acid formation; it does not lower the existing level, so rasburicase is needed in established hyperuricemia with AKI."
+   },
+   {
+    "key": "sevelamer",
+    "name": "Phosphate binder",
+    "aliases": [
+     "sevelamer",
+     "Renvela",
+     "phosphate binder with meals"
+    ],
+    "category": "med",
+    "delayMin": 60,
+    "result": "Oral non-calcium phosphate binder ordered with meals.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "furosemide",
+    "name": "Furosemide, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Intravenous furosemide given; minimal change in urine output.",
+    "class": "neutral",
+    "why": "A loop diuretic is used only for volume overload once he is adequately hydrated; he is currently volume depleted."
+   },
+   {
+    "key": "ondansetron",
+    "name": "Ondansetron",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Intravenous ondansetron given; nausea improves.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "potassium",
+    "name": "Potassium chloride",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Potassium chloride given.",
+    "class": "harmful",
+    "why": "Giving potassium during severe hyperkalemia with ECG changes can precipitate a fatal arrhythmia."
+   },
+   {
+    "key": "sodium_bicarb",
+    "name": "Sodium bicarbonate",
+    "aliases": [
+     "bicarbonate",
+     "NaHCO3",
+     "bicarb drip",
+     "urinary alkalinization"
+    ],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Sodium bicarbonate infusion started.",
+    "class": "harmful",
+    "why": "Urinary alkalinization is no longer recommended in TLS; it promotes calcium phosphate precipitation in the kidneys and can worsen symptomatic hypocalcemia."
+   },
+   {
+    "key": "ketorolac",
+    "name": "Ketorolac, IV",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 15,
+    "result": "Ketorolac given intravenously.",
+    "class": "harmful",
+    "why": "NSAIDs reduce renal perfusion and worsen acute kidney injury."
+   },
+   {
+    "key": "ibuprofen",
+    "name": "Ibuprofen",
+    "aliases": [],
+    "category": "med",
+    "delayMin": 30,
+    "result": "Ibuprofen given orally.",
+    "class": "harmful",
+    "why": "NSAIDs reduce renal perfusion and worsen acute kidney injury."
+   },
+   {
+    "key": "consult_nephrology",
+    "name": "Nephrology consult",
+    "aliases": [
+     "nephrology",
+     "renal consult",
+     "kidney consult",
+     "dialysis consult"
+    ],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "Nephrology evaluates and agrees with medical therapy; will arrange urgent hemodialysis if hyperkalemia, oliguria, volume overload or hyperphosphatemia do not respond.",
+    "stateResults": {
+     "uremic": "Nephrology places a temporary dialysis catheter and starts hemodialysis for oliguric AKI with volume overload and refractory electrolyte derangements."
+    },
+    "class": "required",
+    "why": ""
+   },
+   {
+    "key": "consult_oncology",
+    "name": "Oncology consult",
+    "aliases": [
+     "oncology",
+     "hematology-oncology",
+     "heme-onc"
+    ],
+    "category": "consult",
+    "delayMin": 60,
+    "result": "The oncology team is updated; further chemotherapy will be timed with the nephrology team after recovery.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_meds",
+    "name": "Counsel: medication adherence",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Advised to avoid NSAIDs, potassium supplements and salt substitutes while his kidneys recover.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_diet",
+    "name": "Counsel: diet",
+    "aliases": [],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Dietitian guidance on temporary potassium and phosphorus restriction given.",
+    "class": "appropriate",
+    "why": ""
+   },
+   {
+    "key": "counsel_tls_prevention",
+    "name": "Counsel on TLS prevention for later cycles",
+    "aliases": [
+     "tumor lysis education",
+     "explain tumor lysis syndrome",
+     "counsel hydration"
+    ],
+    "category": "counsel",
+    "delayMin": 10,
+    "result": "Explained tumor lysis syndrome and the plan for hydration, monitoring and prophylaxis before future chemotherapy cycles.",
+    "class": "appropriate",
+    "why": ""
+   }
+  ],
+  "required": [
+   {
+    "keys": [
+     "ecg"
+    ],
+    "label": "12-lead ECG",
+    "deadlineMin": 15,
+    "points": 10,
+    "why": "Suspected hyperkalemia needs an immediate ECG to look for conduction changes that call for emergency treatment."
+   },
+   {
+    "keys": [
+     "monitor"
+    ],
+    "label": "Continuous cardiac monitoring",
+    "deadlineMin": 30,
+    "points": 5,
+    "why": "Hyperkalemia with ECG changes can progress to fatal arrhythmia without warning."
+   },
+   {
+    "keys": [
+     "bmp",
+     "cmp"
+    ],
+    "label": "Electrolytes and creatinine",
+    "deadlineMin": 30,
+    "points": 10,
+    "why": "Potassium, calcium and creatinine define the severity of TLS and AKI."
+   },
+   {
+    "keys": [
+     "phos"
+    ],
+    "label": "Phosphorus",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Hyperphosphatemia is a defining laboratory feature of TLS and drives calcium phosphate deposition."
+   },
+   {
+    "keys": [
+     "uric_acid"
+    ],
+    "label": "Uric acid",
+    "deadlineMin": 60,
+    "points": 5,
+    "why": "Hyperuricemia confirms laboratory TLS and determines the need for rasburicase."
+   },
+   {
+    "keys": [
+     "calcium_gluconate"
+    ],
+    "label": "IV calcium for ECG changes",
+    "deadlineMin": 30,
+    "points": 15,
+    "why": "Calcium stabilizes the cardiac membrane within minutes when hyperkalemia causes ECG changes."
+   },
+   {
+    "keys": [
+     "insulin_iv"
+    ],
+    "label": "IV insulin to shift potassium",
+    "deadlineMin": 45,
+    "points": 15,
+    "why": "Insulin drives potassium into cells and buys time until it is removed."
+   },
+   {
+    "keys": [
+     "dextrose"
+    ],
+    "label": "Dextrose with insulin",
+    "deadlineMin": 45,
+    "points": 5,
+    "why": "Dextrose prevents hypoglycemia when insulin is given to a patient with a normal glucose."
+   },
+   {
+    "keys": [
+     "glucose_poc"
+    ],
+    "label": "Glucose checks after insulin",
+    "deadlineMin": 120,
+    "points": 5,
+    "why": "Hypoglycemia is common after insulin for hyperkalemia, especially in kidney injury."
+   },
+   {
+    "keys": [
+     "ns_bolus"
+    ],
+    "label": "Aggressive IV hydration",
+    "deadlineMin": 60,
+    "points": 10,
+    "why": "Volume expansion increases glomerular filtration and urine flow to clear potassium, phosphate and uric acid."
+   },
+   {
+    "keys": [
+     "rasburicase"
+    ],
+    "label": "Rasburicase",
+    "deadlineMin": 240,
+    "points": 15,
+    "why": "Rasburicase rapidly lowers established hyperuricemia in clinical TLS with AKI, which allopurinol cannot do."
+   },
+   {
+    "keys": [
+     "consult_nephrology"
+    ],
+    "label": "Nephrology consult",
+    "deadlineMin": 240,
+    "points": 10,
+    "why": "Oliguric AKI with hyperkalemia and hyperphosphatemia may need urgent dialysis."
+   }
+  ],
+  "harmful": [
+   {
+    "keys": [
+     "potassium"
+    ],
+    "penalty": 20,
+    "why": "Potassium administration in severe hyperkalemia can cause cardiac arrest."
+   },
+   {
+    "keys": [
+     "sodium_bicarb"
+    ],
+    "penalty": 10,
+    "why": "Alkalinization promotes calcium phosphate precipitation and worsens hypocalcemia; it is not recommended in TLS."
+   },
+   {
+    "keys": [
+     "ketorolac",
+     "ibuprofen"
+    ],
+    "penalty": 10,
+    "why": "NSAIDs worsen acute kidney injury."
+   }
+  ],
+  "counseling": [
+   {
+    "keys": [
+     "counsel_meds"
+    ],
+    "label": "Avoid nephrotoxins and potassium",
+    "points": 5,
+    "why": "Avoiding NSAIDs and potassium-containing products protects recovering kidneys and prevents recurrent hyperkalemia."
+   },
+   {
+    "keys": [
+     "counsel_diet"
+    ],
+    "label": "Low potassium and phosphorus diet",
+    "points": 5,
+    "why": "Temporary dietary restriction limits electrolyte load while renal function recovers."
+   },
+   {
+    "keys": [
+     "counsel_tls_prevention"
+    ],
+    "label": "TLS prevention for future cycles",
+    "points": 5,
+    "why": "He remains at high risk with later cycles and should understand the hydration and prophylaxis plan."
+   }
+  ],
+  "disposition": {
+   "location": "ICU",
+   "byMin": 180,
+   "points": 10,
+   "why": "Hyperkalemia with ECG changes, oliguric AKI and possible need for urgent dialysis call for continuous monitoring and very frequent laboratory checks."
+  },
+  "idealManagement": [
+   "Within 5-15 minutes: recognize possible TLS-related hyperkalemia, obtain a 12-lead ECG and start continuous cardiac monitoring.",
+   "Within 15 minutes: send BMP, phosphorus, uric acid, magnesium, LDH, CBC and urinalysis.",
+   "Immediately on seeing peaked T waves and PR/QRS prolongation: give IV calcium gluconate.",
+   "Within 30-45 minutes: give IV regular insulin with dextrose, add nebulized albuterol and check fingerstick glucose afterward.",
+   "Within 1 hour: start aggressive isotonic IV hydration with strict intake and output (Foley), avoiding potassium and phosphate in fluids.",
+   "Send a G6PD level and give rasburicase within the first few hours for established hyperuricemia with AKI; send later uric acid samples on ice.",
+   "Do not alkalinize the urine; give calcium for ECG changes and symptomatic hypocalcemia only, because extra calcium with high phosphate risks calcium phosphate deposition; avoid NSAIDs and contrast.",
+   "Add an oral potassium binder and a non-calcium phosphate binder; stop potassium-containing products.",
+   "Consult nephrology early for possible hemodialysis if hyperkalemia, oliguria, volume overload or hyperphosphatemia persist.",
+   "Transfer to the ICU, repeat electrolytes every few hours and counsel on nephrotoxin avoidance, diet and prevention before future cycles."
+  ],
+  "maxSimMin": 1440
+ }
+}

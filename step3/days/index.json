@@ -576,5 +576,23 @@
    "Start intravenous unfractionated heparin immediately in acute limb ischemia, unless contraindicated, while arranging urgent revascularization.",
    "Extend low-molecular-weight heparin prophylaxis to 4 weeks after major abdominal or pelvic surgery for cancer in patients without high bleeding risk."
   ]
+ },
+ {
+  "date": "2026-12-26",
+  "themeId": "hemeonc",
+  "themeName": "Hematology & oncology + Biostatistics",
+  "anchor": "tumor lysis syndrome",
+  "objectives": [
+   "Calculate the number needed to treat as the reciprocal of the absolute risk reduction and contrast it with the relative risk reduction and the number needed to harm.",
+   "Interpret a hazard ratio as a relative difference in instantaneous event rates over follow-up, and distinguish it from absolute risk differences, survival proportions and median survival.",
+   "Disclose a medical error that reaches the patient promptly and honestly, with an apology and a plan, and report it through the institutional safety system even when no harm has yet occurred.",
+   "Explain that rasburicase generates hydrogen peroxide while oxidizing uric acid to allantoin, causing oxidant hemolysis and methemoglobinemia in G6PD deficiency because red cells cannot regenerate reduced glutathione.",
+   "Start prompt empiric intravenous antipseudomonal beta-lactam monotherapy, such as cefepime, in high-risk febrile neutropenia, and add vancomycin only for specific indications.",
+   "In suspected HIT with high pretest probability and thrombosis, stop all heparin and start a non-heparin anticoagulant such as argatroban without waiting for confirmatory testing.",
+   "Diagnose anemia of inflammation from low serum iron, low TIBC and normal or high ferritin in a patient with active inflammatory disease, and distinguish it from iron deficiency.",
+   "Recommend annual low-dose CT lung cancer screening for adults aged 50-80 years with at least 20 pack-years who smoke now or quit within the past 15 years.",
+   "Treat cancer-associated VTE with a direct oral anticoagulant such as apixaban, or LMWH, rather than warfarin when there are no high-risk bleeding lesions or significant drug interactions.",
+   "Treat acute VTE in pregnancy with therapeutic-dose low-molecular-weight heparin, avoiding warfarin and direct oral anticoagulants, which cross the placenta."
+  ]
  }
 ]
